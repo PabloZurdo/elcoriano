@@ -41,6 +41,13 @@ window.EP = {
   },
   {
    "cuando": "29 nov, 12.00",
+   "que": "Tercera FEB: CBA - Club Baloncesto Coria",
+   "donde": "Pabellón Ángel Rodríguez, Badajoz",
+   "noticia": "cb-coria-tercera-feb-badajoz-n1-palos",
+   "hasta": "2026-11-29"
+  },
+  {
+   "cuando": "29 nov, 12.00",
    "que": "Juvenil Liga Nacional: Coria CF - Algeciras CF",
    "donde": "Estadio Guadalquivir",
    "noticia": "coria-cf-cantera-partidos-28-29-noviembre",
@@ -132,6 +139,96 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "patrullas-verdes-primera-batida-lucero",
+   "sec": "coria",
+   "kicker": "Patrullas Verdes",
+   "iso": "2026-11-28",
+   "hora": "23:10",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1469141185348547",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Las Patrullas Verdes de Coria del Río hacen su primera batida de limpieza en el barrio del Lucero",
+   "sub": "El Ayuntamiento invita a asociaciones y colectivos a crear sus propias patrullas a través de la Casa de Barrio",
+   "caption": "Taller formativo de las Patrullas Verdes en la Casa de Barrio de Coria del Río.",
+   "foto": "patrullas-verdes-batida-lucero-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "Las Patrullas Verdes de Coria del Río hicieron su primera batida de limpieza en el barrio del Lucero tras un taller formativo en la Casa de Barrio.",
+    "Participaron vecinos y jóvenes del barrio con varios delegados municipales y el alcalde, Modesto González, según el Ayuntamiento.",
+    "Cualquier grupo, asociación o colectivo puede pedir en la Casa de Barrio información para formar su propia patrulla."
+   ],
+   "body": [
+    "Las Patrullas Verdes de Coria del Río, los grupos de vecinos voluntarios que el Ayuntamiento promueve para cuidar el municipio, han hecho su primera batida de limpieza en el barrio del Lucero. Así lo ha publicado el Consistorio este sábado 28 de noviembre en su perfil de Facebook, donde invita a otros colectivos a formar sus propias patrullas.",
+    "Según la publicación municipal, la salida a la calle se hizo después de un taller formativo celebrado en la Casa de Barrio. El Ayuntamiento <a href='#patrullas-verdes-coria'>presentó la iniciativa el 16 de noviembre</a> y convocó esa jornada de formación para el martes 24, a las 16.30. Tras la charla, los participantes recibieron el material y recorrieron el barrio del Lucero recogiendo residuos.",
+    "## Quién participó",
+    "El Consistorio explica que en la batida tomaron parte vecinos y jóvenes del propio barrio, junto a varios delegados municipales encabezados por el alcalde, Modesto González Márquez. La publicación no precisa cuántas personas participaron ni qué calles se limpiaron. Las imágenes del taller que acompañan el mensaje llevan los logotipos de la estrategia ERACIS, de los fondos europeos y de la Consejería de Servicios Sociales, Familias e Igualdad de la Junta de Andalucía.",
+    "Las patrullas tendrán, según el Ayuntamiento, varias tareas: acciones de sensibilización ambiental, batidas de limpieza en espacios naturales y urbanos, vigilancia del buen uso del patrimonio común y otras iniciativas para mantener el pueblo más limpio. Cuando las presentó, el Consistorio citó también la promoción del reciclaje y el cuidado de parques, jardines y zonas comunes.",
+    "## Abierto a más colectivos",
+    "El Ayuntamiento quiere que la iniciativa crezca más allá del Lucero. Cualquier grupo, asociación o colectivo que quiera poner en marcha su propia patrulla, o sumarse a acciones de limpieza, puede dirigirse a la Casa de Barrio, donde le informarán y le ayudarán a organizarla.",
+    "El mismo sábado, el Consistorio difundió en sus redes un vídeo de los baldeos con agua a presión y jabón que hace en distintos puntos del municipio como parte de la limpieza habitual. En ese mensaje pide a los vecinos que usen las papeleras y respeten los espacios comunes.",
+    "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio. El Ayuntamiento no ha publicado un plazo ni un calendario de nuevas batidas.</span>"
+   ],
+   "seo": [
+    "patrullas-verdes-coria-batida-limpieza-lucero",
+    "Patrullas Verdes de Coria: primera batida en el Lucero",
+    "Las Patrullas Verdes de Coria del Río limpian el barrio del Lucero tras un taller en la Casa de Barrio; el Ayuntamiento abre la iniciativa a más grupos.",
+    [
+     "Patrullas Verdes",
+     "barrio del Lucero",
+     "Casa de Barrio",
+     "limpieza",
+     "medio ambiente",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-tercera-feb-badajoz-n1-palos",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-11-28",
+   "hora": "23:10",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/1805624228234571/posts/1820611073402553",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Coria juega en Badajoz el domingo 29 a las 12.00 la novena jornada de Tercera FEB",
+   "sub": "El N1 masculino del club coriano visitaba este sábado al Ciudad de Palos en Palos de la Frontera",
+   "caption": "Cartel del partido de Tercera FEB entre el CBA y el Club Baloncesto Coria.",
+   "foto": "cb-coria-tercera-feb-badajoz-cartel-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "encuadre": "contain",
+   "claves": [
+    "El equipo de Tercera FEB del Club Baloncesto Coria juega el domingo 29 de noviembre a las 12.00 ante el CBA en el pabellón Ángel Rodríguez de Badajoz.",
+    "Es la novena jornada de la liga, según el cartel del club.",
+    "El N1 masculino tenía partido el sábado 28 a las 19.00 en el pabellón Nuevo Frontón de Palos ante el Baloncesto Ciudad de Palos."
+   ],
+   "body": [
+    "El equipo de Tercera FEB del Club Baloncesto Coria, de Coria del Río, juega el domingo 29 de noviembre a las 12.00 en Badajoz, en la novena jornada de la liga. Su rival es el CBA y el partido se disputa en el pabellón Ángel Rodríguez, según el cartel que el club ha publicado en su perfil de Facebook.",
+    "El club presenta el desplazamiento en sus redes como «siguiente nivel y siguiente rival» y anima al equipo a buscar «una nueva victoria». En la octava jornada, el sábado 21, la entrada al partido en Coria fue gratuita a cambio de un alimento, dentro de la <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida solidaria que el club mantiene hasta el 14 de diciembre</a>. El viernes 27, el club compartió además una galería de fotos de ese encuentro.",
+    "## El N1 masculino, en Palos de la Frontera",
+    "El fin de semana del baloncesto coriano tuvo otro desplazamiento. El equipo masculino de Liga Nacional N1 visitaba este sábado 28, a las 19.00, al Baloncesto Ciudad de Palos en el pabellón Nuevo Frontón de Palos de la Frontera (Huelva), según el cartel del club. A las 23.00 el club no había publicado el resultado.",
+    "Ese equipo viene de <a href='#cb-coria-n1-masculino-gana-huelva'>ganar 91-45 al Huelva La Luz a mediados de mes</a>, cuando era segundo de su grupo.",
+    "## Fútbol el mismo domingo",
+    "El domingo 29, día de las <a href='#participacion-coria-generales-guia-29n'>elecciones generales</a>, también juega fuera el primer equipo del Coria CF, que se mide al <a href='#coria-cf-montalbeno-santaella-29n'>Montalbeño a las 16.30 en Santaella</a>. El Estadio Guadalquivir acoge por la mañana y por la tarde <a href='#coria-cf-cantera-partidos-28-29-noviembre'>los partidos de la cantera</a>, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
+    "<span class='howto'><b>Baloncesto, domingo 29 de noviembre.</b> Tercera FEB, jornada 9: CBA - Club Baloncesto Coria, a las 12.00, pabellón Ángel Rodríguez (Badajoz). Recogida de alimentos del CB Coria: hasta el 14 de diciembre.</span>"
+   ],
+   "seo": [
+    "cb-coria-tercera-feb-badajoz-jornada-9",
+    "CB Coria juega en Badajoz en la jornada 9 de Tercera FEB",
+    "El Club Baloncesto Coria visita al CBA el domingo 29 de noviembre a las 12.00 en Badajoz; el N1 masculino jugaba el sábado en Palos de la Frontera.",
+    [
+     "Club Baloncesto Coria",
+     "Tercera FEB",
+     "Badajoz",
+     "Liga Nacional N1",
+     "Ciudad de Palos",
+     "baloncesto"
+    ]
+   ]
+  },
   {
    "id": "vera-cruz-cruzando-vidas-visita-television",
    "sec": "hermandades",
