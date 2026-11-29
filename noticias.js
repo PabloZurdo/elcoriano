@@ -130,7 +130,7 @@ window.EP = {
    "sec": "politica",
    "kicker": "Elecciones 29N",
    "iso": "2026-11-29",
-   "hora": "18:55",
+   "hora": "18:45",
    "src": "Ministerio del Interior",
    "fuente_url": "https://resultados.29neleccionesgenerales.es/",
    "firma": "Redacción El Coriano",
@@ -138,7 +138,7 @@ window.EP = {
    "title": "La participación en Coria del Río sube 15,92 puntos a las 18.00 respecto a 2023 y llega al 65,38 %",
    "sub": "Coria sigue 3,80 puntos por debajo de la provincia de Sevilla, que alcanza el 69,18 %; en España vota a esa hora el 68,15 %",
    "caption": "Participación a las 18.00 en las elecciones generales del 29 de noviembre de 2026 y a la misma hora en las de julio de 2023, en Coria del Río, la provincia de Sevilla, Andalucía y España.",
-   "foto": "29n-participacion-coria-gfx-1855.jpg",
+   "foto": "29n-participacion-coria-gfx-1845.jpg",
    "fotocredito": "Gráfico El Coriano",
    "encuadre": "contain",
    "claves": [
@@ -148,7 +148,7 @@ window.EP = {
     "Los colegios cierran a las 20.00 y el dato final de participación llegará con el escrutinio."
    ],
    "body": [
-    "<i>Actualizado a las 18:55 con el avance de participación de las 18.00; Interior todavía no ha publicado la participación final.</i>",
+    "<i>Actualizado a las 18:45 con el avance de participación de las 18.00; Interior todavía no ha publicado la participación final.</i>",
     "A las 18.00 de este domingo 29 de noviembre había votado en Coria del Río el 65,38 % del censo en las elecciones generales, 15,92 puntos más que a la misma hora en las generales del 23 de julio de 2023, cuando la cifra era del 49,46 %, según el avance del Ministerio del Interior.",
     "En números absolutos, a esa hora habían votado 16.212 de los 24.795 electores de Coria, frente a 11.825 en 2023. El dato incluye las 40 mesas del municipio.",
     "## Por debajo de la provincia",
