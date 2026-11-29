@@ -113,6 +113,6 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
     fetch("/guardias.js?d29=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (t) { var a = t.indexOf("/*D29DATA*/"), b = t.indexOf("/*D29FIN*/"); if (a < 0 || b < 0) return; var d = JSON.parse(t.slice(a + 11, b).replace(/^\s*window\.D29DATA\s*=\s*/, "").replace(/;\s*$/, "")); if (!DATA || d.actualizado !== DATA.actualizado) { DATA = d; LAST++; mount(); } }).catch(function () { });
   }
   var st = document.createElement("style"); st.textContent = CSS; document.head.appendChild(st);
-  new MutationObserver(function () { var a = document.querySelector("article"); if (a && !a.querySelector(".d29w")) mount(); }).observe(document.documentElement, { childList: true, subtree: true });
+  var T0 = 0; new MutationObserver(function (ms) { if (ms.every(function (m) { return m.target.closest && m.target.closest(".d29w"); })) return; clearTimeout(T0); T0 = setTimeout(mount, 250); }).observe(document.documentElement, { childList: true, subtree: true });
   mount(); load(); setInterval(load, 60000);
 })();
