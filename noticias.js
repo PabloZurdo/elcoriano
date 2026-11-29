@@ -1,24 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "28 nov, 20.00",
-   "que": "Jura y toma de posesión de la nueva Junta de Gobierno del Gran Poder",
-   "donde": "Misa de las 20.00 de la Hermandad del Gran Poder",
-   "noticia": "gran-poder-toma-posesion-junta-san-jose-igualas",
-   "hasta": "2026-11-28"
-  },
-  {
-   "cuando": "28 nov, 19.00",
-   "que": "Bendición de la imagen de Nuestra Señora del Refugio",
-   "donde": "Parroquia de San José",
-   "noticia": "san-jose-bendicion-virgen-refugio",
-   "hasta": "2026-11-28"
-  },
   {
    "cuando": "29 nov",
    "que": "Elecciones generales",
@@ -139,6 +125,52 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "coria-cf-juvenil-algeciras-liga-nacional-29n",
+   "sec": "deportes",
+   "kicker": "Cantera del Coria CF",
+   "iso": "2026-11-29",
+   "hora": "07:57",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2085027929365887",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El juvenil del Coria CF, con 5 puntos, recibe al Algeciras para intentar salir de la zona baja de la Liga Nacional",
+   "sub": "El primer equipo juega a las 16.30 en Santaella porque el Montalbeño está cambiando el césped de su estadio",
+   "caption": "Cartel del partido de Liga Nacional Juvenil entre el Coria CF y el Algeciras CF en el Estadio Guadalquivir.",
+   "foto": "coria-cf-juvenil-algeciras-cartel-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "El juvenil de Liga Nacional del Coria CF recibe al Algeciras CF este domingo 29 de noviembre a las 12.00 en el Estadio Guadalquivir.",
+    "El Coria suma 5 puntos y el Algeciras, 10, según el club, que presenta el partido como un duelo ante un rival directo.",
+    "El primer equipo juega a las 16.30 en Santaella porque el Estadio Calvario de Montalbán está en obras de cambio de césped."
+   ],
+   "body": [
+    "El equipo juvenil del Coria CF, de Coria del Río, recibe este domingo 29 de noviembre al Algeciras CF en la Liga Nacional Juvenil, a las 12.00 en el Estadio Guadalquivir. El club ha presentado en su perfil de Facebook el partido como un duelo ante un rival directo para escapar de la zona baja de la tabla.",
+    "Según los datos que da el Coria CF, el conjunto ribereño suma 5 puntos y el Algeciras, 10. El club ha pedido a su afición que acuda al estadio para apoyar al equipo, que juega en la categoría más alta del fútbol base de la entidad. La entrada es gratuita con el carné familiar de cantera y para los numerarios colaboradores, cuesta 3 euros a los socios y 5 euros al público general, según el cartel del partido.",
+    "## Tres partidos más en el Guadalquivir",
+    "El estadio acoge después otros tres encuentros de la cantera. A las 14.15, el infantil de 2.ª Andaluza recibe al CD Santiponce. El club lo describe como el equipo revelación de la liga: es segundo, a dos puntos del líder, el Arahal Balompié.",
+    "A las 16.15 juega el infantil C de 4.ª Andaluza ante el Puebla CF, séptimo con 6 puntos. El equipo coriano, que entrena Adrián Sosa, lleva seis victorias seguidas y suma 18 puntos, los mismos que el líder, el CD Gelves. Cierra la jornada, a las 18.00, el cadete C de 4.ª Andaluza, décimo con 10 puntos, ante el Rico Sport, undécimo con 9. El horario completo de la cantera del fin de semana está en <a href='#coria-cf-cantera-partidos-28-29-noviembre'>el calendario que publicó el club el jueves</a>.",
+    "## El primer equipo, en Santaella",
+    "El primer equipo disputa a las 16.30 la jornada 13 de la División de Honor Sénior ante el CD Montalbeño. El partido se juega en el polideportivo municipal Virgen del Valle de Santaella (Córdoba) y no en Montalbán porque el Estadio Calvario está en obras para cambiar el césped, según ha explicado el Coria CF este sábado. Hasta ahora el club no había dado el motivo del cambio de campo, como recogía la <a href='#coria-cf-montalbeno-santaella-29n'>previa del partido</a>.",
+    "El equipo llega con 19 puntos tras empatar 0-0 con La Palma y con una novedad en la delantera: <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje de Sarmiento</a>, máximo goleador de la categoría la temporada pasada según el club.",
+    "<span class='howto'><b>Partidos del domingo 29 en el Estadio Guadalquivir.</b> 12.00: Coria CF - Algeciras CF (Liga Nacional Juvenil). 14.15: Coria CF - CD Santiponce (2.ª Andaluza Infantil). 16.15: Coria CF - Puebla CF (4.ª Andaluza Infantil). 18.00: Coria CF - Rico Sport (4.ª Andaluza Cadete). <b>Primer equipo:</b> CD Montalbeño - Coria CF, 16.30, polideportivo municipal Virgen del Valle, Santaella.</span>"
+   ],
+   "seo": [
+    "coria-cf-juvenil-algeciras-liga-nacional-cantera",
+    "Coria CF juvenil recibe al Algeciras en el Guadalquivir",
+    "El juvenil del Coria CF, con 5 puntos, recibe al Algeciras el 29 de noviembre a las 12.00 en el Estadio Guadalquivir; el primer equipo juega en Santaella.",
+    [
+     "Coria CF",
+     "Liga Nacional Juvenil",
+     "Algeciras CF",
+     "cantera",
+     "Estadio Guadalquivir",
+     "CD Montalbeño"
+    ]
+   ]
+  },
   {
    "id": "patrullas-verdes-primera-batida-lucero",
    "sec": "coria",
@@ -285,12 +317,14 @@ window.EP = {
    "encuadre": "contain",
    "claves": [
     "La Parroquia de San José de Coria del Río bendice la imagen de Nuestra Señora del Refugio el sábado 28 de noviembre a las 19.00.",
+    "La nueva imagen lleva una medalla de la patrona, la Virgen de la Estrella, donada por un devoto, según la Hermandad de la Estrella.",
     "La Hermandad de San Bernardo de Sevilla amadrina la bendición y la Asociación Musical Coro Santa María pone los cantos.",
     "El sábado 5 de diciembre, tras la misa de las 19.00, la imagen recorrerá las calles del barrio en un rosario vespertino."
    ],
    "body": [
-    "La Parroquia de San José de Coria del Río celebra este sábado 28 de noviembre, a las 19.00, la bendición solemne de la imagen de Nuestra Señora del Refugio. La Hermandad Sacramental de San José, con sede en esa parroquia, ha anunciado el acto en su perfil de Facebook y ha invitado a sus hermanos, devotos y vecinos a asistir.",
+    "La Parroquia de San José de Coria del Río tenía prevista para el sábado 28 de noviembre, a las 19.00, la bendición solemne de la imagen de Nuestra Señora del Refugio. La Hermandad Sacramental de San José, con sede en esa parroquia, anunció el acto en su perfil de Facebook y invitó a sus hermanos, devotos y vecinos a asistir.",
     "Según el cartel difundido por la hermandad, los cantos correrán a cargo de la Asociación Musical Coro Santa María, de Coria, y la bendición estará amadrinada por la Hermandad de San Bernardo de Sevilla. La parroquia y la hermandad no han informado sobre el autor de la imagen ni sobre cómo ha llegado al templo.",
+    "La nueva imagen lleva una medalla de la Virgen de la Estrella, patrona de Coria, donada por un devoto. Así lo ha contado la Hermandad Sacramental de Nuestra Señora de la Estrella en su perfil de Facebook el mismo sábado, en una publicación en la que trasladó su felicitación a la comunidad parroquial de San José.",
     "## Rosario por las calles del barrio",
     "La imagen saldrá a la calle una semana después. El sábado 5 de diciembre, al terminar la misa de las 19.00, la parroquia rezará el rosario vespertino con Nuestra Señora del Refugio por el barrio de San José.",
     "El recorrido previsto parte de la plaza de San José y sigue por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz. Desde allí vuelve por Duero, la avenida Primero de Mayo, Padre Suárez Sosa, Pascual Márquez, Juan Belmonte y Montes Paquiro, para regresar a la plaza de San José.",
@@ -310,7 +344,8 @@ window.EP = {
      "rosario vespertino",
      "hermandades de Coria"
     ]
-   ]
+   ],
+   "actualizada": "2026-11-29T07:57"
   },
   {
    "id": "visita-olvera-turismo-coria",
@@ -545,10 +580,9 @@ window.EP = {
    "elaboracion": "ia",
    "title": "La Borriquita celebra el 28 y 29 de noviembre el besamanos de la Virgen de la Victoria en Santa María de la Estrella",
    "sub": "La hermandad ha difundido dos horarios distintos: el cartel cierra a las 20.00 y sitúa la salve el lunes 30; el texto de la publicación alarga hasta las 21.00 y la adelanta al domingo",
-   "caption": "Cartel del besamanos de María Santísima de la Victoria de la Hermandad de la Borriquita.",
-   "foto": "borriquita-besamanos-victoria-2026-cartel-of.jpg",
+   "caption": "María Santísima de la Victoria, ataviada para su besamanos ante el altar en la parroquia de Santa María de la Estrella.",
+   "foto": "borriquita-besamanos-victoria-2026-of.jpg",
    "fotocredito": "Facebook de la Hermandad de la Borriquita",
-   "encuadre": "contain",
    "claves": [
     "La Hermandad de la Borriquita celebra el solemne besamanos de María Santísima de la Victoria el sábado 28 y el domingo 29 de noviembre.",
     "El culto es en la parroquia de Santa María de la Estrella, sede de la hermandad.",
