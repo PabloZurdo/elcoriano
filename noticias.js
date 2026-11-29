@@ -370,6 +370,94 @@ window.EP = {
    ]
   },
   {
+   "id": "coria-cf-pierde-montalbeno-santaella",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2086515725883774",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coria CF pierde 2-1 en Santaella ante el Montalbeño con un gol local en el minuto 83",
+   "sub": "Rojas adelantó al equipo ribereño con un disparo desde cerca del centro del campo, pero un penalti y una contra dieron la victoria a los cordobeses",
+   "caption": "Imagen con la que el Coria CF anunció en sus redes el resultado del partido ante el Montalbeño.",
+   "foto": "coria-cf-pierde-montalbeno-santaella-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "El CD Montalbeño ganó 2-1 al Coria CF el domingo 29 de noviembre en la jornada 13 de la División de Honor Sénior.",
+    "Rojas marcó el 0-1 en el minuto 31 con un disparo desde casi el centro del campo, según el club.",
+    "Un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al Montalbeño.",
+    "El Coria CF se queda con 19 puntos, los que tenía antes de la jornada."
+   ],
+   "body": [
+    "El Coria CF perdió 2-1 ante el CD Montalbeño este domingo 29 de noviembre en el campo municipal Virgen del Valle de Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. El equipo de Coria del Río fue por delante en el marcador, pero encajó el gol de la derrota en el minuto 83, según ha publicado el club en su perfil de Facebook.",
+    "El partido se jugó en Santaella porque el Estadio Calvario de Montalbán está en obras para cambiar el césped, como explicó el Coria CF el sábado en sus redes. El encuentro estaba previsto a las 16.30, el horario que el club <a href='#coria-cf-montalbeno-santaella-29n'>anunció a principios de semana</a>.",
+    "## Cómo fue el partido",
+    "El Coria CF se adelantó en el minuto 31 con un gol de Rojas, que marcó con un disparo lanzado desde casi el centro del campo. Cuando terminaba la primera parte, el árbitro señaló un penalti a favor del Montalbeño y el equipo local lo transformó para empatar 1-1 antes del descanso.",
+    "La segunda mitad empezó con una ocasión clara de Arana, cuyo disparo no encontró portería. El partido se mantuvo igualado hasta la recta final, cuando el conjunto cordobés aprovechó una jugada a la contra para marcar el 2-1 en el minuto 83. El club resumió la derrota con un mensaje a la afición: «Toca seguir trabajando para volver a sumar de tres en tres».",
+    "## Una semana de cambios en la plantilla",
+    "Con la derrota, el Coria CF se queda con los 19 puntos que tenía tras <a href='#coria-cf-empata-la-palma'>empatar 0-0 con La Palma</a> el domingo 22 en el Estadio Guadalquivir. El equipo llegaba a Santaella después de una semana de movimientos en la plantilla: el club anunció las salidas de Soufiane y Recio y <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que llega desde el San Roque de Lepe. La crónica del club no detalla la alineación ni si el delantero debutó.",
+    "<span class='howto'><b>Resultado.</b> CD Montalbeño 2 - Coria CF 1. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, campo municipal Virgen del Valle, Santaella (Córdoba). Goles: Rojas (0-1, minuto 31), penalti del Montalbeño al final de la primera parte (1-1) y gol local en el minuto 83 (2-1).</span>"
+   ],
+   "seo": [
+    "coria-cf-pierde-montalbeno-santaella-division-honor",
+    "Coria CF pierde 2-1 ante el Montalbeño en Santaella",
+    "El Coria CF cae 2-1 ante el CD Montalbeño en Santaella en la jornada 13 de División de Honor Sénior pese al gol de Rojas; el 2-1 llegó en el minuto 83.",
+    [
+     "Coria CF",
+     "CD Montalbeño",
+     "División de Honor Sénior",
+     "Santaella",
+     "fútbol andaluz"
+    ]
+   ],
+   "iso": "2026-11-29",
+   "hora": "22:57"
+  },
+  {
+   "id": "alumnos-alianza-plantan-fresnos-patrullas-verdes",
+   "sec": "coria",
+   "kicker": "Patrullas Verdes",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1470122021917130",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Alumnos de sexto del colegio La Alianza plantan fresnos y apadrinan árboles en Coria del Río",
+   "sub": "El Ayuntamiento enmarca la jornada en las Patrullas Verdes, los grupos de voluntarios que ha puesto en marcha este mes",
+   "caption": "Alumnos de sexto de Primaria del CEIP La Asunción de Nuestra Señora, durante la jornada de plantación en Coria del Río.",
+   "foto": "alumnos-alianza-plantan-fresnos-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "Alumnos de sexto de Primaria del CEIP La Asunción de Nuestra Señora, conocido como La Alianza, plantaron fresnos el viernes 27 de noviembre en Coria del Río.",
+    "Los escolares apadrinaron además árboles ya instalados en el mismo espacio, según el Ayuntamiento.",
+    "El Consistorio vincula la actividad a las Patrullas Verdes, los grupos de voluntarios para el cuidado del entorno."
+   ],
+   "body": [
+    "Los alumnos de sexto de Primaria del CEIP La Asunción de Nuestra Señora de Coria del Río, conocido como La Alianza, participaron el viernes 27 de noviembre en una jornada de plantación de fresnos organizada por el Ayuntamiento. Así lo ha publicado el Consistorio este domingo 29 en su perfil de Facebook, donde relaciona la actividad con las Patrullas Verdes.",
+    "Según la publicación municipal, los escolares plantaron nuevos fresnos y apadrinaron algunos de los árboles que ya se han instalado en ese espacio, de modo que se encargarán de seguir su cuidado. El Ayuntamiento no precisa en qué zona del municipio se hizo la plantación ni cuántos árboles se pusieron.",
+    "## Qué aprendieron",
+    "Durante la jornada, los alumnos conocieron por qué se han elegido especies como el fresno y el álamo, cómo es el proceso de plantación y por qué es importante proteger el patrimonio natural, según explica el Consistorio. El Ayuntamiento confía en que los escolares trasladen lo aprendido a sus familias, sus compañeros y sus vecinos.",
+    "## Las Patrullas Verdes",
+    "El Ayuntamiento <a href='#patrullas-verdes-coria'>presentó las Patrullas Verdes a mediados de noviembre</a> como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla <a href='#patrullas-verdes-primera-batida-lucero'>hizo su primera batida de limpieza en el barrio del Lucero</a>, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
+    "No es la primera actividad ambiental con escolares de Coria este otoño: alumnos de primero de ESO del IES Rodrigo Caro <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>recogieron basura en la ribera del Guadalquivir</a> este mes.",
+    "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio.</span>"
+   ],
+   "seo": [
+    "alumnos-alianza-plantan-fresnos-coria-del-rio",
+    "Alumnos de La Alianza plantan fresnos en Coria del Río",
+    "Alumnos de sexto del colegio La Alianza plantaron fresnos y apadrinaron árboles en Coria del Río dentro de la iniciativa municipal de las Patrullas Verdes.",
+    [
+     "Patrullas Verdes",
+     "CEIP La Asunción de Nuestra Señora",
+     "La Alianza",
+     "educación ambiental",
+     "arbolado",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ],
+   "iso": "2026-11-29",
+   "hora": "22:57"
+  },
+  {
    "id": "coria-cf-juvenil-algeciras-liga-nacional-29n",
    "sec": "deportes",
    "kicker": "Cantera del Coria CF",
