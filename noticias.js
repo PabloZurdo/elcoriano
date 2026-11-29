@@ -126,6 +126,53 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "29n-directo-espana",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "20:48",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Resultados de las elecciones generales del 29N en España, en directo",
+   "sub": "Votos y escaños del Congreso, participación y sondeo a pie de urna con los datos oficiales del Ministerio del Interior, actualizados cada minuto",
+   "caption": "Elecciones generales del 29 de noviembre: resultados en directo.",
+   "foto": "29n-directo-espana-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "claves": [
+    "Interior difunde desde las 21:00 el escrutinio provisional del Congreso; esta página se actualiza con cada envío.",
+    "A las 18:00 había votado el 68,15 % del censo, frente al 53,13 % a la misma hora en julio de 2023.",
+    "Según el sondeo de Sigma Dos para RTVE y FORTA, el PP obtendría entre 129 y 134 escaños, el PSOE entre 119 y 124 y Vox entre 44 y 48.",
+    "La mayoría absoluta del Congreso está en 176 escaños."
+   ],
+   "body": [
+    "El Ministerio del Interior difunde desde las 21:00 el escrutinio provisional de las elecciones generales de este domingo 29 de noviembre. El Coriano sigue en esta página, en directo, el recuento de votos y escaños del Congreso, la participación y el sondeo a pie de urna de las 20:00, con los datos oficiales que Interior publica en su web de resultados. Las cifras se actualizan solas.",
+    "## Participación más alta que en 2023",
+    "A las 18:00 había votado el 68,15 % de los 35.953.542 electores residentes, frente al 53,13 % a la misma hora en las generales del 23 de julio de 2023. A las 14:00 la participación era del 45,73 %, 5,25 puntos más que entonces.",
+    "## Lo que dicen los sondeos",
+    "Según el sondeo a pie de urna de Sigma Dos para RTVE y FORTA, difundido a las 20:00, el PP obtendría entre 129 y 134 escaños y el 32,2 % de los votos; el PSOE, entre 119 y 124 y el 28,8 %, y Vox, entre 44 y 48 y el 16,2 %. Frente Amplio lograría entre 10 y 11. La lista conjunta de UPN y PP en Navarra sumaría dos. La mayoría absoluta está en 176 escaños.",
+    "Los sondeos son estimaciones hechas a partir de entrevistas a la salida de los colegios. En julio de 2023, el de GAD3 para Mediaset dio al PP 150 escaños a las 20:00 y el recuento le dejó en 137.",
+    "## Cómo leer el escrutinio",
+    "Los datos de esta noche son provisionales. Los transmiten las mesas al terminar el recuento y no incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general. Los resultados oficiales los proclama la Junta Electoral de cada provincia. El reparto de escaños cambia a medida que avanzan las mesas contadas. La participación en Coria del Río se sigue en <a href='#29n-participacion-coria'>la pieza de participación de El Coriano</a>, y los resultados del municipio también aparecen al final de esta página."
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-espana-directo",
+    "Resultados de las elecciones generales del 29N, en directo",
+    "Escrutinio del Congreso en directo: votos y escaños por partido, participación y sondeo de Sigma Dos, con los datos oficiales del Ministerio del Interior.",
+    [
+     "elecciones generales",
+     "29N",
+     "resultados",
+     "escrutinio",
+     "Congreso",
+     "Ministerio del Interior",
+     "sondeo"
+    ]
+   ],
+   "encuadre": "contain"
+  },
+  {
    "id": "29n-participacion-coria",
    "sec": "politica",
    "kicker": "Elecciones 29N",
