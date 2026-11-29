@@ -28,6 +28,7 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
 
   function live(a) {
     var e = a && a.escrutinio, p = e ? e.pct : 0;
+    if (!e) return "<div class='d29-live' role='status'><span class='d29-dot' aria-hidden='true'></span><b>EN DIRECTO</b><span>Ministerio del Interior · actualizado a las " + hora(DATA.actualizado) + "</span><span>El escrutinio empieza a difundirse a las 21:00</span></div>";
     return "<div class='d29-live' role='status'><span class='d29-dot' aria-hidden='true'></span><b>EN DIRECTO</b><span>Ministerio del Interior · actualizado a las " + hora(DATA.actualizado) + "</span>" +
       "<span class='d29-prog' title='Mesas escrutadas: " + f(p, 2) + " %'><i style='width:" + Math.min(100, p) + "%'></i></span><span><b>" + f(p, 2) + " %</b> escrutado</span></div>";
   }
@@ -77,19 +78,29 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
   function build(el) {
     var tipo = el.getAttribute("data-a"), m = el.getAttribute("data-m"), A = DATA.ambitos || {}, h = "";
     var mu = A[m], pr = A["41"], es = A.es; if (!mu || !pr || !es) return "";
-    if (tipo === "part") {
+    if (tipo === "nacional") {
+      h = live(es) + hemiciclo(es, "Congreso", 350, 176) + resultados(es, "España", true) + participacion(es, "España") + sondeos() + resultados(mu, mu.nombre, false) + hemiciclo(pr, "provincia de Sevilla", 12, 0);
+    } else if (tipo === "part") {
       h = live(mu) + participacion(mu, mu.nombre) + participacion(pr, "la provincia de Sevilla") + participacion(es, "España");
     } else {
       h = live(mu) + resultados(mu, mu.nombre, false) + participacion(mu, mu.nombre) + hemiciclo(pr, "provincia de Sevilla", 12, 0) + resultados(pr, "la provincia de Sevilla", true) +
         hemiciclo(es, "Congreso", 350, 176) + resultados(es, "España", true) + participacion(es, "España") + sondeos();
     }
-    return h + "<div class='d29-src'>Fuente: Ministerio del Interior, resultados provisionales (resultados.29neleccionesgenerales.es). Los datos de la noche electoral no son definitivos." + (tipo === "todo" ? " Sondeo: Sigma Dos para RTVE y FORTA." : "") + "</div>";
+    return h + "<div class='d29-src'>Fuente: Ministerio del Interior, resultados provisionales (resultados.29neleccionesgenerales.es). Los datos de la noche electoral no son definitivos." + (tipo !== "part" ? " Sondeo: Sigma Dos para RTVE y FORTA." : "") + "</div>";
   }
   function participacion(a, n) { return particip(a, n); }
+  function portada() {
+    var a = document.querySelector("a[href*='29n-directo-espana']"); if (!a || !DATA || !DATA.ambitos || !DATA.ambitos.es) return;
+    var box = a.closest("article,section,div") || a; if (box.querySelector(".d29m")) { var o = box.querySelector(".d29m"); if (o.__v === LAST) return; o.remove(); }
+    var es = DATA.ambitos.es, e = es.escrutinio, m = document.createElement("div"); m.className = "d29w d29m"; m.__v = LAST;
+    m.innerHTML = live(es) + (e && e.partidos ? "<div class='d29-strip' style='height:30px'>" + e.partidos.filter(function (x) { return x.esc > 0; }).map(function (x, i) { return "<i style='flex:" + x.esc + (i % 2 ? ";background:var(--d29t);color:var(--ink,#111)" : ";background:var(--d29c)") + "'>" + (x.esc / 350 > .06 ? "<b class='d29-in'>" + esc(x.s) + " " + x.esc + "</b>" : "") + "</i>"; }).join("") + "<span class='d29-maj'></span></div>" : "");
+    var h = box.querySelector("h2,h1,h3"); (h && h.parentNode ? h.parentNode : box).appendChild(m);
+  }
   function mount() {
     if (!DATA) return;
+    try { if (!location.hash || location.hash === "#portada" || location.pathname === "/") portada(); } catch (e) { }
     var id = (location.hash || "").slice(1) || ((location.pathname.match(/^\/n\/([^\/]+)/) || [])[1] || "");
-    var tipo = /^29n-escrutinio-directo$/.test(id) ? "todo" : /^29n-participacion-/.test(id) ? "part" : "";
+    var tipo = /^29n-directo-espana$/.test(id) ? "nacional" : /^29n-escrutinio-directo$/.test(id) ? "todo" : /^29n-participacion-/.test(id) ? "part" : "";
     var art = document.querySelector("article");
     if (tipo && art && !art.querySelector(".d29w")) {
       var w = document.createElement("div"); w.className = "d29w"; w.setAttribute("data-a", tipo); w.setAttribute("data-m", MUNI);
