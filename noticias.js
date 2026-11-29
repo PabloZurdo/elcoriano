@@ -126,6 +126,53 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "29n-participacion-coria",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "18:55",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La participación en Coria del Río sube 15,92 puntos a las 18.00 respecto a 2023 y llega al 65,38 %",
+   "sub": "Coria sigue 3,80 puntos por debajo de la provincia de Sevilla, que alcanza el 69,18 %; en España vota a esa hora el 68,15 %",
+   "caption": "Participación a las 18.00 en las elecciones generales del 29 de noviembre de 2026 y a la misma hora en las de julio de 2023, en Coria del Río, la provincia de Sevilla, Andalucía y España.",
+   "foto": "29n-participacion-coria-gfx-1855.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "A las 18.00 había votado en Coria del Río el 65,38 % del censo, frente al 49,46 % a la misma hora de las generales de julio de 2023.",
+    "En la provincia de Sevilla la participación a esa hora era del 69,18 %; en Andalucía, del 66,82 %, y en España, del 68,15 %.",
+    "A las 14.00, Coria registraba un 42,30 % de participación, 3,27 puntos más que en 2023.",
+    "Los colegios cierran a las 20.00 y el dato final de participación llegará con el escrutinio."
+   ],
+   "body": [
+    "<i>Actualizado a las 18:55 con el avance de participación de las 18.00; Interior todavía no ha publicado la participación final.</i>",
+    "A las 18.00 de este domingo 29 de noviembre había votado en Coria del Río el 65,38 % del censo en las elecciones generales, 15,92 puntos más que a la misma hora en las generales del 23 de julio de 2023, cuando la cifra era del 49,46 %, según el avance del Ministerio del Interior.",
+    "En números absolutos, a esa hora habían votado 16.212 de los 24.795 electores de Coria, frente a 11.825 en 2023. El dato incluye las 40 mesas del municipio.",
+    "## Por debajo de la provincia",
+    "La participación de Coria sigue por debajo de la del conjunto de la provincia de Sevilla, que a las 18.00 era del 69,18 % (15,85 puntos más que en 2023). La diferencia entre ambas es de 3,80 puntos; a la misma hora de 2023 era de 3,87. En Andalucía votaba a esa hora el 66,82 % (53,18 % en 2023) y en el conjunto de España, el 68,15 % (53,13 % en 2023).",
+    "Entre los municipios vecinos, Camas registraba a las 18.00 un 67,91 % (51,75 % en 2023) y San Juan de Aznalfarache, un 64,73 % (48,77 % en 2023).",
+    "## El primer avance, a las 14.00",
+    "En el primer avance, a las 14.00, la participación en Coria era del 42,30 %, 3,27 puntos más que en 2023 (39,03 %). A esa hora, la provincia estaba en el 45,12 %, Andalucía en el 44,11 % y España en el 45,73 %.",
+    "La comparación se hace con unas generales celebradas en pleno verano. En julio de 2023 la participación final en Coria fue del 63,4 % del censo de residentes, 6,8 puntos menos que en la provincia, como analizó El Coriano en <a href='#participacion-coria-generales-guia-29n'>su guía previa de participación</a>. El dato definitivo de esta noche llegará con el escrutinio, que comienza tras el cierre de los colegios a las 20.00.",
+    "<span class='howto'><b>Cómo se mide.</b> Los avances de participación del Ministerio del Interior recogen, a las 14.00 y a las 18.00, el porcentaje de electores del censo que ha votado en las mesas. Los colegios cierran a las 20.00; a partir de esa hora Interior publica el escrutinio provisional en resultados.29neleccionesgenerales.es. El Coriano actualizará esta información durante la noche con el recuento de Coria del Río, la provincia de Sevilla, Andalucía y España.</span>"
+   ],
+   "seo": [
+    "participacion-coria-del-rio-elecciones-29n-18-horas",
+    "Participación en Coria del Río a las 18.00: 65,38 %",
+    "A las 18.00 votaba en Coria del Río el 65,38 % del censo, 15,92 puntos más que en 2023. La provincia de Sevilla llega al 69,18 % y España al 68,15 %.",
+    [
+     "participación electoral",
+     "elecciones generales 29N",
+     "Ministerio del Interior",
+     "provincia de Sevilla",
+     "avance de participación"
+    ]
+   ]
+  },
+  {
    "id": "coria-cf-juvenil-algeciras-liga-nacional-29n",
    "sec": "deportes",
    "kicker": "Cantera del Coria CF",
