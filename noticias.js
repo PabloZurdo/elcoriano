@@ -136,31 +136,28 @@ window.EP = {
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
    "title": "Resultados de las elecciones generales del 29N en España, en directo",
-   "sub": "Votos y escaños del Congreso, participación y sondeo a pie de urna con los datos oficiales del Ministerio del Interior, actualizados cada minuto",
+   "sub": "Votos y escaños del Congreso y participación con el escrutinio provisional del Ministerio del Interior, actualizado cada pocos minutos",
    "caption": "Elecciones generales del 29 de noviembre: resultados en directo.",
    "foto": "29n-directo-espana-gfx.jpg",
    "fotocredito": "Gráfico El Coriano",
    "claves": [
     "Interior difunde desde las 21:00 el escrutinio provisional del Congreso; esta página se actualiza con cada envío.",
     "A las 18:00 había votado el 68,15 % del censo, frente al 53,13 % a la misma hora en julio de 2023.",
-    "Según el sondeo de Sigma Dos para RTVE y FORTA, el PP obtendría entre 129 y 134 escaños, el PSOE entre 119 y 124 y Vox entre 44 y 48.",
-    "La mayoría absoluta del Congreso está en 176 escaños."
+    "La mayoría absoluta del Congreso está en 176 escaños.",
+    "Los gráficos comparan el reparto de escaños con el de las generales de julio de 2023."
    ],
    "body": [
-    "El Ministerio del Interior difunde desde las 21:00 el escrutinio provisional de las elecciones generales de este domingo 29 de noviembre. El Coriano sigue en esta página, en directo, el recuento de votos y escaños del Congreso, la participación y el sondeo a pie de urna de las 20:00, con los datos oficiales que Interior publica en su web de resultados. Las cifras se actualizan solas.",
+    "El Ministerio del Interior difunde desde las 21:00 el escrutinio provisional de las elecciones generales de este domingo 29 de noviembre. El Coriano sigue en esta página, en directo, el recuento de votos y escaños del Congreso, la participación y la comparación con 2023, con los datos oficiales que Interior publica en su web de resultados. Las cifras se actualizan solas.",
     "## Participación más alta que en 2023",
     "Las sumas de escaños para una investidura se siguen en <a href='#29n-pactos-directo'>¿Quién suma 176?</a>, que se recalcula con cada avance del escrutinio.",
     "A las 18:00 había votado el 68,15 % de los 35.953.542 electores residentes, frente al 53,13 % a la misma hora en las generales del 23 de julio de 2023. A las 14:00 la participación era del 45,73 %, 5,25 puntos más que entonces.",
-    "## Lo que dicen los sondeos",
-    "Según el sondeo a pie de urna de Sigma Dos para RTVE y FORTA, difundido a las 20:00, el PP obtendría entre 129 y 134 escaños y el 32,2 % de los votos; el PSOE, entre 119 y 124 y el 28,8 %, y Vox, entre 44 y 48 y el 16,2 %. Frente Amplio lograría entre 10 y 11. La lista conjunta de UPN y PP en Navarra sumaría dos. La mayoría absoluta está en 176 escaños.",
-    "Los sondeos son estimaciones hechas a partir de entrevistas a la salida de los colegios. En julio de 2023, el de GAD3 para Mediaset dio al PP 150 escaños a las 20:00 y el recuento le dejó en 137.",
     "## Cómo leer el escrutinio",
     "Los datos de esta noche son provisionales. Los transmiten las mesas al terminar el recuento y no incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general. Los resultados oficiales los proclama la Junta Electoral de cada provincia. El reparto de escaños cambia a medida que avanzan las mesas contadas. La participación en Coria del Río se sigue en <a href='#29n-participacion-coria'>la pieza de participación de El Coriano</a>, y los resultados del municipio también aparecen al final de esta página."
    ],
    "seo": [
     "resultados-elecciones-generales-29n-espana-directo",
     "Resultados de las elecciones generales del 29N, en directo",
-    "Escrutinio del Congreso en directo: votos y escaños por partido, participación y sondeo de Sigma Dos, con los datos oficiales del Ministerio del Interior.",
+    "Escrutinio del Congreso en directo: votos y escaños por partido, participación y comparación con 2023, con los datos oficiales del Ministerio del Interior.",
     [
      "elecciones generales",
      "29N",
@@ -191,15 +188,15 @@ window.EP = {
    "encuadre": "contain",
    "claves": [
     "La mayoría absoluta del Congreso está en 176 de los 350 diputados.",
-    "Esta página suma en directo los escaños que reparte el escrutinio provisional de Interior; antes de los primeros datos usa las horquillas del sondeo de Sigma Dos para RTVE y FORTA.",
+    "Esta página suma en directo los escaños del escrutinio provisional del Ministerio del Interior.",
     "Las sumas son aritméticas: no indican acuerdos entre partidos ni el sentido de su voto.",
     "Un candidato puede ser investido en segunda votación con más síes que noes, sin llegar a 176."
    ],
    "body": [
     "El reparto de los 350 escaños del Congreso decide quién puede formar Gobierno tras las elecciones generales de este domingo 29 de noviembre. El Coriano recalcula en esta página, con cada avance del escrutinio provisional del Ministerio del Interior, las sumas de escaños de distintas combinaciones de partidos y las compara con la mayoría absoluta, fijada en 176 diputados.",
     "Las combinaciones que aparecen agrupan a partidos por cercanía ideológica o por su voto en investiduras anteriores, y también la suma de los dos partidos con más escaños. Son cuentas, no pronósticos: que una suma llegue a 176 no significa que esos partidos vayan a ponerse de acuerdo. La calculadora permite marcar cualquier otra combinación.",
-    "## Antes del escrutinio, el sondeo",
-    "Hasta que Interior difunda escaños, los gráficos usan las horquillas del sondeo a pie de urna de Sigma Dos para RTVE y FORTA, difundido a las 20:00. Según ese sondeo, el PP obtendría entre 129 y 134 escaños, el PSOE entre 119 y 124 y Vox entre 44 y 48. Con el escrutinio en marcha, las cifras pasan a ser las del reparto provisional, que cambia a medida que avanzan las mesas contadas.",
+    "## Con el escrutinio provisional",
+    "Las cifras son las del reparto provisional de escaños que difunde el Ministerio del Interior y cambian a medida que avanzan las mesas contadas. No incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general y puede mover algún escaño.",
     "## Cómo se elige al presidente",
     "Tras la constitución de las Cortes, el Rey propone un candidato después de consultar a los grupos. Según el artículo 99 de la Constitución, en la primera votación necesita la mayoría absoluta del Congreso, 176 votos. Si no la consigue, 48 horas después basta la mayoría simple: más votos a favor que en contra. Por eso las abstenciones cuentan. Si en dos meses desde la primera votación ningún candidato obtiene la confianza de la Cámara, se disuelven las Cortes y se convocan nuevas elecciones.",
     "Los resultados completos del recuento están en <a href='#29n-directo-espana'>el directo de las elecciones generales en España</a>."
