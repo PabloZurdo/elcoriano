@@ -126,6 +126,62 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "29n-escrutinio-directo",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "21:10",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "rel": [
+    "29n-directo-espana",
+    "29n-participacion-coria",
+    "29n-incidencias-colegios-sevilla",
+    "29n-pactos-directo"
+   ],
+   "title": "Escrutinio del 29N: PP 118 escaños y PSOE 116 con el 7,95 %; en Sevilla, PSOE 5, PP 3, VOX 2 y Adelante 2",
+   "sub": "En la provincia de Sevilla, con el 3,12 % de las mesas escrutadas, el PSOE suma el 37,75 % de los votos y el PP, el 24,25 %",
+   "caption": "Primeros datos del escrutinio provisional de las elecciones generales del 29 de noviembre de 2026 en la provincia de Sevilla y en España.",
+   "foto": "29n-escrutinio-directo-gfx-2110.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Con el 7,95 % de las mesas escrutadas en España, el PP obtiene 118 escaños con el 29,65 % de los votos; el PSOE, 116 con el 30,57 %, y VOX, 49 con el 12,75 %.",
+    "En la provincia de Sevilla, con el 3,12 % escrutado, el reparto provisional de los 12 diputados es PSOE 5, PP 3, VOX 2 y ADELANTE ANDALUCÍA 2.",
+    "En Andalucía, con el 3,16 % escrutado, el PSOE suma el 35,62 % de los votos, el PP el 28,85 % y VOX el 19,56 %.",
+    "Los datos son del escrutinio provisional del Ministerio del Interior a las 21.00 y cambiarán a medida que avance el recuento."
+   ],
+   "body": [
+    "<i>Actualizado a las 21:10 con el 7,95 % escrutado en España y el 3,12 % en la provincia de Sevilla.</i>",
+    "El escrutinio provisional de las elecciones generales del domingo 29 de noviembre de 2026 da al Partido Popular (PP) 118 escaños y al Partido Socialista Obrero Español (PSOE) 116 con el 7,95 % de las mesas escrutadas en España, según los datos del Ministerio del Interior a las 21.00. VOX suma 49.",
+    "## Coria del Río",
+    "A las 21.00, Interior no había publicado todavía el resultado de ninguna de las 40 mesas de Coria del Río. En las generales de julio de 2023, el PSOE fue la fuerza más votada en el municipio, con el 41,62 % de los votos, seguido del PP (26,35 %), VOX (15,81 %) y SUMAR (12,96 %).",
+    "## Provincia de Sevilla",
+    "En la circunscripción de Sevilla, que elige 12 diputados, el recuento alcanza el 3,12 % de las mesas (82 de 2.625). El PSOE suma 11.424 votos (37,75 %) y cinco escaños provisionales; el PP, 7.338 votos (24,25 %) y tres; VOX, 4.961 votos (16,39 %) y dos, y ADELANTE ANDALUCÍA, 3.993 votos (13,19 %) y dos. Les siguen FA (3,13 %) y SALF (3,03 %), sin escaño.",
+    "En julio de 2023, con el escrutinio completo, la provincia repartió sus 12 diputados entre PSOE (5, con el 36,60 %), PP (4, con el 33,38 %), SUMAR (2, con el 14,04 %) y VOX (1, con el 13,31 %).",
+    "## Andalucía y España",
+    "En Andalucía, con el 3,16 % escrutado, el PSOE obtiene el 35,62 % de los votos; el PP, el 28,85 %; VOX, el 19,56 %, y ADELANTE ANDALUCÍA, el 8,75 %.",
+    "En el conjunto de España, con 4.853 de las 61.033 mesas escrutadas, el PSOE es la candidatura con más votos (30,57 %), por delante del PP (29,65 %), aunque el PP suma dos escaños más en el reparto provisional. VOX tiene el 12,75 %. Entre el resto, FA y ERC suman 11 escaños provisionales cada una y EH BILDU, 8. En 2023, el PP logró 137 escaños; el PSOE, 121, y VOX, 33.",
+    "La participación de la tarde en Coria y en la provincia está en <a href='#29n-participacion-coria'>esta información</a>; las incidencias de la jornada en Sevilla, en <a href='#29n-incidencias-colegios-sevilla'>esta otra</a>, y el recuento nacional completo, en <a href='#29n-directo-espana'>el directo de las generales en España</a>. El Coriano actualizará los resultados a lo largo de la noche.",
+    "<span class='howto'><b>Dónde consultar los datos.</b> El Ministerio del Interior publica el escrutinio provisional, mesa a mesa y por municipio, en resultados.29neleccionesgenerales.es. Los porcentajes de esta información son sobre votos válidos y los escaños, el reparto provisional con las mesas escrutadas a la hora indicada.</span>"
+   ],
+   "seo": [
+    "escrutinio-elecciones-generales-29n-coria-sevilla-directo",
+    "Escrutinio 29N en directo: Coria, Sevilla y España",
+    "Con el 7,95 % escrutado, el PP suma 118 escaños y el PSOE 116. En Sevilla, al 3,12 %, PSOE 5, PP 3, VOX 2 y Adelante 2, según el Ministerio del Interior.",
+    [
+     "elecciones generales 29N",
+     "escrutinio",
+     "provincia de Sevilla",
+     "Ministerio del Interior",
+     "Congreso de los Diputados",
+     "resultados electorales"
+    ]
+   ]
+  },
+  {
    "id": "29n-directo-espana",
    "sec": "politica",
    "kicker": "Elecciones 29N",
@@ -224,7 +280,7 @@ window.EP = {
    "sec": "politica",
    "kicker": "Elecciones 29N",
    "iso": "2026-11-29",
-   "hora": "18:45",
+   "hora": "21:10",
    "src": "Ministerio del Interior",
    "fuente_url": "https://resultados.29neleccionesgenerales.es/",
    "firma": "Redacción El Coriano",
@@ -242,14 +298,14 @@ window.EP = {
     "Los colegios cierran a las 20.00 y el dato final de participación llegará con el escrutinio."
    ],
    "body": [
-    "<i>Actualizado a las 18:45 con el avance de participación de las 18.00; Interior todavía no ha publicado la participación final.</i>",
+    "<i>Actualizado a las 21:10. Interior todavía no ha publicado el escrutinio ni la participación final; los datos son los del avance de las 18.00.</i>",
     "A las 18.00 de este domingo 29 de noviembre había votado en Coria del Río el 65,38 % del censo en las elecciones generales, 15,92 puntos más que a la misma hora en las generales del 23 de julio de 2023, cuando la cifra era del 49,46 %, según el avance del Ministerio del Interior.",
     "En números absolutos, a esa hora habían votado 16.212 de los 24.795 electores de Coria, frente a 11.825 en 2023. El dato incluye las 40 mesas del municipio.",
     "## Por debajo de la provincia",
     "La participación de Coria sigue por debajo de la del conjunto de la provincia de Sevilla, que a las 18.00 era del 69,18 % (15,85 puntos más que en 2023). La diferencia entre ambas es de 3,80 puntos; a la misma hora de 2023 era de 3,87. En Andalucía votaba a esa hora el 66,82 % (53,18 % en 2023) y en el conjunto de España, el 68,15 % (53,13 % en 2023).",
     "Entre los municipios vecinos, Camas registraba a las 18.00 un 67,91 % (51,75 % en 2023) y San Juan de Aznalfarache, un 64,73 % (48,77 % en 2023).",
     "## El primer avance, a las 14.00",
-    "En el primer avance, a las 14.00, la participación en Coria era del 42,30 %, 3,27 puntos más que en 2023 (39,03 %). A esa hora, la provincia estaba en el 45,12 %, Andalucía en el 44,11 % y España en el 45,73 %.",
+    "En el primer avance, a las 14.00, la participación en Coria era del 42,30 %, 3,27 puntos más que en 2023 (39,03 %). A esa hora, la provincia estaba en el 45,12 %, Andalucía en el 44,09 % y España en el 45,73 %.",
     "La comparación se hace con unas generales celebradas en pleno verano. En julio de 2023 la participación final en Coria fue del 63,4 % del censo de residentes, 6,8 puntos menos que en la provincia, como analizó El Coriano en <a href='#participacion-coria-generales-guia-29n'>su guía previa de participación</a>. El dato definitivo de esta noche llegará con el escrutinio, que comienza tras el cierre de los colegios a las 20.00.",
     "<span class='howto'><b>Cómo se mide.</b> Los avances de participación del Ministerio del Interior recogen, a las 14.00 y a las 18.00, el porcentaje de electores del censo que ha votado en las mesas. Los colegios cierran a las 20.00; a partir de esa hora Interior publica el escrutinio provisional en resultados.29neleccionesgenerales.es. El Coriano actualizará esta información durante la noche con el recuento de Coria del Río, la provincia de Sevilla, Andalucía y España.</span>"
    ],
