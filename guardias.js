@@ -19,6 +19,7 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
     ".d29-maj{position:absolute;left:50.28%;top:-5px;bottom:-5px;border-left:2px dashed var(--ink,#1a1a1a)}.d29-leg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12.5px;margin-top:6px}" +
     ".d29-rng{position:relative;height:14px;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--rule,#ece7df) calc(25% - 1px) 25%)}.d29-rng i{position:absolute;top:2px;bottom:2px;border-radius:4px;min-width:6px}" +
     ".d29-wait{font-size:14px;padding:14px;border:1px dashed var(--rule,#cfc8bd);border-radius:6px;color:var(--muted,#6b665e)}.d29-src{font-size:11.5px;color:var(--muted,#6b665e);margin-top:14px}" +
+    ".d29-pacto{margin:14px 0 18px}.d29-ptit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;font-size:13.5px;line-height:1.35}.d29-ptit span{color:var(--muted,#6b665e);font-variant-numeric:tabular-nums}.d29-pstrip{background:var(--rule,#e9e4dc);border-radius:4px}.d29-calc{display:flex;flex-wrap:wrap;gap:6px 8px;margin:6px 0 10px}.d29-calc label{font-size:13px;border:1px solid var(--rule,#ddd);border-radius:16px;padding:4px 10px;cursor:pointer;user-select:none}.d29-calc label:has(input:checked){background:var(--d29c);color:#fff;border-color:var(--d29c)}.d29-calc input{margin:0 4px 0 0;vertical-align:-1px}.d29-cres{font-size:14px;min-height:60px}" +
     "@media (max-width:560px){.d29-row{grid-template-columns:82px 1fr 58px;font-size:13px}.d29-res{grid-template-columns:minmax(84px,1.2fr) 1fr 60px 42px;gap:6px;font-size:12.5px}.d29-res .d29-sub{font-size:11px}}";
 
   function color(s) { return "var(--d29c)"; }
@@ -75,10 +76,66 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
       return "<div class='d29-sec'><div class='d29-h'>Sondeo a pie de urna · " + esc(s.empresa) + " para " + esc(s.medio) + "</div><div class='d29-note'>Horquilla de escaños estimada, difundida a las " + esc(s.hora) + ". Es una estimación, no un resultado. Escala de 0 a 175 escaños.</div>" + rows + (s.nota ? "<div class='d29-note'>" + esc(s.nota) + "</div>" : "") + "</div>";
     }).join("");
   }
+
+  function norm(t) { return String(t || "").toUpperCase().normalize("NFD").replace(/[̀-ͯ.]/g, "").replace(/\s+/g, " ").trim(); }
+  var PK = [["PP", /^PP$|^PARTIDO POPULAR$/], ["PSOE", /^PSOE$|^PSC|^PSE|^PSDEG|^PSIB|^PSOE-/], ["Vox", /^VOX$/], ["Frente Amplio", /FRENTE AMPLIO|^SUMAR/], ["ERC", /^ERC/], ["Junts", /JUNTS|JXCAT/],
+    ["EH Bildu", /BILDU/], ["PNV", /PNV|EAJ/], ["BNG", /^BNG/], ["CC", /^CC$|^CCA|COALICION CANARIA/], ["UPN-PP", /UPN/], ["Compromís", /COMPROMIS/], ["Adelante Andalucía", /ADELANTE/], ["Podemos", /^PODEMOS/], ["Unidad del Pueblo Canario", /UNIDAD DEL PUEBLO CANARIO|^UPC$/]];
+  function clave(s) { var n = norm(s); for (var i = 0; i < PK.length; i++) if (PK[i][1].test(n)) return PK[i][0]; return s; }
+  var COMBOS = [
+    { n: "PP + Vox", p: ["PP", "Vox"] },
+    { n: "PP + Vox + UPN-PP + CC", p: ["PP", "Vox", "UPN-PP", "CC"] },
+    { n: "PSOE + Frente Amplio + ERC + EH Bildu + BNG + Compromís + Adelante Andalucía + Podemos", p: ["PSOE", "Frente Amplio", "ERC", "EH Bildu", "BNG", "Compromís", "Adelante Andalucía", "Podemos"] },
+    { n: "La suma anterior + Junts + PNV + CC", p: ["PSOE", "Frente Amplio", "ERC", "EH Bildu", "BNG", "Compromís", "Adelante Andalucía", "Podemos", "Junts", "PNV", "CC"] },
+    { n: "PP + PSOE", p: ["PP", "PSOE"] }];
+  function escanos() {
+    var es = DATA.ambitos && DATA.ambitos.es, e = es && es.escrutinio, m = {}, fuente;
+    if (e && e.partidos && e.partidos.some(function (x) { return x.esc > 0; })) { e.partidos.forEach(function (x) { if (x.esc > 0) { var k = clave(x.s); m[k] = (m[k] || 0) + x.esc; } }); fuente = { t: "escrutinio", pct: e.pct }; }
+    else if (DATA.sondeos && DATA.sondeos[0]) { DATA.sondeos[0].partidos.forEach(function (x) { m[clave(x.s)] = { min: x.min, max: x.max }; }); fuente = { t: "sondeo", s: DATA.sondeos[0] }; }
+    return { m: m, f: fuente };
+  }
+  function rg(v) { return v.min === v.max ? String(v.min) : v.min + "–" + v.max; }
+  function barra(parts, tot, isS) {
+    var x = 0, h = "";
+    parts.forEach(function (p, i) { var v = isS ? p.v.max : p.v; if (!v) return; h += "<i title='" + esc(p.k) + ": " + (isS ? rg(p.v) : v) + "' style='flex:0 0 " + (v / 350 * 100) + "%;background:" + (i % 2 ? "var(--d29t);color:var(--ink,#111)" : "var(--d29c)") + "'>" + (v / 350 > .07 ? "<b class='d29-in'>" + esc(p.k) + " " + (isS ? rg(p.v) : v) + "</b>" : "") + "</i>"; });
+    return "<div class='d29-strip d29-pstrip'>" + h + "<span class='d29-maj' aria-hidden='true'></span></div>";
+  }
+  function pactos() {
+    var r = escanos(), m = r.m, isS = r.f && r.f.t === "sondeo"; if (!r.f) return "";
+    var nota = isS ? "Con las horquillas del sondeo de " + esc(r.f.s.empresa) + " para " + esc(r.f.s.medio) + " (20:00), hasta que Interior difunda escaños. La barra muestra el máximo de cada horquilla." : "Con el reparto provisional de escaños del Ministerio del Interior, con el " + f(r.f.pct, 2) + " % escrutado.";
+    var h = "<div class='d29-sec'><div class='d29-h'>Sumas de escaños en el Congreso</div><div class='d29-note'>" + nota + " La línea marca la mayoría absoluta: 176 de 350.</div>";
+    COMBOS.forEach(function (c) {
+      var parts = c.p.map(function (k) { return { k: k, v: m[k] || (isS ? { min: 0, max: 0 } : 0) }; });
+      var lo = 0, hi = 0; parts.forEach(function (p) { if (isS) { lo += p.v.min; hi += p.v.max; } else { lo += p.v; hi += p.v; } });
+      var txt = isS ? (lo === hi ? lo : lo + "–" + hi) + " escaños" : lo + " escaños";
+      var ver = hi < 176 ? "No llega a 176" + (isS ? "" : ": faltan " + (176 - lo)) : lo >= 176 ? "Supera la mayoría absoluta" + (isS ? "" : " por " + (lo - 176 + 1 > 0 ? lo - 175 : 0)) : "En el límite de la mayoría absoluta";
+      if (!isS && lo >= 176) ver = "Suma mayoría absoluta (" + (lo - 176) + " por encima de 176)";
+      h += "<div class='d29-pacto'><div class='d29-ptit'><b>" + esc(c.n) + "</b><span>" + txt + " · " + ver + "</span></div>" + barra(parts, hi, isS) + "</div>";
+    });
+    h += "</div>";
+    // calculadora
+    var keys = Object.keys(m).filter(function (k) { return isS ? m[k].max > 0 : m[k] > 0; }).sort(function (a, b) { return (isS ? m[b].max - m[a].max : m[b] - m[a]); });
+    h += "<div class='d29-sec'><div class='d29-h'>Haga su suma</div><div class='d29-note'>Marque partidos para sumar sus escaños. Es una suma aritmética, no un pronóstico de acuerdos.</div><div class='d29-calc'>" +
+      keys.map(function (k) { return "<label><input type='checkbox' value='" + esc(k) + "'> " + esc(k) + " <b>" + (isS ? rg(m[k]) : m[k]) + "</b></label>"; }).join("") + "</div><div class='d29-cres' aria-live='polite'>Marque al menos un partido.</div></div>";
+    return h;
+  }
+  function calc(w) {
+    var r = escanos(), m = r.m, isS = r.f && r.f.t === "sondeo";
+    w.querySelectorAll(".d29-calc input").forEach(function (cb) {
+      cb.onchange = function () {
+        var sel = [].slice.call(w.querySelectorAll(".d29-calc input:checked")).map(function (x) { return x.value; }), lo = 0, hi = 0;
+        sel.forEach(function (k) { if (isS) { lo += m[k].min; hi += m[k].max; } else { lo += m[k]; hi += m[k]; } });
+        var o = w.querySelector(".d29-cres"); if (!sel.length) { o.innerHTML = "Marque al menos un partido."; return; }
+        o.innerHTML = "<b>" + (lo === hi ? lo : lo + "–" + hi) + " escaños</b> · " + (hi < 176 ? "no llega a 176" + (isS ? "" : " (faltan " + (176 - lo) + ")") : lo >= 176 ? "suma mayoría absoluta" : "en el límite de la mayoría absoluta") +
+          barra(sel.map(function (k) { return { k: k, v: m[k] }; }), hi, isS);
+      };
+    });
+  }
   function build(el) {
     var tipo = el.getAttribute("data-a"), m = el.getAttribute("data-m"), A = DATA.ambitos || {}, h = "";
     var mu = A[m], pr = A["41"], es = A.es; if (!mu || !pr || !es) return "";
-    if (tipo === "nacional") {
+    if (tipo === "pactos") {
+      h = live(es) + pactos() + hemiciclo(es, "Congreso", 350, 176);
+    } else if (tipo === "nacional") {
       h = live(es) + hemiciclo(es, "Congreso", 350, 176) + resultados(es, "España", true) + participacion(es, "España") + sondeos() + resultados(mu, mu.nombre, false) + hemiciclo(pr, "provincia de Sevilla", 12, 0);
     } else if (tipo === "part") {
       h = live(mu) + participacion(mu, mu.nombre) + participacion(pr, "la provincia de Sevilla") + participacion(es, "España");
@@ -86,7 +143,7 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
       h = live(mu) + resultados(mu, mu.nombre, false) + participacion(mu, mu.nombre) + hemiciclo(pr, "provincia de Sevilla", 12, 0) + resultados(pr, "la provincia de Sevilla", true) +
         hemiciclo(es, "Congreso", 350, 176) + resultados(es, "España", true) + participacion(es, "España") + sondeos();
     }
-    return h + "<div class='d29-src'>Fuente: Ministerio del Interior, resultados provisionales (resultados.29neleccionesgenerales.es). Los datos de la noche electoral no son definitivos." + (tipo !== "part" ? " Sondeo: Sigma Dos para RTVE y FORTA." : "") + "</div>";
+    return h + "<div class='d29-src'>Fuente: Ministerio del Interior, resultados provisionales (resultados.29neleccionesgenerales.es). Los datos de la noche electoral no son definitivos." + (tipo !== "part" ? " Sumas de escaños: cálculo de la redacción con esos datos; no indican acuerdos entre partidos. Sondeo: Sigma Dos para RTVE y FORTA." : "") + "</div>";
   }
   function participacion(a, n) { return particip(a, n); }
   function portada() {
@@ -100,14 +157,14 @@ window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fu
     if (!DATA) return;
     try { if (!location.hash || location.hash === "#portada" || location.pathname === "/") portada(); } catch (e) { }
     var id = (location.hash || "").slice(1) || ((location.pathname.match(/^\/n\/([^\/]+)/) || [])[1] || "");
-    var tipo = /^29n-directo-espana$/.test(id) ? "nacional" : /^29n-escrutinio-directo$/.test(id) ? "todo" : /^29n-participacion-/.test(id) ? "part" : "";
+    var tipo = /^29n-pactos-directo$/.test(id) ? "pactos" : /^29n-directo-espana$/.test(id) ? "nacional" : /^29n-escrutinio-directo$/.test(id) ? "todo" : /^29n-participacion-/.test(id) ? "part" : "";
     var art = document.querySelector("article");
     if (tipo && art && !art.querySelector(".d29w")) {
       var w = document.createElement("div"); w.className = "d29w"; w.setAttribute("data-a", tipo); w.setAttribute("data-m", MUNI);
       var ref = art.querySelector(".ep-claves,aside.claves"), body = art.querySelector(".ep-body,.body,.art-body");
       if (ref) ref.parentNode.insertBefore(w, ref.nextSibling); else if (body) body.parentNode.insertBefore(w, body); else return;
     }
-    document.querySelectorAll("div.d29w").forEach(function (w) { if (w.__v !== LAST) { w.innerHTML = build(w); w.__v = LAST; } });
+    document.querySelectorAll("div.d29w:not(.d29m)").forEach(function (w) { if (w.__v !== LAST) { var keep = [].slice.call(w.querySelectorAll(".d29-calc input:checked")).map(function (x) { return x.value; }); w.innerHTML = build(w); w.__v = LAST; if (w.getAttribute("data-a") === "pactos") { w.querySelectorAll(".d29-calc input").forEach(function (x) { if (keep.indexOf(x.value) >= 0) x.checked = true; }); calc(w); var c = w.querySelector(".d29-calc input:checked"); if (c) c.onchange(); } } });
   }
   function load() {
     fetch("/guardias.js?d29=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.text(); }).then(function (t) { var a = t.indexOf("/*D29DATA*/"), b = t.indexOf("/*D29FIN*/"); if (a < 0 || b < 0) return; var d = JSON.parse(t.slice(a + 11, b).replace(/^\s*window\.D29DATA\s*=\s*/, "").replace(/;\s*$/, "")); if (!DATA || d.actualizado !== DATA.actualizado) { DATA = d; LAST++; mount(); } }).catch(function () { });
