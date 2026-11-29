@@ -173,6 +173,50 @@ window.EP = {
    ]
   },
   {
+   "id": "29n-incidencias-colegios-sevilla",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "19:30",
+   "src": "El Coriano",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Tres colegios de la provincia de Sevilla cerrarán después de las 20.00 por retrasos en la apertura",
+   "sub": "La Subdelegación del Gobierno cita la falta de papeletas en Las Navas de la Concepción y en Villanueva del Río y Minas; no consta ninguna incidencia en Coria del Río",
+   "caption": "Datos de la jornada electoral del 29 de noviembre de 2026 en la provincia de Sevilla facilitados por la Subdelegación del Gobierno.",
+   "foto": "29n-incidencias-colegios-sevilla-gfx-1930.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Tres colegios electorales de la provincia de Sevilla cerrarán más tarde de las 20.00 para compensar los retrasos en el inicio de la votación, según la Subdelegación del Gobierno.",
+    "Los retrasos se deben a la falta de papeletas del Senado en Las Navas de la Concepción y de papeletas del PP en Villanueva del Río y Minas.",
+    "La Subdelegación da por normal la apertura de los 683 recintos de la provincia, con todas las mesas constituidas a las 9.23.",
+    "Entre las incidencias comunicadas no figura ninguna en Coria del Río."
+   ],
+   "body": [
+    "Tres colegios electorales de la provincia de Sevilla cerrarán este domingo 29 de noviembre después de las 20.00, la hora oficial de cierre de las elecciones generales, para compensar los retrasos que sufrieron al empezar la votación, según el balance de la jornada de la Subdelegación del Gobierno en Sevilla.",
+    "El origen de esos retrasos fue la falta de papeletas: las del Senado en Las Navas de la Concepción y las del Partido Popular (PP) en Villanueva del Río y Minas. La Subdelegación no ha precisado a qué hora cerrarán los colegios afectados. El escrutinio provisional de la provincia no estará completo hasta que voten esas mesas.",
+    "## Una apertura sin incidencias graves",
+    "La Subdelegación describe como normal la apertura de los 683 recintos electorales de la provincia. La primera mesa se constituyó a las 8.00 en el colegio público La Inmaculada de Pruna y a las 9.23 estaban formadas todas.",
+    "Entre las incidencias menores de la mañana figuran dificultades puntuales para leer el DNI digital de la aplicación MiDNI en el móvil. En Tomares, la presidenta de una mesa siguió en su puesto con una camiseta con un mensaje sobre Gaza después de que la Junta Electoral de Zona lo permitiera. En la relación de incidencias que ha trascendido no aparece ninguna en Coria del Río.",
+    "## 1,6 millones de electores",
+    "En la provincia tienen derecho a voto 1.607.023 personas: 1.563.228 residentes y 43.795 que viven en el extranjero. Votan en 2.625 mesas. Se pidieron 44.425 votos por correo, frente a los 131.995 de las generales de julio de 2023, que se celebraron en verano.",
+    "Sevilla elige 12 diputados entre 11 candidaturas al Congreso y 4 senadores entre 8 candidaturas al Senado. La participación de Coria y de la provincia hasta las 18.00 está en <a href='#29n-participacion-coria'>esta información de El Coriano</a>, que se actualizará con el escrutinio."
+   ],
+   "seo": [
+    "incidencias-colegios-electorales-sevilla-29n-cierre",
+    "Tres colegios de Sevilla cierran tarde en el 29N",
+    "Tres colegios de la provincia de Sevilla cerrarán después de las 20.00 por falta de papeletas al abrir. En Coria del Río no consta ninguna incidencia.",
+    [
+     "elecciones generales 29N",
+     "Subdelegación del Gobierno en Sevilla",
+     "colegios electorales",
+     "provincia de Sevilla",
+     "incidencias electorales"
+    ]
+   ]
+  },
+  {
    "id": "coria-cf-juvenil-algeciras-liga-nacional-29n",
    "sec": "deportes",
    "kicker": "Cantera del Coria CF",
