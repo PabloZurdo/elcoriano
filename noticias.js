@@ -6,51 +6,17 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "29 nov",
-   "que": "Elecciones generales",
-   "donde": "Colegios electorales de Coria",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "29 nov, 10.30",
-   "que": "Igualá de costaleros del Niño Jesús (Hermandad de la Soledad)",
-   "donde": "Plaza de Nuestra Señora de la Soledad",
-   "noticia": "soledad-nino-jesus-iguala-costaleros-2027",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "28 nov, 18.00",
-   "que": "Besamanos de María Santísima de la Victoria (Borriquita), sábado 28 y domingo 29",
-   "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "borriquita-besamanos-virgen-victoria-2026",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "29 nov, 12.00",
-   "que": "Tercera FEB: CBA - Club Baloncesto Coria",
-   "donde": "Pabellón Ángel Rodríguez, Badajoz",
-   "noticia": "cb-coria-tercera-feb-badajoz-n1-palos",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "29 nov, 12.00",
-   "que": "Juvenil Liga Nacional: Coria CF - Algeciras CF",
-   "donde": "Estadio Guadalquivir",
-   "noticia": "coria-cf-cantera-partidos-28-29-noviembre",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "Hasta el 29 nov",
-   "que": "Inscripción gratuita de comercios en «Navidad a todo Río»",
-   "donde": "Formulario en el Facebook del Ayuntamiento",
-   "noticia": "navidad-a-todo-rio-campana-comercio-coria-2026",
-   "hasta": "2026-11-29"
-  },
-  {
    "cuando": "2 dic, 18.30",
    "que": "Presentación del libro «La carpintería de ribera y la cultura fluvial en Coria del Río» y exposición",
    "donde": "Biblioteca Pública Municipal Maestro Antonio Pineda",
    "noticia": "libro-carpinteria-ribera-cultura-fluvial-coria",
+   "hasta": "2026-12-02"
+  },
+  {
+   "cuando": "2 dic, 18.00",
+   "que": "Cuentacuentos navideños",
+   "donde": "Biblioteca Municipal",
+   "noticia": "programacion-navidad-coria-2026",
    "hasta": "2026-12-02"
   },
   {
@@ -82,11 +48,25 @@ window.EP = {
    "hasta": "2026-12-09"
   },
   {
+   "cuando": "10 dic, 16.30",
+   "que": "«Navidad en tu barrio»",
+   "donde": "El Lucero (zona del mercadillo)",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2026-12-10"
+  },
+  {
    "cuando": "11 dic, 21.00",
    "que": "Igualá de la cuadrilla de la Piedad (Hermandad de San José)",
    "donde": "Casa hermandad de San José, calle Pepe Hillo, 8",
    "noticia": "gran-poder-toma-posesion-junta-san-jose-igualas",
    "hasta": "2026-12-11"
+  },
+  {
+   "cuando": "12 dic, 11.30",
+   "que": "IX Belén Viviente",
+   "donde": "Ermita de San Juan Bautista",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2026-12-12"
   },
   {
    "cuando": "19 dic",
@@ -110,6 +90,20 @@ window.EP = {
    "hasta": "2026-12-27"
   },
   {
+   "cuando": "Del 19 al 31 dic",
+   "que": "Pista de patinaje sobre hielo",
+   "donde": "Prado de la Soledad",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2026-12-31"
+  },
+  {
+   "cuando": "5 ene, 17.00",
+   "que": "Cabalgata de los Reyes Magos (salida del Ayuntamiento a las 18.00)",
+   "donde": "Cruce de la barca y Ayuntamiento",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2027-01-05"
+  },
+  {
    "cuando": "8 ene, 21.00",
    "que": "Igualá de costaleros de Jesús Cautivo",
    "donde": "Casa hermandad del Cautivo",
@@ -125,6 +119,95 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "programacion-navidad-coria-2026",
+   "sec": "cultura",
+   "kicker": "Navidad 2026",
+   "iso": "2026-11-30",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1471340291795303&set=a.413911467538196",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río presenta su programa de Navidad: 20 citas del 2 de diciembre a la Cabalgata del 5 de enero",
+   "sub": "Habrá pista de patinaje sobre hielo en el Prado de la Soledad del 19 al 31 de diciembre, videomapping en la plaza del Ayuntamiento y tres jornadas de «Navidad en tu barrio».",
+   "caption": "Cartel de la programación de Navidad 2026 del Ayuntamiento de Coria del Río.",
+   "foto": "programacion-navidad-coria-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río ha publicado la programación de Navidad 2026, con 20 citas entre el 2 de diciembre y el 5 de enero.",
+    "La pista de patinaje sobre hielo estará en el Prado de la Soledad del 19 al 31 de diciembre.",
+    "El videomapping navideño se proyectará en la plaza del Ayuntamiento del 21 al 23 de diciembre, a las 19.00, 19.45 y 20.30.",
+    "La Cabalgata de los Reyes Magos del 5 de enero empieza a las 17.00 en el cruce de la barca y sale a las 18.00 desde el Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha publicado la programación de la Navidad 2026, con 20 citas que van del miércoles 2 de diciembre al martes 5 de enero de 2027. El cartel, difundido este lunes 30 de noviembre en el perfil de Facebook del Ayuntamiento, incluye una pista de patinaje sobre hielo, un videomapping en la plaza del Ayuntamiento y la Cabalgata de los Reyes Magos.",
+    "La programación arranca el 2 de diciembre a las 18.00 con un cuentacuentos navideño en la Biblioteca Municipal, que repite el 16 de diciembre a la misma hora. Llega una semana después del <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendido del alumbrado del 26 de noviembre</a>.",
+    "## Patinaje, videomapping y «Navidad en tu barrio»",
+    "La pista de patinaje sobre hielo se instalará en el Prado de la Soledad del 19 al 31 de diciembre. En el mismo recinto se celebrará el «X-Mas Challenge» los días 26 y 27, de 16.00 a 20.00. El videomapping navideño ocupará la plaza del Ayuntamiento del 21 al 23 de diciembre, con pases a las 19.00, a las 19.45 y a las 20.30.",
+    "«Navidad en tu barrio» lleva actividades a tres zonas, siempre desde las 16.30: El Lucero, en la zona del mercadillo, el 10 de diciembre; la plaza del Cautivo, el 18; y el parque Joaquín Herrera, en la Barriada Guadalquivir, el 23.",
+    "El Paseo Martínez de León acogerá «El árbol de la esperanza» del 11 al 13 de diciembre y la Zambomba coriana el domingo 20 a las 17.30. El IX Belén Viviente abrirá el sábado 12 desde las 11.30 en la Ermita de San Juan Bautista.",
+    "## Conciertos en las parroquias",
+    "El cartel incluye tres conciertos. El de Navidad de la parroquia de San José será el 20 de diciembre a las 19.30, y la Banda Municipal de Coria del Río tocará el 22 a las 20.00 en la parroquia de Santa María de la Estrella. El programa sitúa el concierto del Orfeón de Sevilla el 13 de diciembre a las 20.00 en el Centro Cultural de la Villa Pastora Soler; cuando se presentó, sus organizadores anunciaron <a href='#concierto-solidario-orfeon-sevilla-coria'>dos funciones, el 12 a las 20.00 y el 13 a las 19.00</a>.",
+    "## Del Heraldo a la Cabalgata",
+    "Los Reyes Magos se presentarán el 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella. Los niños podrán entregarles sus cartas el 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento, donde el 30 habrá campanadas infantiles a las 18.30.",
+    "El 27 de diciembre a las 12.00 sale desde el quiosco de la música la <a href='#san-silvestre-coriana-2026'>San Silvestre Coriana</a>. Ya en 2027, el Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30. La Cabalgata del 5 de enero tiene dos horas en el cartel: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
+    "<span class='howto'>Programa completo: perfil de Facebook del Ayuntamiento de Coria del Río (30 de noviembre). Primeras citas: cuentacuentos, miércoles 2 de diciembre a las 18.00 en la Biblioteca Municipal; «Navidad en tu barrio», jueves 10 de diciembre desde las 16.30 en El Lucero. El cartel no indica precios ni si hace falta inscripción.</span>"
+   ],
+   "seo": [
+    "programacion-navidad-coria-del-rio-2026",
+    "Navidad en Coria del Río 2026: programa del 2 dic al 5 ene",
+    "Coria del Río programa 20 citas navideñas: pista de hielo en el Prado de la Soledad, videomapping, Belén Viviente y Cabalgata de Reyes el 5 de enero.",
+    [
+     "Navidad",
+     "Cabalgata de Reyes",
+     "pista de hielo",
+     "Prado de la Soledad",
+     "Belén Viviente",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "rocio-coria-apertura-capilla-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Rocío",
+   "iso": "2026-11-30",
+   "hora": "23:05",
+   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/hdadrociocoria/posts/pfbid026EHJqSC8CEKtSkaVtg3oPQKbbwqhJvy3RHhLqMGqfScCA4VWUEJsBuEngDsz5KQEl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Hermandad del Rocío de Coria del Río abre su capilla de lunes a jueves de 18.00 a 19.00",
+   "sub": "La apertura comenzó este lunes 30 de noviembre, según ha comunicado la Junta de Gobierno en sus redes sociales.",
+   "caption": "Comunicado de la Hermandad del Rocío de Coria del Río sobre la apertura de su capilla.",
+   "foto": "rocio-coria-apertura-capilla-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Rocío de Coria del Río abre su capilla desde el lunes 30 de noviembre.",
+    "El horario es de lunes a jueves, de 18.00 a 19.00.",
+    "Lo ha comunicado la Junta de Gobierno en el perfil de Facebook de la hermandad."
+   ],
+   "body": [
+    "La Real, Imperial, Ilustre y Antigua Hermandad de Nuestra Señora del Rocío de Coria del Río abre su capilla desde este lunes 30 de noviembre, de lunes a jueves y de 18.00 a 19.00. Lo ha comunicado su Junta de Gobierno en un aviso publicado en el perfil de Facebook de la hermandad.",
+    "El comunicado se dirige a hermanos y devotos y no fija una fecha de final para este horario. La capilla es también la casa hermandad, el lugar donde la corporación atendió en noviembre las inscripciones para su encuentro de Navidad.",
+    "Ese encuentro se celebró el sábado 28 de noviembre en la Hacienda Dehesa del Rey, con un almuerzo para los hermanos inscritos y, por la tarde, una actuación de la Zambomba Flamenca «Adviento» con acceso libre, según el programa que la hermandad había difundido en sus redes.",
+    "<span class='howto'>Capilla de la Hermandad del Rocío de Coria del Río: abierta de lunes a jueves, de 18.00 a 19.00, desde el 30 de noviembre de 2026. Fuente: comunicado de la Junta de Gobierno en Facebook.</span>"
+   ],
+   "seo": [
+    "hermandad-rocio-coria-apertura-capilla",
+    "El Rocío de Coria abre su capilla de lunes a jueves",
+    "La Hermandad del Rocío de Coria del Río abre su capilla desde el 30 de noviembre de lunes a jueves, de 18.00 a 19.00, según su Junta de Gobierno.",
+    [
+     "Hermandad del Rocío",
+     "Rocío de Coria",
+     "capilla",
+     "hermandades de Coria"
+    ]
+   ]
+  },
   {
    "id": "29n-directo-espana",
    "sec": "politica",
