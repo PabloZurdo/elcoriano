@@ -322,6 +322,57 @@ window.EP = {
    ]
   },
   {
+   "id": "participacion-coria-29n-subida-municipios-grandes-sevilla",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "04:27",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río es el municipio grande de Sevilla donde más sube la participación el 29N: 13,22 puntos",
+   "sub": "Votan 3.842 vecinos más que en 2023 y la distancia con la media provincial baja de 6,77 a 4,17 puntos; VOX es el partido que más votos gana",
+   "caption": "Participación en las elecciones generales en Coria del Río y en la provincia de Sevilla desde 2016, con el escrutinio provisional del 29 de noviembre de 2026.",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "La participación en Coria del Río en las generales del 29 de noviembre de 2026 es del 76,62 %, 13,22 puntos más que en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+    "Es la mayor subida entre los 20 municipios de la provincia de Sevilla con 15.000 electores o más; en el conjunto de la provincia la participación sube 10,62 puntos.",
+    "La diferencia con la participación provincial pasa de 6,77 puntos en 2023 a 4,17 puntos, la menor de las cinco generales celebradas desde 2016.",
+    "De los votos válidos que se suman respecto a 2023, VOX gana 1.250, el PP 753 y el PSOE 87."
+   ],
+   "body": [
+    "Coria del Río ha sido el municipio de la provincia de Sevilla con 15.000 electores o más donde más ha crecido la participación en las elecciones generales del domingo 29 de noviembre de 2026. Votó el 76,62 % del censo, 13,22 puntos más que en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+    "Han votado 18.998 de los 24.795 electores del municipio. En 2023 lo hicieron 15.156 de 23.905, el 63,4 %. Son 3.842 votantes más, mientras que el censo ha crecido en 890 personas. La abstención baja de 8.749 a 5.797 electores.",
+    "## Participación en Coria frente a la provincia",
+    "La provincia de Sevilla sube del 70,17 % al 80,79 %, con el 99,96 % de las mesas escrutadas: 10,62 puntos. Entre los 20 municipios con 15.000 electores o más, a Coria le siguen Dos Hermanas, con 12,38 puntos; El Viso del Alcor, con 12,02, y Alcalá de Guadaíra, con 12. En los 106 municipios de la provincia, solo Huévar del Aljarafe, Pruna, Benacazón y Almensilla tienen una subida igual o mayor, y ninguno pasa de 6.000 electores.",
+    "La subida acorta la distancia de Coria con la media provincial. En 2023 votó 6,77 puntos menos que el conjunto de la provincia, la mayor diferencia desde 2016, como contó El Coriano en <a href='#participacion-coria-generales-guia-29n'>su análisis previo a la jornada</a>. Ahora la diferencia es de 4,17 puntos. En las generales de 2016 fue de 5,23 puntos; en las de abril de 2019, de 4,9, y en las de noviembre de 2019, de 5.",
+    "Aun así, Coria sigue entre los municipios grandes que menos votan: es el tercero con menor participación de los 20, por delante solo de San Juan de Aznalfarache y Carmona, los dos con el 75,28 %. En 2023 era el segundo, tras San Juan de Aznalfarache. En Camas la participación sube 11,75 puntos y en San Juan de Aznalfarache, 11,95.",
+    "## Dónde van los votos nuevos",
+    "Coria suma 3.885 votos válidos más que en 2023. VOX es el partido que más crece en número: pasa de 2.352 a 3.602 votos, 1.250 más. El PP sube de 3.921 a 4.674, 753 más, y el PSOE, de 6.192 a 6.279, 87 más. ADELANTE ANDALUCÍA, que no se presentó en 2023, logra 2.645 votos, 717 más que los 1.928 que obtuvo SUMAR, cuarta fuerza hace tres años y sin candidatura en la provincia de Sevilla en estas elecciones. SALF suma 679 votos y FA, 414.",
+    "En porcentaje, el PSOE baja del 41,62 % al 33,46 % y sigue como primera fuerza, como recoge <a href='#29n-resultados-coria'>la información de los resultados en Coria</a>. Su ventaja sobre el PP se reduce de 2.271 a 1.605 votos. Entre los 20 municipios grandes de la provincia, Coria es el quinto donde el PSOE logra mayor porcentaje. El reparto de los 12 diputados de Sevilla está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
+    "Interior todavía no ha publicado los resultados de 2026 por sección censal, por lo que no es posible saber en qué barrios de Coria ha crecido más la participación.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Escrutinio provisional del Congreso del Ministerio del Interior (resultados.29neleccionesgenerales.es), consultado el 30 de noviembre a las 4.20, con el 100 % de las mesas de Coria y de los 20 municipios grandes escrutadas, y comparación con los resultados de julio de 2023 que publica la misma web. La participación es el porcentaje del censo que vota. No incluye el voto de los residentes en el extranjero. Los resultados oficiales llegarán con el escrutinio general de la Junta Electoral Provincial de Sevilla, y los datos por mesa, en la web Infoelectoral de Interior.</span>"
+   ],
+   "seo": [
+    "participacion-coria-del-rio-generales-29n-subida",
+    "Participación 29N en Coria del Río: sube 13,22 puntos",
+    "La participación en Coria del Río sube 13,22 puntos en las generales del 29N, hasta el 76,62 %, la mayor subida de los municipios grandes de Sevilla.",
+    [
+     "elecciones generales 29N",
+     "participación electoral",
+     "provincia de Sevilla",
+     "PSOE",
+     "PP",
+     "VOX",
+     "ADELANTE ANDALUCÍA",
+     "Ministerio del Interior"
+    ]
+   ],
+   "foto": "participacion-coria-29n-subida-municipios-grandes-sevilla-gfx.jpg"
+  },
+  {
    "sec": "politica",
    "kicker": "Elecciones 29N",
    "iso": "2026-11-30",
