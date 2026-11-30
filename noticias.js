@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -318,6 +318,53 @@ window.EP = {
      "VOX",
      "ADELANTE ANDALUCÍA",
      "Ministerio del Interior"
+    ]
+   ]
+  },
+  {
+   "id": "plantilla-130-plazas-ayuda-domicilio-coria-2026",
+   "sec": "economia",
+   "kicker": "Ayuda a domicilio",
+   "iso": "2026-11-30",
+   "hora": "08:05",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996823761-final-529fcc67.pdf",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río aprueba de forma inicial crear 130 plazas de auxiliar de ayuda a domicilio en su plantilla",
+   "sub": "La modificación de la plantilla de 2026 sale a información pública durante 15 días hábiles y quedará aprobada si nadie presenta reclamaciones.",
+   "caption": "Fachada de la Casa Consistorial de Coria del Río, en la calle Cervantes.",
+   "foto": "ayuntamiento-coria-fachada-wiki.jpg",
+   "fotocredito": "CarlosVdeHabsburgo / Wikimedia Commons (CC BY-SA 4.0)",
+   "claves": [
+    "El Pleno de Coria del Río aprobó de forma inicial el 27 de octubre crear 130 plazas de personal laboral de Auxiliar de Ayuda a Domicilio.",
+    "La modificación también adapta la jornada de las plazas del servicio afectadas.",
+    "El expediente está en información pública 15 días hábiles desde el martes 1 de diciembre, según el BOP de Sevilla del 30 de noviembre.",
+    "El mismo boletín publica el nombramiento de Eva María Rebull Moreno como arquitecta municipal funcionaria de carrera."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha sacado a información pública la modificación de su plantilla orgánica de 2026, que crea 130 plazas de personal laboral de Auxiliar de Ayuda a Domicilio. El anuncio salió el lunes 30 de noviembre en el Boletín Oficial de la Provincia (BOP) de Sevilla y abre 15 días hábiles para reclamar.",
+    "El Pleno municipal aprobó el cambio de forma inicial en una sesión extraordinaria y urgente celebrada el 27 de octubre. Según el anuncio, la modificación afecta a la plantilla y a su anexo, y tiene dos partes: la creación de las 130 plazas y la adaptación de las condiciones de jornada de las plazas del servicio afectadas.",
+    "La plantilla orgánica es la relación de plazas que el Ayuntamiento tiene dotadas en su presupuesto. Crear una plaza en ella no equivale a contratar a una persona: las plazas se cubren después mediante los procesos de selección que correspondan. El anuncio no detalla cómo se cubrirán estas plazas, qué jornada tendrán ni su coste.",
+    "## Cómo se presentan reclamaciones",
+    "Las personas interesadas pueden examinar el expediente (número 2026/RHU_01/000648) en la Unidad Administrativa de Recursos Humanos del Ayuntamiento, en horario de atención al público, y presentar reclamaciones ante el Pleno. El documento de exposición pública y su anexo también estarán en el tablón de anuncios de la sede electrónica municipal.",
+    "Si en ese plazo no hay reclamaciones, la modificación quedará aprobada de forma definitiva sin más trámites. Si las hay, el Pleno tendrá un mes para resolverlas. Firma el anuncio, con fecha del 26 de noviembre, la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán.",
+    "El Servicio de Ayuda a Domicilio tiene abierta además una bolsa de empleo temporal. Sus <a href='#bolsa-auxiliar-ayuda-domicilio-coria-2026'>bases se publicaron el 19 de noviembre</a> y el plazo termina el jueves 3 de diciembre, aunque el Ayuntamiento ha anunciado que <a href='#bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion'>lo ampliará</a>.",
+    "## Una arquitecta funcionaria de carrera",
+    "El mismo boletín publica otro anuncio de Recursos Humanos de Coria. Por la resolución 3809/2026, del 4 de noviembre, el Ayuntamiento ha nombrado a Eva María Rebull Moreno funcionaria de carrera en la plaza de Arquitecta, del subgrupo A1, tras superar un concurso-oposición por turno libre. La plaza estaba incluida en la Oferta de Empleo Público de 2022. La nueva arquitecta municipal tiene un mes para tomar posesión desde que la resolución se publique en el tablón de la sede electrónica.",
+    "<span class='howto'><b>Plantilla 2026: reclamaciones.</b> Plazo: 15 días hábiles desde el martes 1 de diciembre de 2026. Dónde consultar el expediente: Unidad de Recursos Humanos del Ayuntamiento de Coria del Río (calle Cervantes, 69), en horario de atención al público, y tablón de la sede electrónica (sede.coriadelrio.es). Las reclamaciones se dirigen al Pleno municipal.</span>"
+   ],
+   "seo": [
+    "plantilla-coria-130-plazas-ayuda-domicilio",
+    "Coria del Río crea 130 plazas de ayuda a domicilio",
+    "El Ayuntamiento de Coria del Río saca a información pública la modificación de su plantilla de 2026, que crea 130 plazas de auxiliar de ayuda a domicilio.",
+    [
+     "Servicio de Ayuda a Domicilio",
+     "plantilla orgánica",
+     "Ayuntamiento de Coria del Río",
+     "BOP de Sevilla",
+     "empleo público",
+     "Silvia Gracia"
     ]
    ]
   },
@@ -874,36 +921,37 @@ window.EP = {
    "iso": "2026-11-28",
    "hora": "08:05",
    "src": "Hermandad Sacramental de San José (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02F1RDAZr8jYSRgSGH2DUvKqB498WE4SqAhLCFXkPHByGnF9BJJvX83nC6uzSuEHUVl&id=61551796482920",
+   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02kbKzfMXGxSabUZEerZTcNzbzohzi2E1UjCJvgixokQGaD44GBV3GHuUm7NDTa93il&id=61551796482920",
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
-   "title": "La parroquia de San José de Coria del Río bendice este sábado la imagen de Nuestra Señora del Refugio",
-   "sub": "La bendición, a las 19.00, la amadrina la Hermandad de San Bernardo de Sevilla, y el 5 de diciembre la imagen saldrá en rosario por el barrio",
-   "caption": "Cartel de la bendición de Nuestra Señora del Refugio y del rosario vespertino por las calles del barrio de San José.",
+   "title": "San José bendice en Coria del Río a la Virgen del Refugio, que saldrá en rosario el 5 de diciembre",
+   "sub": "La imagen sigue en el altar mayor hasta el viernes 4 de diciembre y el sábado 5, a las 19.30, recorrerá el barrio en un rosario vespertino cantado.",
+   "caption": "Cartel de la hermandad con la bendición de Nuestra Señora del Refugio y el rosario vespertino por las calles del barrio de San José.",
    "foto": "san-jose-bendicion-virgen-refugio-cartel-of.jpg",
    "fotocredito": "Facebook de la Hermandad Sacramental de San José",
    "encuadre": "contain",
    "claves": [
-    "La Parroquia de San José de Coria del Río bendice la imagen de Nuestra Señora del Refugio el sábado 28 de noviembre a las 19.00.",
-    "La nueva imagen lleva una medalla de la patrona, la Virgen de la Estrella, donada por un devoto, según la Hermandad de la Estrella.",
-    "La Hermandad de San Bernardo de Sevilla amadrina la bendición y la Asociación Musical Coro Santa María pone los cantos.",
-    "El sábado 5 de diciembre, tras la misa de las 19.00, la imagen recorrerá las calles del barrio en un rosario vespertino."
+    "La parroquia de San José de Coria del Río bendijo el sábado 28 de noviembre la nueva imagen de Nuestra Señora del Refugio, con el templo lleno, según la Hermandad Sacramental de San José.",
+    "La imagen lleva una medalla de la patrona, la Virgen de la Estrella, donada por un devoto, según la Hermandad de la Estrella.",
+    "La Virgen del Refugio estará en el altar mayor hasta el viernes 4 de diciembre, cuando será entronizada en sus andas.",
+    "El sábado 5 de diciembre, a las 19.30, saldrá por las calles del barrio en un rosario vespertino cantado."
    ],
    "body": [
-    "La Parroquia de San José de Coria del Río tenía prevista para el sábado 28 de noviembre, a las 19.00, la bendición solemne de la imagen de Nuestra Señora del Refugio. La Hermandad Sacramental de San José, con sede en esa parroquia, anunció el acto en su perfil de Facebook y invitó a sus hermanos, devotos y vecinos a asistir.",
-    "Según el cartel difundido por la hermandad, los cantos correrán a cargo de la Asociación Musical Coro Santa María, de Coria, y la bendición estará amadrinada por la Hermandad de San Bernardo de Sevilla. La parroquia y la hermandad no han informado sobre el autor de la imagen ni sobre cómo ha llegado al templo.",
+    "La parroquia de San José de Coria del Río bendijo el sábado 28 de noviembre la nueva imagen de Nuestra Señora del Refugio. Según ha publicado la Hermandad Sacramental de San José en su perfil de Facebook, la misa se celebró con el templo lleno y sirvió también para abrir el tiempo de Adviento en la comunidad parroquial.",
+    "Los cantos corrieron a cargo de la Asociación Musical Coro Santa María, de Coria, y la bendición estuvo amadrinada por la Hermandad de San Bernardo de Sevilla. Tras la ceremonia, la casa hermandad acogió un encuentro de convivencia. La parroquia y la hermandad no han informado sobre el autor de la imagen ni sobre cómo ha llegado al templo.",
     "La nueva imagen lleva una medalla de la Virgen de la Estrella, patrona de Coria, donada por un devoto. Así lo ha contado la Hermandad Sacramental de Nuestra Señora de la Estrella en su perfil de Facebook el mismo sábado, en una publicación en la que trasladó su felicitación a la comunidad parroquial de San José.",
+    "La Virgen del Refugio permanecerá en el altar mayor de la parroquia hasta el viernes 4 de diciembre, cuando será entronizada en sus andas. Después de los actos de esa semana recibirá culto en la hornacina que ocupa ahora la imagen de la Inmaculada Concepción, según la hermandad.",
     "## Rosario por las calles del barrio",
-    "La imagen saldrá a la calle una semana después. El sábado 5 de diciembre, al terminar la misa de las 19.00, la parroquia rezará el rosario vespertino con Nuestra Señora del Refugio por el barrio de San José.",
+    "La imagen saldrá a la calle el sábado 5 de diciembre. La hermandad anunció primero el rosario vespertino para el final de la misa de las 19.00 y, en su última publicación, lo sitúa a las 19.30, ya como rosario vespertino cantado por las calles del barrio de San José.",
     "El recorrido previsto parte de la plaza de San José y sigue por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz. Desde allí vuelve por Duero, la avenida Primero de Mayo, Padre Suárez Sosa, Pascual Márquez, Juan Belmonte y Montes Paquiro, para regresar a la plaza de San José.",
     "La Hermandad de San José vive un mes de cambios: el 16 de noviembre <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a> y dos días después <a href='#san-jose-renueva-vestidores-capataces'>renovó a sus vestidores y a los capataces del palio y del Señor de la Paz</a>.",
     "Ese mismo sábado 5 de diciembre, a las 19.30, la Hermandad de la Estrella celebra en el altar mayor de la parroquia de Santa María de la Estrella una sabatina en honor de la patrona, con rosario y eucaristía presidida por el párroco, Antonio Santos Moreno, según ha anunciado en su perfil de Facebook.",
-    "<span class='howto'>Bendición de Nuestra Señora del Refugio: sábado 28 de noviembre, a las 19.00, en la parroquia de San José. Rosario vespertino: sábado 5 de diciembre, al terminar la misa de las 19.00, con salida y llegada en la plaza de San José.</span>"
+    "<span class='howto'>Nuestra Señora del Refugio: en el altar mayor de la parroquia de San José hasta el viernes 4 de diciembre. Rosario vespertino cantado: sábado 5 de diciembre, a las 19.30, tras la misa de las 19.00, con salida y llegada en la plaza de San José.</span>"
    ],
    "seo": [
     "bendicion-virgen-refugio-parroquia-san-jose-coria",
     "Coria bendice a la Virgen del Refugio en San José",
-    "La parroquia de San José de Coria del Río bendice el 28 de noviembre a la Virgen del Refugio, que saldrá en rosario por el barrio el 5 de diciembre.",
+    "La parroquia de San José de Coria del Río bendijo el 28 de noviembre a la Virgen del Refugio, que saldrá en rosario por el barrio el 5 de diciembre.",
     [
      "Nuestra Señora del Refugio",
      "Parroquia de San José",
@@ -913,7 +961,7 @@ window.EP = {
      "hermandades de Coria"
     ]
    ],
-   "actualizada": "2026-11-29T07:57"
+   "actualizada": "2026-11-30T08:05"
   },
   {
    "id": "visita-olvera-turismo-coria",
