@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -38,6 +38,13 @@ window.EP = {
    "que": "Sabatina en honor de la Virgen de la Estrella",
    "donde": "Parroquia de Santa María de la Estrella",
    "noticia": "san-jose-bendicion-virgen-refugio",
+   "hasta": "2026-12-05"
+  },
+  {
+   "cuando": "5 dic, 17.30",
+   "que": "Fútbol: Coria CF - Almodóvar del Río (División de Honor)",
+   "donde": "Estadio Guadalquivir",
+   "noticia": "coria-cf-almodovar-sabado-5-diciembre",
    "hasta": "2026-12-05"
   },
   {
@@ -90,6 +97,13 @@ window.EP = {
    "hasta": "2026-12-27"
   },
   {
+   "cuando": "26 a 28 dic",
+   "que": "Primer Torneo de Navidad de minibasket del CB Coria (U12 masculino)",
+   "donde": "Coria del Río",
+   "noticia": "cb-coria-torneo-navidad-u12-26-28-diciembre",
+   "hasta": "2026-12-28"
+  },
+  {
    "cuando": "Del 19 al 31 dic",
    "que": "Pista de patinaje sobre hielo",
    "donde": "Prado de la Soledad",
@@ -119,6 +133,177 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "coria-cf-almodovar-sabado-5-diciembre",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-01",
+   "hora": "08:10",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACF",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coria CF adelanta al sábado 5 de diciembre a las 17.30 su partido ante el Almodóvar del Río",
+   "sub": "Los dos clubes acuerdan jugar en sábado porque el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre",
+   "caption": "Un jugador del Coria CF conduce el balón en el Estadio Guadalquivir, en una imagen de archivo.",
+   "foto": "coria-cf-almodovar-sabado-5-diciembre-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "El partido entre el Coria CF y el Almodóvar del Río se jugará el sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir.",
+    "Los dos clubes han acordado adelantarlo porque hay jornadas de liga el 6 y el 8 de diciembre, según ha publicado el Coria CF.",
+    "El Coria CF llega tras perder 2-1 en Santaella ante el Montalbeño y suma 19 puntos."
+   ],
+   "body": [
+    "El Coria CF jugará su próximo partido en casa el sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir de Coria del Río, ante el Almodóvar del Río. Los dos clubes han acordado adelantar el encuentro al sábado por la tarde, según ha anunciado el Coria CF en su perfil de Facebook.",
+    "El club explica que el cambio se debe a que el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre, dos fechas seguidas en la misma semana del puente de la Constitución. El Coria CF ha pedido el apoyo de la afición con un mensaje en sus redes: «¡Vamos juntos por los tres puntos!».",
+    "## Tras la derrota en Santaella",
+    "El equipo de Coria llega a esta cita después de <a href='#coria-cf-pierde-montalbeno-santaella'>perder 2-1 ante el CD Montalbeño</a> el domingo 29 de noviembre en Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. Rojas adelantó al Coria CF en el minuto 31 con un disparo desde cerca del centro del campo, pero un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al conjunto cordobés.",
+    "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras <a href='#coria-cf-empata-la-palma'>empatar 0-0 con La Palma</a> en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que marcó 20 goles la pasada temporada en División de Honor.",
+    "El Almodóvar del Río es un equipo de la provincia de Córdoba. El Coria CF no ha detallado en su anuncio la posición del rival en la clasificación ni si el partido tendrá precio especial de entrada.",
+    "<span class='howto'><b>Coria CF - Almodóvar del Río.</b> División de Honor Sénior. Sábado 5 de diciembre, 17.30, Estadio Guadalquivir (Coria del Río). El partido se adelanta del domingo al sábado por acuerdo entre los dos clubes.</span>"
+   ],
+   "seo": [
+    "coria-cf-almodovar-del-rio-sabado-5-diciembre",
+    "Coria CF - Almodóvar del Río, el sábado 5 a las 17.30",
+    "El Coria CF y el Almodóvar del Río adelantan su partido al sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir por las jornadas del 6 y el 8.",
+    [
+     "Coria CF",
+     "Almodóvar del Río",
+     "División de Honor",
+     "Estadio Guadalquivir",
+     "Fútbol"
+    ]
+   ]
+  },
+  {
+   "id": "psoe-pp-coria-agradecen-voto-29n",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-12-01",
+   "hora": "08:10",
+   "src": "PSOE y PP de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1468390955415553",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "PSOE y PP de Coria del Río agradecen el voto tras el 29N y el PP mira ya a las municipales de 2027",
+   "sub": "Los socialistas, primera fuerza en el municipio con 6.279 votos, dan las gracias a sus interventores y apoderados; los populares celebran el resultado del PP en la provincia",
+   "caption": "Votos de las cuatro candidaturas más votadas al Congreso en Coria del Río en las elecciones generales del 29 de noviembre.",
+   "foto": "reacciones-psoe-pp-coria-29n-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "El PSOE de Coria del Río ha agradecido en Facebook los 6.279 votos que le hicieron primera fuerza del municipio en las generales del 29 de noviembre.",
+    "El PP de Coria del Río ha dado las gracias a sus votantes y apoderados y ha señalado como «próximo objetivo» las elecciones municipales de mayo de 2027.",
+    "Según el escrutinio provisional del Ministerio del Interior, el PSOE obtuvo en Coria el 33,46 % de los votos al Congreso y el PP, el 24,91 %."
+   ],
+   "body": [
+    "Las agrupaciones locales del PSOE y del PP de Coria del Río han agradecido en sus perfiles de Facebook el voto recibido en las elecciones generales del domingo 29 de noviembre. Los socialistas fueron la candidatura más votada al Congreso en el municipio y los populares, la segunda, según el escrutinio provisional del Ministerio del Interior.",
+    "El PSOE de Coria del Río ha dado las gracias a «las 6.279 corianas y corianos» que le votaron y que lo convirtieron, según su mensaje, en «la fuerza política más respaldada del municipio». La agrupación agradece también el trabajo de quienes estuvieron el domingo en los colegios electorales como interventores y apoderados del partido, y cierra su publicación con un compromiso: «Seguiremos trabajando con todas nuestras fuerzas».",
+    "El PP de Coria del Río ha publicado un mensaje de agradecimiento a sus votantes y a sus apoderados. El partido califica la jornada de «día histórico para España», habla de una «victoria histórica del PP en la provincia de Sevilla» y da las gracias por la confianza en Alberto Núñez Feijóo como «próximo presidente del gobierno». La agrupación cifra en 6.348 los corianos que cogieron una papeleta del PP al Congreso o al Senado y termina con un aviso: «Próximo objetivo: mayo del 2027», la fecha de las próximas elecciones municipales.",
+    "## Lo que dice el escrutinio",
+    "Según los datos del Ministerio del Interior con las 40 mesas del municipio escrutadas, el PSOE obtuvo en Coria 6.279 votos al Congreso, el 33,46 %. El PP sumó 4.674 votos (24,91 %); VOX, 3.602 (19,19 %), y ADELANTE ANDALUCÍA, 2.645 (14,09 %). La cifra de 6.348 que da el PP mezcla papeletas del Congreso y del Senado, y no coincide con sus votos al Congreso. El detalle por partidos y la comparación con 2023 están en <a href='#29n-resultados-coria'>los resultados de Coria del Río</a>.",
+    "En la provincia de Sevilla, el PP fue la candidatura más votada y empató con el PSOE a cuatro diputados, como recoge <a href='#29n-resultados-provincia-sevilla'>la información de la circunscripción</a>. En el conjunto de España, el PP obtuvo 132 escaños; el PSOE, 116, y VOX, 52, según el escrutinio provisional.",
+    "A las 8.00 de este martes, Andalucía por Sí, el partido del alcalde, Modesto González Márquez, no había publicado ninguna valoración de los resultados en su perfil de Facebook.",
+    "<span class='howto'><b>Resultados en Coria del Río (Congreso, escrutinio provisional al 100 %).</b> PSOE: 6.279 votos (33,46 %). PP: 4.674 (24,91 %). VOX: 3.602 (19,19 %). ADELANTE ANDALUCÍA: 2.645 (14,09 %). Participación: 76,62 %. Fuente: Ministerio del Interior. Las próximas elecciones municipales están previstas para mayo de 2027.</span>"
+   ],
+   "seo": [
+    "psoe-pp-coria-del-rio-agradecen-voto-29n",
+    "PSOE y PP de Coria del Río agradecen el voto del 29N",
+    "El PSOE de Coria del Río agradece sus 6.279 votos en las generales del 29N y el PP celebra su resultado y apunta a las municipales de mayo de 2027.",
+    [
+     "Elecciones generales 29N",
+     "PSOE Coria del Río",
+     "PP Coria del Río",
+     "Resultados electorales",
+     "Municipales 2027"
+    ]
+   ]
+  },
+  {
+   "id": "vera-cruz-revista-el-cerro-59",
+   "sec": "hermandades",
+   "kicker": "Vera-Cruz",
+   "iso": "2026-12-01",
+   "hora": "08:10",
+   "src": "Hermandad de la Vera-Cruz (Facebook)",
+   "fuente_url": "https://www.facebook.com/hermanodelaveracruz",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Vera-Cruz de Coria del Río publica el número 59 de su revista «El Cerro» antes de los cultos de su Virgen",
+   "sub": "El boletín de diciembre ya se puede leer en la web de la hermandad y se ha repartido en papel a todos los hermanos",
+   "caption": "Detalle de la portada del número 59 de «El Cerro», la revista de la Hermandad de la Vera-Cruz de Coria del Río, con la imagen de su titular mariana.",
+   "foto": "vera-cruz-revista-el-cerro-59-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Vera-Cruz",
+   "claves": [
+    "La Hermandad de la Vera-Cruz de Coria del Río ha publicado el número 59 de su revista, «El Cerro», fechado en diciembre de 2026.",
+    "La revista recoge los próximos cultos de la Virgen y los actos de la hermandad hasta la Cuaresma, según la cofradía.",
+    "Se puede leer en la web de la hermandad, en Hemeroteca > Revistas Digitales, y se ha repartido en papel a los hermanos."
+   ],
+   "body": [
+    "La Hermandad de la Vera-Cruz de Coria del Río ha publicado el número 59 de «El Cerro», su revista, con fecha de diciembre de 2026. La hermandad ha anunciado en su perfil de Facebook que el boletín ya está disponible en formato digital en su web y que estos días se ha repartido en papel a todos los hermanos.",
+    "Según la cofradía, el número llega ante los cultos de la Virgen, que se celebrarán en las próximas semanas, y recoge los actos que la hermandad tiene previstos en los meses siguientes, hasta la próxima Cuaresma. La portada está dedicada a su titular mariana, con corona, manto bordado en oro y azul y encaje blanco.",
+    "Para leer la versión digital hay que entrar en la web de la hermandad y seguir la ruta Menú, Hemeroteca y Revistas Digitales. La Vera-Cruz también ha colocado el enlace en el apartado «Revistas» de las historias destacadas de sus redes sociales.",
+    "La hermandad agradece en su anuncio la colaboración de quienes han escrito artículos y cedido fotografías, de las empresas patrocinadoras y de la comisión encargada de preparar el boletín, sin la que, según la cofradía, no sería posible su publicación. La publicación no detalla el número de páginas ni la tirada en papel.",
+    "## Un otoño de actividad",
+    "La revista sale después de varias semanas con actividad en la hermandad. El grupo infantil Cruzando Vidas, que reúne a los más pequeños de la cofradía, visitó en noviembre un obrador de la localidad y <a href='#vera-cruz-cruzando-vidas-visita-television'>recibió en la ermita a dos periodistas de televisión</a> que les explicaron su oficio.",
+    "<span class='howto'><b>Revista «El Cerro», número 59 (diciembre de 2026).</b> Edición digital: web de la Hermandad de la Vera-Cruz de Coria del Río, apartado Menú > Hemeroteca > Revistas Digitales, y enlace en las historias destacadas «Revistas» de sus redes. Edición en papel: repartida a los hermanos.</span>"
+   ],
+   "seo": [
+    "vera-cruz-coria-revista-el-cerro-59",
+    "La Vera-Cruz de Coria publica el número 59 de «El Cerro»",
+    "La Hermandad de la Vera-Cruz de Coria del Río publica el número 59 de su revista «El Cerro», en papel y en su web, con cultos y actos hasta la Cuaresma.",
+    [
+     "Hermandad de la Vera-Cruz",
+     "El Cerro",
+     "Revista cofrade",
+     "Cultos",
+     "Hermandades de Coria"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-torneo-navidad-u12-26-28-diciembre",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-12-01",
+   "hora": "08:10",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1824304613033199",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Club Baloncesto Coria organiza del 26 al 28 de diciembre su primer Torneo de Navidad de minibasket",
+   "sub": "La competición, para equipos masculinos sub-12, cuenta con el patrocinio del Ayuntamiento de Coria del Río y tiene abierta la inscripción",
+   "caption": "Cartel del Primer Torneo de Navidad de minibasket del Club Baloncesto Coria.",
+   "foto": "cb-coria-torneo-navidad-u12-cartel-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "encuadre": "contain",
+   "claves": [
+    "El Club Baloncesto Coria celebrará el Primer Torneo de Navidad de minibasket los días 26, 27 y 28 de diciembre.",
+    "El torneo es para equipos de la categoría sub-12 (U12) mini masculino y lo patrocina el Ayuntamiento de Coria del Río.",
+    "Los equipos interesados pueden inscribirse en info@clubbaloncestocoria.es o en el teléfono 670 820 317."
+   ],
+   "body": [
+    "El Club Baloncesto Coria, de Coria del Río, celebrará los días 26, 27 y 28 de diciembre el Primer Torneo de Navidad de minibasket, una competición para equipos masculinos de la categoría sub-12. El club ha presentado el torneo este lunes 30 de noviembre en su perfil de Facebook y lo organiza en colaboración con el Ayuntamiento de Coria del Río, que figura como patrocinador en el cartel.",
+    "La inscripción está abierta. Los equipos que quieran participar deben apuntarse a través del correo electrónico del club o de su teléfono, según el cartel. El club anuncia que en los próximos días irá dando a conocer en sus redes sociales los equipos que se han apuntado, y presenta la cita como una jornada para que jugadores y jugadoras jóvenes disfruten del baloncesto y del compañerismo.",
+    "El cartel no detalla en qué pabellón se jugarán los partidos ni el número de plazas para equipos.",
+    "## Un club con cantera en marcha",
+    "El torneo se suma a la actividad de la cantera del club, que este fin de semana ha publicado nuevas victorias de su equipo infantil masculino y de su cadete femenino, que sigue sin perder. A finales de noviembre, el <a href='#cb-coria-cantera-cierre-primera-fase'>infantil masculino cerró la primera fase con cinco victorias</a>.",
+    "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>visitaba Badajoz en la novena jornada</a>. El club mantiene además hasta el 14 de diciembre <a href='#cb-coria-recogida-alimentos-entrada-gratis'>su recogida solidaria de alimentos</a>.",
+    "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre. Categoría: U12 mini masculino. Inscripción de equipos: info@clubbaloncestocoria.es o teléfono 670 820 317. Patrocina: Ayuntamiento de Coria del Río.</span>"
+   ],
+   "seo": [
+    "cb-coria-torneo-navidad-minibasket-u12",
+    "Torneo de Navidad de minibasket del CB Coria, del 26 al 28",
+    "El Club Baloncesto Coria celebrará del 26 al 28 de diciembre su primer Torneo de Navidad para equipos sub-12 masculinos, con inscripción ya abierta.",
+    [
+     "Club Baloncesto Coria",
+     "Minibasket",
+     "Torneo de Navidad",
+     "Baloncesto base",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
   {
    "id": "programacion-navidad-coria-2026",
    "sec": "cultura",
