@@ -20,6 +20,27 @@ window.EP = {
    "hasta": "2026-12-02"
   },
   {
+   "cuando": "3 dic, 11.00",
+   "que": "Día de las Personas con Discapacidad: recorrido de accesibilidad, manifiesto y convivencia",
+   "donde": "Salida desde la sede de la ONCE",
+   "noticia": "dia-discapacidad-coria-2026-programa",
+   "hasta": "2026-12-03"
+  },
+  {
+   "cuando": "3 dic, 21.00",
+   "que": "Concierto de Diego Valdivia & Compañía (4D)",
+   "donde": "Centro Cultural de la Villa Pastora Soler",
+   "noticia": "4d-coria-2026-concierto-valdivia-bandera-andalucia",
+   "hasta": "2026-12-03"
+  },
+  {
+   "cuando": "4 dic, 11.30",
+   "que": "Despliegue de la bandera de Andalucía e himno",
+   "donde": "Ayuntamiento",
+   "noticia": "4d-coria-2026-concierto-valdivia-bandera-andalucia",
+   "hasta": "2026-12-04"
+  },
+  {
    "cuando": "5 dic, tras la misa de 19.00",
    "que": "Rosario vespertino con Nuestra Señora del Refugio por el barrio",
    "donde": "Salida y llegada en la plaza de San José",
@@ -69,6 +90,13 @@ window.EP = {
    "hasta": "2026-12-12"
   },
   {
+   "cuando": "12 dic, 20.00",
+   "que": "Toma de posesión de la Junta de Gobierno de la Estrella",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "estrella-toma-posesion-junta-12-diciembre",
+   "hasta": "2026-12-12"
+  },
+  {
    "cuando": "11 a 13 dic",
    "que": "Triduo a María Santísima de Gracia y Esperanza (Hermandad de San José)",
    "donde": "Parroquia de San José",
@@ -102,6 +130,13 @@ window.EP = {
    "donde": "secretario@sanjosecoria.org",
    "noticia": "san-jose-nuevo-capataz-piedad",
    "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "26 dic, 12.00",
+   "que": "XII Zambombá y visita del Cartero Real del Cautivo",
+   "donde": "Calle Guadiamar",
+   "noticia": "cautivo-zambomba-cartero-real-26-diciembre-2026",
+   "hasta": "2026-12-26"
   },
   {
    "cuando": "27 dic",
@@ -154,6 +189,233 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "4d-coria-2026-concierto-valdivia-bandera-andalucia",
+   "sec": "cultura",
+   "kicker": "4 de Diciembre",
+   "iso": "2026-12-02",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río recuerda el 4 de diciembre con un concierto de Diego Valdivia y el despliegue de la bandera andaluza",
+   "sub": "El concierto es el jueves 3 a las 21.00 en el Centro Cultural de la Villa Pastora Soler, con entrada gratuita e invitación previa.",
+   "caption": "Cartel del concierto de Diego Valdivia & Compañía en Coria del Río, organizado por el Ayuntamiento con motivo del 4 de diciembre.",
+   "foto": "4d-coria-2026-concierto-valdivia-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río organiza dos actos por el aniversario de las manifestaciones del 4 de diciembre de 1977.",
+    "Diego Valdivia & Compañía actúa el jueves 3 de diciembre a las 21.00 en el Centro Cultural de la Villa Pastora Soler.",
+    "La entrada es gratuita, pero hay que recoger invitación en la oficina de Turismo del Ayuntamiento o en Giglon.com.",
+    "El viernes 4, a las 11.30, se despliega la bandera de Andalucía y se interpreta el himno en el Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha organizado dos actos para recordar las manifestaciones del 4 de diciembre de 1977 a favor de la autonomía de Andalucía: un concierto de Diego Valdivia & Compañía el jueves 3 de diciembre y el despliegue de la bandera andaluza el viernes 4.",
+    "Así lo ha anunciado el Ayuntamiento en su perfil de Facebook, donde ha publicado el programa y el cartel del concierto. El gobierno municipal, de Andalucía por Sí, presenta la fecha como una jornada para «recordar a quienes protagonizaron aquella movilización» y «celebrar nuestra identidad como pueblo andaluz».",
+    "## Concierto con invitación",
+    "El concierto de Diego Valdivia & Compañía será el jueves 3 de diciembre a las 21.00 en el Centro Cultural de la Villa Pastora Soler. La entrada es gratuita, pero el Ayuntamiento pide recoger invitación antes para controlar el aforo del teatro.",
+    "Las invitaciones se pueden recoger desde el martes 1 de diciembre en la oficina de Turismo, en la planta baja del Ayuntamiento, o a través de la web Giglon.com. El cartel del concierto lleva el logotipo del 4D, la marca con la que el Ayuntamiento identifica los actos de esta conmemoración.",
+    "## Bandera e himno en el Ayuntamiento",
+    "El viernes 4 de diciembre, a las 11.30, está previsto el despliegue de la bandera de Andalucía y la interpretación del himno andaluz en el Ayuntamiento de Coria del Río. La publicación municipal no detalla quién intervendrá en el acto.",
+    "El 4 de diciembre de 1977 hubo manifestaciones en toda Andalucía para pedir la autonomía. La fecha la reivindican cada año los partidos andalucistas, entre ellos Andalucía por Sí, que gobierna Coria del Río con el alcalde Modesto González Márquez. El 28 de febrero, aniversario del referéndum de 1980, es el Día de Andalucía oficial.",
+    "Los actos del 4D coinciden con el arranque de la <a href='#programacion-navidad-coria-2026'>programación de Navidad del Ayuntamiento</a>, que reúne una veintena de citas hasta la Cabalgata de Reyes.",
+    "<span class='howto'>Concierto de Diego Valdivia & Compañía: jueves 3 de diciembre, 21.00, Centro Cultural de la Villa Pastora Soler. Entrada gratuita con invitación, en la oficina de Turismo (planta baja del Ayuntamiento) o en Giglon.com. Bandera e himno de Andalucía: viernes 4 de diciembre, 11.30, Ayuntamiento de Coria del Río.</span>"
+   ],
+   "seo": [
+    "4d-coria-del-rio-concierto-diego-valdivia-bandera",
+    "4D en Coria del Río: concierto de Diego Valdivia y bandera",
+    "Coria del Río recuerda el 4 de diciembre con un concierto gratuito de Diego Valdivia el jueves 3 y el despliegue de la bandera andaluza el viernes 4.",
+    [
+     "4 de diciembre",
+     "Diego Valdivia",
+     "Centro Cultural Pastora Soler",
+     "Bandera de Andalucía",
+     "Ayuntamiento de Coria del Río",
+     "Andalucía por Sí"
+    ]
+   ]
+  },
+  {
+   "id": "dia-discapacidad-coria-2026-programa",
+   "sec": "coria",
+   "kicker": "Discapacidad",
+   "iso": "2026-12-02",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río celebra el 3 de diciembre el Día de las Personas con Discapacidad con un recorrido de accesibilidad",
+   "sub": "La jornada incluye la lectura de un manifiesto, una campaña del CMIS y una convivencia de asociaciones en Huerta Rita.",
+   "caption": "Cartel del programa del Día Internacional de las Personas con Discapacidad en Coria del Río.",
+   "foto": "dia-discapacidad-coria-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río organiza cuatro actos el jueves 3 de diciembre por el Día Internacional de las Personas con Discapacidad.",
+    "A las 11.00 sale un recorrido de accesibilidad desde la sede de la ONCE.",
+    "A las 12.00 se lee un manifiesto en los Servicios Sociales y a las 12.30 se presenta una campaña de sensibilización del CMIS.",
+    "La jornada termina a las 13.00 con una convivencia de asociaciones en Huerta Rita."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río celebra el jueves 3 de diciembre el Día Internacional de las Personas con Discapacidad con un recorrido de accesibilidad por el municipio, la lectura de un manifiesto, la presentación de una campaña de sensibilización y una convivencia de asociaciones en Huerta Rita.",
+    "El programa lo ha publicado el Ayuntamiento en su perfil de Facebook con el lema «Coria del Río, una sociedad más inclusiva». Según la publicación municipal, la jornada se ha preparado con la participación de entidades y colectivos del municipio para visibilizar los derechos de las personas con discapacidad.",
+    "## Cuatro actos en una mañana",
+    "El primer acto es un recorrido de accesibilidad que sale a las 11.00 desde la sede de la ONCE. Este tipo de recorridos sirve para comprobar sobre el terreno las barreras que encuentran en la calle las personas con movilidad reducida o con discapacidad visual, como bordillos, rampas o pasos de peatones.",
+    "A las 12.00 se leerá un manifiesto en los Servicios Sociales municipales. Media hora después, a las 12.30, se presenta la campaña de sensibilización del CMIS. La publicación municipal no detalla el contenido de la campaña.",
+    "La jornada termina a las 13.00 con una convivencia de asociaciones en Huerta Rita.",
+    "Naciones Unidas proclamó el 3 de diciembre Día Internacional de las Personas con Discapacidad en 1992.",
+    "<span class='howto'>Jueves 3 de diciembre. 11.00: recorrido de accesibilidad desde la sede de la ONCE. 12.00: lectura del manifiesto en los Servicios Sociales. 12.30: presentación de la campaña de sensibilización del CMIS. 13.00: convivencia de asociaciones en Huerta Rita.</span>"
+   ],
+   "seo": [
+    "dia-personas-discapacidad-coria-del-rio-2026",
+    "Día de la Discapacidad en Coria del Río: actos del 3 dic",
+    "Coria del Río celebra el 3 de diciembre el Día de las Personas con Discapacidad con un recorrido de accesibilidad, un manifiesto y una convivencia.",
+    [
+     "Día de las Personas con Discapacidad",
+     "Accesibilidad",
+     "ONCE",
+     "Servicios Sociales",
+     "Huerta Rita",
+     "CMIS"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-gana-badajoz-68-85-quinta-victoria",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-12-02",
+   "hora": "23:05",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/ClubBaloncestoCoria",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Coria gana 68-85 en Badajoz y suma su quinta victoria en Tercera FEB",
+   "sub": "Chema Campos y Manu Ramos fueron los mejores del partido; el equipo recibía este miércoles al CB Ciudad de Dos Hermanas.",
+   "caption": "Jugadores del equipo cadete masculino del CB Coria hacen piña en la pista, en una imagen difundida por el club.",
+   "foto": "cb-coria-badajoz-68-85-cadete-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "claves": [
+    "El CB Coria ganó 68-85 al City of Badajoz Academy en la novena jornada de Tercera FEB.",
+    "Es la quinta victoria de la temporada para el equipo de Coria del Río.",
+    "Chema Campos y Manu Ramos fueron elegidos mejores jugadores del partido.",
+    "El cadete masculino XL ganó a Utrera y es primero de su grupo, según el club."
+   ],
+   "body": [
+    "El Club Baloncesto Coria, de Coria del Río, ganó 68-85 al City of Badajoz Academy en la novena jornada de Tercera FEB, disputada el domingo 29 de noviembre en Badajoz. Es su quinta victoria de la temporada, según ha publicado el club en su perfil de Facebook.",
+    "El club destaca que Chema Campos y Manu Ramos fueron elegidos mejores jugadores del partido. El CB Coria ya había anunciado el <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>desplazamiento a Badajoz</a> como una jornada para buscar «una nueva victoria».",
+    "## Derbi ante Dos Hermanas",
+    "La décima jornada se jugaba este miércoles 2 de diciembre a las 20.00 en el pabellón de Coria del Río, con el CB Ciudad de Dos Hermanas como rival. El club presentó el partido en sus redes como un derbi y anunció que seguiría la campaña de recogida de alimentos durante el encuentro. A la hora de publicar esta pieza, el club no había difundido el resultado.",
+    "La <a href='#cb-coria-recogida-alimentos-entrada-gratis'>campaña solidaria del CB Coria</a>, con la Fundación Banco de Alimentos de Sevilla y el Ayuntamiento, se mantiene hasta el 14 de diciembre en el pabellón municipal. El club pide a los aficionados alimentos no perecederos para familias con necesidades.",
+    "## El cadete XL, primero de grupo",
+    "En la cantera, el equipo cadete masculino XL ganó a Utrera y, según el club, termina como primero de su grupo. El club no ha publicado el marcador de ese partido.",
+    "El CB Coria prepara además su primer Torneo de Navidad de minibasket para equipos U12 masculinos, del 26 al 28 de diciembre, como ya <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>anunció el club</a>.",
+    "<span class='howto'>Campaña de recogida de alimentos del CB Coria: hasta el 14 de diciembre en el Pabellón Municipal, en los partidos del club. Se recogen alimentos no perecederos para la Fundación Banco de Alimentos de Sevilla.</span>"
+   ],
+   "seo": [
+    "cb-coria-gana-badajoz-68-85-tercera-feb",
+    "El CB Coria gana 68-85 en Badajoz en Tercera FEB",
+    "El Club Baloncesto Coria gana 68-85 al City of Badajoz Academy y suma su quinta victoria en Tercera FEB; el cadete XL acaba primero de su grupo.",
+    [
+     "Club Baloncesto Coria",
+     "Tercera FEB",
+     "City of Badajoz Academy",
+     "CB Ciudad de Dos Hermanas",
+     "Banco de Alimentos de Sevilla",
+     "Baloncesto"
+    ]
+   ]
+  },
+  {
+   "id": "estrella-toma-posesion-junta-12-diciembre",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-02",
+   "hora": "23:05",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/100064653221271",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La nueva Junta de la Estrella, con José Manuel Martín Cano, tomará posesión el 12 de diciembre",
+   "sub": "El acto de juramento será a las 20.00 en el altar mayor de la parroquia de Santa María de la Estrella.",
+   "caption": "La Virgen de la Estrella, patrona de Coria del Río, en una imagen difundida por su hermandad.",
+   "foto": "estrella-toma-posesion-junta-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "claves": [
+    "La Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, renueva su Junta de Gobierno.",
+    "José Manuel Martín Cano jurará el cargo de hermano mayor junto a su junta.",
+    "El acto será el sábado 12 de diciembre a las 20.00 en el altar mayor de la parroquia de Santa María de la Estrella."
+   ],
+   "body": [
+    "La nueva Junta de Gobierno de la Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, tomará posesión y jurará sus cargos el sábado 12 de diciembre a las 20.00 en el altar mayor de la parroquia de Santa María de la Estrella. La encabeza José Manuel Martín Cano como hermano mayor.",
+    "La hermandad lo ha anunciado en su perfil de Facebook. Martín Cano fue <a href='#estrella-martin-cano-hermano-mayor'>elegido hermano mayor</a> en el cabildo de elecciones celebrado en noviembre, y la toma de posesión es el último paso del relevo en el gobierno de la corporación.",
+    "## El acto",
+    "En la toma de posesión, los miembros de la nueva junta juran sus cargos ante el titular de la hermandad, en este caso en el altar mayor del templo parroquial, donde recibe culto la Virgen de la Estrella. La hermandad no ha difundido todavía la composición completa de la junta.",
+    "La Estrella es la patrona de Coria del Río. Su sede es la parroquia de Santa María de la Estrella, de la que es párroco Antonio Santos Moreno.",
+    "El relevo en la Estrella se suma al de otras hermandades de Coria del Río este otoño, como el del Gran Poder, cuya <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>nueva junta tomó posesión el 28 de noviembre</a>.",
+    "<span class='howto'>Toma de posesión de la Junta de Gobierno de la Hermandad de la Estrella: sábado 12 de diciembre, 20.00, altar mayor de la parroquia de Santa María de la Estrella, Coria del Río.</span>"
+   ],
+   "seo": [
+    "estrella-coria-toma-posesion-junta-martin-cano",
+    "La Estrella de Coria: toma de posesión de la junta el 12 dic",
+    "La nueva Junta de Gobierno de la Hermandad de la Estrella, con José Manuel Martín Cano como hermano mayor, toma posesión el 12 de diciembre.",
+    [
+     "Hermandad de la Estrella",
+     "José Manuel Martín Cano",
+     "Junta de Gobierno",
+     "Santa María de la Estrella",
+     "Patrona de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "cautivo-zambomba-cartero-real-26-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Navidad en el Cautivo",
+   "iso": "2026-12-02",
+   "hora": "23:05",
+   "src": "Hermandad del Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/HermandadCautivo",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Cautivo celebra el 26 de diciembre su XII Zambombá navideña con la visita del Cartero Real",
+   "sub": "La jornada será en la calle Guadiamar desde las 12.00; el Cartero Real recogerá cartas de 15.00 a 18.00 en la capilla.",
+   "caption": "Cartel de la XII Zambombá navideña y visita del Cartero Real de la Hermandad del Cautivo de Coria del Río.",
+   "foto": "cautivo-zambomba-cartero-real-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Cautivo",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de Nuestro Padre Jesús Cautivo organiza el sábado 26 de diciembre su XII Zambombá navideña.",
+    "La jornada empieza a las 12.00 en la calle Guadiamar, ante la capilla, con coros de campanilleros.",
+    "El Cartero Real recogerá las cartas de los niños para los Reyes Magos de 15.00 a 18.00.",
+    "Habrá ambigú, chocolatada con buñuelos y animación infantil."
+   ],
+   "body": [
+    "La Hermandad de Nuestro Padre Jesús Cautivo de Coria del Río celebra el sábado 26 de diciembre su XII Zambombá navideña y la visita del Cartero Real. La jornada empieza a las 12.00 en la calle Guadiamar, a las puertas de la capilla de Jesús Cautivo, en el barrio de la Blanca Paloma.",
+    "La hermandad ha anunciado la cita en su perfil de Facebook, donde ha publicado el cartel. Es una jornada que organiza cada año y que este 2026 llega a su duodécima edición.",
+    "## Cartero Real y campanilleros",
+    "El Cartero Real estará en la capilla de 15.00 a 18.00 para recoger las cartas de los niños y niñas a los Reyes Magos. Durante el día actuarán varios coros de campanilleros y grupos que cantarán villancicos. La hermandad no ha detallado qué coros participan.",
+    "La hermandad tendrá un ambigú con tapas y bebidas a precios populares y ofrecerá chocolatada con buñuelos y dulces típicos. Para los niños habrá animación navideña con actividades y monitores a cargo de Cangiaventura.",
+    "La zambombá del Cautivo se suma a la <a href='#programacion-navidad-coria-2026'>programación navideña del Ayuntamiento</a> y a otras citas de las hermandades de Coria del Río en diciembre. La propia hermandad tiene ya fijadas las igualás de sus cuadrillas para 2027: la de <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>los costaleros de la Virgen del Dulce Nombre</a>, el 25 de enero.",
+    "<span class='howto'>XII Zambombá navideña y visita del Cartero Real: sábado 26 de diciembre, desde las 12.00, calle Guadiamar, ante la capilla de Jesús Cautivo. Cartero Real: de 15.00 a 18.00. Ambigú a precios populares, chocolatada con buñuelos y animación infantil.</span>"
+   ],
+   "seo": [
+    "cautivo-coria-zambomba-cartero-real-26-diciembre",
+    "Zambombá del Cautivo en Coria del Río: 26 de diciembre",
+    "La Hermandad del Cautivo de Coria del Río celebra el 26 de diciembre su XII Zambombá navideña con campanilleros y la visita del Cartero Real.",
+    [
+     "Hermandad del Cautivo",
+     "Zambombá",
+     "Cartero Real",
+     "Campanilleros",
+     "Navidad en Coria del Río",
+     "Calle Guadiamar"
+    ]
+   ]
+  },
   {
    "id": "bolsa-ayuda-domicilio-nuevo-plazo-20-dias-bop",
    "sec": "economia",
