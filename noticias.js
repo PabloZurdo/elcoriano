@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -18,13 +18,6 @@ window.EP = {
    "donde": "Biblioteca Municipal",
    "noticia": "programacion-navidad-coria-2026",
    "hasta": "2026-12-02"
-  },
-  {
-   "cuando": "Hasta el 3 dic (se ampliará)",
-   "que": "Solicitudes para la bolsa de auxiliares de ayuda a domicilio; también deben inscribirse quienes ya estaban en la anterior",
-   "donde": "Registro del Ayuntamiento o sede electrónica",
-   "noticia": "bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion",
-   "hasta": "2026-12-03"
   },
   {
    "cuando": "5 dic, tras la misa de 19.00",
@@ -76,10 +69,31 @@ window.EP = {
    "hasta": "2026-12-12"
   },
   {
+   "cuando": "11 a 13 dic",
+   "que": "Triduo a María Santísima de Gracia y Esperanza (Hermandad de San José)",
+   "donde": "Parroquia de San José",
+   "noticia": "san-jose-de-profundis-deja-piedad-2027",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "18 dic",
+   "que": "Función solemne y besamanos de María Santísima de Gracia y Esperanza",
+   "donde": "Parroquia de San José",
+   "noticia": "san-jose-de-profundis-deja-piedad-2027",
+   "hasta": "2026-12-18"
+  },
+  {
    "cuando": "19 dic",
    "que": "Sorteo de 4.500 euros en cheques regalo de «Navidad a todo Río»",
    "donde": "Kiosco de la Música",
    "noticia": "navidad-a-todo-rio-campana-comercio-coria-2026",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "19 dic, 12.30",
+   "que": "XIV Jornada Navideña de la Hermandad de San José",
+   "donde": "Plaza de San José",
+   "noticia": "san-jose-de-profundis-deja-piedad-2027",
    "hasta": "2026-12-19"
   },
   {
@@ -118,6 +132,13 @@ window.EP = {
    "hasta": "2027-01-05"
   },
   {
+   "cuando": "Desde el 3 dic, 20 días hábiles",
+   "que": "Nuevo plazo de solicitudes para la bolsa de auxiliares de ayuda a domicilio; lo ya presentado sigue valiendo",
+   "donde": "Registro del Ayuntamiento o sede electrónica",
+   "noticia": "bolsa-ayuda-domicilio-nuevo-plazo-20-dias-bop",
+   "hasta": "2027-01-08"
+  },
+  {
    "cuando": "8 ene, 21.00",
    "que": "Igualá de costaleros de Jesús Cautivo",
    "donde": "Casa hermandad del Cautivo",
@@ -133,6 +154,145 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "bolsa-ayuda-domicilio-nuevo-plazo-20-dias-bop",
+   "sec": "economia",
+   "kicker": "Bolsa de empleo",
+   "iso": "2026-12-02",
+   "hora": "08:20",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Apertura-de-nuevo-plazo-de-presentacion-de-solicitudes-de-la-convocatoria-para-la-creacion-de-una-bolsa-de-trabajo-para-la-contratacion-laboral-temporal-en-la-categoria-de-Auxiliar-del-Servicio-de-Ayu/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río abre un nuevo plazo de 20 días hábiles para la bolsa de auxiliares de ayuda a domicilio",
+   "sub": "El plazo empieza el jueves 3 de diciembre y las solicitudes, tasas y documentos ya presentados siguen siendo válidos",
+   "caption": "Silvia Gracia Galán, teniente de alcalde delegada de Recursos Humanos de Coria del Río, en una imagen de archivo del vídeo sobre la bolsa de ayuda a domicilio.",
+   "foto": "bolsa-sad-dudas-plazo-coria-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El BOP de Sevilla publica el 2 de diciembre la resolución que amplía de 10 a 20 días hábiles el plazo de la bolsa de auxiliares de ayuda a domicilio de Coria del Río.",
+    "El nuevo plazo es completo y empieza a contar el jueves 3 de diciembre.",
+    "Las solicitudes, tasas, documentos y peticiones de exención ya presentados siguen siendo válidos y no hay que repetirlos.",
+    "Quien ya se inscribió puede completar su solicitud y alegar nuevos méritos dentro del nuevo plazo."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha abierto un nuevo plazo de 20 días hábiles para inscribirse en la bolsa de empleo temporal de auxiliares de ayuda a domicilio. La resolución sale este miércoles 2 de diciembre en el Boletín Oficial de la Provincia (BOP) de Sevilla, número 233, y el plazo empieza a contar el jueves 3 de diciembre.",
+    "La medida cumple lo que la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán, <a href='#bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion'>adelantó la semana pasada en un vídeo del Ayuntamiento</a>. Gracia firmó la resolución 4114/2026 el 27 de noviembre. Las bases fijaban un plazo de diez días hábiles, que terminaba el 3 de diciembre. Según la resolución, el cambio busca «favorecer la concurrencia y facilitar la participación».",
+    "## Lo ya presentado sigue valiendo",
+    "El nuevo plazo es completo, no una prórroga del anterior. Las solicitudes presentadas, las tasas pagadas, la documentación aportada y las peticiones de exención o bonificación conservan su validez y no hay que repetirlas. Quien ya se inscribió puede, dentro del nuevo plazo, completar la solicitud, aportar más documentos y alegar o acreditar nuevos méritos.",
+    "La resolución fija el último día del nuevo plazo como fecha de referencia para cumplir los requisitos, alegar y acreditar méritos y pagar la tasa o justificar la exención. El anuncio no da una fecha de cierre: los 20 días hábiles excluyen sábados, domingos y festivos, por lo que el plazo se prolonga más allá de las fiestas de Navidad.",
+    "El resto de las bases no cambia. Se publicaron en el BOP número 224, del 19 de noviembre, y <a href='#bolsa-auxiliar-ayuda-domicilio-coria-2026'>exigen el título de Graduado en ESO o equivalente</a> y una cualificación sociosanitaria, como el título de Técnico en Atención a Personas en Situación de Dependencia. No hay examen: la selección es un concurso de méritos de hasta 100 puntos, 70 por experiencia y 30 por formación. La tasa es de 30 euros, con exenciones y bonificaciones previstas en las bases. El proceso sigue tramitándose por urgencia.",
+    "La bolsa servirá para contrataciones temporales en el servicio de ayuda a domicilio, el mismo para el que el Ayuntamiento <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>aprobó de forma inicial la creación de 130 plazas de auxiliar</a> en la plantilla municipal.",
+    "<span class='howto'><b>Cómo inscribirse.</b> Plazo: 20 días hábiles desde el jueves 3 de diciembre de 2026. Requisitos: título de Graduado en ESO o equivalente y cualificación sociosanitaria. Tasa: 30 euros (hay exenciones y bonificaciones). Dónde: sede electrónica (sede.coriadelrio.es) o Registro del Ayuntamiento, calle Cervantes, 69; teléfono 954 77 00 50. Quien ya presentó la solicitud no tiene que repetirla. Expediente 2026/RHU_01/000551.</span>"
+   ],
+   "seo": [
+    "bolsa-ayuda-domicilio-coria-nuevo-plazo-20-dias",
+    "Bolsa de ayuda a domicilio de Coria: nuevo plazo de 20 días",
+    "Coria del Río abre desde el 3 de diciembre un nuevo plazo de 20 días hábiles para la bolsa de auxiliares de ayuda a domicilio; lo presentado sigue vigente.",
+    [
+     "Ayuda a domicilio",
+     "Bolsa de empleo",
+     "Ayuntamiento de Coria del Río",
+     "BOP de Sevilla",
+     "Silvia Gracia Galán",
+     "Empleo"
+    ]
+   ]
+  },
+  {
+   "id": "san-jose-de-profundis-deja-piedad-2027",
+   "sec": "hermandades",
+   "kicker": "Hermandad de San José",
+   "iso": "2026-12-02",
+   "hora": "08:20",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0zwjJB1vwwPP75hH7dFR44dUL7XErWdTc9v1UjrYZGYmvhJTpuhw7dGPKGV24W1mkl&id=61551796482920",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Piedad de San José dejará de salir con De Profundis en el Sábado Santo de 2027 tras diez años",
+   "sub": "La hermandad lo atribuye a una nueva orientación musical y anuncia para diciembre el triduo a la Virgen de Gracia y Esperanza y su XIV Jornada Navideña",
+   "caption": "Imagen del comunicado oficial de la Hermandad Sacramental de San José de Coria del Río sobre el acompañamiento musical de la Piedad.",
+   "foto": "san-jose-de-profundis-comunicado-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "encuadre": "contain",
+   "claves": [
+    "El Grupo Vocal e Instrumental De Profundis dejará de acompañar a la Piedad de la Hermandad de San José a partir del Sábado Santo de 2027.",
+    "La Junta de Gobierno explica que la decisión responde a una nueva orientación en el acompañamiento musical de sus titulares.",
+    "La hermandad celebra del 11 al 13 de diciembre el triduo a María Santísima de Gracia y Esperanza y el 18 de diciembre su función y besamanos.",
+    "La XIV Jornada Navideña será el sábado 19 de diciembre, desde las 12.30, en la plaza de San José."
+   ],
+   "body": [
+    "El Grupo Vocal e Instrumental De Profundis dejará de acompañar a la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, de la Hermandad Sacramental de San José de Coria del Río, desde el Sábado Santo de 2027. Lo anunció la hermandad el martes 1 de diciembre en su perfil de Facebook.",
+    "La relación entre la cofradía y la formación ha durado diez años. La Junta de Gobierno explica que la decisión es «fruto de la reflexión» de sus miembros y que responde a «una nueva orientación en el acompañamiento musical» de sus titulares durante la salida procesional. La hermandad no ha dicho qué formación acompañará a la Piedad a partir de 2027.",
+    "El comunicado agradece a los integrantes de De Profundis su trabajo en estos años y menciona en particular a su director, Sergio Asián Almanza. La hermandad añade que espera volver a contar con el grupo en futuros cultos de la corporación.",
+    "## Un otoño de cambios en San José",
+    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a> y <a href='#san-jose-renueva-vestidores-capataces'>renovó vestidores y capataces</a>. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia <a href='#san-jose-bendicion-virgen-refugio'>bendijo la nueva imagen de Nuestra Señora del Refugio</a>, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
+    "## Cultos y convivencia en diciembre",
+    "La hermandad ha publicado también su calendario de diciembre. Del viernes 11 al domingo 13 celebra el triduo en honor de María Santísima de Gracia y Esperanza, y el viernes 18, festividad de la Expectación del Parto de la Virgen, la función solemne y el besamanos. Predica en todos esos cultos el sacerdote José Iván Martín Pascual, hermano de la corporación. La convocatoria no detalla los horarios.",
+    "El sábado 19 de diciembre, a partir de las 12.30, la plaza de San José acoge la XIV Jornada Navideña de la hermandad. El programa incluye churros con chocolate, una paella, servicio de ambigú, un coro de campanilleros, los Tamborileros de Coria y animación infantil. La hermandad organiza la jornada con la colaboración del Ayuntamiento de Coria del Río y la abre a hermanos y vecinos.",
+    "<span class='howto'><b>Agenda de la Hermandad de San José.</b> Sábado 5 de diciembre, 19.30: rosario con Nuestra Señora del Refugio desde la plaza de San José. Viernes 11 de diciembre, 21.00: igualá de la cuadrilla de la Piedad (casa hermandad, calle Pepe Hillo, 8). Del 11 al 13 de diciembre: triduo a María Santísima de Gracia y Esperanza. Viernes 18 de diciembre: función solemne y besamanos. Sábado 19 de diciembre, desde las 12.30: XIV Jornada Navideña en la plaza de San José.</span>"
+   ],
+   "seo": [
+    "san-jose-coria-de-profundis-piedad-2027",
+    "San José de Coria cambia la música de la Piedad en 2027",
+    "La Hermandad de San José de Coria del Río deja de contar con De Profundis tras la Piedad desde el Sábado Santo de 2027, tras diez años de acompañamiento.",
+    [
+     "Hermandad de San José",
+     "De Profundis",
+     "Piedad",
+     "Sábado Santo",
+     "Semana Santa 2027",
+     "Gracia y Esperanza",
+     "Jornada Navideña"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-cantera-resultados-28-29-noviembre",
+   "sec": "deportes",
+   "kicker": "Cantera del Coria CF",
+   "iso": "2026-12-02",
+   "hora": "08:20",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACF/posts/pfbid026czqtppM8nyx9d5rPx1BEePv4Z8dn4uuiuG6mhSNBWUgMY1An8XxfqmNpUJG3tttl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La cantera del Coria CF gana 8 de sus 12 partidos y el juvenil de Liga Nacional cae 0-1 ante el Algeciras",
+   "sub": "Los equipos base marcaron 40 goles y encajaron 19 el fin de semana; el alevín femenino goleó 10-0 al Camas",
+   "caption": "Cuadro de resultados de la cantera del Coria CF del fin de semana del 28 y 29 de noviembre.",
+   "foto": "coria-cf-cantera-resultados-28-29-nov-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "Los equipos de cantera del Coria CF ganaron 8 de los 12 partidos del fin de semana del 28 y 29 de noviembre y perdieron 4.",
+    "El juvenil de Liga Nacional perdió 0-1 ante el Algeciras CF en el Estadio Guadalquivir.",
+    "El infantil de 2.ª Andaluza venció 4-0 al CD Santiponce y el alevín femenino, 10-0 al Camas CF.",
+    "En casa, los equipos corianos ganaron 5 de sus 6 partidos."
+   ],
+   "body": [
+    "Los equipos de cantera del Coria CF, de Coria del Río, ganaron 8 de los 12 partidos que jugaron el sábado 28 y el domingo 29 de noviembre, según el cuadro de resultados que el club publicó el martes 1 de diciembre en su perfil de Facebook. Marcaron 40 goles y encajaron 19.",
+    "El partido de más categoría acabó en derrota. El juvenil de Liga Nacional cayó 0-1 ante el Algeciras CF en el Estadio Guadalquivir. Era el duelo que el club <a href='#coria-cf-juvenil-algeciras-liga-nacional-29n'>había presentado como un choque ante un rival directo</a> para salir de la zona baja: el Coria llegaba con 5 puntos y el Algeciras, con 10.",
+    "## Cinco victorias en seis partidos en casa",
+    "Los equipos que jugaron en Coria ganaron 5 de sus 6 encuentros. En el Estadio Guadalquivir, el infantil de 2.ª Andaluza venció 4-0 al CD Santiponce, el infantil de 4.ª Andaluza ganó 2-0 al Puebla CF y el cadete de 4.ª Andaluza, 5-0 al CD Rico Sport. En el polideportivo Alcalde Fernando Suárez, el benjamín de 2.ª Andaluza superó 4-1 a la UD Mairena y el alevín femenino goleó 10-0 al Camas CF, el resultado más amplio del fin de semana.",
+    "El infantil de 4.ª Andaluza llegaba con seis victorias seguidas y 18 puntos, los mismos que el líder, el CD Gelves, según los datos que dio el club antes del partido. Con el 2-0 al Puebla suma su séptimo triunfo consecutivo.",
+    "Fuera de casa el balance fue de tres victorias y tres derrotas. Ganaron el juvenil de 4.ª Andaluza (0-6 en el campo del Puebla CF), el cadete de 2.ª Andaluza (1-2 ante el CDSC Dos Hermanas) y el cadete de 3.ª Andaluza (1-3 ante la UD Pilas). Perdieron el juvenil de 2.ª Andaluza (2-1 ante la UP Viso), el infantil de 3.ª Andaluza (3-2 ante el Benacazón CF) y el alevín de 2.ª Andaluza, que encajó un 10-1 ante la UD Tomares. El equipo alevín de 3.ª Andaluza no tuvo partido, como ya figuraba en el <a href='#coria-cf-cantera-partidos-28-29-noviembre'>calendario del fin de semana</a>.",
+    "El mismo domingo, el primer equipo <a href='#coria-cf-pierde-montalbeno-santaella'>perdió 2-1 ante el Montalbeño en Santaella</a>. El conjunto de División de Honor vuelve al Estadio Guadalquivir el sábado 5 de diciembre, a las 17.30, <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a>.",
+    "<span class='howto'><b>Resultados de la cantera del Coria CF (28 y 29 de noviembre).</b> Liga Nacional Juvenil: Coria CF 0-1 Algeciras CF. 2.ª Andaluza Juvenil: UP Viso 2-1 Coria CF. 4.ª Andaluza Juvenil: Puebla CF 0-6 Coria CF. 2.ª Andaluza Cadete: CDSC Dos Hermanas 1-2 Coria CF. 3.ª Andaluza Cadete: UD Pilas 1-3 Coria CF. 4.ª Andaluza Cadete: Coria CF 5-0 CD Rico Sport. 2.ª Andaluza Infantil: Coria CF 4-0 CD Santiponce. 3.ª Andaluza Infantil: Benacazón CF 3-2 Coria CF. 4.ª Andaluza Infantil: Coria CF 2-0 Puebla CF. 2.ª Andaluza Alevín: UD Tomares 10-1 Coria CF. 2.ª Andaluza Benjamín: Coria CF 4-1 UD Mairena. 2.ª Andaluza Alevín Femenino: Coria CF 10-0 Camas CF.</span>"
+   ],
+   "seo": [
+    "coria-cf-cantera-resultados-28-29-noviembre",
+    "Cantera del Coria CF: 8 victorias en 12 partidos",
+    "La cantera del Coria CF gana 8 de sus 12 partidos del 28 y 29 de noviembre; el juvenil de Liga Nacional pierde 0-1 ante el Algeciras en el Guadalquivir.",
+    [
+     "Coria CF",
+     "Cantera",
+     "Fútbol base",
+     "Liga Nacional Juvenil",
+     "Algeciras CF",
+     "Estadio Guadalquivir"
+    ]
+   ]
+  },
   {
    "id": "coria-cf-almodovar-sabado-5-diciembre",
    "sec": "deportes",
