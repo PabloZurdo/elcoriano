@@ -176,6 +176,144 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "soledad-coria-inmaculada-adviento-2026-estrenos",
+   "sec": "hermandades",
+   "kicker": "Soledad Coronada",
+   "iso": "2026-12-03",
+   "hora": "23:15",
+   "src": "Hermandad de la Soledad (Facebook)",
+   "fuente_url": "https://www.facebook.com/Soledaddecoria/posts/pfbid03zynoe3Xo3sohVkPTx17kjCDUFLEvDB8AEd39HYpkP2zX2LqX5VMq5uXgjmHRSMql",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Soledad Coronada de Coria del Río estrena un ramillete de margaritas y un broche para la Inmaculada",
+   "sub": "Las dos piezas, de plata de ley, son donaciones de hermanos y de una familia; la Virgen viste ya de Adviento con la corona de 1950.",
+   "caption": "Nuestra Señora de la Soledad Coronada, ataviada para la Inmaculada y el Adviento, con el nuevo broche sobre el pecho.",
+   "foto": "soledad-coria-inmaculada-adviento-2026-estrenos-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Soledad",
+   "claves": [
+    "Nuestra Señora de la Soledad Coronada luce desde este jueves el atavío de la Inmaculada Concepción y del Adviento.",
+    "Estrena un ramillete de margaritas en plata de ley, donado por un grupo de hermanos y diseñado por Raúl Pineda Bejarano.",
+    "También estrena un broche de plata con una piedra de Larimar, regalo de una familia, diseñado por José Joaquín Carrasco Pérez.",
+    "Las dos piezas las ha realizado el taller La Victoria Joyas."
+   ],
+   "body": [
+    "La Hermandad de la Soledad de Coria del Río ha presentado este jueves 3 de diciembre a Nuestra Señora de la Soledad Coronada vestida para la solemnidad de la Inmaculada Concepción y el tiempo de Adviento, con dos estrenos: un ramillete de margaritas y un broche, ambos de plata de ley y fruto de donaciones.",
+    "Lo ha publicado la propia hermandad en su perfil de Facebook, con una serie de fotografías de la Virgen ya ataviada en su capilla.",
+    "## Saya de Resurrección y corona de 1950",
+    "Según la descripción de la hermandad, la imagen lleva la saya bordada en oro sobre tisú de plata que viste el Domingo de Resurrección, el manto celeste, una antigua toca bordada en oro y un antiguo brocatel colocado a modo de rostrillo. Sobre las sienes luce la corona de su coronación litúrgica, de 1950.",
+    "El primer estreno es un ramillete de margaritas en plata de ley con partes chapadas en oro, pétalos en oro blanco, citrinos naturales, perlas cultivadas y circonitas. Lo ha donado un amplio grupo de hermanos y lo han organizado las mismas personas que preparan la petalada del Viernes Santo. El diseño es del hermano Raúl Pineda Bejarano y la ejecución, del taller La Victoria Joyas.",
+    "El segundo es un broche de plata de ley chapado en oro, con una piedra natural de Larimar, perlas cultivadas y esmeraldas. Es el regalo de una familia de la hermandad y lo ha diseñado y realizado en La Victoria Joyas el hermano José Joaquín Carrasco Pérez.",
+    "La junta de gobierno ha agradecido en su publicación la generosidad de los donantes y de quienes promovieron las dos iniciativas.",
+    "## Otras dolorosas, de Adviento",
+    "La Soledad no es la única dolorosa de Coria que ha cambiado de atavío esta semana. La Hermandad del Gran Poder mostró el miércoles 2 de diciembre a Nuestra Señora del Carmen vestida para el Adviento, y la Hermandad del Cautivo difundió ese mismo día las fotografías de la Virgen del Dulce Nombre ataviada para la Inmaculada, según han publicado ambas en sus perfiles de Facebook.",
+    "El Adviento, las cuatro semanas de preparación de la Navidad, comenzó el domingo 29 de noviembre. La solemnidad de la Inmaculada Concepción se celebra el martes 8 de diciembre, día festivo en toda España.",
+    "<span class='howto'>Qué: Nuestra Señora de la Soledad Coronada, con el atavío de la Inmaculada y el Adviento. Estrenos: ramillete de margaritas (diseño de Raúl Pineda Bejarano) y broche con Larimar (diseño de José Joaquín Carrasco Pérez), ambos realizados por La Victoria Joyas. Inmaculada Concepción: martes 8 de diciembre.</span>"
+   ],
+   "seo": [
+    "soledad-coronada-coria-estrenos-inmaculada-adviento",
+    "Soledad de Coria estrena ramillete y broche de Adviento",
+    "La Soledad Coronada de Coria del Río viste de Adviento y estrena un ramillete de margaritas y un broche de plata, donados por hermanos y una familia.",
+    [
+     "Hermandad de la Soledad",
+     "Soledad Coronada",
+     "Inmaculada Concepción",
+     "Adviento",
+     "La Victoria Joyas",
+     "Gran Poder",
+     "Cautivo"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-gana-derbi-dos-hermanas-75-70-despide-navas",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-12-03",
+   "hora": "23:15",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/ClubBaloncestoCoria",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Coria gana 75-70 el derbi al Ciudad de Dos Hermanas y despide a Miguel Navas",
+   "sub": "El equipo de Tercera FEB llegó al descanso con 13 puntos de ventaja y aguantó la remontada visitante en la segunda parte.",
+   "caption": "La plantilla del CB Coria posa con una camiseta dedicada a Miguel Navas tras el partido ante el Ciudad de Dos Hermanas.",
+   "foto": "cb-coria-dos-hermanas-75-70-navas-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "claves": [
+    "El CB Coria ganó 75-70 al Eiffage CB Ciudad de Dos Hermanas el miércoles 2 de diciembre en Tercera FEB.",
+    "El equipo de Coria del Río ganaba 47-34 en el descanso; el rival ganó el tercer cuarto 12-20.",
+    "Miguel Navas jugó su último partido con el club: deja el equipo por motivos laborales.",
+    "Es la segunda victoria del CB Coria en cuatro días, tras el 68-85 del domingo en Badajoz."
+   ],
+   "body": [
+    "El Club Baloncesto Coria ganó 75-70 al Eiffage CB Ciudad de Dos Hermanas el miércoles 2 de diciembre en el derbi sevillano de Tercera FEB disputado en Coria del Río. Fue además la despedida de Miguel Navas, que deja el equipo por motivos laborales.",
+    "El resultado y los parciales figuran en las actas de la Federación Española de Baloncesto (FEB). La despedida la ha anunciado el club en su perfil de Facebook.",
+    "## Trece puntos al descanso",
+    "El CB Coria ganó los dos primeros cuartos, 23-18 y 24-16, y se marchó al descanso con un 47-34. El Ciudad de Dos Hermanas reaccionó en el tercer cuarto, que ganó 12-20, y redujo la diferencia a cinco puntos (59-54). El último cuarto terminó en tablas, 16-16, y el equipo coriano mantuvo esa ventaja hasta el final.",
+    "Es la segunda victoria del CB Coria en cuatro días. El domingo 29 de noviembre <a href='#cb-coria-gana-badajoz-68-85-quinta-victoria'>ganó 68-85 en Badajoz</a> al City of Badajoz Academy, en la novena jornada.",
+    "## Último partido de Miguel Navas",
+    "El club ha explicado que Miguel Navas «inicia una nueva etapa» por motivos laborales y que el partido ante Dos Hermanas fue el último que disputó con su camiseta. En su mensaje, la entidad le agradece su compromiso y su esfuerzo dentro y fuera de la pista y le desea lo mejor en esta nueva aventura. Tras el encuentro, la plantilla posó con una camiseta dedicada al jugador.",
+    "## El Ayuntamiento, con la recogida de alimentos",
+    "El club ha informado también de que el Ayuntamiento de Coria del Río se ha sumado a su <a href='#cb-coria-recogida-alimentos-entrada-gratis'>campaña de recogida de alimentos</a> a beneficio del Banco de Alimentos de Sevilla. Los donativos se pueden entregar en el Pabellón Municipal C.B. Coria hasta el 14 de diciembre.",
+    "<span class='howto'>Resultado: CB Coria 75 - Eiffage CB Ciudad de Dos Hermanas 70 (23-18, 24-16, 12-20, 16-16). Tercera FEB, miércoles 2 de diciembre. Recogida de alimentos para el Banco de Alimentos de Sevilla: Pabellón Municipal C.B. Coria, hasta el 14 de diciembre.</span>"
+   ],
+   "seo": [
+    "cb-coria-gana-derbi-dos-hermanas-75-70-miguel-navas",
+    "CB Coria gana 75-70 a Dos Hermanas y despide a Miguel Navas",
+    "El CB Coria ganó 75-70 al Ciudad de Dos Hermanas en Tercera FEB el 2 de diciembre, en el último partido de Miguel Navas, que deja el club por trabajo.",
+    [
+     "CB Coria",
+     "Tercera FEB",
+     "Ciudad de Dos Hermanas",
+     "Miguel Navas",
+     "Baloncesto",
+     "Banco de Alimentos de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-alevin-femenina-convocadas-seleccion-sevillana",
+   "sec": "deportes",
+   "kicker": "Fútbol femenino",
+   "iso": "2026-12-03",
+   "hora": "23:15",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACF/posts/2091046662097347",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Cuatro alevines del Coria CF y su filial, convocadas con la selección sevillana de fútbol",
+   "sub": "Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera han sido llamadas; también la prebenjamín Marta Méndez.",
+   "caption": "Las jugadoras del alevín femenino del Coria CF posan en el césped tras un partido de esta temporada.",
+   "foto": "coria-cf-alevin-femenina-seleccion-sevillana-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera, del Coria CF y del Fútbol Base Coria, han sido convocadas con la selección sevillana.",
+    "La prebenjamín Marta Méndez también ha recibido la llamada, según el club.",
+    "El alevín femenino del Coria CF es sexto en Segunda Andaluza con 10 puntos y descansa este fin de semana."
+   ],
+   "body": [
+    "Cuatro jugadoras alevines del Coria CF y de su filial, el Fútbol Base Coria, han sido convocadas con la selección sevillana: Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera. La lista de llamadas de Coria del Río la completa la prebenjamín Marta Méndez, según ha publicado el club en su perfil de Facebook este jueves 3 de diciembre.",
+    "El Coria CF atribuye las convocatorias al trabajo de los técnicos del Coria CF y del Fútbol Base Coria y al esfuerzo diario de las jugadoras. La publicación no detalla la categoría de la selección ni la fecha de la convocatoria.",
+    "## Sextas en Segunda Andaluza",
+    "El equipo alevín femenino del Coria CF compite en Segunda Andaluza. Según el club, ocupa la sexta posición de la clasificación con 10 puntos y descansa este fin de semana. La entidad lo describe como un equipo «en pleno crecimiento» que mejora cada semana.",
+    "La cantera del club cerró el último fin de semana de noviembre con <a href='#coria-cf-cantera-resultados-28-29-noviembre'>8 victorias en 12 partidos</a>. El primer equipo juega el sábado 5 de diciembre a las 17.30 <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a> en el Estadio Guadalquivir.",
+    "<span class='howto'>Convocadas con la selección sevillana: Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera (alevines del Coria CF y del Fútbol Base Coria) y Marta Méndez (prebenjamín). Próximo partido del primer equipo: sábado 5 de diciembre, 17.30, Estadio Guadalquivir.</span>"
+   ],
+   "seo": [
+    "coria-cf-alevin-femenina-convocadas-seleccion-sevillana",
+    "Coria CF: cuatro alevines, a la selección sevillana",
+    "Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera, del Coria CF y del Fútbol Base Coria, han sido convocadas con la selección sevillana de fútbol.",
+    [
+     "Coria CF",
+     "Fútbol Base Coria",
+     "Fútbol femenino",
+     "Selección sevillana",
+     "Segunda Andaluza",
+     "Cantera"
+    ]
+   ]
+  },
+  {
    "id": "modificaciones-credito-1393000-euros-remanente-piscina-bop",
    "sec": "economia",
    "kicker": "Presupuesto 2026",
@@ -279,35 +417,34 @@ window.EP = {
    "iso": "2026-12-02",
    "hora": "23:05",
    "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/aytocoriario",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02AqjodUTVHp2kUbZ6oPzNAroK31hVfSdEgcbbyWRwbZSbjtdn8KTM2kJ6gXCmSSZNl",
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
-   "title": "Coria del Río celebra el 3 de diciembre el Día de las Personas con Discapacidad con un recorrido de accesibilidad",
-   "sub": "La jornada incluye la lectura de un manifiesto, una campaña del CMIS y una convivencia de asociaciones en Huerta Rita.",
-   "caption": "Cartel del programa del Día Internacional de las Personas con Discapacidad en Coria del Río.",
-   "foto": "dia-discapacidad-coria-2026-cartel-of.jpg",
+   "title": "Coria del Río celebra el Día de las Personas con Discapacidad con un recorrido de accesibilidad desde la ONCE",
+   "sub": "La jornada siguió con la lectura de un manifiesto, la campaña del CMIS y una convivencia de asociaciones en Huerta Rita.",
+   "caption": "Vecinos y miembros de asociaciones recorren una calle de Coria del Río durante el recorrido de accesibilidad del 3 de diciembre.",
+   "foto": "dia-discapacidad-coria-2026-recorrido-of.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "encuadre": "contain",
    "claves": [
-    "El Ayuntamiento de Coria del Río organiza cuatro actos el jueves 3 de diciembre por el Día Internacional de las Personas con Discapacidad.",
-    "A las 11.00 sale un recorrido de accesibilidad desde la sede de la ONCE.",
-    "A las 12.00 se lee un manifiesto en los Servicios Sociales y a las 12.30 se presenta una campaña de sensibilización del CMIS.",
-    "La jornada termina a las 13.00 con una convivencia de asociaciones en Huerta Rita."
+    "El Ayuntamiento de Coria del Río celebró el jueves 3 de diciembre el Día Internacional de las Personas con Discapacidad.",
+    "La mañana empezó con un recorrido de accesibilidad desde la sede de la ONCE.",
+    "En los Servicios Sociales se leyó un manifiesto y se presentó una campaña de sensibilización del CMIS.",
+    "La jornada terminó con una convivencia de asociaciones en Huerta Rita."
    ],
    "body": [
-    "El Ayuntamiento de Coria del Río celebra el jueves 3 de diciembre el Día Internacional de las Personas con Discapacidad con un recorrido de accesibilidad por el municipio, la lectura de un manifiesto, la presentación de una campaña de sensibilización y una convivencia de asociaciones en Huerta Rita.",
-    "El programa lo ha publicado el Ayuntamiento en su perfil de Facebook con el lema «Coria del Río, una sociedad más inclusiva». Según la publicación municipal, la jornada se ha preparado con la participación de entidades y colectivos del municipio para visibilizar los derechos de las personas con discapacidad.",
-    "## Cuatro actos en una mañana",
-    "El primer acto es un recorrido de accesibilidad que sale a las 11.00 desde la sede de la ONCE. Este tipo de recorridos sirve para comprobar sobre el terreno las barreras que encuentran en la calle las personas con movilidad reducida o con discapacidad visual, como bordillos, rampas o pasos de peatones.",
-    "A las 12.00 se leerá un manifiesto en los Servicios Sociales municipales. Media hora después, a las 12.30, se presenta la campaña de sensibilización del CMIS. La publicación municipal no detalla el contenido de la campaña.",
-    "La jornada termina a las 13.00 con una convivencia de asociaciones en Huerta Rita.",
+    "El Ayuntamiento de Coria del Río celebró el jueves 3 de diciembre el Día Internacional de las Personas con Discapacidad con un recorrido de accesibilidad por el municipio, la lectura de un manifiesto, la presentación de una campaña de sensibilización y una convivencia de asociaciones en Huerta Rita.",
+    "Así lo ha contado el Ayuntamiento en su perfil de Facebook, donde ha publicado fotografías del recorrido con el lema «Coria del Río, una sociedad más inclusiva». Según la publicación municipal, la jornada se preparó con entidades y colectivos del municipio y tuvo un carácter de convivencia, sensibilización y reivindicación.",
+    "## Recorrido, manifiesto y convivencia",
+    "La mañana empezó con un recorrido de accesibilidad que salió de la sede de la ONCE. El Ayuntamiento lo presenta como una forma de mirar el municipio «desde otra perspectiva» y de tomar conciencia de las barreras que todavía existen en la calle. Este tipo de recorridos sirve para comprobar sobre el terreno los obstáculos que encuentran las personas con movilidad reducida o con discapacidad visual, como bordillos, rampas o pasos de peatones. Las imágenes municipales muestran a vecinos, usuarios de sillas de ruedas y miembros de asociaciones por las calles del centro.",
+    "Después, en los Servicios Sociales municipales, se leyó un manifiesto con motivo de la jornada y se presentó la campaña de sensibilización del CMIS. La publicación municipal no detalla el contenido de la campaña.",
+    "La programación terminó con un encuentro de convivencia entre las asociaciones participantes en Huerta Rita. El Ayuntamiento ha agradecido en su mensaje la participación de las personas, entidades y colectivos que formaron parte de la jornada.",
     "Naciones Unidas proclamó el 3 de diciembre Día Internacional de las Personas con Discapacidad en 1992.",
-    "<span class='howto'>Jueves 3 de diciembre. 11.00: recorrido de accesibilidad desde la sede de la ONCE. 12.00: lectura del manifiesto en los Servicios Sociales. 12.30: presentación de la campaña de sensibilización del CMIS. 13.00: convivencia de asociaciones en Huerta Rita.</span>"
+    "<span class='howto'>Jornada del jueves 3 de diciembre: 11.00, recorrido de accesibilidad desde la sede de la ONCE; 12.00, manifiesto en los Servicios Sociales; 12.30, campaña de sensibilización del CMIS; 13.00, convivencia de asociaciones en Huerta Rita.</span>"
    ],
    "seo": [
     "dia-personas-discapacidad-coria-del-rio-2026",
     "Día de la Discapacidad en Coria del Río: actos del 3 dic",
-    "Coria del Río celebra el 3 de diciembre el Día de las Personas con Discapacidad con un recorrido de accesibilidad, un manifiesto y una convivencia.",
+    "Coria del Río celebró el 3 de diciembre el Día de las Personas con Discapacidad con un recorrido de accesibilidad, un manifiesto y una convivencia.",
     [
      "Día de las Personas con Discapacidad",
      "Accesibilidad",
@@ -316,7 +453,8 @@ window.EP = {
      "Huerta Rita",
      "CMIS"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-03T23:15"
   },
   {
    "id": "cb-coria-gana-badajoz-68-85-quinta-victoria",
