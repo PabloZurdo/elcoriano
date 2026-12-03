@@ -1,1 +1,154 @@
-window.GUARDIAS = {"fuente": "Colegio Oficial de Farmacéuticos de Sevilla", "fuente_url": "https://www.farmaceuticosdesevilla.es/ciudadanos/utilidades/localizador-de-farmacias/", "pdf": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf", "horario": {"dia": "9.30 a 22.00", "noche": "22.00 a 9.30"}, "actualizado": "2026-12-02", "dias": {"2026-12-02": {"dia": [{"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Carretero, 178", "tel": "954771143"}, {"dir": "Cantalobos, 8", "tel": "954778722"}], "noche": [{"dir": "Cantalobos, 8", "tel": "954778722"}]}, "2026-12-03": {"dia": [{"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Carretero, 178", "tel": "954771143"}], "noche": [{"dir": "Cervantes, 70", "tel": "954770934"}]}, "2026-12-04": {"dia": [{"dir": "Zurbaran, 12", "tel": "954770170"}, {"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Carretero, 178", "tel": "954771143"}], "noche": [{"dir": "Zurbaran, 12", "tel": "954770170"}]}, "2026-12-05": {"dia": [{"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Carretero, 1", "tel": "954770069"}, {"dir": "Carretero, 178", "tel": "954771143"}], "noche": [{"dir": "Carretero, 1", "tel": "954770069"}]}, "2026-12-06": {"dia": [{"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Pza. Pedro Romero, 1", "tel": "954770407"}, {"dir": "Carretero, 178", "tel": "954771143"}], "noche": [{"dir": "Pza. Pedro Romero, 1", "tel": "954770407"}]}, "2026-12-07": {"dia": [{"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Sor Angela de la Cruz, 48", "tel": "954770269"}, {"dir": "Carretero, 178", "tel": "954771143"}], "noche": [{"dir": "Sor Angela de la Cruz, 48", "tel": "954770269"}]}, "2026-12-08": {"dia": [{"dir": "Avd. Andalucía, 85", "tel": "954770068"}, {"dir": "Carretero, 178", "tel": "954771143"}], "noche": [{"dir": "Blanca Paloma, 9A", "tel": "954770682"}]}}};
+window.GUARDIAS = {
+ "fuente": "Colegio Oficial de Farmacéuticos de Sevilla",
+ "fuente_url": "https://www.farmaceuticosdesevilla.es/ciudadanos/utilidades/localizador-de-farmacias/",
+ "pdf": "https://servicios.farmaceuticosdesevilla.es/images/farmaciasguardia/T4/Aljarafe.pdf",
+ "horario": {
+  "dia": "9.30 a 22.00",
+  "noche": "22.00 a 9.30"
+ },
+ "actualizado": "2026-12-03",
+ "dias": {
+  "2026-12-03": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Cervantes, 70",
+     "tel": "954770934"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "dia": [
+    {
+     "dir": "Zurbaran, 12",
+     "tel": "954770170"
+    },
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Zurbaran, 12",
+     "tel": "954770170"
+    }
+   ]
+  },
+  "2026-12-05": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 1",
+     "tel": "954770069"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Carretero, 1",
+     "tel": "954770069"
+    }
+   ]
+  },
+  "2026-12-06": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Pza. Pedro Romero, 1",
+     "tel": "954770407"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Pza. Pedro Romero, 1",
+     "tel": "954770407"
+    }
+   ]
+  },
+  "2026-12-07": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Sor Angela de la Cruz, 48",
+     "tel": "954770269"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Sor Angela de la Cruz, 48",
+     "tel": "954770269"
+    }
+   ]
+  },
+  "2026-12-08": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Blanca Paloma, 9A",
+     "tel": "954770682"
+    }
+   ]
+  },
+  "2026-12-09": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ]
+  }
+ }
+};

@@ -1,24 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "2 dic, 18.30",
-   "que": "Presentación del libro «La carpintería de ribera y la cultura fluvial en Coria del Río» y exposición",
-   "donde": "Biblioteca Pública Municipal Maestro Antonio Pineda",
-   "noticia": "libro-carpinteria-ribera-cultura-fluvial-coria",
-   "hasta": "2026-12-02"
-  },
-  {
-   "cuando": "2 dic, 18.00",
-   "que": "Cuentacuentos navideños",
-   "donde": "Biblioteca Municipal",
-   "noticia": "programacion-navidad-coria-2026",
-   "hasta": "2026-12-02"
-  },
   {
    "cuando": "3 dic, 11.00",
    "que": "Día de las Personas con Discapacidad: recorrido de accesibilidad, manifiesto y convivencia",
@@ -189,6 +175,55 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "modificaciones-credito-1393000-euros-remanente-piscina-bop",
+   "sec": "economia",
+   "kicker": "Presupuesto 2026",
+   "iso": "2026-12-03",
+   "hora": "08:25",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-03_12_2026-06cf7451-ee4c-11f1-a723-0050569ff69d-1796256068158.pdf",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río destina 1,39 millones del remanente a la piscina de verano, aceras y parques",
+   "sub": "El BOP publica la aprobación definitiva de dos modificaciones del presupuesto: 605.000 euros son para reformar la piscina de verano y 165.000 para adaptar una nave como módulo de formación",
+   "caption": "El alcalde, Modesto González Márquez, en el parque Joaquín Herrera, en un vídeo difundido el 2 de diciembre. Una de las partidas paga mobiliario y una zona canina en este parque.",
+   "foto": "modificaciones-credito-coria-1393000-bop-of.jpg",
+   "fotocredito": "Facebook de Modesto González Márquez",
+   "claves": [
+    "El BOP de Sevilla publica el 3 de diciembre la aprobación definitiva de dos modificaciones del presupuesto de 2026 de Coria del Río que suman 1.393.000 euros.",
+    "La partida mayor, 605.000 euros, es para reformar la piscina de verano.",
+    "De ese total, 1.387.000 euros salen del remanente de tesorería y 6.000 de anular la subvención prevista para la asociación de Riacheros.",
+    "Hay además 165.000 euros para adaptar una nave como módulo de formación y 116.000 para los terrenos del Prado de la Soledad."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha aprobado de forma definitiva dos modificaciones del presupuesto de 2026 que suman 1.393.000 euros, según publica este jueves 3 de diciembre el Boletín Oficial de la Provincia (BOP) de Sevilla. Casi todo el dinero sale del remanente de tesorería, y la partida mayor, 605.000 euros, es para reformar la piscina de verano.",
+    "El Pleno aprobó los dos expedientes de forma inicial en la sesión extraordinaria y urgente del 27 de octubre, la misma en la que dio luz verde a la <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>creación de 130 plazas para el servicio de ayuda a domicilio</a>. Según los anuncios, firmados por el alcalde, Modesto González Márquez, nadie presentó reclamaciones durante la exposición pública, así que los cambios quedan aprobados sin una nueva votación.",
+    "El remanente de tesorería para gastos generales es el dinero del que dispone el Ayuntamiento al cierre de ejercicios anteriores, una vez pagadas sus obligaciones y descontado lo que prevé no cobrar. La ley permite usarlo para gastos nuevos o para ampliar partidas que se quedan cortas, siempre con una modificación aprobada por el Pleno.",
+    "## Crédito extraordinario de 957.000 euros",
+    "El primer expediente, el 2026/CEX_01/000002, es un crédito extraordinario, la figura para gastos que no tenían partida en el presupuesto. Suma 957.000 euros: 951.000 salen del remanente y 6.000 de anular la subvención nominativa prevista para la asociación de Riacheros. Además de la piscina, incluye 100.000 euros para reponer pasos peatonales en la vía pública, 50.000 para el monumento a Blas Infante y Pastora Soler y 40.000 para pilonas telescópicas en varias calles.",
+    "Hay también 36.000 euros para reparar humedades en el centro tecnológico, 32.000 para renovar la escalera del CMIS, 22.000 para el parque Jardín de la Libertad y Adolfo Cantalejo, 20.000 para renovar los semáforos y la instalación eléctrica del cruce de Blanca Paloma, 6.000 para gastos de actividades del río y 4.000 para una subvención nominativa a la Asociación Puentes de Vida.",
+    "Otros 42.000 euros son para sustituir mobiliario y adecuar una zona de esparcimiento canino en el parque Joaquín Herrera, en la Barriada Guadalquivir. El alcalde anunció el miércoles 2 de diciembre en su perfil de Facebook que el parque está ya abierto al completo.",
+    "## Suplemento de crédito de 436.000 euros",
+    "El segundo expediente, el 2026/CEX_01/000003, es un suplemento de crédito, que amplía partidas que ya existían, y se paga entero con remanente. La cantidad mayor, 165.000 euros, es para adaptar una nave de servicios como módulo de formación. Otros 116.000 euros van a inversiones y reformas en los terrenos del Prado de la Soledad y 100.000 a reurbanizar los acerados y plantar árboles en la avenida Blanca Paloma.",
+    "El resto se reparte entre 20.000 euros para trabajos de planeamiento y otros trabajos técnicos, 20.000 para la subvención nominativa al Coria del Río Club de Fútbol y 15.000 para actividades y eventos de participación ciudadana. Los anuncios no detallan los proyectos ni los plazos de ejecución de las obras.",
+    "Con la publicación, las dos modificaciones son firmes en vía administrativa. Contra ellas solo cabe recurso contencioso-administrativo, según recoge el boletín.",
+    "<span class='howto'><b>Dónde consultarlo.</b> BOP de Sevilla número 234, del jueves 3 de diciembre de 2026, páginas 30 y 31 (anuncios BOP-SE-2026-234009 y BOP-SE-2026-234010). Cuantía total: 1.393.000 euros, de los que 1.387.000 salen del remanente de tesorería. Recurso: contencioso-administrativo, en la forma y los plazos de esa jurisdicción.</span>"
+   ],
+   "seo": [
+    "coria-del-rio-modificacion-credito-remanente-piscina-2026",
+    "Coria destina 1,39 millones del remanente a la piscina",
+    "El BOP aprueba dos modificaciones del presupuesto de Coria del Río por 1.393.000 euros: 605.000 para la piscina de verano y obras en aceras y parques.",
+    [
+     "presupuesto 2026",
+     "remanente de tesorería",
+     "piscina de verano",
+     "Prado de la Soledad",
+     "parque Joaquín Herrera",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
   {
    "id": "4d-coria-2026-concierto-valdivia-bandera-andalucia",
    "sec": "cultura",
@@ -2069,20 +2104,20 @@ window.EP = {
    "fuente_url": "https://www.ayto-coriadelrio.es/es/actualidad/noticias/Coria-del-Rio-recupera-la-memoria-de-su-cultura-fluvial-con-un-libro-un-audiovisual-y-una-exposicion./",
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
-   "title": "Coria del Río presenta el 2 de diciembre un libro sobre la carpintería de ribera y su cultura fluvial",
-   "sub": "El libro, coordinado por Juan Manuel Suárez Japón y cofinanciado por el Ministerio de Cultura, se presenta en la Biblioteca Maestro Antonio Pineda con un audiovisual y una exposición de diez paneles",
-   "caption": "Cartel de la presentación del libro «La carpintería de ribera y la cultura fluvial en Coria del Río».",
-   "foto": "libro-carpinteria-ribera-cartel-of.jpg",
+   "title": "Coria del Río presenta el libro sobre la carpintería de ribera y abre su exposición sobre el oficio",
+   "sub": "El libro, coordinado por Juan Manuel Suárez Japón y cofinanciado por el Ministerio de Cultura, se presentó el 2 de diciembre en la Biblioteca Maestro Antonio Pineda junto a un audiovisual y una exposición de diez paneles",
+   "caption": "Mesa de la presentación del libro sobre la carpintería de ribera en la Biblioteca Pública Municipal Maestro Antonio Pineda, el 2 de diciembre.",
+   "foto": "libro-carpinteria-ribera-presentacion-of.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "encuadre": "contain",
    "claves": [
-    "El libro «La carpintería de ribera y la cultura fluvial en Coria del Río» se presenta el miércoles 2 de diciembre a las 18.30 en la Biblioteca Pública Municipal Maestro Antonio Pineda.",
+    "El libro «La carpintería de ribera y la cultura fluvial en Coria del Río» se presentó el miércoles 2 de diciembre en la Biblioteca Pública Municipal Maestro Antonio Pineda.",
     "Lo coordina Juan Manuel Suárez Japón y firman capítulos Guillermo Valencia Solano, Matías Rodríguez Cárdenas y Francisco Rojas Castellano.",
     "El proyecto lo cofinancian el Ministerio de Cultura y el Ayuntamiento, según el Consistorio.",
     "La exposición, con diez paneles y 24 fotografías, abre en la Sala Martínez de León de lunes a viernes."
    ],
    "body": [
-    "El Ayuntamiento de Coria del Río presentará el miércoles 2 de diciembre, a las 18.30, el libro «La carpintería de ribera y la cultura fluvial en Coria del Río», un estudio coordinado por el geógrafo Juan Manuel Suárez Japón. La presentación será en la Biblioteca Pública Municipal Maestro Antonio Pineda e incluirá un audiovisual y la inauguración de una exposición, según la nota publicada en la web municipal.",
+    "El Ayuntamiento de Coria del Río presentó el miércoles 2 de diciembre el libro «La carpintería de ribera y la cultura fluvial en Coria del Río», un estudio coordinado por el geógrafo Juan Manuel Suárez Japón, e inauguró la exposición del mismo título. El acto se celebró en la Biblioteca Pública Municipal Maestro Antonio Pineda e incluyó un audiovisual con testimonios de antiguos carpinteros y barqueros.",
+    "Según ha publicado el Ayuntamiento en su perfil de Facebook, la exposición abrió con «un magnífico respaldo de público». El Consistorio subraya que el oficio «corre el riesgo de desaparecer» y que el proyecto busca recuperar los saberes de las familias que vivieron de él.",
     "La carpintería de ribera es el oficio de construir y reparar a mano embarcaciones de madera en la orilla del agua. El libro, el audiovisual y la exposición forman parte de un proyecto de investigación, conservación y difusión que, según el Ayuntamiento, cofinancian el Ministerio de Cultura y el propio Consistorio. La nota no detalla el importe de esa financiación.",
     "## Quién firma el libro",
     "Además de Suárez Japón, firman trabajos en el volumen Guillermo Valencia Solano, Matías Rodríguez Cárdenas y Francisco Rojas Castellano. La coordinación editorial es de Antonio Bizcocho Pacheco, que también comisaría la exposición. El estudio recorre la actividad de carpinteros y barqueros desde los siglos XVI y XVII a partir de contratos notariales, el Catastro de Ensenada y registros municipales, y analiza cómo cambió la ribera tras la corta de La Merlina, la llegada de la navegación a vapor y la mecanización.",
@@ -2090,12 +2125,12 @@ window.EP = {
     "## Testimonios y exposición",
     "El audiovisual reúne los testimonios de José Antonio Asián García («Hachilla»), Antonio Palma Alfaro («el Hombre Aro»), Hilario Díaz Gómez, Antonio Arteaga Hurtado y Federico Calderón Leal. La exposición, con el mismo título que el libro, reúne diez paneles y 24 fotografías de antiguos paisajes, embarcaciones, escenas de trabajo y protagonistas de la vida en la ribera.",
     "El río marca buena parte de la vida del municipio: de la barca que lo cruza a la pesca, y a actividades que lo usan como aula, como la <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>recogida de basura que hicieron en la ribera los alumnos del IES Rodrigo Caro</a>.",
-    "<span class='howto'><b>Presentación del libro «La carpintería de ribera y la cultura fluvial en Coria del Río».</b> Miércoles 2 de diciembre, 18.30. Biblioteca Pública Municipal Maestro Antonio Pineda. Después se inaugura la exposición en la Sala de Exposiciones Andrés Martínez de León, que podrá visitarse de lunes a viernes de 11.00 a 13.30 y de 17.00 a 20.00.</span>"
+    "<span class='howto'><b>Exposición «La carpintería de ribera y la cultura fluvial en Coria del Río».</b> Sala de Exposiciones Andrés Martínez de León. Se inauguró el miércoles 2 de diciembre, tras la presentación del libro en la Biblioteca Pública Municipal Maestro Antonio Pineda, y puede visitarse de lunes a viernes de 11.00 a 13.30 y de 17.00 a 20.00.</span>"
    ],
    "seo": [
     "libro-carpinteria-ribera-cultura-fluvial-coria-del-rio",
-    "Carpintería de ribera: libro en Coria del Río el 2 de dic.",
-    "Coria del Río presenta el 2 de diciembre un libro sobre la carpintería de ribera coordinado por Suárez Japón, con audiovisual y exposición de diez paneles.",
+    "Coria presenta el libro de la carpintería de ribera",
+    "Coria del Río presentó el 2 de diciembre el libro sobre la carpintería de ribera coordinado por Suárez Japón y abrió una exposición de diez paneles.",
     [
      "carpintería de ribera",
      "cultura fluvial",
@@ -2105,7 +2140,7 @@ window.EP = {
      "patrimonio"
     ]
    ],
-   "actualizada": "2026-11-26T23:00"
+   "actualizada": "2026-12-03T08:25"
   },
   {
    "id": "soledad-nino-jesus-iguala-costaleros-2027",
