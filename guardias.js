@@ -6,26 +6,8 @@ window.GUARDIAS = {
   "dia": "9.30 a 22.00",
   "noche": "22.00 a 9.30"
  },
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "dias": {
-  "2026-12-03": {
-   "dia": [
-    {
-     "dir": "Avd. Andalucía, 85",
-     "tel": "954770068"
-    },
-    {
-     "dir": "Carretero, 178",
-     "tel": "954771143"
-    }
-   ],
-   "noche": [
-    {
-     "dir": "Cervantes, 70",
-     "tel": "954770934"
-    }
-   ]
-  },
   "2026-12-04": {
    "dia": [
     {
@@ -147,6 +129,28 @@ window.GUARDIAS = {
     {
      "dir": "Carretero, 178",
      "tel": "954771143"
+    }
+   ]
+  },
+  "2026-12-10": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    },
+    {
+     "dir": "Av. Primero de Mayo, 104",
+     "tel": "954770479"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Av. Primero de Mayo, 104",
+     "tel": "954770479"
     }
    ]
   }

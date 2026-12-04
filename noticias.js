@@ -1,24 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "3 dic, 11.00",
-   "que": "Día de las Personas con Discapacidad: recorrido de accesibilidad, manifiesto y convivencia",
-   "donde": "Salida desde la sede de la ONCE",
-   "noticia": "dia-discapacidad-coria-2026-programa",
-   "hasta": "2026-12-03"
-  },
-  {
-   "cuando": "3 dic, 21.00",
-   "que": "Concierto de Diego Valdivia & Compañía (4D)",
-   "donde": "Centro Cultural de la Villa Pastora Soler",
-   "noticia": "4d-coria-2026-concierto-valdivia-bandera-andalucia",
-   "hasta": "2026-12-03"
-  },
   {
    "cuando": "4 dic, 11.30",
    "que": "Despliegue de la bandera de Andalucía e himno",
@@ -172,9 +158,130 @@ window.EP = {
    "donde": "Casa hermandad del Cautivo",
    "noticia": "cautivo-dulce-nombre-iguala-costaleros-2027",
    "hasta": "2027-01-25"
+  },
+  {
+   "cuando": "5 dic, 20.30",
+   "que": "Triduo a la Purísima Concepción (Vera-Cruz), hasta el 7 de diciembre",
+   "donde": "Ermita de San Juan Bautista",
+   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "hasta": "2026-12-07"
+  },
+  {
+   "cuando": "6 dic, 10.30",
+   "que": "Pasacalles del Día de la Constitución (San Lucas y Gran Poder)",
+   "donde": "Salida por los barrios; final en el Ayuntamiento",
+   "noticia": "dia-constitucion-coria-2026-pasacalles-san-lucas-gran-poder",
+   "hasta": "2026-12-06"
+  },
+  {
+   "cuando": "8 dic, 13.00",
+   "que": "Función principal y besamanos de la Purísima (Vera-Cruz)",
+   "donde": "Ermita de San Juan Bautista",
+   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "hasta": "2026-12-08"
+  },
+  {
+   "cuando": "12 dic",
+   "que": "IX Belén Viviente de la Hermandad de la Vera-Cruz",
+   "donde": "El Cerro",
+   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "hasta": "2026-12-12"
   }
  ],
  "noticias": [
+  {
+   "id": "dia-constitucion-coria-2026-pasacalles-san-lucas-gran-poder",
+   "sec": "cultura",
+   "kicker": "Día de la Constitución",
+   "iso": "2026-12-04",
+   "hora": "08:20",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid04SCzETPUFJoBiLsPLTVwwEHYweRPATeY8HGfdFXfLuVFpudNMnUvzHDco5gDU8QJl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Dos pasacalles recorrerán Coria del Río el 6 de diciembre por el Día de la Constitución",
+   "sub": "La Agrupación Musical San Lucas y la Banda de Tambores y Cornetas Jesús del Gran Poder saldrán a las 10.30 y terminarán en el Ayuntamiento.",
+   "caption": "Cartel municipal con los itinerarios de los dos pasacalles del Día de la Constitución en Coria del Río.",
+   "foto": "dia-constitucion-pasacalles-coria-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río organiza dos pasacalles musicales el 6 de diciembre, Día de la Constitución.",
+    "Tocarán la Agrupación Musical San Lucas y la Banda de Tambores y Cornetas Jesús del Gran Poder.",
+    "Las dos formaciones saldrán a las 10.30 por barrios distintos y terminarán en el Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río celebrará el Día de la Constitución, el 6 de diciembre, con dos pasacalles musicales que saldrán a las 10.30 por distintos barrios del municipio y terminarán en la Casa Consistorial. Los protagonizarán la Agrupación Musical San Lucas y la Banda de Tambores y Cornetas Jesús del Gran Poder, dos formaciones locales.",
+    "Así lo ha anunciado el Ayuntamiento en su perfil de Facebook, junto a un cartel con el mapa de cada recorrido. El anuncio municipal sitúa la cita en sábado, pero el 6 de diciembre de 2026 cae en domingo.",
+    "## Dos recorridos por los barrios",
+    "La Agrupación Musical San Lucas partirá a las 10.30 y pasará por las calles Tonelero, Gordal, Zorzaleña, Deshuesadora, Escogedora, Carretero, Antonio Pérez y Cervantes, hasta llegar al Ayuntamiento.",
+    "La Banda de Tambores y Cornetas Jesús del Gran Poder saldrá a la misma hora desde la calle Clara Campos Amor. Seguirá por la avenida Primero de Mayo y las calles Carne, San Pablo, San Francisco, San Lucas y San Antonio, volverá a la avenida Primero de Mayo y terminará también por la calle Cervantes hasta el Ayuntamiento.",
+    "Según la publicación municipal, el objetivo es llenar las calles de música con las formaciones del pueblo en una fecha que el Ayuntamiento describe como «importante para nuestra convivencia democrática». La Constitución española se aprobó en referéndum el 6 de diciembre de 1978, y ese día es fiesta nacional.",
+    "Los pasacalles llegan dos días después de los actos municipales del 4 de diciembre, Día de Andalucía, que el Ayuntamiento <a href='#4d-coria-2026-concierto-valdivia-bandera-andalucia'>programó con un concierto y el despliegue de la bandera andaluza</a>. Dos días después, el martes 8, es festivo por la Inmaculada Concepción.",
+    "Quien quiera seguir la música puede esperar a las bandas en cualquier punto de sus recorridos o reunirse con ellas al final, en el entorno del Ayuntamiento. La publicación municipal no detalla la hora prevista de llegada ni si habrá cortes de tráfico durante el paso de las formaciones.",
+    "<span class='howto'><b>Pasacalles del Día de la Constitución.</b> Domingo 6 de diciembre, salida a las 10.30. Agrupación Musical San Lucas: Tonelero, Gordal, Zorzaleña, Deshuesadora, Escogedora, Carretero, Antonio Pérez y Cervantes. Banda de Tambores y Cornetas Jesús del Gran Poder: Clara Campos Amor, avenida Primero de Mayo, Carne, San Pablo, San Francisco, San Lucas, San Antonio, avenida Primero de Mayo y Cervantes. Final de los dos: Ayuntamiento. Actividad en la calle.</span>"
+   ],
+   "seo": [
+    "pasacalles-dia-constitucion-coria-del-rio-2026",
+    "Pasacalles del Día de la Constitución en Coria del Río",
+    "Dos bandas locales, San Lucas y Gran Poder, recorrerán Coria del Río el 6 de diciembre desde las 10.30 por el Día de la Constitución. Itinerarios.",
+    [
+     "Día de la Constitución",
+     "Pasacalles",
+     "Agrupación Musical San Lucas",
+     "Banda Jesús del Gran Poder",
+     "6 de diciembre",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "sec": "hermandades",
+   "kicker": "Inmaculada Concepción",
+   "iso": "2026-12-04",
+   "hora": "08:20",
+   "src": "Hermandad de la Vera-Cruz (Facebook)",
+   "fuente_url": "https://www.facebook.com/hermanodelaveracruz/posts/pfbid02hvoFAkmgWeJQWn8mWzbopBn4WnpueBojJkAde5dFGscFZa1dXChoidrKUH8wDvPgl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Vera-Cruz de Coria celebra del 5 al 7 de diciembre el triduo a la Purísima, con función y besamanos el 8",
+   "sub": "Los cultos serán en la Ermita de San Juan Bautista y los predicará el párroco Antonio Santos Moreno; el 12 de diciembre, la hermandad monta su IX Belén Viviente en el Cerro.",
+   "caption": "Cartel de los cultos de la Hermandad de la Vera-Cruz en honor de la Purísima Concepción, del 5 al 8 de diciembre.",
+   "foto": "vera-cruz-triduo-purisima-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Vera-Cruz",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Vera-Cruz de Coria del Río celebra el triduo a la Purísima Concepción los días 5, 6 y 7 de diciembre a las 20.30 en la Ermita de San Juan Bautista.",
+    "El 7 de diciembre a las 23.00 habrá vigilia y el 8, a las 13.00, misa de función principal; después, la imagen quedará expuesta en besamanos.",
+    "Predica los cultos el párroco Antonio Santos Moreno, director espiritual de la hermandad.",
+    "El IX Belén Viviente de la hermandad será el 12 de diciembre en el Cerro, con entradas de 5 euros para adultos y 1 euro para niños."
+   ],
+   "body": [
+    "La Hermandad de la Vera-Cruz de Coria del Río celebrará los días 5, 6 y 7 de diciembre, a las 20.30, el triduo en honor de su titular mariana, la Purísima Concepción, en la Ermita de San Juan Bautista, en el Cerro. Los cultos terminarán el martes 8 de diciembre, festividad de la Inmaculada, con la misa de función principal a las 13.00.",
+    "La cofradía ha anunciado la convocatoria en su perfil de Facebook, con el cartel de los cultos y fotografías de la imagen firmadas por Jesús Romero.",
+    "## Vigilia, función y besamanos",
+    "La predicación del triduo correrá a cargo del párroco de Santa María de la Estrella y director espiritual de la hermandad, Antonio Santos Moreno, que también oficiará la función principal. La noche del lunes 7, a las 23.00, la hermandad celebrará la vigilia de la Inmaculada.",
+    "Según el cartel, durante la misa del día 8 las hermanas harán pública protestación de fe, el acto en el que los miembros de la corporación proclaman los dogmas de la Iglesia y, de forma especial, el de la Inmaculada Concepción. Al terminar la eucaristía, la Virgen quedará expuesta en besamanos y la hermandad hará una ofrenda floral al Simpecado de la Hermandad del Rocío de Coria, que estos días <a href='#rocio-coria-apertura-capilla-diciembre-2026'>abre su capilla por las tardes</a>.",
+    "El nombre completo de la corporación es Humilde y Antigua Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Vera-Cruz, Purísima Concepción de María Santísima y San Juan Bautista. La hermandad acaba de repartir entre sus hermanos el <a href='#vera-cruz-revista-el-cerro-59'>número 59 de su revista, «El Cerro»</a> que anunciaba estos cultos.",
+    "## Belén Viviente el 12 de diciembre",
+    "La Vera-Cruz prepara también su IX Belén Viviente, que se celebrará el sábado 12 de diciembre en el Cerro. Según ha publicado la cofradía en sus redes, las entradas cuestan 5 euros para adultos, con consumición incluida, y 1 euro para niños de hasta 12 años, sin consumición. Se venden en la Floristería Nuestra Señora de la Estrella, la Tintorería Merche y La Victoria Joyas. La hermandad no ha detallado todavía el horario del belén.",
+    "<span class='howto'><b>Cultos a la Purísima Concepción (Vera-Cruz).</b> Triduo: 5, 6 y 7 de diciembre, 20.30, Ermita de San Juan Bautista. Vigilia: 7 de diciembre, 23.00. Función principal: 8 de diciembre, 13.00, seguida de besamanos y ofrenda floral. <b>IX Belén Viviente:</b> 12 de diciembre, en el Cerro. Entradas: 5 euros adultos (con consumición) y 1 euro niños hasta 12 años, en Floristería Ntra. Sra. de la Estrella, Tintorería Merche y La Victoria Joyas.</span>"
+   ],
+   "seo": [
+    "vera-cruz-coria-triduo-purisima-belen-viviente-2026",
+    "Vera-Cruz de Coria: triduo a la Purísima y Belén Viviente",
+    "La Vera-Cruz de Coria del Río celebra el triduo a la Purísima del 5 al 7 de diciembre, función y besamanos el día 8 y su IX Belén Viviente el día 12.",
+    [
+     "Hermandad de la Vera-Cruz",
+     "Purísima Concepción",
+     "Inmaculada",
+     "Ermita de San Juan Bautista",
+     "Belén Viviente",
+     "Antonio Santos Moreno"
+    ]
+   ]
+  },
   {
    "id": "soledad-coria-inmaculada-adviento-2026-estrenos",
    "sec": "hermandades",
