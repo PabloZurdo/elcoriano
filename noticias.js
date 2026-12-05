@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -190,6 +190,143 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "pleno-infantil-coria-2026",
+   "sec": "coria",
+   "kicker": "Pleno Infantil",
+   "iso": "2026-12-05",
+   "hora": "09:04",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid0qyLyR1Y9mvDksXnU5G3ndiq9K9qGhPMUNLJRJXXsQhpWV4YNFN7LmzHYqj8fPyfal",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Los colegios de Coria del Río defienden sus propuestas para el municipio en el Pleno Infantil 2026",
+   "sub": "Cada centro actuó como un grupo político y, tras el debate, el alumnado recorrió los departamentos del Ayuntamiento y los despachos de los delegados.",
+   "caption": "El alumnado de los colegios de Coria del Río, durante el Pleno Infantil 2026, ante la mesa de la sesión.",
+   "foto": "pleno-infantil-coria-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río celebró el viernes 4 de diciembre el Pleno Infantil 2026.",
+    "En la sesión, cada colegio del municipio actúa como un grupo político y presenta sus propuestas para mejorar la localidad.",
+    "Después del debate, los escolares visitaron los departamentos municipales y los despachos de los delegados.",
+    "Según el Ayuntamiento, el Pleno Infantil se celebra desde hace más de dos décadas."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río celebró el viernes 4 de diciembre el Pleno Infantil 2026, una sesión en la que los colegios del municipio hacen de grupos políticos y defienden sus propuestas para mejorar la localidad. Así lo ha contado el Ayuntamiento en su perfil de Facebook, donde ha publicado un álbum de fotografías del acto.",
+    "Según el Ayuntamiento, la cita tiene más de dos décadas de historia. El formato copia el de un pleno de la corporación: cada centro educativo presenta sus propuestas y las debate con el resto de colegios. En las imágenes se ve a los escolares intervenir desde el atril, micrófono en mano, ante la mesa de la sesión.",
+    "## Una mañana en los despachos",
+    "Tras el pleno y el debate de las propuestas, los alumnos y alumnas recorrieron los departamentos que forman el Ayuntamiento y los despachos de los delegados municipales, donde les explicaron cómo funciona el día a día del consistorio.",
+    "El Ayuntamiento no ha detallado qué colegios han participado este año ni cuáles fueron las propuestas que se debatieron en la sesión.",
+    "El Pleno Infantil se celebró un día después del pleno ordinario de diciembre de la corporación, el del jueves 3, en el que el PSOE <a href='#psoe-mocion-sanidad-ambulatorio-pleno-diciembre-2026'>defendió una moción sobre sanidad pública</a>, y dos días antes del Día de la Constitución, que Coria celebrará el domingo 6 con <a href='#dia-constitucion-coria-2026-pasacalles-san-lucas-gran-poder'>dos pasacalles por sus calles</a>.",
+    "<span class='howto'>Pleno Infantil 2026 · Fecha: viernes 4 de diciembre de 2026. Organiza: Ayuntamiento de Coria del Río. Participan: los colegios del municipio, que actúan como grupos políticos. Las fotografías del acto están en el perfil de Facebook del Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "pleno-infantil-coria-del-rio-2026-colegios",
+    "Pleno Infantil 2026 en Coria del Río: los colegios debaten",
+    "Los colegios de Coria del Río actuaron como grupos políticos en el Pleno Infantil 2026 y después visitaron los departamentos y despachos del Ayuntamiento.",
+    [
+     "Pleno Infantil",
+     "Ayuntamiento de Coria del Río",
+     "colegios",
+     "educación",
+     "participación infantil"
+    ]
+   ]
+  },
+  {
+   "id": "subvencion-absentismo-escolar-coria-presente-2026",
+   "sec": "coria",
+   "kicker": "Absentismo escolar",
+   "iso": "2026-12-05",
+   "hora": "09:04",
+   "src": "BOJA",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/235/37.html",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Junta concede 8.497,98 euros a Coria del Río para su programa contra el absentismo escolar",
+   "sub": "Es la segunda ayuda más alta de las 17 que reparte la Delegación de Educación en la provincia; el proyecto «Coria Presente» cuesta 10.597,98 euros.",
+   "caption": "Subvención concedida a cada uno de los 17 municipios sevillanos beneficiarios de la línea contra el absentismo escolar.",
+   "foto": "subvencion-absentismo-escolar-coria-presente-2026-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "La Delegación Territorial de Educación en Sevilla concede 8.497,98 euros al Ayuntamiento de Coria del Río para el proyecto «Coria Presente».",
+    "El proyecto, contra el absentismo escolar y de atención al alumnado inmigrante, tiene un presupuesto de 10.597,98 euros para el curso 2026-2027.",
+    "Coria recibe la segunda ayuda más alta de los 17 municipios beneficiarios; solo la supera Herrera, con 9.127,46 euros.",
+    "La resolución se publicó en el BOJA del viernes 4 de diciembre de 2026."
+   ],
+   "body": [
+    "La Delegación Territorial de Educación de la Junta de Andalucía en Sevilla ha concedido 8.497,98 euros al Ayuntamiento de Coria del Río para su proyecto «Coria Presente», dirigido a prevenir y controlar el absentismo escolar y a atender al alumnado inmigrante durante el curso 2026-2027. La <a href='https://www.juntadeandalucia.es/boja/2026/235/37.html'>resolución</a> se publicó el viernes 4 de diciembre en el Boletín Oficial de la Junta de Andalucía (BOJA).",
+    "El presupuesto aceptado del proyecto es de 10.597,98 euros. La subvención cubre el 80,18 % y los 2.100 euros restantes corresponden a cofinanciación y otras aportaciones, según la resolución, firmada el 25 de noviembre por la delegada territorial, Gloria Rosario Guillén Rodríguez.",
+    "## Ocho actividades hasta junio",
+    "«Coria Presente» reúne ocho actividades que se desarrollarán entre el 1 de enero y el 30 de junio de 2027. La partida mayor es la de mediación entre familias y escuela e intervención sociofamiliar, con 3.030 euros. Le siguen las actividades socioeducativas fuera del horario lectivo, con 2.050 euros, y la coordinación, evaluación y publicidad del programa, con 1.547,50 euros.",
+    "El resto se reparte entre el control y seguimiento de la escolaridad obligatoria (1.245 euros), la integración e interculturalidad del alumnado inmigrante (1.217,98 euros), la detección temprana de indicadores de riesgo (720 euros), la permanencia del alumnado en su localidad y su centro de origen (525 euros) y la atención en las localidades de destino (262,50 euros). De todo el presupuesto, 9.660 euros son gastos de personal.",
+    "## Segunda ayuda más alta de la provincia",
+    "La convocatoria reparte 120.923,35 euros entre 17 municipios de la provincia de Sevilla. Solo Herrera, con 9.127,46 euros, recibe más que Coria, que se lleva algo más del 7 % del total. La ayuda más baja es la de Cantillana, con 4.000 euros.",
+    "Otras 16 entidades locales se quedan sin subvención. En 11 casos, entre ellos La Puebla del Río y Salteras, porque no quedaba crédito; las otras cinco no subsanaron bien su solicitud o no presentaron la subsanación.",
+    "Como la cantidad concedida supera los 6.050 euros, el pago se hará en dos plazos: la mitad tras la publicación de la resolución y el resto cuando el Ayuntamiento justifique el gasto, con fecha límite el 31 de agosto de 2027.",
+    "<span class='howto'>La ayuda, en datos · Proyecto: «Coria Presente». Subvención: 8.497,98 euros de un presupuesto de 10.597,98 euros. Actividades: del 1 de enero al 30 de junio de 2027. Justificación: hasta el 31 de agosto de 2027. Recursos: reposición en un mes desde la publicación o contencioso-administrativo en dos meses. Fuente: BOJA número 235, de 4 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "coria-del-rio-subvencion-absentismo-escolar-2026",
+    "Coria recibe 8.497 euros de la Junta contra el absentismo",
+    "La Junta concede 8.497,98 euros a Coria del Río para «Coria Presente», su proyecto contra el absentismo escolar, la segunda ayuda más alta de la provincia.",
+    [
+     "absentismo escolar",
+     "Junta de Andalucía",
+     "Delegación de Educación",
+     "subvenciones",
+     "Coria Presente",
+     "BOJA"
+    ]
+   ]
+  },
+  {
+   "id": "psoe-mocion-sanidad-ambulatorio-pleno-diciembre-2026",
+   "sec": "politica",
+   "kicker": "Sanidad",
+   "iso": "2026-12-05",
+   "hora": "09:04",
+   "src": "PSOE de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/psoecoriadelrio/posts/pfbid02ocHXxg5w5eKWhTsYdoNPRSQzzBHAiYxQ5HVJrEuqgq8SViYjjyBaJ79QhjGSMBVul",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El PSOE pide en el pleno de Coria del Río recuperar el antiguo ambulatorio para uso sanitario",
+   "sub": "La moción socialista del pleno ordinario del 3 de diciembre reclama también reformar el centro de salud Virgen de la Estrella II y una unidad oncológica comarcal.",
+   "caption": "Cartel del PSOE de Coria del Río con los puntos de su moción sobre sanidad en el pleno ordinario del 3 de diciembre.",
+   "foto": "psoe-mocion-sanidad-ambulatorio-pleno-diciembre-of.jpg",
+   "fotocredito": "Facebook del PSOE de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El grupo municipal del PSOE presentó una moción sobre sanidad pública en el pleno ordinario de Coria del Río del 3 de diciembre.",
+    "Los socialistas piden que el antiguo ambulatorio Virgen de la Estrella I vuelva a tener uso sanitario y rechazan, según su versión, que el alcalde quiera convertirlo en oficinas.",
+    "La moción reclama reformar el centro de salud Virgen de la Estrella II, plantillas completas, una unidad oncológica comarcal y menos listas de espera."
+   ],
+   "body": [
+    "El grupo municipal del PSOE de Coria del Río llevó al pleno ordinario del jueves 3 de diciembre una moción sobre sanidad pública en la que pide que el antiguo ambulatorio Virgen de la Estrella I vuelva a tener uso sanitario. El partido lo ha difundido en su perfil de Facebook, junto a un cartel que resume sus propuestas.",
+    "Según el PSOE, el alcalde, Modesto González Márquez (Andalucía por Sí), pretende convertir ese edificio en oficinas, una idea que los socialistas rechazan. La moción exige su «recuperación para uso sanitario de nuestro pueblo», en palabras del partido.",
+    "## Plantillas, cribados y listas de espera",
+    "El texto pide además una reforma urgente del centro de salud Virgen de la Estrella II y plantillas completas en ese centro y en el de Blas Infante. En su cartel, el PSOE concreta que quiere cubrir las vacantes, bajas y jubilaciones de médicos y pediatras y evitar demoras en la atención primaria.",
+    "En materia oncológica, los socialistas reclaman una solución a los fallos del cribado de cáncer de mama, una investigación independiente sobre ellos y el seguimiento de las mujeres afectadas. Piden también una unidad oncológica comarcal en Coria del Río y más pruebas de diagnóstico precoz de cualquier tipo de cáncer.",
+    "La moción incluye reducir las listas de espera en pruebas diagnósticas y consultas de especialistas con un plan público y con plazos, y priorizar la inversión en la red sanitaria pública frente a las derivaciones a la sanidad privada. El último punto pide al Ayuntamiento que cree una mesa de seguimiento en materia sanitaria.",
+    "Los centros de salud y sus plantillas dependen de la Junta de Andalucía, a través del Servicio Andaluz de Salud (SAS). Andalucía por Sí gobierna el Ayuntamiento con mayoría absoluta. El Ayuntamiento no ha publicado por ahora el resultado de la votación ni el resto de acuerdos del pleno de diciembre.",
+    "En noviembre, los socialistas ya sostuvieron que <a href='#psoe-paseo-maritimo-financiacion-mas-sevilla'>la reforma del Paseo Marítimo se paga con el Plan Más Sevilla</a> de la Diputación.",
+    "<span class='howto'>Qué pide la moción · Recuperar el antiguo ambulatorio Virgen de la Estrella I para uso sanitario. Reformar el centro de salud Virgen de la Estrella II. Plantillas completas en Virgen de la Estrella II y Blas Infante. Unidad oncológica comarcal en Coria. Menos listas de espera. Mesa municipal de seguimiento sanitario. La presentó el grupo municipal del PSOE en el pleno ordinario del 3 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "psoe-coria-mocion-sanidad-antiguo-ambulatorio",
+    "PSOE de Coria pide recuperar el antiguo ambulatorio",
+    "El PSOE de Coria del Río llevó al pleno del 3 de diciembre una moción para recuperar el antiguo ambulatorio y reformar el centro de salud Estrella II.",
+    [
+     "PSOE de Coria del Río",
+     "sanidad pública",
+     "ambulatorio Virgen de la Estrella",
+     "pleno municipal",
+     "centro de salud",
+     "Modesto González"
+    ]
+   ]
+  },
+  {
    "id": "dia-constitucion-coria-2026-pasacalles-san-lucas-gran-poder",
    "sec": "cultura",
    "kicker": "Día de la Constitución",
@@ -260,6 +397,7 @@ window.EP = {
    "body": [
     "La Hermandad de la Vera-Cruz de Coria del Río celebrará los días 5, 6 y 7 de diciembre, a las 20.30, el triduo en honor de su titular mariana, la Purísima Concepción, en la Ermita de San Juan Bautista, en el Cerro. Los cultos terminarán el martes 8 de diciembre, festividad de la Inmaculada, con la misa de función principal a las 13.00.",
     "La cofradía ha anunciado la convocatoria en su perfil de Facebook, con el cartel de los cultos y fotografías de la imagen firmadas por Jesús Romero.",
+    "La hermandad ha mostrado ya en sus redes a la Purísima Concepción ataviada para los cultos. La imagen luce saya bordada en oro sobre tisú de plata, su tradicional manto celeste de aplicación, toca de sobremanto bordada en oro y un fajín celeste de tipo militar con la medalla de oro de la villa concedida a la hermandad. Entre las joyas destacan una cruz de esmeraldas y oro, el escudo en oro de la Hermandad del Rocío de Coria y un ramillete de azucenas en plata de ley.",
     "## Vigilia, función y besamanos",
     "La predicación del triduo correrá a cargo del párroco de Santa María de la Estrella y director espiritual de la hermandad, Antonio Santos Moreno, que también oficiará la función principal. La noche del lunes 7, a las 23.00, la hermandad celebrará la vigilia de la Inmaculada.",
     "Según el cartel, durante la misa del día 8 las hermanas harán pública protestación de fe, el acto en el que los miembros de la corporación proclaman los dogmas de la Iglesia y, de forma especial, el de la Inmaculada Concepción. Al terminar la eucaristía, la Virgen quedará expuesta en besamanos y la hermandad hará una ofrenda floral al Simpecado de la Hermandad del Rocío de Coria, que estos días <a href='#rocio-coria-apertura-capilla-diciembre-2026'>abre su capilla por las tardes</a>.",
@@ -280,7 +418,8 @@ window.EP = {
      "Belén Viviente",
      "Antonio Santos Moreno"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-05T09:04"
   },
   {
    "id": "soledad-coria-inmaculada-adviento-2026-estrenos",
