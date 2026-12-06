@@ -139,13 +139,6 @@ window.EP = {
    "hasta": "2026-12-07"
   },
   {
-   "cuando": "6 dic, 10.30",
-   "que": "Pasacalles del Día de la Constitución (San Lucas y Gran Poder)",
-   "donde": "Salida por los barrios; final en el Ayuntamiento",
-   "noticia": "dia-constitucion-coria-2026-pasacalles-san-lucas-gran-poder",
-   "hasta": "2026-12-06"
-  },
-  {
    "cuando": "8 dic, 13.00",
    "que": "Función principal y besamanos de la Purísima (Vera-Cruz)",
    "donde": "Ermita de San Juan Bautista",
@@ -165,9 +158,109 @@ window.EP = {
    "donde": "Estadio Guadalquivir",
    "noticia": "coria-cf-gana-almodovar-3-0",
    "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "6 mar 2027",
+   "que": "Concierto de presentación de la Banda de Música de La Puebla del Río, nuevo acompañamiento de la Piedad (Hermandad de San José)",
+   "donde": "Por confirmar",
+   "noticia": "san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027",
+   "hasta": "2027-03-06"
   }
  ],
  "noticias": [
+  {
+   "id": "san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027",
+   "sec": "hermandades",
+   "kicker": "Hermandad de San José",
+   "iso": "2026-12-06",
+   "hora": "23:00",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122285216546059882&set=a.122107473038059882",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Banda de Música de La Puebla del Río acompañará a la Piedad de San José en el Sábado Santo de 2027",
+   "sub": "La hermandad presentará el nuevo acompañamiento con un concierto de marchas fúnebres el sábado 6 de marzo, cinco días después de anunciar la salida de De Profundis",
+   "caption": "Imagen con la que la Hermandad Sacramental de San José anunció el acuerdo, ante el misterio de la Piedad y con los documentos sobre una mesa.",
+   "foto": "san-jose-banda-puebla-del-rio-piedad-2027-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "encuadre": "center 30%",
+   "claves": [
+    "La Hermandad Sacramental de San José de Coria del Río ha cerrado un acuerdo con la Banda de Música de La Puebla del Río para el acompañamiento musical de la Piedad.",
+    "La banda irá tras el paso del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores en la salida del Sábado Santo de 2027, que cae el 27 de marzo.",
+    "La hermandad prevé un concierto de presentación el sábado 6 de marzo, con marchas procesionales de carácter fúnebre.",
+    "El 1 de diciembre la corporación anunció que el grupo De Profundis dejaría de acompañar a la Piedad tras diez años."
+   ],
+   "body": [
+    "La Banda de Música de La Puebla del Río acompañará a la Piedad de la Hermandad Sacramental de San José de Coria del Río en su salida procesional del Sábado Santo de 2027. La Junta de Gobierno de la hermandad comunicó el acuerdo el domingo 6 de diciembre, según ha publicado en su perfil de Facebook.",
+    "El paso de la Piedad lleva al Santísimo Cristo de la Misericordia y a Nuestra Señora de los Dolores. En el calendario de 2027, el Domingo de Resurrección cae el 28 de marzo, de modo que el Sábado Santo será el 27 de marzo.",
+    "La fotografía que acompaña el anuncio muestra a seis hombres ante el misterio de la Piedad, con documentos sobre una mesa. La hermandad no ha identificado a quienes aparecen en ella. La hermandad no ha detallado la duración del compromiso ni sus condiciones económicas.",
+    "## Concierto de presentación el 6 de marzo",
+    "La corporación ha anunciado también un concierto de presentación del nuevo acompañamiento para el sábado 6 de marzo. Según el comunicado, la banda interpretará un repertorio de marchas procesionales de carácter fúnebre, en línea con el tono de recogimiento que la hermandad atribuye a su salida del Sábado Santo. El anuncio no precisa todavía la hora ni el lugar del concierto.",
+    "En el comunicado, la Junta de Gobierno agradece a la banda de La Puebla del Río su disposición y expresa su deseo de que la relación se mantenga en el tiempo. La Puebla del Río es el municipio vecino de Coria aguas abajo del Guadalquivir.",
+    "## Relevo tras diez años con De Profundis",
+    "El acuerdo llega cinco días después de que la hermandad <a href='#san-jose-de-profundis-deja-piedad-2027'>anunciara que el Grupo Vocal e Instrumental De Profundis dejaría de ir tras la Piedad</a> a partir de 2027, después de diez años juntos. Entonces la Junta de Gobierno explicó la decisión por «una nueva orientación en el acompañamiento musical» de sus titulares, sin decir qué formación tomaría el relevo.",
+    "San José encadena varios cambios este otoño. En noviembre <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a>, cuya cuadrilla tiene la igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad de la calle Pepe Hillo, 8. El sábado 5 de diciembre la parroquia sacó en rosario por el barrio a la <a href='#virgen-refugio-rosario-barrio-san-jose-2026'>nueva imagen de Nuestra Señora del Refugio</a>.",
+    "<span class='howto'><b>Próximas citas de la Hermandad de San José.</b> Viernes 11 de diciembre, 21.00: igualá de la cuadrilla de la Piedad (casa hermandad, calle Pepe Hillo, 8). Del 11 al 13 de diciembre: triduo a María Santísima de Gracia y Esperanza. Sábado 19 de diciembre, desde las 12.30: XIV Jornada Navideña en la plaza de San José. Sábado 6 de marzo de 2027: concierto de presentación de la Banda de Música de La Puebla del Río (hora y lugar por confirmar).</span>"
+   ],
+   "seo": [
+    "san-jose-coria-banda-puebla-del-rio-piedad-2027",
+    "Banda de La Puebla del Río, tras la Piedad de San José",
+    "La Hermandad de San José de Coria del Río elige a la Banda de Música de La Puebla del Río para la Piedad del Sábado Santo de 2027; concierto el 6 de marzo.",
+    [
+     "Hermandad de San José",
+     "Banda de Música de La Puebla del Río",
+     "Piedad",
+     "Sábado Santo",
+     "Semana Santa 2027",
+     "De Profundis",
+     "marchas fúnebres"
+    ]
+   ]
+  },
+  {
+   "id": "virgen-refugio-rosario-barrio-san-jose-2026",
+   "sec": "hermandades",
+   "kicker": "Virgen del Refugio",
+   "iso": "2026-12-06",
+   "hora": "23:00",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=unx0DfVJye4&t=93",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Virgen del Refugio sale por primera vez en rosario por el barrio de San José de Coria del Río",
+   "sub": "La nueva imagen, bendecida el 28 de noviembre, recorrió el sábado 5 de diciembre las calles de la feligresía con banda de música, tras la misa de las 19.00",
+   "caption": "La imagen de Nuestra Señora del Refugio, en sus andas, durante el rosario vespertino por las calles del barrio de San José.",
+   "foto": "virgen-refugio-rosario-barrio-san-jose-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "Nuestra Señora del Refugio, la nueva imagen de la parroquia de San José de Coria del Río, salió en rosario por el barrio el sábado 5 de diciembre.",
+    "El rosario vespertino cantado comenzó tras la misa de las 19.00 y contó con cruz parroquial, acólitos y una banda de música.",
+    "La imagen fue bendecida el sábado 28 de noviembre en la parroquia de San José.",
+    "Los organizadores lo plantearon como cierre de los actos por la bendición y como preludio del triduo a la Inmaculada."
+   ],
+   "body": [
+    "Nuestra Señora del Refugio, la nueva imagen mariana de la parroquia de San José de Coria del Río, recorrió el sábado 5 de diciembre las calles del barrio en un rosario vespertino cantado. Fue su primera salida, una semana después de su bendición, y reunió a numerosos vecinos y fieles de la feligresía, según muestran las imágenes grabadas por El Coriano.",
+    "La comunidad parroquial había convocado el rosario para después de la misa de las 19.00, según publicó ese mismo día la Hermandad Sacramental de San José en su perfil de Facebook. La imagen salió del templo en sus andas, llevadas a hombros por fieles, y avanzó por las calles detrás de la cruz parroquial y de un grupo de acólitos. Una banda de música acompañó el cortejo.",
+    "## Cierre de los actos por la bendición",
+    "En declaraciones a El Coriano, uno de los organizadores describió el rosario como el cierre de los actos por la bendición de la Virgen y como el arranque de los días grandes de la Inmaculada en la parroquia, a la que se refirió como una comunidad «concepcionista». Durante el recorrido, los participantes rezaron el avemaría por las calles de la feligresía, en una tarde de temperatura suave.",
+    "La parroquia de San José <a href='#san-jose-bendicion-virgen-refugio'>bendijo la imagen el sábado 28 de noviembre</a>, en una misa con el templo lleno que amadrinó la Hermandad de San Bernardo de Sevilla. La Virgen del Refugio lleva una medalla de la Virgen de la Estrella, patrona de Coria, donada por un devoto. Tras los actos de estas semanas, la hermandad prevé que reciba culto en la hornacina que ocupa ahora la Inmaculada Concepción.",
+    "El recorrido anunciado partía de la plaza de San José y seguía por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz, para volver por la avenida Primero de Mayo, Pascual Márquez y Juan Belmonte hasta la plaza.",
+    "<span class='howto'><b>Próximas citas en San José.</b> Viernes 11 de diciembre, 21.00: igualá de la cuadrilla de la Piedad. Del 11 al 13 de diciembre: triduo a María Santísima de Gracia y Esperanza. Viernes 18 de diciembre: función solemne y besamanos. Sábado 19 de diciembre, desde las 12.30: XIV Jornada Navideña en la plaza de San José.</span>"
+   ],
+   "seo": [
+    "virgen-refugio-rosario-barrio-san-jose-coria",
+    "La Virgen del Refugio recorre el barrio de San José de Coria",
+    "La nueva imagen de Nuestra Señora del Refugio salió el 5 de diciembre en rosario vespertino por el barrio de San José de Coria del Río, tras su bendición.",
+    [
+     "Nuestra Señora del Refugio",
+     "Parroquia de San José",
+     "rosario vespertino",
+     "Hermandad Sacramental de San José",
+     "Inmaculada",
+     "hermandades de Coria"
+    ]
+   ]
+  },
   {
    "id": "coria-cf-gana-almodovar-3-0",
    "sec": "deportes",
