@@ -1,38 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "4 dic, 11.30",
-   "que": "Despliegue de la bandera de Andalucía e himno",
-   "donde": "Ayuntamiento",
-   "noticia": "4d-coria-2026-concierto-valdivia-bandera-andalucia",
-   "hasta": "2026-12-04"
-  },
-  {
-   "cuando": "5 dic, tras la misa de 19.00",
-   "que": "Rosario vespertino con Nuestra Señora del Refugio por el barrio",
-   "donde": "Salida y llegada en la plaza de San José",
-   "noticia": "san-jose-bendicion-virgen-refugio",
-   "hasta": "2026-12-05"
-  },
-  {
-   "cuando": "5 dic, 19.30",
-   "que": "Sabatina en honor de la Virgen de la Estrella",
-   "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "san-jose-bendicion-virgen-refugio",
-   "hasta": "2026-12-05"
-  },
-  {
-   "cuando": "5 dic, 17.30",
-   "que": "Fútbol: Coria CF - Almodóvar del Río (División de Honor)",
-   "donde": "Estadio Guadalquivir",
-   "noticia": "coria-cf-almodovar-sabado-5-diciembre",
-   "hasta": "2026-12-05"
-  },
   {
    "cuando": "Hasta el 9 dic",
    "que": "Inscripción en los cursos de Inserta2 para personas desempleadas",
@@ -186,9 +158,107 @@ window.EP = {
    "donde": "El Cerro",
    "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
    "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "13 dic",
+   "que": "Fútbol: Coria CF - Rayo Sanluqueño (División de Honor)",
+   "donde": "Estadio Guadalquivir",
+   "noticia": "coria-cf-gana-almodovar-3-0",
+   "hasta": "2026-12-13"
   }
  ],
  "noticias": [
+  {
+   "id": "coria-cf-gana-almodovar-3-0",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-06",
+   "hora": "08:02",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACF/posts/pfbid05TBXFbs55rXtBwubuY6j2h3VrhUu4anvZWP7HNKMAcHo7PeFwLwbNDDndXK58DoKl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coria CF gana 3-0 al Almodóvar del Río con goles de Rafa Toro, Sarmiento Jr. y Julio",
+   "sub": "El equipo ribereño vuelve a ganar en el Estadio Guadalquivir y juega el martes 8 de diciembre en Aroche",
+   "caption": "Los jugadores del Coria CF celebran un gol ante el Almodóvar del Río en el Estadio Guadalquivir.",
+   "foto": "coria-cf-gana-almodovar-3-0-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "El Coria CF ganó 3-0 al Almodóvar del Río el sábado 5 de diciembre en el Estadio Guadalquivir, en la División de Honor Sénior.",
+    "Los goles fueron de Rafa Toro, Sarmiento Jr. y Julio, según ha publicado el club.",
+    "Con la victoria, el Coria CF pasa de 19 a 22 puntos.",
+    "El equipo juega el martes 8 de diciembre en Aroche y recibe al Rayo Sanluqueño el domingo 13."
+   ],
+   "body": [
+    "El Coria CF ganó 3-0 al Almodóvar del Río el sábado 5 de diciembre en el Estadio Guadalquivir de Coria del Río, en un partido de la División de Honor Sénior que los dos clubes habían adelantado del domingo al sábado. Los goles fueron de Rafa Toro, Sarmiento Jr. y Julio, según ha publicado el Coria CF en su perfil de Facebook.",
+    "El club resumió el partido como un «triunfo de trabajo y sacrificio» del equipo ribereño y celebró que «los puntos se quedan en casa». La crónica publicada por el Coria CF no detalla los minutos de los goles ni la alineación.",
+    "## Tres puntos tras la derrota en Santaella",
+    "La victoria llega una semana después de que el equipo <a href='#coria-cf-pierde-montalbeno-santaella'>perdiera 2-1 ante el CD Montalbeño</a> en Santaella (Córdoba), un resultado que lo dejó con 19 puntos. Con el triunfo ante el Almodóvar del Río, el Coria CF suma 22 puntos.",
+    "El encuentro se jugó el sábado a las 17.30 porque el calendario tiene jornadas de liga muy seguidas en el puente de la Constitución, como el club <a href='#coria-cf-almodovar-sabado-5-diciembre'>explicó al anunciar el cambio de fecha</a>. Fue también el primer partido en casa desde la llegada del delantero <a href='#coria-cf-ficha-sarmiento-despide-recio'>Sarmiento, fichado a finales de noviembre</a>.",
+    "## Dos partidos en una semana",
+    "El Coria CF tiene poco descanso. Según el club, el equipo juega el martes 8 de diciembre en Aroche (Huelva) y el domingo 13 vuelve al Estadio Guadalquivir para recibir al Rayo Sanluqueño.",
+    "Tras el partido del primer equipo, el sábado se jugó en el mismo estadio el Coria CF - Camas CF de Cuarta Andaluza Juvenil, y el domingo 6 de diciembre la cantera tiene cuatro partidos en casa, a partir de las 12.00.",
+    "<span class='howto'><b>Resultado.</b> Coria CF 3 - Almodóvar del Río 0. División de Honor Sénior. Sábado 5 de diciembre, Estadio Guadalquivir (Coria del Río). Goles: Rafa Toro, Sarmiento Jr. y Julio. <b>Próximos partidos:</b> martes 8 de diciembre, en Aroche; domingo 13 de diciembre, Coria CF - Rayo Sanluqueño, en el Estadio Guadalquivir.</span>"
+   ],
+   "seo": [
+    "coria-cf-gana-almodovar-del-rio-3-0",
+    "Coria CF gana 3-0 al Almodóvar del Río en el Guadalquivir",
+    "El Coria CF vence 3-0 al Almodóvar del Río en el Estadio Guadalquivir con goles de Rafa Toro, Sarmiento Jr. y Julio y llega a 22 puntos en Honor.",
+    [
+     "Coria CF",
+     "Almodóvar del Río",
+     "División de Honor Sénior",
+     "Estadio Guadalquivir",
+     "Rayo Sanluqueño",
+     "Aroche"
+    ]
+   ]
+  },
+  {
+   "id": "detenido-coria-apunalamiento-san-juan-aznalfarache",
+   "sec": "sucesos",
+   "kicker": "Policía Nacional",
+   "iso": "2026-12-06",
+   "hora": "08:02",
+   "src": "El Coriano",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Policía detiene en Coria del Río al presunto autor de una muerte a puñaladas en San Juan de Aznalfarache",
+   "sub": "El sospechoso estaba escondido en una vivienda del municipio desde que huyó en patinete tras la agresión del 30 de noviembre",
+   "caption": "Imagen de recurso de la sección de sucesos de El Coriano.",
+   "foto": "generica-sucesos.jpg",
+   "fotocredito": "Archivo El Coriano",
+   "claves": [
+    "La Policía Nacional detuvo el 2 de diciembre en una vivienda de Coria del Río al presunto autor de la muerte de un hombre en San Juan de Aznalfarache.",
+    "La víctima murió de una puñalada en el pecho en la madrugada del lunes 30 de noviembre, en el portal de un edificio.",
+    "Según la Policía, el sospechoso se escondió en Coria por miedo a represalias.",
+    "El detenido ha pasado a disposición de la autoridad judicial."
+   ],
+   "body": [
+    "La Policía Nacional detuvo el miércoles 2 de diciembre en una vivienda de Coria del Río al presunto autor de la muerte de un hombre en San Juan de Aznalfarache. La víctima murió de una puñalada en el pecho en la madrugada del lunes 30 de noviembre, y el sospechoso se había escondido en Coria tras huir en patinete, según la información difundida por la Policía.",
+    "El detenido ha quedado a disposición de la autoridad judicial competente. La Policía no ha difundido su identidad ni la de la víctima.",
+    "## Una discusión por una disputa anterior",
+    "Según la reconstrucción de los hechos hecha por los investigadores, la víctima se puso en contacto desde su casa con el ahora detenido para pedirle que le llevara unas bebidas. Cuando bajó al portal a recogerlas, el presunto agresor lo reconoció y le reprochó una disputa que habían tenido antes.",
+    "Poco después, la víctima volvió a llamarlo para hacerle otro encargo. Ese segundo encuentro terminó en una discusión por aquel conflicto anterior y en un forcejeo, durante el cual el presunto autor le clavó un arma blanca en el pecho. La herida le causó la muerte casi en el acto.",
+    "El cuerpo apareció en el rellano de un portal. Los servicios sanitarios que acudieron al lugar intentaron reanimar al hombre, pero no lo consiguieron.",
+    "## Escondido en Coria por miedo a represalias",
+    "Tras la agresión, el sospechoso se marchó del lugar en un patinete. Los agentes localizaron después ese patinete y parte de su ropa, con manchas que podrían ser sangre de la víctima, y se incautaron de varios teléfonos móviles relacionados con los hechos.",
+    "La investigación llevó a los agentes hasta una vivienda de Coria del Río, donde el presunto autor permanecía oculto. Según la Policía, se había refugiado allí por miedo a posibles represalias. La información policial no detalla en qué zona del municipio estaba la casa ni qué relación tenía el detenido con sus ocupantes.",
+    "<span class='howto'><b>Qué se sabe.</b> Hechos: madrugada del lunes 30 de noviembre, en un portal de San Juan de Aznalfarache. Detención: miércoles 2 de diciembre, en una vivienda de Coria del Río. Cuerpo: Policía Nacional. Situación: el detenido está a disposición de la autoridad judicial y rige la presunción de inocencia.</span>"
+   ],
+   "seo": [
+    "detenido-coria-rio-apunalamiento-san-juan-aznalfarache",
+    "Detenido en Coria del Río por una muerte a puñaladas",
+    "La Policía Nacional detiene en una vivienda de Coria del Río al presunto autor de la muerte de un hombre apuñalado el 30 de noviembre en San Juan.",
+    [
+     "Policía Nacional",
+     "San Juan de Aznalfarache",
+     "sucesos",
+     "detención",
+     "Aljarafe"
+    ]
+   ]
+  },
   {
    "id": "pleno-infantil-coria-2026",
    "sec": "coria",
@@ -5021,45 +5091,6 @@ window.EP = {
    ],
    "hora": "14:15",
    "encuadre": "contain"
-  },
-  {
-   "id": "opinion-paseo",
-   "sec": "opinion",
-   "kicker": "Tribuna",
-   "iso": "2026-10-10",
-   "autor": "Lucía Orilla Martín",
-   "autor_cargo": "Vecina de Coria del Río y profesora jubilada (firma ficticia)",
-   "ficticia": true,
-   "firma": "Lucía Orilla Martín",
-   "elaboracion": "ia",
-   "title": "El río no es un decorado",
-   "sub": "Renovar el Paseo Marítimo está bien. Pensar qué queremos hacer junto al Guadalquivir el resto del año, mejor",
-   "caption": "El Guadalquivir a su paso por Coria del Río.",
-   "foto": "generica-rio.jpg",
-   "fotocredito": "Archivo El Coriano",
-   "body": [
-    "Cada vez que en Coria se habla del río se habla del paseo. Es lógico: es donde paseamos, donde nos sentamos y donde montamos la Feria. Que por fin se cambie la solería y esa balaustrada que se caía a trozos es una buena noticia, y hay que reconocer al Ayuntamiento que haya pagado de su bolsillo una obra que durante años no quiso hacer quien era dueño del terreno.",
-    "Pero el paseo es la orilla, no el río. Y el río, durante once meses al año, apenas entra en nuestra vida. Lo miramos el día de las cucañas, el día que pasan las hermandades camino del Rocío y la noche de las linternas japonesas. El resto del tiempo es un fondo bonito para las fotos.",
-    "## Lo que el río fue",
-    "No siempre fue así. Generaciones de corianos vivieron de pescar, de cruzar a la otra orilla, de construir y reparar barcas. Algo queda: la barca sigue cruzando, todavía hay quien pesca y la carpintería de ribera conserva sus paredes, ahora con murales. Es poco para un pueblo que lleva el río en el nombre.",
-    "Me gustaría que, además de nuevas barandillas, se hablara de un embarcadero que sirva para algo más que para mirar, de clubes de remo y piragua con instalaciones dignas, de rutas por el estuario y de una escuela de oficios del río antes de que se jubile el último que los sabe.",
-    "## Una pregunta para la campaña",
-    "Dentro de unos meses habrá elecciones municipales y todos los partidos se acordarán del Guadalquivir. Les pediría una cosa: que no lo traten como un decorado. Que digan qué piensan hacer con él, cuánto cuesta y quién lo paga.",
-    "El paseo estará listo, si todo va bien, en primavera. Ojalá para entonces sepamos también qué queremos que pase al otro lado de la barandilla.",
-    "<span class='howto'><b>Texto de prueba.</b> Esta columna se ha escrito para probar la sección de Opinión de El Coriano. La firma es ficticia y no corresponde a ninguna persona real.</span>"
-   ],
-   "seo": [
-    "opinion-rio-guadalquivir-paseo-maritimo-coria",
-    "El río no es un decorado | Opinión",
-    "Tribuna de opinión de prueba sobre la renovación del Paseo Marítimo de Coria del Río y el papel del Guadalquivir en la vida del pueblo. Firma ficticia.",
-    [
-     "opinión",
-     "Guadalquivir",
-     "Paseo Marítimo",
-     "Coria del Río",
-     "tribuna"
-    ]
-   ]
   }
  ]
 };
