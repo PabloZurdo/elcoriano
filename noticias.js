@@ -218,6 +218,56 @@ window.EP = {
    ]
   },
   {
+   "id": "contratos-coria-del-rio-2026-indefinidos-sepe",
+   "sec": "economia",
+   "kicker": "Contratos",
+   "iso": "2026-12-07",
+   "hora": "04:25",
+   "src": "El Coriano",
+   "fuente_url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Contratos_por_municipios_2026_csv.csv",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El 40,6 % de los contratos firmados en Coria del Río en 2026 son indefinidos, frente al 2,5 % de 2019",
+   "sub": "De enero a octubre se registraron 3.221 contratos, la cifra más baja desde 2016 y un 9,2 % menos que en el mismo periodo de 2025",
+   "caption": "Gráfico con los contratos registrados en Coria del Río de enero a octubre de cada año desde 2016, por tipo de contrato, según el SEPE.",
+   "foto": "contratos-coria-del-rio-2026-indefinidos-sepe-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "De enero a octubre de 2026 se registraron 3.221 contratos de trabajo en Coria del Río, según el Servicio Público de Empleo Estatal (SEPE).",
+    "De ellos, 1.307 fueron indefinidos desde el inicio, el 40,6 %; en el mismo periodo de 2019 eran 208 de 8.280, el 2,5 %.",
+    "El número de contratos es el más bajo de la serie desde 2016 y un 9,2 % inferior al de enero a octubre de 2025.",
+    "La proporción de indefinidos de Coria supera a la de Camas (34,4 %), San Juan de Aznalfarache (19,6 %) y la provincia de Sevilla (34,7 %)."
+   ],
+   "body": [
+    "De enero a octubre de 2026 se registraron en Coria del Río 3.221 contratos de trabajo, y 1.307 de ellos fueron indefinidos desde el primer día, el 40,6 %, según los datos abiertos de contratos por municipios del Servicio Público de Empleo Estatal (SEPE). En el mismo periodo de 2019, los indefinidos iniciales eran 208 de 8.280, el 2,5 %.",
+    "Los contratos temporales fueron 1.757, el 54,5 % del total. Otros 157 fueron contratos temporales convertidos en indefinidos. Con esas conversiones, el 45,5 % de los contratos registrados en Coria este año son indefinidos. La proporción de indefinidos iniciales es, junto con la de 2023, también del 40,6 %, la más alta de la serie, que empieza en 2016.",
+    "## Menos contratos que en ningún año desde 2016",
+    "El número total de contratos sigue bajando. Los 3.221 de 2026 son 326 menos que de enero a octubre de 2025, cuando hubo 3.547, un 9,2 % menos. Es la cifra más baja de los 11 años analizados. Frente a 2019, último año antes de la pandemia, Coria registra 5.059 contratos menos, un 61,1 % menos.",
+    "La caída se concentra en los temporales: de 7.827 en 2019 a 1.757 en 2026, un 77,6 % menos. Los indefinidos iniciales se han multiplicado por seis en ese tiempo. El cambio empieza en 2022, el año en que se aplicó la reforma laboral del Real Decreto-ley 32/2021, que limitó los contratos temporales y extendió el contrato fijo discontinuo.",
+    "Menos contratos no significa necesariamente menos empleo. Quien tiene un contrato indefinido o fijo discontinuo no firma uno nuevo cada vez que vuelve a trabajar, mientras que antes de la reforma era frecuente encadenar contratos temporales de días o semanas. Los ficheros del SEPE cuentan contratos, no personas ni puestos de trabajo.",
+    "## Por encima de Camas, San Juan y la provincia",
+    "La proporción de indefinidos de Coria es mayor que la de sus vecinos. En Camas, 1.588 de los 4.611 contratos de enero a octubre fueron indefinidos iniciales, el 34,4 %. En San Juan de Aznalfarache fueron 920 de 4.682, el 19,6 %. En la provincia de Sevilla, la suma de los 106 municipios da 213.044 indefinidos de 614.683 contratos, el 34,7 %.",
+    "En volumen, la evolución es distinta. Camas registró en 2026 casi los mismos contratos que en 2025, un 0,3 % menos; San Juan sumó un 9 % más y la provincia, un 1 % más. Desde 2019, la caída de Coria (61,1 %) es mayor que la de la provincia (35,9 %), Camas (29,8 %) y San Juan (14,1 %).",
+    "Por sectores, los servicios suman 2.347 de los contratos de Coria en 2026, el 72,9 %. Les siguen la construcción, con 380; la agricultura, con 266, y la industria, con 228. En 2019, la agricultura registró 844 contratos en esos mismos meses. Por sexo, los hombres firmaron 797 de los indefinidos iniciales y las mujeres, 510. En los temporales fueron 904 mujeres y 853 hombres.",
+    "Los datos de paro de noviembre por municipios aún no están publicados. En octubre, Coria tenía <a href='#paro-octubre-2026-coria-2385'>2.385 parados, la cifra de octubre más baja desde 2007</a>.",
+    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de contratos registrados por municipios, de enero de 2016 a octubre de 2026 (<a href='https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Contratos_por_municipios_2026_csv.csv'>fichero de 2026</a>). Se comparan los meses de enero a octubre de cada año porque 2026 llega hasta octubre y el fichero de 2020 no trae diciembre. Los convertidos en indefinidos se calculan como la diferencia entre el total y los contratos iniciales, porque el SEPE oculta las cifras menores de cinco. La provincia es la suma de sus 106 municipios.</span>"
+   ],
+   "seo": [
+    "contratos-indefinidos-coria-del-rio-2026-sepe",
+    "Contratos en Coria del Río: 40,6 % indefinidos en 2026",
+    "De enero a octubre de 2026 se firmaron 3.221 contratos en Coria del Río, el 40,6 % indefinidos desde el inicio, frente al 2,5 % de 2019, según el SEPE.",
+    [
+     "contratos de trabajo",
+     "SEPE",
+     "reforma laboral",
+     "contrato indefinido",
+     "Camas",
+     "San Juan de Aznalfarache"
+    ]
+   ]
+  },
+  {
    "id": "virgen-refugio-rosario-barrio-san-jose-2026",
    "sec": "hermandades",
    "kicker": "Virgen del Refugio",
