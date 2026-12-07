@@ -6,7 +6,7 @@ window.GUARDIAS = {
   "dia": "9.30 a 22.00",
   "noche": "22.00 a 9.30"
  },
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "dias": {
   "2026-12-04": {
    "dia": [
@@ -191,6 +191,46 @@ window.GUARDIAS = {
     {
      "dir": "Cantalobos, 8",
      "tel": "954778722"
+    }
+   ]
+  },
+  "2026-12-13": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Cervantes, 70",
+     "tel": "954770934"
+    }
+   ]
+  },
+  "2026-12-14": {
+   "dia": [
+    {
+     "dir": "Zurbaran, 12",
+     "tel": "954770170"
+    },
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Zurbaran, 12",
+     "tel": "954770170"
     }
    ]
   }
