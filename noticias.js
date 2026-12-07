@@ -6,6 +6,20 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "5 dic, 20.30",
+   "que": "Triduo a la Purísima Concepción (Vera-Cruz), hasta el 7 de diciembre",
+   "donde": "Ermita de San Juan Bautista",
+   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "hasta": "2026-12-07"
+  },
+  {
+   "cuando": "8 dic, 13.00",
+   "que": "Función principal y besamanos de la Purísima (Vera-Cruz)",
+   "donde": "Ermita de San Juan Bautista",
+   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "hasta": "2026-12-08"
+  },
+  {
    "cuando": "Hasta el 9 dic",
    "que": "Inscripción en los cursos de Inserta2 para personas desempleadas",
    "donde": "Ayuntamiento de Coria del Río",
@@ -41,10 +55,24 @@ window.EP = {
    "hasta": "2026-12-12"
   },
   {
+   "cuando": "12 dic",
+   "que": "IX Belén Viviente de la Hermandad de la Vera-Cruz",
+   "donde": "El Cerro",
+   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
+   "hasta": "2026-12-12"
+  },
+  {
    "cuando": "11 a 13 dic",
    "que": "Triduo a María Santísima de Gracia y Esperanza (Hermandad de San José)",
    "donde": "Parroquia de San José",
    "noticia": "san-jose-de-profundis-deja-piedad-2027",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "13 dic",
+   "que": "Fútbol: Coria CF - Rayo Sanluqueño (División de Honor)",
+   "donde": "Estadio Guadalquivir",
+   "noticia": "coria-cf-gana-almodovar-3-0",
    "hasta": "2026-12-13"
   },
   {
@@ -104,6 +132,13 @@ window.EP = {
    "hasta": "2026-12-31"
   },
   {
+   "cuando": "Desde el 9 dic, 9.00 a 14.00",
+   "que": "Inscripción de niños de 4 a 12 años para la Cabalgata de Reyes 2027",
+   "donde": "Oficina de Turismo del Ayuntamiento",
+   "noticia": "cabalgata-reyes-2027-inscripcion-ninos-coria",
+   "hasta": "2027-01-04"
+  },
+  {
    "cuando": "5 ene, 17.00",
    "que": "Cabalgata de los Reyes Magos (salida del Ayuntamiento a las 18.00)",
    "donde": "Cruce de la barca y Ayuntamiento",
@@ -132,34 +167,6 @@ window.EP = {
    "hasta": "2027-01-25"
   },
   {
-   "cuando": "5 dic, 20.30",
-   "que": "Triduo a la Purísima Concepción (Vera-Cruz), hasta el 7 de diciembre",
-   "donde": "Ermita de San Juan Bautista",
-   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
-   "hasta": "2026-12-07"
-  },
-  {
-   "cuando": "8 dic, 13.00",
-   "que": "Función principal y besamanos de la Purísima (Vera-Cruz)",
-   "donde": "Ermita de San Juan Bautista",
-   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
-   "hasta": "2026-12-08"
-  },
-  {
-   "cuando": "12 dic",
-   "que": "IX Belén Viviente de la Hermandad de la Vera-Cruz",
-   "donde": "El Cerro",
-   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "13 dic",
-   "que": "Fútbol: Coria CF - Rayo Sanluqueño (División de Honor)",
-   "donde": "Estadio Guadalquivir",
-   "noticia": "coria-cf-gana-almodovar-3-0",
-   "hasta": "2026-12-13"
-  },
-  {
    "cuando": "6 mar 2027",
    "que": "Concierto de presentación de la Banda de Música de La Puebla del Río, nuevo acompañamiento de la Piedad (Hermandad de San José)",
    "donde": "Por confirmar",
@@ -168,6 +175,98 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa",
+   "sec": "hermandades",
+   "kicker": "Gran Poder",
+   "iso": "2026-12-07",
+   "hora": "23:05",
+   "src": "Hermandad del Gran Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/granpoderdecoria/posts/pfbid0C8md8aLXPUC9pnugXhi2c5zqBDg87kTiq7gwseBkKG7n7kEB5mWB9HTzXH6ujAuDl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal 2027 del Gran Poder de Coria del Río",
+   "sub": "El acto se celebrará el Viernes de Dolores, 19 de marzo, en la casa hermandad; Sosa fue costalero del Señor durante 20 años y hoy forma parte de su equipo de capataces",
+   "caption": "Miembros de la Hermandad del Gran Poder de Coria del Río ante el paso de Nuestro Padre Jesús del Gran Poder, en una de las imágenes publicadas por la hermandad con el anuncio.",
+   "foto": "gran-poder-cronicas-faja-costal-2027-sosa-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder",
+   "claves": [
+    "La Hermandad del Gran Poder de Coria del Río ha elegido a su hermano José Manuel Sosa Rodríguez para las Crónicas de Faja y Costal 2027.",
+    "El acto será el Viernes de Dolores, 19 de marzo de 2027, en la casa hermandad.",
+    "Sosa fue costalero del Gran Poder entre 2003 y 2023 y desde ese año forma parte del equipo de capataces del paso.",
+    "También ha sido costalero del Cautivo de Coria entre 2004 y 2026 y de varias cofradías de Sevilla."
+   ],
+   "body": [
+    "La Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, ha anunciado que su hermano José Manuel Sosa Rodríguez protagonizará las Crónicas de Faja y Costal 2027. La corporación lo ha comunicado este lunes 7 de diciembre en su perfil de Facebook.",
+    "Según el anuncio, Sosa será el encargado de «poner voz y alma» a este acto, que se celebrará el próximo Viernes de Dolores en la casa hermandad. En el calendario de 2027, con el Domingo de Resurrección el 28 de marzo, el Viernes de Dolores cae el 19 de marzo. La hermandad todavía no ha difundido la hora.",
+    "## Dos décadas bajo el Gran Poder",
+    "La hermandad presenta a Sosa como una persona ligada a las trabajaderas desde hace más de veinte años. Fue costalero de Nuestro Padre Jesús del Gran Poder durante dos décadas, entre 2003 y 2023. Ese último año pasó a formar parte del equipo de capataces del paso, junto a Miguel Ángel González.",
+    "En Coria también ha cargado durante más de veinte años a Nuestro Padre Jesús Cautivo, entre 2004 y 2026, y sus inicios fueron en el misterio de la Hermandad de San José, según detalla la publicación.",
+    "Su trayectoria sale además del municipio. En Sevilla ha sido costalero de Nuestra Señora del Rosario, de la Hermandad de Monte-Sión, y de Nuestra Señora del Socorro, de la Hermandad del Amor. La hermandad añade que formará parte de la cuadrilla fundacional de Nuestra Señora de la Salud, de la Hermandad del Santo Ángel.",
+    "## Nueva Junta de Gobierno",
+    "El anuncio llega una semana después de que la nueva Junta de Gobierno del Gran Poder jurara sus cargos. La ceremonia se celebró el <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>sábado 28 de noviembre</a> y abrió el mandato 2026-2030, según ha recordado la propia hermandad en sus redes.",
+    "Otras cofradías de Coria también preparan ya la Cuaresma. El Cautivo, donde Sosa ha sido costalero hasta este año, ha fijado el <a href='#cautivo-iguala-ensayos-costaleros-2027'>calendario de igualá y ensayos de sus cuadrillas</a> para 2027.",
+    "<span class='howto'><b>Crónicas de Faja y Costal 2027.</b> Viernes de Dolores, 19 de marzo de 2027, en la casa hermandad del Gran Poder de Coria del Río. Protagonista: José Manuel Sosa Rodríguez. Hora: por confirmar.</span>"
+   ],
+   "seo": [
+    "gran-poder-coria-cronicas-faja-costal-2027-sosa",
+    "Crónicas de Faja y Costal 2027 del Gran Poder de Coria",
+    "José Manuel Sosa Rodríguez, costalero del Gran Poder de Coria del Río durante 20 años, protagonizará las Crónicas de Faja y Costal el 19 de marzo de 2027.",
+    [
+     "Hermandad del Gran Poder",
+     "Crónicas de Faja y Costal",
+     "José Manuel Sosa Rodríguez",
+     "costaleros",
+     "Viernes de Dolores",
+     "Semana Santa 2027"
+    ]
+   ]
+  },
+  {
+   "id": "cabalgata-reyes-2027-inscripcion-ninos-coria",
+   "sec": "cultura",
+   "kicker": "Cabalgata de Reyes",
+   "iso": "2026-12-07",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1478692064393459&set=a.413911467538196",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río abre el 9 de diciembre la inscripción de niños de 4 a 12 años para la Cabalgata de Reyes 2027",
+   "sub": "Las solicitudes se recogen en la Oficina de Turismo del Ayuntamiento, de 9.00 a 14.00; la Cabalgata recorrerá Coria el 5 de enero",
+   "caption": "Cartel del Ayuntamiento de Coria del Río que anuncia la inscripción de niños y niñas para la Cabalgata de Reyes 2027.",
+   "foto": "cabalgata-reyes-2027-inscripcion-ninos-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río abre el miércoles 9 de diciembre la inscripción de niños y niñas para participar en la Cabalgata de Reyes 2027.",
+    "Pueden apuntarse menores de entre 4 y 12 años en la Oficina de Turismo del Ayuntamiento, de 9.00 a 14.00.",
+    "La Cabalgata será el martes 5 de enero, con salida a las 18.00 desde el Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río abrirá el miércoles 9 de diciembre la inscripción para que niños y niñas de entre 4 y 12 años participen en la Cabalgata de Reyes Magos de 2027. Así lo ha anunciado este lunes 7 de diciembre en su perfil de Facebook.",
+    "Las inscripciones se harán de forma presencial en la Oficina de Turismo del Ayuntamiento, en horario de 9.00 a 14.00. El Ayuntamiento invita a las familias a que sus hijos vivan la Cabalgata desde dentro, como parte del cortejo.",
+    "El cartel no indica cuántas plazas hay, cuándo termina el plazo ni si la participación tiene algún coste. Tampoco detalla qué papel tendrán los menores en el desfile.",
+    "## La Cabalgata, el 5 de enero",
+    "La Cabalgata es la última cita de la <a href='#programacion-navidad-coria-2026'>programación de Navidad del Ayuntamiento</a>, que reúne una veintena de actividades desde el 2 de diciembre. El cartel municipal fija dos horas para el martes 5 de enero: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
+    "Antes llegarán otras citas con los Reyes Magos como protagonistas. Sus Majestades se presentarán el domingo 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella, y los niños podrán entregarles sus cartas el lunes 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento. El Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30.",
+    "Las hermandades también tienen sus propias citas para los más pequeños. El Cautivo recibirá al <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>Cartero Real en su zambombá del 26 de diciembre</a>.",
+    "<span class='howto'><b>Inscripción para la Cabalgata de Reyes 2027.</b> Quién: niños y niñas de 4 a 12 años. Desde cuándo: miércoles 9 de diciembre. Dónde: Oficina de Turismo del Ayuntamiento de Coria del Río. Horario: de 9.00 a 14.00. Cabalgata: martes 5 de enero, salida a las 18.00 desde el Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "cabalgata-reyes-2027-coria-inscripcion-ninos",
+    "Cabalgata de Reyes 2027 en Coria: inscripción de niños",
+    "Coria del Río abre el 9 de diciembre la inscripción para que niños de 4 a 12 años salgan en la Cabalgata de Reyes 2027, en la Oficina de Turismo.",
+    [
+     "Cabalgata de Reyes",
+     "Reyes Magos",
+     "Navidad 2026",
+     "Oficina de Turismo",
+     "inscripción",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
   {
    "id": "san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027",
    "sec": "hermandades",
