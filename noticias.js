@@ -6,13 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "8 dic, 13.00",
-   "que": "Función principal y besamanos de la Purísima (Vera-Cruz)",
-   "donde": "Ermita de San Juan Bautista",
-   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
-   "hasta": "2026-12-08"
-  },
-  {
    "cuando": "Hasta el 9 dic",
    "que": "Inscripción en los cursos de Inserta2 para personas desempleadas",
    "donde": "Ayuntamiento de Coria del Río",
@@ -175,6 +168,53 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "vera-cruz-funcion-principal-purisima-2026-homilia",
+   "sec": "hermandades",
+   "kicker": "Purísima Concepción",
+   "iso": "2026-12-08",
+   "hora": "22:57",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=APSC2KyuTuo&t=24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Vera-Cruz celebra la función de la Purísima y Antonio Santos pide a los hermanos «ser una bendición»",
+   "sub": "Tras la misa del 8 de diciembre, la Purísima Concepción quedó en besamanos y la hermandad llevó su ofrenda floral al Simpecado del Rocío de Coria",
+   "caption": "El párroco Antonio Santos Moreno, ante el altar de la Ermita de San Juan Bautista durante la función principal de la Purísima Concepción, el 8 de diciembre.",
+   "foto": "vera-cruz-funcion-purisima-2026-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "La Hermandad de la Vera-Cruz de Coria del Río celebró el 8 de diciembre la función principal de instituto en honor de la Purísima Concepción, en la Ermita de San Juan Bautista.",
+    "Ofició la misa el párroco de Santa María de la Estrella y director espiritual de la hermandad, Antonio Santos Moreno, que centró la homilía en la fraternidad entre los hermanos.",
+    "Tras la función, la imagen quedó expuesta en besamanos y la hermandad hizo su tradicional ofrenda floral al Simpecado de la Hermandad del Rocío de Coria."
+   ],
+   "body": [
+    "La Hermandad de la Vera-Cruz de Coria del Río celebró este martes 8 de diciembre, festividad de la Inmaculada, la misa de función principal de instituto en honor de su titular mariana, la Purísima Concepción, en la Ermita de San Juan Bautista, en el Cerro. La función cerró los cultos que la cofradía había dedicado a la Virgen desde el sábado 5.",
+    "Presidió la eucaristía el párroco de Santa María de la Estrella y director espiritual de la hermandad, Antonio Santos Moreno, que también había predicado el <a href='#vera-cruz-triduo-purisima-concepcion-2026-belen-viviente'>triduo de los días 5, 6 y 7 de diciembre</a>. La misa se celebró a los pies del Santísimo Cristo de la Vera-Cruz, con la Purísima en el altar, vestida con su manto celeste.",
+    "## Una homilía sobre la fraternidad",
+    "Santos dedicó buena parte de la homilía a la convivencia dentro de la hermandad. Partió de la pregunta que Dios dirige a Adán en el libro del Génesis, «¿dónde estás?», y la trasladó a los presentes, tanto a título personal como a la corporación. «La Inmaculada es la respuesta de Dios a las heridas de nuestra humanidad», dijo, y repitió la frase «porque quiero que se quede».",
+    "El sacerdote enumeró gestos concretos que, a su juicio, deben acompañar al culto: perdonar, recomponer la relación entre hermanos rota por una palabra o una mirada que juzga, acoger al que se siente apartado y renunciar a «querer llevar la razón» para buscar el bien común. Pidió que esa fraternidad no se quede «de puertas para dentro» y se vea también al salir de la ermita.",
+    "En la homilía se dirigió expresamente a la Junta de Gobierno, a los grupos auxiliares, al grupo joven y al coro que acompañó la función. A todos les propuso hacerse la misma pregunta: «¿Soy una bendición para aquellos con quienes comparto el camino en esta hermandad?». «Aquí se viene para ser mejores», resumió.",
+    "## Besamanos y ofrenda al Rocío",
+    "Según ha publicado la Vera-Cruz en su perfil de Facebook, al terminar la función la Purísima Concepción quedó expuesta en solemne besamanos. Después, los hermanos acudieron a la tradicional ofrenda floral al Simpecado de la Hermandad del Rocío de Coria. La hermandad rociera ha compartido también el encuentro en sus redes y lo ha presentado como el día en que Coria «se acerca a la Vera Cruz para encontrarse con María».",
+    "La Hermandad de la Soledad felicitó igualmente a la Vera-Cruz en sus redes por la onomástica de su titular. El nombre completo de la cofradía del Cerro es Humilde y Antigua Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Vera-Cruz, Purísima Concepción de María Santísima y San Juan Bautista.",
+    "La próxima cita de la hermandad es su IX Belén Viviente, el sábado 12 de diciembre en el Cerro, con entradas de 5 euros para adultos, consumición incluida, y de 1 euro para niños de hasta 12 años.",
+    "<span class='howto'><b>Próxima cita de la Vera-Cruz.</b> IX Belén Viviente: sábado 12 de diciembre, desde las 11.30, en el Cerro (Ermita de San Juan Bautista). Entradas: 5 euros adultos, con consumición, y 1 euro niños hasta 12 años, en la Floristería Nuestra Señora de la Estrella, la Tintorería Merche y La Victoria Joyas.</span>"
+   ],
+   "seo": [
+    "vera-cruz-funcion-principal-purisima-coria-2026",
+    "Función de la Purísima de la Vera-Cruz en Coria del Río",
+    "La Vera-Cruz de Coria del Río celebró el 8 de diciembre la función de la Purísima en el Cerro, con besamanos y ofrenda floral al Simpecado del Rocío.",
+    [
+     "Hermandad de la Vera-Cruz",
+     "Purísima Concepción",
+     "Inmaculada",
+     "Antonio Santos Moreno",
+     "Hermandad del Rocío de Coria",
+     "Ermita de San Juan Bautista"
+    ]
+   ]
+  },
   {
    "id": "policia-nacional-consejos-seguridad-navidad-coria-2026",
    "sec": "coria",
