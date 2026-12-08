@@ -1,17 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "5 dic, 20.30",
-   "que": "Triduo a la Purísima Concepción (Vera-Cruz), hasta el 7 de diciembre",
-   "donde": "Ermita de San Juan Bautista",
-   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
-   "hasta": "2026-12-07"
-  },
   {
    "cuando": "8 dic, 13.00",
    "que": "Función principal y besamanos de la Purísima (Vera-Cruz)",
@@ -24,6 +17,13 @@ window.EP = {
    "que": "Inscripción en los cursos de Inserta2 para personas desempleadas",
    "donde": "Ayuntamiento de Coria del Río",
    "noticia": "inserta2-inscripcion-cursos-desempleados-9-diciembre",
+   "hasta": "2026-12-09"
+  },
+  {
+   "cuando": "9 dic, 20.30",
+   "que": "Charla «¿Y ahora qué? Volver al amor primero» (Hermandad de la Borriquita)",
+   "donde": "Salones parroquiales",
+   "noticia": "borriquita-charla-y-ahora-que-9-diciembre",
    "hasta": "2026-12-09"
   },
   {
@@ -175,6 +175,97 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "policia-nacional-consejos-seguridad-navidad-coria-2026",
+   "sec": "coria",
+   "kicker": "Seguridad en Navidad",
+   "iso": "2026-12-08",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid026jt7vi84BLx9UsJChYUqkPJsZR1ccghHuv1ESDKGbAHpUuE48sWq45ojKshKXbj8l",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Policía Nacional difunde en Coria del Río sus consejos de seguridad para la Navidad de 2026",
+   "sub": "El Ayuntamiento comparte las recomendaciones sobre robos, compras por internet y reuniones, y anima a descargar la aplicación AlertCops",
+   "caption": "Cartel de la Policía Nacional con los consejos de seguridad para la Navidad de 2026 en Coria del Río.",
+   "foto": "navidad-seguridad-policia-nacional-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río ha difundido el 7 de diciembre los consejos de seguridad para la Navidad del Área de Participación Ciudadana de la Policía Nacional.",
+    "Las recomendaciones se refieren a la vivienda y el coche, las compras en tiendas y por internet, las reuniones y el aviso de actividades sospechosas.",
+    "La Policía Nacional asegura que intensifica su presencia en estas fechas y recomienda la aplicación AlertCops."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha difundido este lunes 7 de diciembre los consejos de seguridad para la Navidad que ha preparado el Área de Participación Ciudadana de la Policía Nacional. Según ha publicado el Ayuntamiento en su perfil de Facebook, el objetivo es que los vecinos pasen las fiestas con tranquilidad.",
+    "Las recomendaciones van en un cartel titulado «Navidad Coria del Río 2026» y se agrupan en cinco apartados: la vivienda y el coche antes de las fechas señaladas, las reuniones de amigos y de empresa, las compras en tiendas, las compras por internet y el aviso de actividades sospechosas.",
+    "## Robos y compras",
+    "Para evitar robos, la Policía Nacional pide cerrar bien puertas y ventanas antes de salir de casa y no dejar objetos de valor a la vista dentro del coche. En las compras en tiendas aconseja ir a establecimientos seguros, no llevar mucho dinero en efectivo y pagar con tarjeta de crédito o débito cuando sea posible.",
+    "En las compras por internet recomienda usar páginas fiables, revisar las políticas de devolución, comprobar que el vendedor es quien dice ser y desconfiar de las ofertas demasiado buenas para ser verdad.",
+    "## Reuniones y avisos",
+    "Para las cenas y fiestas de estas semanas, el cuerpo pide un comportamiento responsable, sobre todo con el alcohol, y no perder de vista las pertenencias. El cartel incluye un icono que recuerda que no se debe conducir después de beber.",
+    "Si un vecino ve algo extraño en su barrio, la recomendación es comunicarlo cuanto antes a las autoridades. La Policía Nacional afirma que intensifica su presencia en estas fechas y recomienda descargar AlertCops, la aplicación que permite avisar de incidencias a las Fuerzas y Cuerpos de Seguridad del Estado.",
+    "El Ayuntamiento acompaña la difusión con un agradecimiento a los cuerpos de seguridad y un llamamiento a la prevención y a la colaboración vecinal durante la <a href='#programacion-navidad-coria-2026'>programación de Navidad</a>, que incluye el 19 de diciembre el sorteo de la campaña comercial <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>«Navidad a todo Río»</a>.",
+    "<span class='howto'><b>Teléfonos útiles.</b> Emergencias: 112. Policía Nacional: 091. La aplicación AlertCops es gratuita y se descarga en las tiendas de aplicaciones de Android e iOS.</span>"
+   ],
+   "seo": [
+    "consejos-seguridad-navidad-policia-nacional-coria-del-rio",
+    "Consejos de seguridad en Navidad en Coria del Río",
+    "La Policía Nacional y el Ayuntamiento de Coria del Río difunden consejos para evitar robos y estafas en Navidad y recomiendan la aplicación AlertCops.",
+    [
+     "Policía Nacional",
+     "seguridad ciudadana",
+     "Navidad 2026",
+     "AlertCops",
+     "estafas en internet",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ],
+   "hora": "08:06"
+  },
+  {
+   "id": "borriquita-charla-y-ahora-que-9-diciembre",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Borriquita",
+   "iso": "2026-12-08",
+   "src": "Hermandad de la Borriquita de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1591591826343812&set=a.465813672254972",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Borriquita de Coria del Río convoca el 9 de diciembre la charla «¿Y ahora qué? Volver al amor primero»",
+   "sub": "El encuentro, a las 20.30 en los salones parroquiales, invita a pensar cómo quieren los hermanos que sea la hermandad dentro de 25 años",
+   "caption": "Cartel de la charla «¿Y ahora qué? Volver al amor primero», con una fotografía en blanco y negro del paso del Cristo de la Salud.",
+   "foto": "borriquita-charla-y-ahora-que-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Borriquita de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Borriquita de Coria del Río celebra el miércoles 9 de diciembre, a las 20.30, la charla «¿Y ahora qué? Volver al amor primero».",
+    "Será en los salones parroquiales y propone pensar cómo debe ser la hermandad dentro de 25 años.",
+    "La cita llega después del XXV aniversario del Cristo de la Salud, celebrado el 22 de noviembre."
+   ],
+   "body": [
+    "La Hermandad de la Borriquita de Coria del Río celebrará el miércoles 9 de diciembre, a las 20.30, la charla «¿Y ahora qué? Volver al amor primero» en los salones parroquiales. La hermandad la ha anunciado en su perfil de Facebook como un encuentro para reflexionar sobre su futuro.",
+    "Según la convocatoria, la charla propone «parar, mirar hacia atrás» y volver a lo esencial, a lo que une a los hermanos. La idea es pensar juntos cómo quieren que sea la hermandad dentro de 25 años y qué tienen que hacer hoy para llegar a ese punto.",
+    "La hermandad no ha dicho quién dirigirá el encuentro. La publicación lleva las etiquetas #Juventud y #SaludyVictoria, esta última en referencia a sus titulares, el Santísimo Cristo de la Salud y María Santísima de la Victoria.",
+    "## Después del aniversario del Cristo de la Salud",
+    "La convocatoria llega pocas semanas después de que la Borriquita <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>celebrara el 22 de noviembre los 25 años</a> de la llegada a Coria del Cristo de la Salud en su Sagrada Entrada en Jerusalén, con una misa en la Parroquia de San José. La charla mira ahora a los próximos 25 años.",
+    "A finales de noviembre la hermandad celebró además el <a href='#borriquita-besamanos-virgen-victoria-2026'>besamanos de María Santísima de la Victoria</a> en Santa María de la Estrella, el sábado 28 y el domingo 29, primer domingo de Adviento.",
+    "El cartel de la charla reproduce en blanco y negro una fotografía del paso del Cristo de la Salud, rodeado de público, ante la fachada encalada de un templo con espadaña.",
+    "<span class='howto'><b>Charla «¿Y ahora qué?».</b> Miércoles 9 de diciembre, a las 20.30. Salones parroquiales. Organiza la Hermandad de la Borriquita de Coria del Río. Contacto: secretaria@borriquitadecoria.es y 693 71 43 36.</span>"
+   ],
+   "seo": [
+    "borriquita-coria-charla-y-ahora-que-9-diciembre",
+    "La Borriquita de Coria convoca la charla «¿Y ahora qué?»",
+    "La Hermandad de la Borriquita de Coria del Río reúne el 9 de diciembre a las 20.30 a sus hermanos para pensar cómo será la hermandad dentro de 25 años.",
+    [
+     "Hermandad de la Borriquita",
+     "Cristo de la Salud",
+     "Virgen de la Victoria",
+     "cofradías de Coria",
+     "charla cofrade"
+    ]
+   ],
+   "hora": "08:06"
+  },
   {
    "id": "gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa",
    "sec": "hermandades",
