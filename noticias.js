@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -168,6 +168,49 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "proteccion-civil-coria-dia-voluntariado-2026",
+   "sec": "coria",
+   "kicker": "Protección Civil",
+   "iso": "2026-12-09",
+   "hora": "08:02",
+   "src": "Voluntarios Protección Civil de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/2428060228108955/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Los voluntarios de Protección Civil de Coria del Río celebran su día con el alcalde y la delegada Lora",
+   "sub": "La agrupación entregó reconocimientos a sus miembros en una convivencia el 5 de diciembre y agradeció su apoyo a cuatro empresas locales",
+   "caption": "Voluntarios de Protección Civil de Coria del Río, con el alcalde, Modesto González Márquez, y la delegada María José Lora, en la convivencia del 5 de diciembre.",
+   "foto": "proteccion-civil-dia-voluntariado-2026-of.jpg",
+   "fotocredito": "Facebook de Voluntarios Protección Civil de Coria del Río",
+   "claves": [
+    "La Agrupación de Voluntarios de Protección Civil de Coria del Río celebró el sábado 5 de diciembre el Día Internacional del Voluntariado con una convivencia.",
+    "Asistieron el alcalde, Modesto González Márquez, y la delegada municipal María José Lora, y los voluntarios recibieron reconocimientos.",
+    "La agrupación dio las gracias a cuatro empresas que colaboran con ella: Transporte Joaquín de los Santos, Bozeto Creativo, Almacon La Estrella y Rafael Llano."
+   ],
+   "body": [
+    "La Agrupación de Voluntarios de Protección Civil de Coria del Río celebró el sábado 5 de diciembre el Día Internacional del Voluntariado con una convivencia entre sus miembros, a la que asistieron el alcalde, Modesto González Márquez, y la delegada municipal María José Lora, según ha publicado la propia agrupación en su perfil de Facebook.",
+    "El vídeo difundido por los voluntarios muestra la entrega de reconocimientos en papel y de bolsas de regalo a los miembros de la agrupación, uno a uno, en presencia del alcalde y de la delegada. La jornada terminó con una foto de grupo. La publicación no detalla cuántos voluntarios recibieron el reconocimiento ni dónde se celebró el encuentro.",
+    "## Cuatro empresas colaboradoras",
+    "En el mismo mensaje, la agrupación agradeció su apoyo a cuatro empresas: Transporte Joaquín de los Santos, Bozeto Creativo, Almacon La Estrella y Rafael Llano Proyectos de Construcción. En la imagen de agradecimiento que cierra el vídeo, Protección Civil afirma que la colaboración de estas firmas hace posible «el desarrollo de nuestra agrupación».",
+    "El Día Internacional del Voluntariado se celebra cada 5 de diciembre desde que lo aprobó la Asamblea General de Naciones Unidas en 1985. Esa misma mañana, la agrupación coriana publicó un mensaje dirigido a sus miembros en el que se define como «una familia naranja», en alusión al color de su uniforme, y asegura que lo que une a sus miembros es «el corazón que nos mueve».",
+    "## Una semana de servicios",
+    "Un día después de la convivencia, el domingo 6 de diciembre, los voluntarios acompañaron a las bandas en los <a href='#dia-constitucion-coria-2026-pasacalles-san-lucas-gran-poder'>pasacalles del Día de la Constitución</a> por las calles del municipio. El martes 8, la agrupación difundió también en sus redes los <a href='#policia-nacional-consejos-seguridad-navidad-coria-2026'>consejos de seguridad de la Policía Nacional para la Navidad</a>.",
+    "<span class='howto'><b>Protección Civil de Coria del Río.</b> Sede: calle Pisuerga, s/n. Teléfono: 628 71 40 90. Correo electrónico: proteccioncivil@coriadelrio.es.</span>"
+   ],
+   "seo": [
+    "proteccion-civil-coria-dia-voluntariado-2026",
+    "Protección Civil de Coria del Río celebra el Voluntariado",
+    "Los voluntarios de Protección Civil de Coria del Río celebraron el 5 de diciembre el Día del Voluntariado con el alcalde y recibieron reconocimientos.",
+    [
+     "Protección Civil de Coria del Río",
+     "Día Internacional del Voluntariado",
+     "Modesto González Márquez",
+     "María José Lora",
+     "voluntariado"
+    ]
+   ]
+  },
   {
    "id": "vera-cruz-funcion-principal-purisima-2026-homilia",
    "sec": "hermandades",
