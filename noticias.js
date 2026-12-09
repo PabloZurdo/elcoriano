@@ -6,20 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "Hasta el 9 dic",
-   "que": "Inscripción en los cursos de Inserta2 para personas desempleadas",
-   "donde": "Ayuntamiento de Coria del Río",
-   "noticia": "inserta2-inscripcion-cursos-desempleados-9-diciembre",
-   "hasta": "2026-12-09"
-  },
-  {
-   "cuando": "9 dic, 20.30",
-   "que": "Charla «¿Y ahora qué? Volver al amor primero» (Hermandad de la Borriquita)",
-   "donde": "Salones parroquiales",
-   "noticia": "borriquita-charla-y-ahora-que-9-diciembre",
-   "hasta": "2026-12-09"
-  },
-  {
    "cuando": "10 dic, 16.30",
    "que": "«Navidad en tu barrio»",
    "donde": "El Lucero (zona del mercadillo)",
@@ -62,11 +48,18 @@ window.EP = {
    "hasta": "2026-12-13"
   },
   {
-   "cuando": "13 dic",
+   "cuando": "13 dic, 12.00",
    "que": "Fútbol: Coria CF - Rayo Sanluqueño (División de Honor)",
    "donde": "Estadio Guadalquivir",
-   "noticia": "coria-cf-gana-almodovar-3-0",
+   "noticia": "coria-cf-gana-aroche-2-4",
    "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "14 a 16 dic, desde las 18.00",
+   "que": "Cuestación solidaria «Rocío de Esperanza» para comprar juguetes (Hermandad del Rocío)",
+   "donde": "Calles de Coria del Río (recorrido por anunciar)",
+   "noticia": "rocio-coria-recogida-juguetes-rocio-de-esperanza-2026",
+   "hasta": "2026-12-16"
   },
   {
    "cuando": "18 dic",
@@ -101,6 +94,13 @@ window.EP = {
    "que": "XII Zambombá y visita del Cartero Real del Cautivo",
    "donde": "Calle Guadiamar",
    "noticia": "cautivo-zambomba-cartero-real-26-diciembre-2026",
+   "hasta": "2026-12-26"
+  },
+  {
+   "cuando": "26 dic",
+   "que": "Gran recogida de juguetes «Rocío de Esperanza»",
+   "donde": "Capilla de la Hermandad del Rocío",
+   "noticia": "rocio-coria-recogida-juguetes-rocio-de-esperanza-2026",
    "hasta": "2026-12-26"
   },
   {
@@ -168,6 +168,194 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "iso": "2026-12-09",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "id": "coria-cf-gana-aroche-2-4",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122104206141570402&set=pcb.122104218717570402",
+   "title": "El Coria CF remonta en Aroche y gana 2-4 con goles de Gonzalo, Julio, Sarmiento Jr. y Arana",
+   "sub": "El equipo ribereño encadena dos victorias en cuatro días y recibe el domingo 13 al Rayo Sanluqueño en el Estadio Guadalquivir",
+   "caption": "Once inicial del Coria CF antes del partido ante el Aroche CF en el estadio Nuevo San Mamés de Aroche (Huelva).",
+   "foto": "coria-cf-aroche-2-4-of.jpg",
+   "fotocredito": "Facebook del Coria CF (foto de Llano Sosa)",
+   "claves": [
+    "El Coria CF ganó 2-4 al Aroche CF el martes 8 de diciembre en el estadio Nuevo San Mamés de Aroche (Huelva), en la jornada 15 de la División de Honor Sénior.",
+    "El Aroche se adelantó de penalti y el Coria CF empató antes del descanso; en la segunda parte marcaron Julio, Sarmiento Jr. y Arana.",
+    "Con esta victoria y la del sábado ante el Almodóvar del Río, el Coria CF suma seis puntos en cuatro días y llega a 25.",
+    "El próximo partido es el domingo 13 de diciembre a las 12.00 ante el Rayo Sanluqueño en el Estadio Guadalquivir."
+   ],
+   "body": [
+    "El Coria CF ganó 2-4 al Aroche CF el martes 8 de diciembre en el estadio Nuevo San Mamés de Aroche (Huelva), en un partido de la jornada 15 de la División de Honor Sénior jugado al mediodía del festivo de la Inmaculada. El equipo de Coria del Río remontó un 1-0 inicial, según ha publicado el club en su perfil de Facebook.",
+    "El Coria CF resumió el encuentro como un «gran partido del conjunto ribereño, que volteó el marcador en la segunda mitad». Este miércoles 9 de diciembre ha difundido además una galería de fotos del partido, firmada por Llano Sosa.",
+    "## Un 1-0 de penalti y la remontada",
+    "El Aroche abrió el marcador con un penalti en la primera parte. El Coria CF respondió casi de inmediato con un gol de Gonzalo, que dejó el 1-1 antes del descanso, según el relato del partido que han difundido los dos clubes.",
+    "En la segunda mitad el equipo ribereño se puso por delante con un gol de Julio y amplió la ventaja con otro de Sarmiento Jr. (1-3). El Aroche recortó distancias (2-3), pero Arana cerró el partido en el minuto 73 con el 2-4, según la narración del Coria CF en sus redes.",
+    "Sarmiento Jr. ha marcado en sus dos primeros partidos con el Coria CF, como ha destacado el propio club. El delantero llegó a finales de noviembre y también anotó el sábado en el <a href='#coria-cf-gana-almodovar-3-0'>3-0 al Almodóvar del Río</a>.",
+    "## Seis puntos en cuatro días",
+    "La victoria en Aroche cierra una semana con dos partidos de liga. El sábado 5 de diciembre, el Coria CF había ganado 3-0 en el Estadio Guadalquivir y había llegado a 22 puntos. Con los tres de Aroche, suma 25.",
+    "El club ha pedido a su afición que acuda al estadio el domingo 13 de diciembre, cuando el Coria CF recibe al Rayo Sanluqueño a las 12.00 en el Estadio Guadalquivir. El Aroche juega ese mismo domingo en Las Cabezas de San Juan ante el CD Cabecense.",
+    "<span class='howto'><b>Resultado.</b> Aroche CF 2 - Coria CF 4. División de Honor Sénior, jornada 15. Martes 8 de diciembre, estadio Nuevo San Mamés (Aroche, Huelva). Goles del Coria CF: Gonzalo, Julio, Sarmiento Jr. y Arana (73'). <b>Próximo partido:</b> domingo 13 de diciembre, 12.00, Coria CF - Rayo Sanluqueño, en el Estadio Guadalquivir.</span>"
+   ],
+   "seo": [
+    "coria-cf-gana-aroche-2-4-division-honor",
+    "Coria CF gana 2-4 en Aroche y suma 25 puntos en Honor",
+    "El Coria CF remonta y gana 2-4 al Aroche CF con goles de Gonzalo, Julio, Sarmiento Jr. y Arana; el domingo 13 recibe al Rayo Sanluqueño en Coria.",
+    [
+     "Coria CF",
+     "Aroche CF",
+     "División de Honor Sénior",
+     "Sarmiento Jr.",
+     "Rayo Sanluqueño",
+     "Estadio Guadalquivir"
+    ]
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "id": "psoe-enmienda-axsi-antiguo-ambulatorio-avenida-andalucia",
+   "sec": "politica",
+   "kicker": "Antiguo ambulatorio",
+   "src": "PSOE de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1007755085253321/",
+   "title": "El PSOE acusa a AxSí de suprimir en el pleno la vuelta del antiguo ambulatorio de Coria a uso sanitario",
+   "sub": "Los socialistas sostienen que el gobierno local presentó una enmienda para quitar ese punto de su moción y que prefiere destinar el edificio a oficinas",
+   "caption": "Pleno municipal de Coria del Río de diciembre, en una imagen del vídeo difundido por el PSOE.",
+   "foto": "psoe-ambulatorio-avenida-andalucia-pleno-of.jpg",
+   "fotocredito": "Facebook del PSOE de Coria del Río",
+   "claves": [
+    "El PSOE de Coria del Río afirma que Andalucía por Sí presentó en el pleno del 3 de diciembre una enmienda para suprimir el punto de su moción que pedía recuperar el antiguo ambulatorio Virgen de la Estrella I.",
+    "Según los socialistas, el alcalde, Modesto González Márquez, quiere convertir ese edificio de la avenida de Andalucía en oficinas.",
+    "El PSOE lo ha difundido este miércoles 9 de diciembre en un vídeo en su perfil de Facebook con imágenes del pleno."
+   ],
+   "body": [
+    "El PSOE de Coria del Río acusa al gobierno municipal de Andalucía por Sí (AxSí) de haber suprimido en el pleno del jueves 3 de diciembre el punto de su moción sanitaria que pedía devolver el antiguo ambulatorio Virgen de la Estrella I, en la avenida de Andalucía, a uso sanitario. Lo ha publicado este miércoles 9 de diciembre en su perfil de Facebook.",
+    "Según el partido, la respuesta de AxSí y del alcalde, Modesto González Márquez, fue «presentar una enmienda para suprimir ese punto». Los socialistas sostienen que el gobierno local sigue «empeñado en levantar un edificio de oficinas» en ese espacio, una intención que ya habían denunciado antes del pleno.",
+    "## Un centro de atención primaria en el antiguo ambulatorio",
+    "El PSOE explica que su portavoz municipal, David Díaz García, defendió en el pleno una batería de propuestas sobre sanidad pública. La principal era mantener un centro de atención primaria en el antiguo Virgen de la Estrella I, un edificio que, en palabras del partido, los vecinos «conocen, necesitan y reclaman».",
+    "La publicación va acompañada de un vídeo de unos 50 segundos con imágenes del pleno. En el texto, el partido pregunta a sus seguidores si el edificio debe volver a ser centro de salud o convertirse en oficinas y les pide que compartan el mensaje.",
+    "La moción, que El Coriano <a href='#psoe-mocion-sanidad-ambulatorio-pleno-diciembre-2026'>recogió el 5 de diciembre</a>, incluía también la reforma urgente del centro de salud Virgen de la Estrella II, plantillas completas en ese centro y en el de Blas Infante, una unidad oncológica comarcal en Coria, una solución a los fallos del cribado de cáncer de mama, menos listas de espera y una mesa municipal de seguimiento sanitario. La nueva publicación del PSOE no detalla qué pasó con esos otros puntos en la votación.",
+    "## Competencias y mayoría",
+    "Los centros de salud y sus plantillas dependen de la Junta de Andalucía, a través del Servicio Andaluz de Salud (SAS). Andalucía por Sí gobierna el Ayuntamiento con mayoría absoluta y Modesto González Márquez es alcalde desde 2013.",
+    "El PSOE, que presentará a David Díaz García como candidato a la Alcaldía en las elecciones municipales de mayo de 2027, afirma que seguirá defendiendo «cada recurso sanitario» del municipio. Andalucía por Sí no ha publicado en sus redes ninguna valoración sobre la enmienda.",
+    "<span class='howto'>Qué dice el PSOE · En el pleno ordinario del 3 de diciembre de 2026, AxSí presentó una enmienda para suprimir el punto de su moción que pedía mantener un centro de atención primaria en el antiguo ambulatorio Virgen de la Estrella I (avenida de Andalucía). Fuente: publicación del PSOE de Coria del Río en Facebook del 9 de diciembre.</span>"
+   ],
+   "seo": [
+    "psoe-axsi-enmienda-antiguo-ambulatorio-coria",
+    "PSOE acusa a AxSí de frenar el antiguo ambulatorio de Coria",
+    "El PSOE de Coria del Río afirma que AxSí suprimió con una enmienda su petición de devolver el antiguo ambulatorio Virgen de la Estrella I a uso sanitario.",
+    [
+     "PSOE de Coria del Río",
+     "Andalucía por Sí",
+     "Modesto González Márquez",
+     "David Díaz García",
+     "Virgen de la Estrella I",
+     "pleno municipal",
+     "sanidad pública"
+    ]
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "id": "rocio-coria-recogida-juguetes-rocio-de-esperanza-2026",
+   "sec": "hermandades",
+   "kicker": "Navidad solidaria",
+   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1620137660152944&set=a.563578432475544",
+   "encuadre": "contain",
+   "title": "El Rocío de Coria del Río recorrerá las calles del 14 al 16 de diciembre para recoger juguetes para niños",
+   "sub": "La campaña «Rocío de Esperanza» acepta juguetes nuevos y no bélicos y donativos, y cerrará con una gran recogida el 26 de diciembre en la capilla",
+   "caption": "Cartel de la campaña «Rocío de Esperanza» de la Hermandad del Rocío de Coria del Río.",
+   "foto": "rocio-coria-recogida-juguetes-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
+   "claves": [
+    "La Hermandad del Rocío de Coria del Río hará una cuestación por las calles los días 14, 15 y 16 de diciembre, a partir de las 18.00, para comprar juguetes a niños que los necesitan.",
+    "Se pueden donar juguetes nuevos y no bélicos o dinero, en la calle, en la capilla de la hermandad o por Bizum.",
+    "La campaña, organizada por la Diputación de Caridad, se llama «Rocío de Esperanza» y tiene como lema «Reto 50 ilusiones».",
+    "La gran recogida será el sábado 26 de diciembre en la capilla de la hermandad."
+   ],
+   "body": [
+    "La Hermandad del Rocío de Coria del Río saldrá a la calle los días 14, 15 y 16 de diciembre, a partir de las 18.00, con huchas y acompañamiento de tamborileros para recoger donativos con los que comprar juguetes a niños de familias con pocos recursos. Lo ha anunciado este miércoles 9 de diciembre en su perfil de Facebook.",
+    "La campaña se llama «Rocío de Esperanza. Ningún niño sin juguete» y la organiza la Diputación de Caridad de la hermandad. El cartel lleva el lema «Reto 50 ilusiones». Según la hermandad, todo lo que se recaude en la cuestación se destinará íntegramente a comprar juguetes.",
+    "## Cuatro formas de colaborar",
+    "Quien quiera participar puede echar un donativo en las huchas durante el recorrido de esas tres tardes. La hermandad acepta también juguetes nuevos y no bélicos, que se pueden entregar en su capilla, que permanecerá abierta para recibirlos junto con las aportaciones económicas.",
+    "Para quien no pueda acercarse, la hermandad ha habilitado su Bizum, el 627 17 36 58, con el concepto «Navidad Solidaria». La corporación ha avanzado que dará a conocer más adelante las calles por las que pasará la cuestación.",
+    "El cartel de la campaña fija además una gran recogida de juguetes el sábado 26 de diciembre en la capilla del Rocío de Coria del Río. La hermandad no ha detallado el horario de esa jornada.",
+    "Desde el 30 de noviembre, <a href='#rocio-coria-apertura-capilla-diciembre-2026'>la capilla abre de lunes a jueves de 18.00 a 19.00</a>, según comunicó entonces la Junta de Gobierno.",
+    "## Otras campañas solidarias de Navidad",
+    "No es la única recogida de estas semanas en Coria. El Club Baloncesto Coria mantiene hasta el 14 de diciembre su campaña de recogida de alimentos para el Banco de Alimentos de Sevilla, a la que se ha sumado el Ayuntamiento, según ha publicado el club.",
+    "<span class='howto'><b>Rocío de Esperanza.</b> Cuestación por las calles: 14, 15 y 16 de diciembre, desde las 18.00 (recorrido por anunciar). Se aceptan juguetes nuevos y no bélicos y donativos. Entrega en la capilla de la Hermandad del Rocío o por Bizum al 627 17 36 58, concepto «Navidad Solidaria». Gran recogida: sábado 26 de diciembre, en la capilla.</span>"
+   ],
+   "seo": [
+    "rocio-coria-recogida-juguetes-navidad-2026",
+    "Recogida de juguetes del Rocío de Coria del Río en Navidad",
+    "La Hermandad del Rocío de Coria del Río recoge juguetes y donativos en la calle del 14 al 16 de diciembre y hace una gran recogida el 26 en su capilla.",
+    [
+     "Hermandad del Rocío de Coria del Río",
+     "Rocío de Esperanza",
+     "recogida de juguetes",
+     "Navidad solidaria",
+     "Diputación de Caridad",
+     "Bizum"
+    ]
+   ]
+  },
+  {
+   "iso": "2026-12-09",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "id": "soledad-coria-bendice-nacimiento-monumental-2026",
+   "sec": "hermandades",
+   "kicker": "Navidad en la Plazoleta",
+   "src": "Hermandad de la Soledad (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1594743202689708&set=pcb.1594743469356348",
+   "title": "La Soledad de Coria del Río bendice su Nacimiento monumental, abierto de lunes a viernes en su capilla",
+   "sub": "El belén lo forman las imágenes de la Divina Pastora y San José, propiedad de la hermandad, y se puede visitar de 18.00 a 20.00",
+   "caption": "El Nacimiento monumental de la Hermandad de la Soledad, con la Divina Pastora y San José, en su capilla de Coria del Río.",
+   "foto": "soledad-nacimiento-monumental-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Soledad",
+   "claves": [
+    "La Hermandad de la Soledad de Coria del Río ha bendecido el Nacimiento monumental que instala cada Navidad en su capilla.",
+    "La bendición se hizo durante la misa de la solemnidad de la Inmaculada Concepción, según la hermandad.",
+    "El belén está formado por las imágenes de la Divina Pastora y San José, ambas de la hermandad.",
+    "Se puede visitar de lunes a viernes, de 18.00 a 20.00, en el horario de la capilla."
+   ],
+   "body": [
+    "La Hermandad de la Soledad de Coria del Río ha bendecido el Nacimiento monumental que monta cada año en su capilla para la Navidad. La bendición tuvo lugar durante la misa de la solemnidad de la Inmaculada Concepción, según ha publicado la hermandad este miércoles 9 de diciembre en su perfil de Facebook.",
+    "El Nacimiento está formado por dos imágenes de la propia hermandad: la Divina Pastora y San José. En las fotografías difundidas por la corporación, la Virgen aparece sentada junto a un pesebre de paja cubierto con un paño blanco, con San José de pie a su lado, rodeados de palmeras y con una oveja a sus pies.",
+    "## Abierto en el horario de la capilla",
+    "La hermandad ha informado de que el misterio se puede visitar en el horario habitual de su capilla, de lunes a viernes de 18.00 a 20.00. No ha indicado hasta qué fecha permanecerá instalado.",
+    "La publicación lleva la etiqueta «Navidad en la Plazoleta», con la que la hermandad agrupa sus actividades de estas fiestas, y la cita «Preparad los caminos que viene el Señor», propia del tiempo de Adviento.",
+    "Es el segundo cambio en la capilla en una semana. El jueves 3 de diciembre, la hermandad presentó a <a href='#soledad-coria-inmaculada-adviento-2026-estrenos'>Nuestra Señora de la Soledad Coronada vestida para la Inmaculada</a>, con un ramillete de margaritas y un broche de plata de estreno, ambos donados.",
+    "## Otros belenes en Coria",
+    "El Nacimiento de la Soledad se suma a otras citas navideñas de las hermandades de Coria del Río. La Hermandad de la Vera-Cruz celebra el sábado 12 de diciembre, desde las 11.00, su IX Belén Viviente en el Cerro de San Juan, con entradas a la venta en varios comercios del municipio, según ha recordado en su perfil de Facebook.",
+    "<span class='howto'><b>Nacimiento monumental de la Hermandad de la Soledad.</b> Imágenes de la Divina Pastora y San José. Visitas: de lunes a viernes, de 18.00 a 20.00, en la capilla de la hermandad. Belén Viviente de la Vera-Cruz: sábado 12 de diciembre, desde las 11.00, en el Cerro de San Juan.</span>"
+   ],
+   "seo": [
+    "soledad-coria-nacimiento-monumental-navidad-2026",
+    "Nacimiento monumental de la Soledad de Coria del Río",
+    "La Hermandad de la Soledad de Coria del Río bendice su Nacimiento con la Divina Pastora y San José; se visita de lunes a viernes de 18.00 a 20.00.",
+    [
+     "Hermandad de la Soledad",
+     "Coria del Río",
+     "Nacimiento monumental",
+     "Divina Pastora",
+     "Navidad en la Plazoleta",
+     "belenes"
+    ]
+   ]
+  },
   {
    "id": "proteccion-civil-coria-dia-voluntariado-2026",
    "sec": "coria",
