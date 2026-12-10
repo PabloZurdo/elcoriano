@@ -216,6 +216,55 @@ window.EP = {
    ]
   },
   {
+   "id": "paro-noviembre-2026-coria-2352",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-10",
+   "hora": "04:23",
+   "src": "SEPE",
+   "fuente_url": "https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-estadisticos/municipios/2026/noviembre.html",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El paro baja en Coria del Río a 2.352 personas en noviembre, un 10,6 % menos que hace un año",
+   "sub": "Es la cifra de noviembre más baja de la última década y un descenso algo mayor que el de la provincia de Sevilla, Camas y San Juan de Aznalfarache",
+   "caption": "Gráfico con el paro registrado en Coria del Río cada mes de noviembre desde 2016, según el SEPE.",
+   "foto": "paro-noviembre-2026-coria-2352-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Coria del Río tenía 2.352 parados registrados a final de noviembre de 2026, 278 menos que un año antes (un 10,6 % menos), según el SEPE.",
+    "Respecto a octubre, el paro bajó en 33 personas, un 1,4 %.",
+    "En diez años, desde noviembre de 2016, el paro registrado en Coria ha bajado un 39,5 %.",
+    "El descenso interanual de Coria supera al de la provincia de Sevilla (10,2 %), Camas (8,5 %) y San Juan de Aznalfarache (6,3 %)."
+   ],
+   "body": [
+    "Coria del Río cerró noviembre de 2026 con 2.352 personas inscritas como paradas en las oficinas de empleo, 278 menos que en noviembre de 2025, lo que supone un descenso del 10,6 %, según la estadística de paro registrado por municipios del Servicio Público de Empleo Estatal (SEPE).",
+    "En comparación con octubre, cuando había 2.385 parados, la cifra bajó en 33 personas, un 1,4 %. Es el segundo mes seguido con un dato por debajo del de un año antes, como ya ocurrió en <a href='#paro-octubre-2026-coria-2385'>octubre, cuando el paro bajó un 10,7 %</a>.",
+    "Es el dato de noviembre más bajo de los últimos diez años. En noviembre de 2016 había 3.889 parados, de modo que el paro registrado en Coria ha bajado desde entonces en 1.537 personas, un 39,5 %. El máximo de la década en ese mes se dio en 2020, con 3.951 parados.",
+    "## Más descenso que en el entorno",
+    "La bajada interanual de Coria es algo mayor que la del conjunto de la provincia de Sevilla, donde la suma de los 106 municipios da 129.207 parados, un 10,2 % menos que en noviembre de 2025. Camas terminó el mes con 2.511 parados, un 8,5 % menos que hace un año, y San Juan de Aznalfarache con 2.108, un 6,3 % menos.",
+    "En el último mes, Camas restó 69 parados (un 2,7 % menos), San Juan 39 (un 1,8 % menos) y la provincia, un 1,9 %. A diez años, el descenso de Coria es igual al de Camas (39,5 %), menor que el de la provincia (41,7 %) y mayor que el de San Juan (33,3 %).",
+    "## Quién está en paro en Coria",
+    "Las mujeres son 1.447 de los 2.352 parados, el 61,5 %; los hombres, 905. En el último año, el paro femenino ha bajado en 194 personas y el masculino en 84. Los mayores de 45 años suman 1.259 parados, el 53,5 % del total, 179 menos que hace un año. Los menores de 25 son 212, 15 menos que en noviembre de 2025.",
+    "Por sectores, los servicios concentran 1.640 parados, el 69,7 %. Les siguen la construcción, con 200; la industria, con 153, y la agricultura, con 138. Otras 221 personas buscan su primer empleo. Todos los sectores tienen menos parados que hace un año; la mayor bajada es la de los servicios, con 214 parados menos.",
+    "El paro registrado cuenta a las personas inscritas como demandantes de empleo sin trabajo en los servicios públicos de empleo. No es la tasa de paro de la Encuesta de Población Activa (EPA), que se calcula por encuesta y no se publica por municipios. Esta información no incluye la afiliación a la Seguridad Social por municipio. Sobre la contratación, El Coriano publicó el 7 de diciembre <a href='#contratos-coria-del-rio-2026-indefinidos-sepe'>cuántos contratos se han firmado en Coria este año y cuántos son indefinidos</a>.",
+    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, estadística de paro registrado por municipios de noviembre de 2026 (provincia de Sevilla) y datos abiertos de paro por municipios de 2016 a 2025. <b>Método:</b> se compara el mes de noviembre de cada año; el total provincial es la suma de sus municipios. Los datos de diciembre se publicarán en enero.</span>"
+   ],
+   "seo": [
+    "paro-coria-del-rio-noviembre-2026-sepe",
+    "Paro en Coria del Río: 2.352 personas en noviembre de 2026",
+    "El paro registrado en Coria del Río bajó en noviembre de 2026 a 2.352 personas, un 10,6 % menos que un año antes y el mejor noviembre de la última década.",
+    [
+     "paro registrado",
+     "SEPE",
+     "empleo",
+     "Camas",
+     "San Juan de Aznalfarache",
+     "provincia de Sevilla"
+    ]
+   ]
+  },
+  {
    "iso": "2026-12-09",
    "hora": "23:05",
    "firma": "Redacción El Coriano",
