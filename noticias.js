@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -80,6 +80,13 @@ window.EP = {
    "que": "XIV Jornada Navideña de la Hermandad de San José",
    "donde": "Plaza de San José",
    "noticia": "san-jose-de-profundis-deja-piedad-2027",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "19 dic",
+   "que": "Sorteo de la campaña comercial «Navidad a todo Río», con pasacalles y espectáculos",
+   "donde": "Quiosco de la Música",
+   "noticia": "navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre",
    "hasta": "2026-12-19"
   },
   {
@@ -168,6 +175,187 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "plan-edil-coria-del-rio-avanza-7445900-euros",
+   "sec": "economia",
+   "kicker": "Fondos europeos",
+   "iso": "2026-12-10",
+   "hora": "08:15",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/4255337404706030/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río opta a fondos europeos con un plan de 7,4 millones para el Cerro de San Juan y un carril bici",
+   "sub": "El plan «Coria del Río Avanza» prevé actuaciones entre 2026 y 2030 financiadas con el Fondo Europeo de Desarrollo Regional",
+   "caption": "Vista aérea del centro de Coria del Río con la parroquia de Santa María de la Estrella, en un fotograma del vídeo de presentación del plan.",
+   "foto": "plan-edil-coria-del-rio-avanza-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río ha presentado el plan «Coria del Río Avanza» para optar a los fondos europeos EDIL 2021-2027.",
+    "El plan suma una inversión de 7.445.900 euros con actuaciones previstas entre 2026 y 2030.",
+    "Incluye la regeneración del Cerro de San Juan en las calles Punta Arena y Batán y un carril bici hasta Palomares del Río.",
+    "También prevé la rehabilitación energética del colegio Manuel Gómez y de edificios municipales, huertos urbanos y la digitalización del municipio."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha presentado el Plan EDIL «Coria del Río Avanza», con el que el municipio opta a los fondos europeos de las Estrategias de Desarrollo Integrado Local (EDIL) del periodo 2021-2027. El plan prevé una inversión de 7.445.900 euros y actuaciones entre 2026 y 2030, según ha publicado el Ayuntamiento en su perfil de Facebook junto a un vídeo de presentación.",
+    "Las EDIL se financian con el Fondo Europeo de Desarrollo Regional (FEDER) y forman parte del Programa Plurirregional de España (POPE), que gestiona el Ministerio de Hacienda. El Ayuntamiento lo define como un Plan de Actuación Integrado (PAI) elaborado durante meses por el equipo de gobierno y el personal técnico municipal.",
+    "## Dos proyectos y ocho líneas",
+    "El plan se divide en dos proyectos: «Coria del Río Avanza en Revitalización» y «Coria del Río Avanza en Desarrollo». El vídeo municipal enumera las actuaciones que lo componen, numeradas del uno al ocho.",
+    "La primera es la rehabilitación energética del colegio Manuel Gómez. La segunda, la rehabilitación de edificios municipales, que según el vídeo dará servicio a 143 personas. La tercera se dedica a la inserción sociolaboral y la dinamización económica. El plan incluye además huertos urbanos.",
+    "La sexta línea es la regeneración del Cerro de San Juan en las calles Punta Arena y Batán. La séptima es la construcción de un carril bici que conecte Coria del Río con Palomares del Río. La octava, la digitalización del municipio, empezando por el parque Adolfo Cantalejo.",
+    "## Qué falta por saber",
+    "El Ayuntamiento presenta el plan como una estrategia «para optar» a los fondos, y su publicación no aclara si el Ministerio de Hacienda ha resuelto ya la concesión, qué parte de los 7.445.900 euros pondría la Unión Europea y cuál el propio municipio, ni el calendario de cada obra.",
+    "Según la nota municipal, las líneas de actuación se centran en la rehabilitación energética, la mejora de espacios urbanos, la cohesión social, la dinamización económica y la innovación urbana. El plan llega después de que el Ayuntamiento aprobara destinar <a href='#modificaciones-credito-1393000-euros-remanente-piscina-bop'>1,39 millones del remanente a la piscina de verano, aceras y parques</a>, con dinero municipal.",
+    "<span class='howto'><b>Plan EDIL «Coria del Río Avanza».</b> Inversión prevista: 7.445.900 euros. Periodo: 2026-2030. Financiación: fondos FEDER del programa EDIL 2021-2027 (Ministerio de Hacienda). Actuaciones citadas: colegio Manuel Gómez, edificios municipales, inserción sociolaboral, huertos urbanos, Cerro de San Juan (Punta Arena y Batán), carril bici hasta Palomares del Río y digitalización del parque Adolfo Cantalejo.</span>"
+   ],
+   "seo": [
+    "plan-edil-coria-del-rio-avanza-fondos-feder",
+    "Plan EDIL Coria del Río: 7,4 millones de fondos europeos",
+    "Coria del Río opta a los fondos EDIL con un plan de 7.445.900 euros para 2026-2030: Cerro de San Juan, carril bici a Palomares y colegio Manuel Gómez.",
+    [
+     "Plan EDIL",
+     "FEDER",
+     "fondos europeos",
+     "Cerro de San Juan",
+     "carril bici",
+     "Palomares del Río",
+     "colegio Manuel Gómez"
+    ]
+   ]
+  },
+  {
+   "id": "inserta2-septima-convocatoria-plazo-ampliado-18-diciembre",
+   "sec": "economia",
+   "kicker": "Inserta2",
+   "iso": "2026-12-10",
+   "hora": "08:15",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-10_12_2026-13050ae2-f3df-11f1-a723-0050569ff69d-1796860909241.pdf",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río amplía hasta el 18 de diciembre el plazo de los cursos de Inserta2 por falta de solicitudes",
+   "sub": "Quedan plazas libres en socorrismo, albañilería y atención sociosanitaria a personas dependientes",
+   "caption": "Itinerarios de la séptima convocatoria de Inserta2 con plazo ampliado.",
+   "foto": "inserta2-plazo-ampliado-18-diciembre-gfx.jpg",
+   "fotocredito": "El Coriano con datos del BOP de Sevilla",
+   "claves": [
+    "El Ayuntamiento de Coria del Río amplía hasta el 18 de diciembre de 2026 el plazo para pedir plaza en la séptima convocatoria de Inserta2.",
+    "El plazo inicial terminaba el 9 de diciembre, pero se han presentado menos solicitudes que plazas.",
+    "Los itinerarios son socorrismo, operaciones básicas de albañilería y dos ediciones de atención sociosanitaria a personas dependientes."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha ampliado hasta el viernes 18 de diciembre de 2026 el plazo para pedir plaza en los itinerarios de inserción laboral de la séptima convocatoria del proyecto Inserta2-Coria del Río. El Boletín Oficial de la Provincia (BOP) de Sevilla publica este jueves, 10 de diciembre, el extracto de la ampliación, firmado por el alcalde, Modesto González Márquez, el 3 de diciembre.",
+    "El plazo se abrió el 17 de noviembre y debía cerrar el miércoles 9 de diciembre, como anunció el Ayuntamiento al <a href='#inserta2-inscripcion-cursos-desempleados-9-diciembre'>abrir la inscripción</a>. Según el anuncio, el número de solicitudes registradas es insuficiente para cubrir las plazas vacantes, lo que «compromete gravemente» los objetivos del proyecto.",
+    "## Siete días hábiles más",
+    "La Ley 39/2015 de Procedimiento Administrativo Común permite ampliar un plazo hasta la mitad de su duración. Como el plazo inicial era de 15 días hábiles, la prórroga máxima es de siete días hábiles, que van del 10 al 18 de diciembre. El Ayuntamiento justifica la ampliación por interés público y sostiene que no perjudica a terceros.",
+    "## Qué cursos tienen plazas",
+    "La prórroga afecta a los cuatro itinerarios de la <a href='#inserta2-septima-convocatoria'>séptima convocatoria</a>: dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales, para colectivos más alejados del mercado laboral; socorrismo en instalaciones acuáticas, y operaciones básicas de albañilería. La formación sociosanitaria es la que habilita para trabajar en residencias y centros de día.",
+    "Inserta2 se financia con el Fondo Social Europeo Plus (FSE+) del periodo 2021-2027, a través del Programa de Empleo, Educación, Formación y Economía Social (ÉFESO). Está dirigido a personas desempleadas del municipio.",
+    "<span class='howto'><b>Inserta2-Coria del Río, 7.ª convocatoria.</b> Nuevo plazo de solicitudes: del 10 al 18 de diciembre de 2026. Itinerarios: atención sociosanitaria a personas dependientes (dos ediciones), socorrismo en instalaciones acuáticas y operaciones básicas de albañilería. Bases: Base de Datos Nacional de Subvenciones, código 822544. Información: Ayuntamiento de Coria del Río.</span>"
+   ],
+   "seo": [
+    "inserta2-coria-del-rio-plazo-ampliado-18-diciembre",
+    "Inserta2 Coria: plazo ampliado hasta el 18 de diciembre",
+    "Coria del Río amplía hasta el 18 de diciembre la inscripción en los cursos de Inserta2 de socorrismo, albañilería y atención sociosanitaria.",
+    [
+     "Inserta2",
+     "empleo",
+     "formación",
+     "socorrismo",
+     "atención sociosanitaria",
+     "Fondo Social Europeo Plus"
+    ]
+   ]
+  },
+  {
+   "id": "navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre",
+   "sec": "economia",
+   "kicker": "Comercio local",
+   "iso": "2026-12-10",
+   "hora": "08:15",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid08N2KgLXFPBXcaysKKTi3ryjZLRHXeHeVdaWgEi2BQyhbUEVs63MMW58T1M99sFnSl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "48 comercios de Coria del Río dan una papeleta por cada 20 euros de compra para un sorteo el 19 de diciembre",
+   "sub": "La campaña «Navidad a todo Río» terminará con un sorteo en el Quiosco de la Música, con pasacalles y espectáculos",
+   "caption": "Cartel con parte de los comercios adheridos a la campaña «Navidad a todo Río».",
+   "foto": "navidad-a-todo-rio-2026-comercios-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río ha lanzado la campaña «Navidad a todo Río» para animar las compras en el comercio local.",
+    "Los 48 establecimientos adheridos entregan una papeleta por cada 20 euros de compra.",
+    "El sorteo será el sábado 19 de diciembre en el Quiosco de la Música, con pasacalles, personajes de animación y espectáculos."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha puesto en marcha la campaña «Navidad a todo Río», a la que se han adherido 48 comercios del municipio. Por cada 20 euros de compra en estos establecimientos, el cliente recibe una papeleta para un sorteo que se celebrará el sábado 19 de diciembre en el Quiosco de la Música, según ha publicado el Ayuntamiento en su perfil de Facebook.",
+    "Las papeletas se acumulan según el gasto: quien compre por valor de 40 euros recibe dos; quien gaste 60 euros, tres, y así sucesivamente. El alcalde, Modesto González Márquez, ha difundido también la campaña en sus redes.",
+    "## El día del sorteo",
+    "El sorteo del 19 de diciembre irá acompañado de una jornada con pasacalles, personajes de animación y espectáculos. El Ayuntamiento no ha detallado todavía la hora ni los premios, y remite a sus redes sociales para conocer el programa completo.",
+    "La campaña usa el lema «Compra en Coria del Río» y forma parte de la <a href='#programacion-navidad-coria-2026'>programación de Navidad del municipio</a>, que reúne una veintena de citas hasta la Cabalgata de Reyes.",
+    "## Qué comercios participan",
+    "La lista municipal incluye joyerías, papelerías, tiendas de moda infantil y de adultos, ferreterías, estancos, fruterías, una farmacia, tiendas de electrodomésticos y muebles, centros de estética, una aseguradora y una panadería, entre otros negocios.",
+    "<span class='howto'><b>Navidad a todo Río.</b> Una papeleta por cada 20 euros de compra. Sorteo: sábado 19 de diciembre de 2026, Quiosco de la Música. Comercios adheridos: Joyería Doblas, Clínica Auditiva Sonarim, Ferretería La Marina, Papelería Los Naranjos, Frutería Manuel Losquiño, El Rincón de Aga, Estanco n.º 2, Estanco n.º 7, Tejidos Ilde, Perfumarte, Rutes Hogar, Estela Henares Modas, Joyería R. Quintero, Oxígeno Sport, El Caminito, El Rincón Serrano, Afrodita, Electrocoria, Arcoírisdebebé, Moda Dyamond, CCP Informática, Garabateando Papelería, Electromuebles Roma, Bambin@s Moda Infantil, Papelería Gran Plaza, Farmacia Blanca Paloma, Fernando Sosa Japón, Elena Calzados y Accesorios, Marina Moda Infantil, Casual Plus Coria, Casual Kids Coria, Casual Coria, MaríayPunto, Juanvishop, Anandala Estética Avanzada y Bienestar, Alimentación Los Niños, Tecnorojas, Muebles Cardo, Animar Audiovisual Multimedia, Studio41, Panadería Virgen del Rocío, Librería Papelería Musical Paco, Araume, Musass, Koketa, Eva Franco Seguros, Confluencegroup y Aro Mercería Lencería.</span>"
+   ],
+   "seo": [
+    "navidad-a-todo-rio-coria-comercios-sorteo",
+    "Navidad a todo Río: sorteo del comercio de Coria el 19-D",
+    "48 comercios de Coria del Río entregan una papeleta por cada 20 euros de compra para el sorteo de «Navidad a todo Río» del sábado 19 de diciembre.",
+    [
+     "Navidad a todo Río",
+     "comercio local",
+     "sorteo",
+     "Quiosco de la Música",
+     "Navidad 2026",
+     "compras"
+    ]
+   ]
+  },
+  {
+   "id": "taludes-limpieza-desbroce-calle-pajares-diciembre-2026",
+   "sec": "coria",
+   "kicker": "Mantenimiento urbano",
+   "iso": "2026-12-10",
+   "hora": "08:15",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid021GC2DcssEGPe1TvV69faN5oPmUbRb2EJZZQEtjGpMCvgHaJx9RHEr1ysJYxMc4WEl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río empieza a limpiar y desbrozar sus taludes por el de la calle Pajares, junto al Cerro de San Juan",
+   "sub": "Después llegarán los taludes de Rumba, Clara Campoamor, Astilleros y Eucaliptos Suero",
+   "caption": "Operarios desbrozan el talud de la calle Pajares, junto al Cerro de San Juan, con los tejados de Coria del Río al fondo.",
+   "foto": "taludes-limpieza-desbroce-coria-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río comenzó el miércoles 9 de diciembre la limpieza y el desbroce de los taludes del municipio.",
+    "El primero es el talud de la calle Pajares, junto al IES Caura y el Cerro de San Juan.",
+    "Los trabajos seguirán en los taludes de Rumba, Clara Campoamor, Astilleros y Eucaliptos Suero."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río comenzó el miércoles 9 de diciembre los trabajos de limpieza y desbroce de los taludes del municipio, las laderas de tierra que separan calles a distinta altura en la zona del Cerro de San Juan y otros barrios. Lo ha anunciado el Ayuntamiento en su perfil de Facebook.",
+    "La primera actuación se hace en el talud de la calle Pajares, junto al instituto IES Caura y el Cerro de San Juan. Las fotos municipales muestran a operarios con desbrozadoras cortando la hierba y retirando restos en la pendiente, entre pinos y a espaldas de las casas de la parte baja.",
+    "## Siguientes puntos",
+    "Cuando terminen en la calle Pajares, los trabajos seguirán por los taludes de Rumba, Clara Campoamor, Astilleros y Eucaliptos Suero. El Ayuntamiento explica que seguirá una planificación para llegar a todos ellos de forma progresiva, aunque no ha publicado fechas para cada tramo ni cuánto durará la intervención completa.",
+    "Según el Ayuntamiento, se trata de una actuación «muy esperada y demandada» por los vecinos, que mejorará la limpieza y el estado de estos espacios.",
+    "El Ayuntamiento ha incluido la regeneración de las calles Punta Arena y Batán en su <a href='#plan-edil-coria-del-rio-avanza-7445900-euros'>plan para optar a fondos europeos EDIL</a>, presentado estos días.",
+    "El mismo miércoles, el alcalde, Modesto González Márquez, y miembros del equipo de gobierno visitaron la barriada La Merlina con sus representantes vecinales. Según el Ayuntamiento, revisaron el resultado de la obra del parque Maestro Joaquín Herrera e hicieron balance de la situación del barrio y de las próximas actuaciones.",
+    "<span class='howto'><b>Limpieza de taludes.</b> Empezó el 9 de diciembre de 2026 en la calle Pajares (junto al IES Caura y el Cerro de San Juan). Próximos puntos: Rumba, Clara Campoamor, Astilleros y Eucaliptos Suero. Las incidencias de limpieza se pueden comunicar al Ayuntamiento de Coria del Río.</span>"
+   ],
+   "seo": [
+    "limpieza-desbroce-taludes-coria-del-rio-calle-pajares",
+    "Limpieza de taludes en Coria del Río: empieza en Pajares",
+    "El Ayuntamiento de Coria del Río empieza a desbrozar los taludes por la calle Pajares, junto al Cerro de San Juan, y seguirá por Rumba y Astilleros.",
+    [
+     "taludes",
+     "Cerro de San Juan",
+     "calle Pajares",
+     "IES Caura",
+     "limpieza",
+     "mantenimiento urbano"
+    ]
+   ]
+  },
   {
    "iso": "2026-12-09",
    "hora": "23:05",
