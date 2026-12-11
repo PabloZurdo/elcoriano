@@ -6,13 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "10 dic, 16.30",
-   "que": "«Navidad en tu barrio»",
-   "donde": "El Lucero (zona del mercadillo)",
-   "noticia": "programacion-navidad-coria-2026",
-   "hasta": "2026-12-10"
-  },
-  {
    "cuando": "11 dic, 21.00",
    "que": "Igualá de la cuadrilla de la Piedad (Hermandad de San José)",
    "donde": "Casa hermandad de San José, calle Pepe Hillo, 8",
@@ -176,6 +169,142 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "bando-pirotecnia-navidad-coria-2026",
+   "sec": "coria",
+   "kicker": "Petardos en Navidad",
+   "iso": "2026-12-11",
+   "hora": "12:53",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1483027890626543",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río recuerda en un bando que tirar petardos en la calle sin permiso puede costar hasta 300 euros",
+   "sub": "El texto del alcalde fija las edades mínimas para comprar pirotecnia y recuerda las multas de la Ley de Seguridad Ciudadana, de 601 a 600.000 euros",
+   "caption": "Bando del alcalde de Coria del Río sobre la venta y el uso de artefactos pirotécnicos en las fiestas navideñas.",
+   "foto": "bando-pirotecnia-navidad-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El alcalde de Coria del Río, Modesto González Márquez, ha publicado un bando sobre la venta y el uso de pirotecnia en Navidad y Año Nuevo.",
+    "La ordenanza municipal prohíbe vender, tener o usar petardos en la vía pública sin autorización expresa, con multas de hasta 300 euros.",
+    "No se pueden vender artículos F1 a menores de 12 años, F2 a menores de 16 ni F3, T1 y P1 a menores de 18.",
+    "La Policía Local vigilará el cumplimiento del bando y podrá intervenir el material."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha difundido este viernes 11 de diciembre un bando del alcalde, Modesto González Márquez, sobre la venta y el uso de artefactos pirotécnicos durante la Navidad y el Año Nuevo. El texto, publicado por el Ayuntamiento en su perfil de Facebook, recuerda que tirar petardos en la calle sin autorización está prohibido y puede acarrear una multa de hasta 300 euros.",
+    "Según el bando, el objetivo es reducir las molestias y los riesgos que provoca el aumento de la venta y el uso de pirotecnia en estas fechas.",
+    "## Qué dice la ordenanza",
+    "La norma de referencia es el artículo 27.1.g de la Ordenanza Municipal de Policía, Buen Gobierno y Convivencia de Coria del Río, publicada en el Boletín Oficial de la Provincia (BOP) de Sevilla número 175, de 30 de julio de 2014. Ese artículo prohíbe vender, tener o utilizar productos pirotécnicos en la vía pública y en los espacios de uso común, públicos o privados, salvo con una autorización expresa del alcalde.",
+    "Para conseguir ese permiso es obligatorio contar con un seguro de responsabilidad civil que cubra los daños a terceras personas y a los bienes públicos y privados. Saltarse la prohibición es una falta grave según la ordenanza, sancionable con hasta 300 euros, conforme a sus artículos 133.2.b y 134.",
+    "## Edades mínimas y tiendas autorizadas",
+    "El bando remite además al Real Decreto 989/2015, de 30 de octubre, que regula los artículos pirotécnicos y la cartuchería. La venta solo puede hacerse en establecimientos que tengan las autorizaciones exigidas. No se pueden vender artículos de categoría F1 a menores de 12 años, de categoría F2 a menores de 16 ni de las categorías F3, T1 y P1 a menores de 18. El uso debe respetar esas mismas edades, salvo las rebajas que el propio reglamento permite para casos concretos.",
+    "Las infracciones de seguridad ciudadana relacionadas con la pirotecnia pueden castigarse con la Ley Orgánica 4/2015, de protección de la seguridad ciudadana. Las multas van de 601 a 30.000 euros si la infracción es grave y de 30.001 a 600.000 euros si es muy grave.",
+    "La Policía Local vigilará el cumplimiento de la normativa y denunciará las infracciones que observe. Cuando se den los supuestos legales, podrá intervenir el material pirotécnico, además de proponer las sanciones que correspondan. El aviso llega un día después del <a href='#policia-local-balance-noviembre-2026-patinetes'>balance de noviembre de la Policía Local</a> y después de que la Policía Nacional difundiera en Coria <a href='#policia-nacional-consejos-seguridad-navidad-coria-2026'>sus consejos de seguridad para estas fiestas</a>.",
+    "<span class='howto'>Prohibido: vender, tener o usar pirotecnia en la vía pública sin autorización del alcalde. Multa: hasta 300 euros (falta grave de la ordenanza municipal). Edades mínimas de venta: 12 años (F1), 16 (F2) y 18 (F3, T1 y P1). Compra: solo en tiendas autorizadas. Ayuntamiento de Coria del Río: 954 77 00 50.</span>"
+   ],
+   "seo": [
+    "bando-pirotecnia-petardos-navidad-coria-del-rio",
+    "Petardos en Coria del Río: multas de hasta 300 euros",
+    "El bando de Navidad de Coria del Río prohíbe usar petardos en la calle sin permiso, con multas de hasta 300 euros, y fija edades mínimas de compra.",
+    [
+     "pirotecnia",
+     "petardos",
+     "bando municipal",
+     "Navidad",
+     "Policía Local",
+     "ordenanza de convivencia"
+    ]
+   ]
+  },
+  {
+   "id": "policia-local-balance-noviembre-2026-patinetes",
+   "sec": "sucesos",
+   "kicker": "Policía Local",
+   "iso": "2026-12-11",
+   "hora": "12:53",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid0Mv7pYNk7dM9U2s7EDQRAMGwebykeicNpegdeHJBmaQeZt972oc6ZJ5YGiWtxMcF2l",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Policía Local de Coria del Río puso 49 denuncias por patinetes eléctricos en noviembre e incautó 10",
+   "sub": "El balance municipal suma más de 25 denuncias administrativas, siete por bienestar animal, y ocho controles de vehículos y conductores",
+   "caption": "Un agente de la Policía Local de Coria del Río junto a un coche patrulla durante un servicio nocturno.",
+   "foto": "policia-local-balance-noviembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La Policía Local de Coria del Río formuló en noviembre 49 denuncias relacionadas con patinetes eléctricos.",
+    "Los agentes incautaron 10 patinetes por incumplir las condiciones obligatorias para circular.",
+    "Hubo más de 25 denuncias administrativas: siete por bienestar animal y cinco por sacar la basura fuera de horario.",
+    "Se hicieron ocho controles de vehículos y conductores."
+   ],
+   "body": [
+    "La Policía Local de Coria del Río formuló en noviembre 49 denuncias relacionadas con el uso de patinetes eléctricos e incautó 10 de estos vehículos por no cumplir las condiciones obligatorias para circular. Son datos del balance mensual que el Ayuntamiento publicó el jueves 10 de diciembre en su perfil de Facebook.",
+    "Las denuncias por patinetes son la cifra más alta del resumen. El Ayuntamiento no ha detallado qué incumplimientos concretos detectaron los agentes en cada caso.",
+    "## Animales, basura y convivencia",
+    "Fuera del tráfico, la Policía Local registró más de 25 denuncias administrativas por incumplir ordenanzas municipales. Siete están relacionadas con la protección y el bienestar animal, entre ellas por dejar animales sueltos o no tenerlos vacunados como es obligatorio.",
+    "Otras cinco sanciones se pusieron por depositar la basura fuera del horario establecido. El balance incluye también intervenciones por ruidos, venta ambulante no autorizada, tenencia de armas blancas y otras infracciones que afectan a la convivencia vecinal.",
+    "## Ocho controles en la carretera",
+    "Los agentes montaron además ocho puntos de verificación de vehículos y conductores, controles preventivos que, según el Ayuntamiento, buscan proteger a todos los usuarios de la vía pública. Según el Ayuntamiento, los casos de conductores que superan los límites de alcoholemia «van descendiendo paulatinamente».",
+    "Para las fiestas navideñas, el Ayuntamiento pide prudencia y recuerda que quien conduce no debe consumir alcohol. La petición coincide con el <a href='#bando-pirotecnia-navidad-coria-2026'>bando del alcalde sobre petardos y pirotecnia</a>, difundido este viernes, en el que la Policía Local queda encargada de vigilar su cumplimiento."
+   ],
+   "seo": [
+    "policia-local-coria-del-rio-balance-noviembre-patinetes",
+    "Policía Local de Coria: 49 denuncias por patinetes",
+    "La Policía Local de Coria del Río puso 49 denuncias por patinetes eléctricos en noviembre, incautó 10 y registró más de 25 denuncias administrativas.",
+    [
+     "Policía Local",
+     "patinetes eléctricos",
+     "denuncias",
+     "bienestar animal",
+     "alcoholemia",
+     "seguridad vial"
+    ]
+   ]
+  },
+  {
+   "id": "baden-a-8058-rotonda-mercadona-canal-desague",
+   "sec": "coria",
+   "kicker": "Carretera A-8058",
+   "iso": "2026-12-11",
+   "hora": "12:53",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02vYQCvn8v43S5bMD7K3iai9YNcp6PrzHMZFvwqanE2yb3ua76kJtGrHJrFKGo9ybPl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La A-8058 estrena un badén junto a la parada de autobús de la rotonda del Mercadona en Coria del Río",
+   "sub": "La Junta limpia también el canal de desagüe de la carretera, que estaba cegado por tierra y maleza, a petición del Ayuntamiento",
+   "caption": "Peatones cruzan por el nuevo paso con badén de la carretera A-8058, junto a la parada de autobús de la rotonda del Mercadona.",
+   "foto": "baden-a-8058-rotonda-mercadona-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La carretera A-8058 tiene un badén a la altura de la parada de autobús junto a la rotonda del Mercadona de Coria del Río.",
+    "El Ayuntamiento lo había pedido durante años a la Consejería de Fomento de la Junta de Andalucía.",
+    "La Junta limpia el canal de desagüe de la carretera que conecta con esa rotonda; el margen hacia La Puebla del Río ya está terminado."
+   ],
+   "body": [
+    "La carretera A-8058 cuenta con un badén a la altura de la parada de autobús situada junto a la rotonda del Mercadona, en Coria del Río. El Ayuntamiento lo anunció el jueves 10 de diciembre en su perfil de Facebook y explicó que había reclamado la medida durante años a la Consejería de Fomento de la Junta de Andalucía.",
+    "Según el Ayuntamiento, cruzar la vía en ese punto era especialmente peligroso por la intensidad del tráfico y la velocidad de los vehículos. El paso elevado busca proteger a los peatones que van a la parada de autobús o salen de ella. Las fotos municipales muestran ya a vecinos cruzando por el nuevo paso de cebra.",
+    "La A-8058 fue en 2025 la carretera interurbana del término con más siniestros: sumó 10 accidentes con víctimas, según los datos de la Dirección General de Tráfico que El Coriano analizó en <a href='#accidentes-trafico-coria-2025-dgt'>el balance de accidentes del municipio</a>.",
+    "## Limpieza del canal de desagüe",
+    "En la misma zona, la Junta de Andalucía trabaja estos días en la limpieza y el acondicionamiento del canal de desagüe que discurre a ambos lados de la carretera que conecta con la rotonda del Mercadona. El Ayuntamiento había pedido la actuación ante la temporada de lluvias, para recuperar la capacidad de evacuar el agua y evitar problemas por la acumulación de tierra y maleza.",
+    "El alcalde, Modesto González, visitó los trabajos en la mañana del jueves con otros miembros del Gobierno municipal. Según el Ayuntamiento, el margen derecho, en dirección a La Puebla del Río, ya está limpio. Ese día, una pala mecánica y dos operarios trabajaban en el otro margen, que estaba totalmente cegado por tierra y vegetación.",
+    "El Ayuntamiento no ha detallado el coste de ninguna de las dos actuaciones ni cuándo terminará la limpieza del canal. Las dos obras se suman a la <a href='#taludes-limpieza-desbroce-calle-pajares-diciembre-2026'>limpieza de taludes</a> que el propio Ayuntamiento empezó el miércoles 9 de diciembre en la calle Pajares."
+   ],
+   "seo": [
+    "baden-a-8058-coria-del-rio-rotonda-mercadona",
+    "Badén en la A-8058 junto al Mercadona de Coria",
+    "La A-8058 estrena un badén junto a la parada de autobús de la rotonda del Mercadona de Coria del Río, y la Junta limpia el canal de desagüe de la vía.",
+    [
+     "A-8058",
+     "seguridad vial",
+     "Junta de Andalucía",
+     "Consejería de Fomento",
+     "canal de desagüe",
+     "rotonda del Mercadona"
+    ]
+   ]
+  },
+  {
    "id": "plan-edil-coria-del-rio-avanza-7445900-euros",
    "sec": "economia",
    "kicker": "Fondos europeos",
@@ -220,54 +349,6 @@ window.EP = {
      "carril bici",
      "Palomares del Río",
      "colegio Manuel Gómez"
-    ]
-   ]
-  },
-  {
-   "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
-   "sec": "sucesos",
-   "kicker": "Criminalidad",
-   "iso": "2026-12-11",
-   "hora": "12:43",
-   "src": "El Coriano",
-   "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Las infracciones penales conocidas en Coria del Río bajan un 12,4 % hasta septiembre de 2026",
-   "sub": "El municipio suma 1.015 infracciones de enero a septiembre, 144 menos que un año antes, con descensos en ciberdelitos, hurtos y robos en viviendas",
-   "caption": "Gráfico con las infracciones penales conocidas en Coria del Río de enero a septiembre de cada año desde 2017, según el Ministerio del Interior.",
-   "foto": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "Coria del Río registró 1.015 infracciones penales conocidas entre enero y septiembre de 2026, 144 menos que en el mismo periodo de 2025 (un 12,4 % menos), según el Balance de Criminalidad del Ministerio del Interior.",
-    "La cibercriminalidad baja un 20,8 %, hasta 244 casos, y la criminalidad convencional un 9,4 %, hasta 771.",
-    "Los robos con fuerza en domicilios bajan de 22 a 17, la cifra más baja de enero a septiembre desde 2017.",
-    "En la provincia de Sevilla las infracciones suben un 0,6 %; en San Juan de Aznalfarache bajan un 17,4 % y en Camas un 2,9 %."
-   ],
-   "body": [
-    "Coria del Río registró 1.015 infracciones penales conocidas entre enero y septiembre de 2026, 144 menos que en los mismos meses de 2025, un 12,4 % menos, según el Balance de Criminalidad del tercer trimestre que ha publicado el Ministerio del Interior. Es la cifra más baja de ese periodo desde 2021, cuando hubo 1.014.",
-    "La mayor bajada corresponde a la cibercriminalidad, que agrupa los delitos cometidos a través de internet o de medios informáticos. Pasa de 308 a 244 casos, un 20,8 % menos. Las estafas informáticas, que son la mayor parte, bajan de 272 a 216 y suponen el 21,3 % de todas las infracciones conocidas en el municipio.",
-    "La criminalidad convencional, la que no se comete por medios informáticos, suma 771 infracciones, un 9,4 % menos que hace un año, cuando fueron 851. Los hurtos bajan de 155 a 140; los robos con fuerza en domicilios, de 22 a 17, y las sustracciones de vehículos, de 21 a 13. Los robos con violencia o intimidación pasan de 15 a 12.",
-    "Suben los delitos de lesiones y riña tumultuaria, de nueve a 14, y los delitos contra la libertad sexual, de ocho a nueve. El tráfico de drogas baja de ocho a siete casos. No consta ningún homicidio, ni consumado ni en grado de tentativa; en el mismo periodo de 2025 hubo una tentativa.",
-    "## La serie desde 2017",
-    "Los 17 robos con fuerza en domicilios de 2026 son la cifra más baja de enero a septiembre desde 2017. En 2021 hubo 62 y en 2024, 45. El total de infracciones sigue por encima del de 2017, cuando se contaron 660 en esos nueve meses. Desde 2022, año del máximo de la serie con 1.176, el total se había mantenido entre 1.150 y 1.176.",
-    "## Coria y su entorno",
-    "En la provincia de Sevilla, las infracciones conocidas suben un 0,6 %, hasta 75.930. En el entorno de Coria, San Juan de Aznalfarache baja un 17,4 %, hasta 1.204, y Camas un 2,9 %, hasta 1.112. En relación con la población, Coria suma 32,3 infracciones por cada 1.000 habitantes en esos nueve meses, por debajo de Camas (37,8), la provincia (38,0) y San Juan (50,7).",
-    "El balance recoge las infracciones que conocen la Policía Nacional, la Guardia Civil y las policías locales que aportan datos, por denuncia o por su propia actuación. No mide todos los delitos que se cometen, porque no todos se denuncian. La Policía Nacional difundió este mes sus <a href='#policia-nacional-consejos-seguridad-navidad-coria-2026'>consejos de seguridad para la Navidad en Coria</a>.",
-    "<span class='howto'><b>De dónde salen los datos.</b> Ministerio del Interior, Balance de Criminalidad del tercer trimestre de 2026 (municipios de más de 20.000 habitantes y provincias), publicado en el <a href='https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html'>Portal Estadístico de Criminalidad</a>, y balances del tercer trimestre de 2017 a 2025. <b>Método:</b> se compara el periodo de enero a septiembre de cada año; para 2025 se usa la cifra que recoge el balance de 2026. Las tasas se calculan con el padrón del INE a 1 de enero de 2026 (Coria del Río, 31.434 habitantes). El balance del año completo se publicará en marzo de 2027.</span>"
-   ],
-   "seo": [
-    "criminalidad-coria-del-rio-2026-tercer-trimestre-interior",
-    "Criminalidad en Coria del Río: −12,4 % hasta septiembre",
-    "Coria del Río registró 1.015 infracciones penales de enero a septiembre de 2026, un 12,4 % menos que un año antes, según el Balance de Criminalidad.",
-    [
-     "Balance de Criminalidad",
-     "Ministerio del Interior",
-     "cibercriminalidad",
-     "robos en viviendas",
-     "Camas",
-     "San Juan de Aznalfarache"
     ]
    ]
   },
@@ -5980,6 +6061,54 @@ window.EP = {
    ],
    "hora": "14:15",
    "encuadre": "contain"
+  },
+  {
+   "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
+   "sec": "sucesos",
+   "kicker": "Criminalidad",
+   "iso": "2026-12-11",
+   "hora": "12:43",
+   "src": "El Coriano",
+   "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Las infracciones penales conocidas en Coria del Río bajan un 12,4 % hasta septiembre de 2026",
+   "sub": "El municipio suma 1.015 infracciones de enero a septiembre, 144 menos que un año antes, con descensos en ciberdelitos, hurtos y robos en viviendas",
+   "caption": "Gráfico con las infracciones penales conocidas en Coria del Río de enero a septiembre de cada año desde 2017, según el Ministerio del Interior.",
+   "foto": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Coria del Río registró 1.015 infracciones penales conocidas entre enero y septiembre de 2026, 144 menos que en el mismo periodo de 2025 (un 12,4 % menos), según el Balance de Criminalidad del Ministerio del Interior.",
+    "La cibercriminalidad baja un 20,8 %, hasta 244 casos, y la criminalidad convencional un 9,4 %, hasta 771.",
+    "Los robos con fuerza en domicilios bajan de 22 a 17, la cifra más baja de enero a septiembre desde 2017.",
+    "En la provincia de Sevilla las infracciones suben un 0,6 %; en San Juan de Aznalfarache bajan un 17,4 % y en Camas un 2,9 %."
+   ],
+   "body": [
+    "Coria del Río registró 1.015 infracciones penales conocidas entre enero y septiembre de 2026, 144 menos que en los mismos meses de 2025, un 12,4 % menos, según el Balance de Criminalidad del tercer trimestre que ha publicado el Ministerio del Interior. Es la cifra más baja de ese periodo desde 2021, cuando hubo 1.014.",
+    "La mayor bajada corresponde a la cibercriminalidad, que agrupa los delitos cometidos a través de internet o de medios informáticos. Pasa de 308 a 244 casos, un 20,8 % menos. Las estafas informáticas, que son la mayor parte, bajan de 272 a 216 y suponen el 21,3 % de todas las infracciones conocidas en el municipio.",
+    "La criminalidad convencional, la que no se comete por medios informáticos, suma 771 infracciones, un 9,4 % menos que hace un año, cuando fueron 851. Los hurtos bajan de 155 a 140; los robos con fuerza en domicilios, de 22 a 17, y las sustracciones de vehículos, de 21 a 13. Los robos con violencia o intimidación pasan de 15 a 12.",
+    "Suben los delitos de lesiones y riña tumultuaria, de nueve a 14, y los delitos contra la libertad sexual, de ocho a nueve. El tráfico de drogas baja de ocho a siete casos. No consta ningún homicidio, ni consumado ni en grado de tentativa; en el mismo periodo de 2025 hubo una tentativa.",
+    "## La serie desde 2017",
+    "Los 17 robos con fuerza en domicilios de 2026 son la cifra más baja de enero a septiembre desde 2017. En 2021 hubo 62 y en 2024, 45. El total de infracciones sigue por encima del de 2017, cuando se contaron 660 en esos nueve meses. Desde 2022, año del máximo de la serie con 1.176, el total se había mantenido entre 1.150 y 1.176.",
+    "## Coria y su entorno",
+    "En la provincia de Sevilla, las infracciones conocidas suben un 0,6 %, hasta 75.930. En el entorno de Coria, San Juan de Aznalfarache baja un 17,4 %, hasta 1.204, y Camas un 2,9 %, hasta 1.112. En relación con la población, Coria suma 32,3 infracciones por cada 1.000 habitantes en esos nueve meses, por debajo de Camas (37,8), la provincia (38,0) y San Juan (50,7).",
+    "El balance recoge las infracciones que conocen la Policía Nacional, la Guardia Civil y las policías locales que aportan datos, por denuncia o por su propia actuación. No mide todos los delitos que se cometen, porque no todos se denuncian. La Policía Nacional difundió este mes sus <a href='#policia-nacional-consejos-seguridad-navidad-coria-2026'>consejos de seguridad para la Navidad en Coria</a>.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Ministerio del Interior, Balance de Criminalidad del tercer trimestre de 2026 (municipios de más de 20.000 habitantes y provincias), publicado en el <a href='https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html'>Portal Estadístico de Criminalidad</a>, y balances del tercer trimestre de 2017 a 2025. <b>Método:</b> se compara el periodo de enero a septiembre de cada año; para 2025 se usa la cifra que recoge el balance de 2026. Las tasas se calculan con el padrón del INE a 1 de enero de 2026 (Coria del Río, 31.434 habitantes). El balance del año completo se publicará en marzo de 2027.</span>"
+   ],
+   "seo": [
+    "criminalidad-coria-del-rio-2026-tercer-trimestre-interior",
+    "Criminalidad en Coria del Río: −12,4 % hasta septiembre",
+    "Coria del Río registró 1.015 infracciones penales de enero a septiembre de 2026, un 12,4 % menos que un año antes, según el Balance de Criminalidad.",
+    [
+     "Balance de Criminalidad",
+     "Ministerio del Interior",
+     "cibercriminalidad",
+     "robos en viviendas",
+     "Camas",
+     "San Juan de Aznalfarache"
+    ]
+   ]
   }
  ]
 };
