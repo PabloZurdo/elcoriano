@@ -48,6 +48,13 @@ window.EP = {
    "hasta": "2026-12-13"
   },
   {
+   "cuando": "14 dic, 19.00",
+   "que": "Exposición de la reliquia de San Juan de la Cruz y misa a las 20.00 (Gran Poder)",
+   "donde": "Capilla del Gran Poder, parroquia de Santa María de la Estrella",
+   "noticia": "gran-poder-san-juan-de-la-cruz-reliquia-14-diciembre-2026",
+   "hasta": "2026-12-14"
+  },
+  {
    "cuando": "14 a 16 dic, desde las 18.00",
    "que": "Cuestación solidaria «Rocío de Esperanza» para comprar juguetes (Hermandad del Rocío)",
    "donde": "Calles de Coria del Río (recorrido por anunciar)",
@@ -59,6 +66,13 @@ window.EP = {
    "que": "Función solemne y besamanos de María Santísima de Gracia y Esperanza",
    "donde": "Parroquia de San José",
    "noticia": "san-jose-de-profundis-deja-piedad-2027",
+   "hasta": "2026-12-18"
+  },
+  {
+   "cuando": "18 dic, 16.30",
+   "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
+   "donde": "Plaza del Cautivo",
+   "noticia": "navidad-en-tu-barrio-lucero-2026",
    "hasta": "2026-12-18"
   },
   {
@@ -88,6 +102,20 @@ window.EP = {
    "donde": "secretario@sanjosecoria.org",
    "noticia": "san-jose-nuevo-capataz-piedad",
    "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "20 dic, 12.30",
+   "que": "XXVIII Exaltación de la Navidad de la Soledad, a cargo de Daniel Aráez Córdoba, y zambomba en la plazoleta",
+   "donde": "Capilla de Nuestra Señora de la Soledad",
+   "noticia": "soledad-exaltacion-navidad-2026-daniel-araez-zambomba",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "23 dic, 16.30",
+   "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
+   "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
+   "noticia": "navidad-en-tu-barrio-lucero-2026",
+   "hasta": "2026-12-23"
   },
   {
    "cuando": "26 dic, 12.00",
@@ -168,6 +196,179 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "navidad-en-tu-barrio-lucero-2026",
+   "sec": "cultura",
+   "kicker": "Navidad en tu barrio",
+   "iso": "2026-12-11",
+   "hora": "23:20",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=KLR8CC6nE84&t=0",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "«Navidad en tu barrio» abre en El Lucero con talleres, hinchables y elfos para los niños de Coria del Río",
+   "sub": "La actividad municipal pasará el 18 de diciembre por la plaza del Cautivo y el 23 por el parque Joaquín Herrera",
+   "caption": "Animadores vestidos de elfos bailan con los niños en la zona del mercadillo de El Lucero.",
+   "foto": "navidad-barrio-lucero-2026-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "La barriada del Lucero acogió el jueves 10 de diciembre la primera cita de «Navidad en tu barrio» en Coria del Río.",
+    "Hubo hinchables, tren infantil, pintacaras, taller de manualidades, tiro de feria y visita de Papá Noel.",
+    "Las próximas paradas son la plaza del Cautivo, el 18 de diciembre, y el parque Joaquín Herrera, el 23, desde las 16.30."
+   ],
+   "body": [
+    "La barriada del Lucero de Coria del Río acogió el jueves 10 de diciembre la primera de las tres tardes de «Navidad en tu barrio», la actividad del programa navideño del Ayuntamiento que lleva juegos y talleres infantiles fuera del centro del pueblo. La cita se instaló en la zona del mercadillo y se abrió con el corte de una cinta.",
+    "El recinto, vallado y decorado con motivos navideños, reunió durante la tarde a familias con niños de distintas edades. Había castillos hinchables, un tren infantil, un puesto de globos y un pintacaras. Un grupo de animadores vestidos de elfos dirigió bailes con los pequeños en el centro de la explanada.",
+    "## Talleres, tiro de feria y Papá Noel",
+    "Uno de los puestos con más cola fue el taller de manualidades, donde los niños trabajaron con pintura, pegamento y purpurina. También hubo un tiro de feria con escopetas de juguete y un árbol en el que los participantes colgaban sus propias bolas. Papá Noel recibió a los niños sentado en un trono, donde muchas familias se hicieron fotos.",
+    "La actividad forma parte de la <a href='#programacion-navidad-coria-2026'>programación de Navidad presentada el 30 de noviembre</a>, con 20 citas hasta la Cabalgata del 5 de enero. Según ese programa, «Navidad en tu barrio» sigue el viernes 18 de diciembre en la plaza del Cautivo y termina el miércoles 23 en el parque Joaquín Herrera, en la Barriada Guadalquivir, siempre desde las 16.30. Durante la tarde se anunció una sorpresa para la última cita, sin dar más detalles.",
+    "Antes de esa última parada, el Prado de la Soledad estrenará el 19 de diciembre la pista de patinaje sobre hielo, abierta hasta el 31, y la plaza del Ayuntamiento acogerá del 21 al 23 el videomapping navideño.",
+    "<span class='howto'>Próximas citas de «Navidad en tu barrio»: viernes 18 de diciembre, plaza del Cautivo; miércoles 23 de diciembre, parque Joaquín Herrera (Barriada Guadalquivir). Ambas desde las 16.30. El programa municipal no indica precio ni inscripción previa.</span>"
+   ],
+   "seo": [
+    "navidad-en-tu-barrio-lucero-coria-del-rio-2026",
+    "Navidad en tu barrio arranca en El Lucero, Coria del Río",
+    "El Lucero estrenó el 10 de diciembre «Navidad en tu barrio» con talleres y juegos; sigue el 18 en la plaza del Cautivo y el 23 en el parque Joaquín Herrera",
+    [
+     "Navidad en tu barrio",
+     "El Lucero",
+     "Navidad 2026",
+     "plaza del Cautivo",
+     "parque Joaquín Herrera",
+     "Barriada Guadalquivir"
+    ]
+   ]
+  },
+  {
+   "id": "soledad-exaltacion-navidad-2026-daniel-araez-zambomba",
+   "sec": "hermandades",
+   "kicker": "Exaltación de la Navidad",
+   "iso": "2026-12-11",
+   "hora": "23:20",
+   "src": "Hermandad de la Soledad (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1595842982579730",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Daniel Aráez Córdoba pronunciará el 20 de diciembre la XXVIII Exaltación de la Navidad de la Soledad de Coria",
+   "sub": "Tras el acto, a las 12.30 en la capilla, la hermandad celebra su zambomba en la plazoleta con ambigú, tómbola y visita del Cartero Real",
+   "caption": "Cartel de la Exaltación de la Navidad y la Zambomba en la plazoleta de la Hermandad de la Soledad.",
+   "foto": "soledad-exaltacion-navidad-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Soledad",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Soledad de Coria del Río celebra el domingo 20 de diciembre su XXVIII Exaltación de la Navidad.",
+    "El exaltador es el hermano Daniel Aráez Córdoba y lo presentará la hermana María Palma Suárez.",
+    "El acto empieza a las 12.30 en la capilla de Nuestra Señora de la Soledad y le sigue una zambomba en la plazoleta."
+   ],
+   "body": [
+    "La Hermandad de la Soledad de Coria del Río celebrará el domingo 20 de diciembre, a las 12.30, la XXVIII Exaltación de la Navidad en la capilla de Nuestra Señora de la Soledad. El encargado de pronunciarla es el hermano Daniel Aráez Córdoba, según ha publicado la corporación en su perfil de Facebook.",
+    "El cartel del acto indica que el exaltador será presentado por la hermana María Palma Suárez. La parte musical correrá a cargo de Voces Marianas, del coro de la Hermandad del Rocío de Coria del Río y de un grupo de amigos del exaltador.",
+    "## Zambomba en la plazoleta",
+    "Al terminar la exaltación, la hermandad celebrará en la plazoleta de su capilla la tradicional zambomba navideña. La programación incluye ambigú con precios populares, actuaciones en directo, churros con chocolate, una tómbola, juegos y actividades para niños y la visita del Cartero Real.",
+    "La Soledad agrupa estas citas en su programación navideña, que arrancó con la <a href='#soledad-coria-bendice-nacimiento-monumental-2026'>bendición de su Nacimiento monumental</a> el 8 de diciembre, durante la misa de la Inmaculada. Ese belén puede visitarse de lunes a viernes en la capilla. La zambomba coincide el mismo domingo con la que organiza el Ayuntamiento en el Paseo Martínez de León a las 17.30, dentro de la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>.",
+    "La Hermandad del Rocío, cuyo coro canta en la exaltación, <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>recorrerá antes las calles de Coria, del 14 al 16 de diciembre, con su cuestación «Rocío de Esperanza»</a> para recoger juguetes. El cartel de la Soledad no menciona precio de entrada para el acto de la capilla. La zambomba empezará al terminar la exaltación, sin hora fija.",
+    "<span class='howto'>XXVIII Exaltación de la Navidad de la Hermandad de la Soledad: domingo 20 de diciembre, 12.30, capilla de Nuestra Señora de la Soledad. Exaltador: Daniel Aráez Córdoba. Después, zambomba en la plazoleta con ambigú, tómbola, churros con chocolate y visita del Cartero Real.</span>"
+   ],
+   "seo": [
+    "soledad-coria-exaltacion-navidad-2026-daniel-araez",
+    "Exaltación de la Navidad de la Soledad de Coria, el 20-D",
+    "Daniel Aráez Córdoba pronuncia el 20 de diciembre a las 12.30 la XXVIII Exaltación de la Navidad de la Soledad de Coria del Río, seguida de una zambomba.",
+    [
+     "Hermandad de la Soledad",
+     "Exaltación de la Navidad",
+     "Daniel Aráez Córdoba",
+     "zambomba",
+     "Cartero Real",
+     "Voces Marianas"
+    ]
+   ]
+  },
+  {
+   "id": "gran-poder-san-juan-de-la-cruz-reliquia-14-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "San Juan de la Cruz",
+   "iso": "2026-12-11",
+   "hora": "23:20",
+   "src": "Hermandad del Gran Poder de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1633947118770073",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Gran Poder de Coria del Río expondrá el 14 de diciembre su reliquia de San Juan de la Cruz",
+   "sub": "La exposición será de 19.00 a 20.00 en la capilla de la hermandad, en la parroquia de Santa María de la Estrella, y después habrá veneración",
+   "caption": "Cartel de los cultos del Gran Poder en la festividad de San Juan de la Cruz.",
+   "foto": "gran-poder-san-juan-de-la-cruz-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Gran Poder de Coria del Río celebra cultos el lunes 14 de diciembre por la festividad de San Juan de la Cruz.",
+    "Expondrá su reliquia ex ossibus del santo de 19.00 a 20.00 y a las 20.00 habrá misa.",
+    "La hermandad está vinculada desde sus orígenes a los Carmelitas Descalzos, la orden que cofundó San Juan de la Cruz."
+   ],
+   "body": [
+    "La Hermandad del Gran Poder y Nuestra Señora del Carmen de Coria del Río celebrará el lunes 14 de diciembre cultos en honor de San Juan de la Cruz, cuya festividad marca ese día el calendario de la Iglesia. La corporación expondrá a la veneración de los fieles su reliquia ex ossibus del santo, según ha publicado en su perfil de Facebook.",
+    "La exposición de la reliquia será de 19.00 a 20.00 en la capilla de la hermandad, en la parroquia de Santa María de la Estrella. A las 20.00 comenzará la misa en honor del santo y, al terminar, los fieles podrán venerar la reliquia.",
+    "## El vínculo con el Carmelo",
+    "San Juan de la Cruz fundó junto a Santa Teresa de Jesús la rama de los Carmelitas Descalzos. La hermandad coriana, cuya titular mariana es Nuestra Señora del Carmen, recuerda en su convocatoria que está hermanada con esa orden desde sus orígenes. Sus escritos, añade la corporación, siguen siendo una referencia para la oración. La publicación cita la frase del santo «En el atardecer de la vida nos examinarán del amor».",
+    "Una reliquia ex ossibus es un fragmento de hueso del santo, la categoría que la Iglesia considera de primer grado. La hermandad no detalla en su publicación desde cuándo la posee.",
+    "El culto llega en un mes intenso para el Gran Poder. La hermandad ya ha anunciado que <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal 2027</a>. En noviembre cerró sus cultos de difuntos con una <a href='#gran-poder-requiem-difuntos-2026'>misa de réquiem por sus hermanos fallecidos</a> en la misma capilla.",
+    "<span class='howto'>Cultos de San Juan de la Cruz en el Gran Poder: lunes 14 de diciembre. Exposición de la reliquia, de 19.00 a 20.00; misa, a las 20.00; veneración, al terminar la misa. Lugar: capilla de la hermandad, parroquia de Santa María de la Estrella.</span>"
+   ],
+   "seo": [
+    "gran-poder-coria-san-juan-de-la-cruz-reliquia",
+    "Reliquia de San Juan de la Cruz en el Gran Poder de Coria",
+    "El Gran Poder de Coria del Río expone el lunes 14 de diciembre su reliquia de San Juan de la Cruz de 19.00 a 20.00 y celebra después misa en su capilla.",
+    [
+     "Gran Poder",
+     "San Juan de la Cruz",
+     "reliquia",
+     "Carmelitas Descalzos",
+     "Virgen del Carmen",
+     "Santa María de la Estrella"
+    ]
+   ]
+  },
+  {
+   "id": "rocio-coria-estrella-de-los-rocieros-almensilla-2026",
+   "sec": "hermandades",
+   "kicker": "Estrella de los Rocieros",
+   "iso": "2026-12-11",
+   "hora": "23:20",
+   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/hdadrociocoria/posts/pfbid02USRQYRtMuXDpAQ2BiN6UKQT5Fxd16cyTpH3iZg2q22xAkCTW1Bo7aB398LmXK9d7l",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Rocío de Coria del Río recibe la Estrella de los Rocieros y la entrega a su ahijada de Almensilla",
+   "sub": "La hermandad la recogió el 8 de diciembre, la tuvo ante su Simpecado y su presidente la llevó el día 10 a la Hermandad del Rocío de Almensilla",
+   "caption": "Representantes de las hermandades del Rocío de Los Palacios y de Coria del Río sostienen la Estrella de los Rocieros.",
+   "foto": "rocio-coria-estrella-rocieros-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
+   "claves": [
+    "La Hermandad del Rocío de Coria del Río recogió el 8 de diciembre la Estrella de los Rocieros de manos de la Hermandad del Rocío de Los Palacios.",
+    "La estrella estuvo a los pies del Simpecado de la hermandad coriana.",
+    "El presidente, Francisco Jiménez Jamardo, la entregó el 10 de diciembre a la Hermandad del Rocío de Almensilla, ahijada de la de Coria."
+   ],
+   "body": [
+    "La Hermandad del Rocío de Coria del Río recogió el martes 8 de diciembre la Estrella de los Rocieros, que le entregó la Hermandad del Rocío de Los Palacios, según ha publicado la corporación coriana en su perfil de Facebook. La estrella es una pieza que recorre estas semanas distintas hermandades rocieras, con la imagen de la Virgen del Rocío en el centro, y que en las fotos difundidas aparece sobre un cojín de terciopelo.",
+    "La iniciativa consiste en que cada hermandad reciba la estrella, la guarde unos días y la pase a otra. Según la hermandad de Coria, el recorrido quiere transmitir en Navidad un mensaje de unión y de fraternidad entre las corporaciones rocieras.",
+    "## Dos días ante el Simpecado",
+    "En Coria, la estrella permaneció a los pies del Simpecado de la hermandad. El jueves 10 de diciembre, el presidente de la corporación, Francisco Jiménez Jamardo, la llevó a la Hermandad del Rocío de Almensilla, que es ahijada de la de Coria. La publicación no indica a qué hermandad la entregará después la de Almensilla.",
+    "La Estrella de los Rocieros coincide con la campaña solidaria de la hermandad. La corporación <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>recorrerá las calles del 14 al 16 de diciembre con su cuestación «Rocío de Esperanza»</a> para recoger juguetes con el lema «Ningún niño sin juguete». La hermandad ha avisado además en sus redes de que su lotería de Navidad está a punto de agotarse.",
+    "El coro de la hermandad participará el 20 de diciembre en la <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>XXVIII Exaltación de la Navidad de la Hermandad de la Soledad</a>, que pronunciará Daniel Aráez Córdoba."
+   ],
+   "seo": [
+    "rocio-coria-estrella-de-los-rocieros-almensilla",
+    "El Rocío de Coria recibe la Estrella de los Rocieros",
+    "El Rocío de Coria del Río recibió el 8 de diciembre la Estrella de los Rocieros de Los Palacios y la entregó el día 10 a su ahijada, la de Almensilla.",
+    [
+     "Hermandad del Rocío de Coria",
+     "Estrella de los Rocieros",
+     "Los Palacios",
+     "Almensilla",
+     "Francisco Jiménez Jamardo",
+     "Simpecado"
+    ]
+   ]
+  },
   {
    "id": "bando-pirotecnia-navidad-coria-2026",
    "sec": "coria",
@@ -364,9 +565,9 @@ window.EP = {
    "elaboracion": "ia",
    "title": "Coria del Río amplía hasta el 18 de diciembre el plazo de los cursos de Inserta2 por falta de solicitudes",
    "sub": "Quedan plazas libres en socorrismo, albañilería y atención sociosanitaria a personas dependientes",
-   "caption": "Itinerarios de la séptima convocatoria de Inserta2 con plazo ampliado.",
-   "foto": "inserta2-plazo-ampliado-18-diciembre-gfx.jpg",
-   "fotocredito": "El Coriano con datos del BOP de Sevilla",
+   "caption": "Cartel del Ayuntamiento con los cuatro cursos de Inserta2 y el nuevo plazo, hasta el 18 de diciembre.",
+   "foto": "inserta2-plazo-ampliado-18-diciembre-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
    "claves": [
     "El Ayuntamiento de Coria del Río amplía hasta el 18 de diciembre de 2026 el plazo para pedir plaza en la séptima convocatoria de Inserta2.",
     "El plazo inicial terminaba el 9 de diciembre, pero se han presentado menos solicitudes que plazas.",
@@ -394,7 +595,8 @@ window.EP = {
      "atención sociosanitaria",
      "Fondo Social Europeo Plus"
     ]
-   ]
+   ],
+   "encuadre": "contain"
   },
   {
    "id": "navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre",
