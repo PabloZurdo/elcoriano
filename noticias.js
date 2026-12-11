@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -220,6 +220,54 @@ window.EP = {
      "carril bici",
      "Palomares del Río",
      "colegio Manuel Gómez"
+    ]
+   ]
+  },
+  {
+   "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
+   "sec": "sucesos",
+   "kicker": "Criminalidad",
+   "iso": "2026-12-11",
+   "hora": "12:43",
+   "src": "El Coriano",
+   "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Las infracciones penales conocidas en Coria del Río bajan un 12,4 % hasta septiembre de 2026",
+   "sub": "El municipio suma 1.015 infracciones de enero a septiembre, 144 menos que un año antes, con descensos en ciberdelitos, hurtos y robos en viviendas",
+   "caption": "Gráfico con las infracciones penales conocidas en Coria del Río de enero a septiembre de cada año desde 2017, según el Ministerio del Interior.",
+   "foto": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Coria del Río registró 1.015 infracciones penales conocidas entre enero y septiembre de 2026, 144 menos que en el mismo periodo de 2025 (un 12,4 % menos), según el Balance de Criminalidad del Ministerio del Interior.",
+    "La cibercriminalidad baja un 20,8 %, hasta 244 casos, y la criminalidad convencional un 9,4 %, hasta 771.",
+    "Los robos con fuerza en domicilios bajan de 22 a 17, la cifra más baja de enero a septiembre desde 2017.",
+    "En la provincia de Sevilla las infracciones suben un 0,6 %; en San Juan de Aznalfarache bajan un 17,4 % y en Camas un 2,9 %."
+   ],
+   "body": [
+    "Coria del Río registró 1.015 infracciones penales conocidas entre enero y septiembre de 2026, 144 menos que en los mismos meses de 2025, un 12,4 % menos, según el Balance de Criminalidad del tercer trimestre que ha publicado el Ministerio del Interior. Es la cifra más baja de ese periodo desde 2021, cuando hubo 1.014.",
+    "La mayor bajada corresponde a la cibercriminalidad, que agrupa los delitos cometidos a través de internet o de medios informáticos. Pasa de 308 a 244 casos, un 20,8 % menos. Las estafas informáticas, que son la mayor parte, bajan de 272 a 216 y suponen el 21,3 % de todas las infracciones conocidas en el municipio.",
+    "La criminalidad convencional, la que no se comete por medios informáticos, suma 771 infracciones, un 9,4 % menos que hace un año, cuando fueron 851. Los hurtos bajan de 155 a 140; los robos con fuerza en domicilios, de 22 a 17, y las sustracciones de vehículos, de 21 a 13. Los robos con violencia o intimidación pasan de 15 a 12.",
+    "Suben los delitos de lesiones y riña tumultuaria, de nueve a 14, y los delitos contra la libertad sexual, de ocho a nueve. El tráfico de drogas baja de ocho a siete casos. No consta ningún homicidio, ni consumado ni en grado de tentativa; en el mismo periodo de 2025 hubo una tentativa.",
+    "## La serie desde 2017",
+    "Los 17 robos con fuerza en domicilios de 2026 son la cifra más baja de enero a septiembre desde 2017. En 2021 hubo 62 y en 2024, 45. El total de infracciones sigue por encima del de 2017, cuando se contaron 660 en esos nueve meses. Desde 2022, año del máximo de la serie con 1.176, el total se había mantenido entre 1.150 y 1.176.",
+    "## Coria y su entorno",
+    "En la provincia de Sevilla, las infracciones conocidas suben un 0,6 %, hasta 75.930. En el entorno de Coria, San Juan de Aznalfarache baja un 17,4 %, hasta 1.204, y Camas un 2,9 %, hasta 1.112. En relación con la población, Coria suma 32,3 infracciones por cada 1.000 habitantes en esos nueve meses, por debajo de Camas (37,8), la provincia (38,0) y San Juan (50,7).",
+    "El balance recoge las infracciones que conocen la Policía Nacional, la Guardia Civil y las policías locales que aportan datos, por denuncia o por su propia actuación. No mide todos los delitos que se cometen, porque no todos se denuncian. La Policía Nacional difundió este mes sus <a href='#policia-nacional-consejos-seguridad-navidad-coria-2026'>consejos de seguridad para la Navidad en Coria</a>.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Ministerio del Interior, Balance de Criminalidad del tercer trimestre de 2026 (municipios de más de 20.000 habitantes y provincias), publicado en el <a href='https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html'>Portal Estadístico de Criminalidad</a>, y balances del tercer trimestre de 2017 a 2025. <b>Método:</b> se compara el periodo de enero a septiembre de cada año; para 2025 se usa la cifra que recoge el balance de 2026. Las tasas se calculan con el padrón del INE a 1 de enero de 2026 (Coria del Río, 31.434 habitantes). El balance del año completo se publicará en marzo de 2027.</span>"
+   ],
+   "seo": [
+    "criminalidad-coria-del-rio-2026-tercer-trimestre-interior",
+    "Criminalidad en Coria del Río: −12,4 % hasta septiembre",
+    "Coria del Río registró 1.015 infracciones penales de enero a septiembre de 2026, un 12,4 % menos que un año antes, según el Balance de Criminalidad.",
+    [
+     "Balance de Criminalidad",
+     "Ministerio del Interior",
+     "cibercriminalidad",
+     "robos en viviendas",
+     "Camas",
+     "San Juan de Aznalfarache"
     ]
    ]
   },
