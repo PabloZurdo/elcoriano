@@ -6,34 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "12 dic, 11.30",
-   "que": "IX Belén Viviente",
-   "donde": "Ermita de San Juan Bautista",
-   "noticia": "programacion-navidad-coria-2026",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "12 dic, 20.00",
-   "que": "Toma de posesión de la Junta de Gobierno de la Estrella",
-   "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "estrella-toma-posesion-junta-12-diciembre",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "12 dic",
-   "que": "IX Belén Viviente de la Hermandad de la Vera-Cruz",
-   "donde": "El Cerro",
-   "noticia": "vera-cruz-triduo-purisima-concepcion-2026-belen-viviente",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "12 dic, 18.45",
-   "que": "Fénix - CB Coria (Tercera FEB, jornada 11)",
-   "donde": "Pabellón Campoamor, Ceuta",
-   "noticia": "cb-coria-fenix-ceuta-bonares-candray-12-13-diciembre",
-   "hasta": "2026-12-12"
-  },
-  {
    "cuando": "11 a 13 dic",
    "que": "Triduo a María Santísima de Gracia y Esperanza (Hermandad de San José)",
    "donde": "Parroquia de San José",
@@ -59,6 +31,13 @@ window.EP = {
    "que": "Triduo a María Santísima de Gracia y Esperanza",
    "donde": "Parroquia de San José",
    "noticia": "san-jose-triduo-gracia-esperanza-2026-peana-borriquita",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "11 a 13 dic",
+   "que": "Árbol de la Esperanza de la asociación Puentes de Vida",
+   "donde": "Paseo Martínez de León",
+   "noticia": "arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026",
    "hasta": "2026-12-13"
   },
   {
@@ -122,6 +101,13 @@ window.EP = {
    "que": "XXVIII Exaltación de la Navidad de la Soledad, a cargo de Daniel Aráez Córdoba, y zambomba en la plazoleta",
    "donde": "Capilla de Nuestra Señora de la Soledad",
    "noticia": "soledad-exaltacion-navidad-2026-daniel-araez-zambomba",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "20 dic, 12.00 a 14.00",
+   "que": "Cabalgata Benéfica de Navidad del Gran Poder",
+   "donde": "Salida de la casa hermandad (avenida de Andalucía)",
+   "noticia": "gran-poder-cabalgata-benefica-navidad-20-diciembre-2026",
    "hasta": "2026-12-20"
   },
   {
@@ -210,6 +196,232 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026",
+   "sec": "coria",
+   "kicker": "Árbol de la Esperanza",
+   "iso": "2026-12-12",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid032ok6PXRJRDrjiKMjB34ESegTpmP2wMwB6Ux6oYksFustPwUTxy58Q6ehH1HARVfHl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La asociación Puentes de Vida inaugura en Coria del Río su Árbol de la Esperanza, abierto hasta el domingo",
+   "sub": "Los vecinos pueden comprar una bola solidaria, escribir un deseo y colgarla en el árbol del Paseo Martínez de León; hay carpas con dulces y churros",
+   "caption": "Representantes municipales y de la asociación Puentes de Vida junto al Árbol de la Esperanza, en Coria del Río.",
+   "foto": "arbol-esperanza-puentes-de-vida-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La asociación Puentes de Vida inauguró el viernes 11 de diciembre el Árbol de la Esperanza en Coria del Río.",
+    "El árbol se puede visitar hasta el domingo 13 de diciembre en el Paseo Martínez de León, según el programa municipal de Navidad.",
+    "Quien quiera participar compra una bola solidaria, escribe un mensaje y la cuelga en el árbol.",
+    "El Pleno aprobó este año una subvención nominativa de 4.000 euros para la asociación."
+   ],
+   "body": [
+    "La asociación Puentes de Vida inauguró el viernes 11 de diciembre en Coria del Río el Árbol de la Esperanza, una iniciativa solidaria que seguirá abierta hasta el domingo 13. Los vecinos pueden comprar una bola, escribir en ella un deseo y colgarla del árbol, según ha publicado el Ayuntamiento en su perfil de Facebook.",
+    "El programa municipal de Navidad sitúa la cita en el Paseo Martínez de León, del 11 al 13 de diciembre, dentro de la <a href='#programacion-navidad-coria-2026'>veintena de actividades que el Ayuntamiento presentó a finales de noviembre</a>. Junto al árbol se han instalado carpas con dulces navideños y chocolate con churros.",
+    "## «Nace del dolor convertido en esperanza»",
+    "En el acto de apertura intervino la presidenta de Puentes de Vida, Charo Ramírez. Según la nota municipal, explicó que la asociación «nace del dolor convertido en esperanza» y con ganas de ayudar, y expresó su deseo de que el Árbol de la Esperanza se repita cada año en el municipio.",
+    "El alcalde, Modesto González Márquez, aseguró que el Ayuntamiento apoyará las iniciativas que surgen de los propios vecinos, a las que ofreció colaboración municipal. La Banda Municipal de Coria del Río puso la música a la inauguración.",
+    "El Ayuntamiento cuenta que el acto tuvo como padrinos a dos futbolistas, Mario Díaz, del Sevilla FC, y Fran García, del Real Betis, que se hicieron fotos con los niños que se acercaron al paseo. Las imágenes difundidas muestran una larga fila de familias ante las carpas.",
+    "## Una subvención de 4.000 euros",
+    "La asociación figura en los presupuestos municipales. Una de las <a href='#modificaciones-credito-1393000-euros-remanente-piscina-bop'>modificaciones de crédito que el BOP publicó como definitivas a comienzos de diciembre</a> incluye una subvención nominativa de 4.000 euros para Puentes de Vida. La publicación del Ayuntamiento no detalla a qué se destinará lo recaudado con la venta de las bolas ni su precio.",
+    "El Árbol de la Esperanza es una de las citas de una semana con mucha actividad navideña en Coria. El domingo 20 de diciembre, el mismo Paseo Martínez de León acogerá a las 17.30 la Zambomba coriana organizada por el Ayuntamiento.",
+    "<span class='howto'><b>Árbol de la Esperanza.</b> Hasta el domingo 13 de diciembre, en el Paseo Martínez de León de Coria del Río. Para participar: comprar una bola solidaria, escribir un deseo y colgarla en el árbol. Carpas con dulces navideños y chocolate con churros. Organiza: asociación Puentes de Vida, con el Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "arbol-esperanza-puentes-de-vida-coria-del-rio",
+    "Árbol de la Esperanza en Coria del Río: hasta el domingo",
+    "La asociación Puentes de Vida abre en el Paseo Martínez de León de Coria del Río su Árbol de la Esperanza, con bolas solidarias, hasta el 13 de diciembre.",
+    [
+     "Árbol de la Esperanza",
+     "Puentes de Vida",
+     "Navidad en Coria",
+     "Paseo Martínez de León",
+     "Charo Ramírez",
+     "solidaridad"
+    ]
+   ]
+  },
+  {
+   "id": "vera-cruz-ix-belen-viviente-cerro-2026-inauguracion",
+   "sec": "hermandades",
+   "kicker": "Belén Viviente",
+   "iso": "2026-12-12",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02TJ8ZBQmAPRFnA6BBMzmoGvAxxDS5zbaewh5Z5LaQyVkdn9EBfvusnxEhDRHgJuPwl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Vera-Cruz abre su IX Belén Viviente en el Cerro con un rezo por los cristianos perseguidos",
+   "sub": "El alcalde y miembros de la corporación municipal recorrieron por la mañana las escenas montadas en la calle San Juan, abiertas hasta las 20.00",
+   "caption": "Figurantes del Belén Viviente de la Hermandad de la Vera-Cruz representan a unas lavanderas en el Cerro de San Juan de Coria del Río.",
+   "foto": "vera-cruz-belen-viviente-2026-inauguracion-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La Hermandad de la Vera-Cruz abrió el sábado 12 de diciembre su IX Belén Viviente en el Cerro de San Juan de Coria del Río.",
+    "La jornada empezó con un rezo de los figurantes en la Ermita de San Juan Bautista dedicado a los cristianos perseguidos.",
+    "El alcalde, Modesto González Márquez, visitó el belén con miembros de la corporación municipal.",
+    "La entrada costaba 5 euros para adultos, con consumición, y 1 euro para niños."
+   ],
+   "body": [
+    "La Hermandad de la Vera-Cruz de Coria del Río abrió el sábado 12 de diciembre su IX Belén Viviente en el Cerro de San Juan. La jornada empezó en la Ermita de San Juan Bautista con un rezo de todos los figurantes, que la hermandad dedicó a los cristianos perseguidos en el mundo, seguido de unas palabras de su hermano mayor.",
+    "La cofradía lo contó en su perfil de Facebook, donde difundió también imágenes de la visita de las autoridades. El Ayuntamiento, que colabora en la organización, publicó por la tarde que el alcalde, Modesto González Márquez, había recorrido el belén con miembros de la corporación municipal.",
+    "## Escenas en la calle San Juan",
+    "Las escenas ocuparon la calle San Juan, cubierta de paja y decorada con palmas. Las fotografías muestran a figurantes vestidos de época en puestos de fruta y de pan, un soldado romano y un grupo de mujeres que representan a las lavanderas en un lavadero de piedra. La hermandad resumió el día con una frase: «Hoy nacerá Jesús, un año más, en El Cerro».",
+    "Según la información publicada por la hermandad esa misma mañana, el horario era de 11.00 a 14.00 y de 15.30 a 20.00, hora de cierre de la taquilla. La entrada y la venta de entradas estaban en la esquina de la calle San Juan con la calle Méndez Núñez.",
+    "La entrada costaba 5 euros para adultos, con una consumición incluida, y 1 euro para niños de hasta 10 años. El ambigú se instaló en la casa hermandad, donde se canjeaba la consumición de la entrada. En anuncios anteriores, la cofradía había situado el límite de edad de la entrada infantil en 12 años.",
+    "## Un mes de cultos y Navidad",
+    "El belén cerró un periodo intenso para la hermandad del Cerro, que <a href='#vera-cruz-funcion-principal-purisima-2026-homilia'>celebró el 8 de diciembre la función principal en honor de la Purísima Concepción</a> después de su triduo en la ermita. El Belén Viviente forma parte del <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, que continúa con la Zambomba coriana del domingo 20 y la Cabalgata de Reyes del 5 de enero.",
+    "La Vera-Cruz no ha publicado todavía cuántas personas visitaron el belén ni cuánto se recaudó."
+   ],
+   "seo": [
+    "belen-viviente-vera-cruz-cerro-coria-2026",
+    "IX Belén Viviente de la Vera-Cruz en el Cerro de Coria",
+    "La Vera-Cruz abrió el 12 de diciembre su IX Belén Viviente en el Cerro de San Juan de Coria del Río con un rezo por los cristianos perseguidos.",
+    [
+     "Belén Viviente",
+     "Hermandad de la Vera-Cruz",
+     "Cerro de San Juan",
+     "Ermita de San Juan Bautista",
+     "Navidad en Coria",
+     "Modesto González"
+    ]
+   ]
+  },
+  {
+   "id": "gran-poder-cabalgata-benefica-navidad-20-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Cabalgata benéfica",
+   "iso": "2026-12-12",
+   "hora": "23:05",
+   "src": "Hermandad del Gran Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1634672292030889&set=a.456239156540881",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Gran Poder de Coria del Río sale el 20 de diciembre con una cabalgata benéfica para recoger alimentos",
+   "sub": "Bajo el lema «Ninguna mesa vacía en Navidad», recorrerá de 12.00 a 14.00 el centro; los alimentos irán a las Hermanas de la Cruz y el dinero, a la Fundación Onuva",
+   "caption": "Cartel de la Cabalgata Benéfica de Navidad que organiza la Diputación de Caridad de la Hermandad del Gran Poder de Coria del Río.",
+   "foto": "gran-poder-cabalgata-benefica-navidad-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Gran Poder de Coria del Río organiza el domingo 20 de diciembre, de 12.00 a 14.00, una cabalgata benéfica de Navidad.",
+    "Saldrá de la casa hermandad, en la avenida de Andalucía, y volverá a ella tras recorrer 12 calles.",
+    "Los alimentos que se entreguen irán al convento de las Hermanas de la Cruz y los donativos, a la Fundación Onuva-Hogar Virgen de las Gracias."
+   ],
+   "body": [
+    "La Hermandad del Gran Poder de Coria del Río sacará a la calle el domingo 20 de diciembre, de 12.00 a 14.00, una cabalgata benéfica de Navidad para recoger alimentos y dinero. La organiza su Diputación de Caridad bajo el lema «Ninguna mesa vacía en Navidad», según ha publicado la corporación en su perfil de Facebook.",
+    "La cabalgata saldrá de la casa hermandad, en la avenida de Andalucía, y recorrerá las calles Hornos, Betis, Doctor Fleming, Francisco García, Cervantes, Antonio Pérez Tinao, Carretero, Santa Ángela de la Cruz y San Francisco, la avenida Primero de Mayo y de nuevo Cervantes y Batán. El cartel indica que el recorrido termina otra vez en la casa hermandad de la avenida de Andalucía.",
+    "## A quién va la ayuda",
+    "La hermandad explica que todo lo que se entregue al paso de la comitiva será ayuda directa. Los alimentos se donarán al convento de las Hermanas de la Cruz y los donativos económicos, a la Fundación Onuva-Hogar Virgen de las Gracias.",
+    "El anuncio no detalla qué tipo de alimentos se piden ni cómo será la comitiva. Tampoco indica si habrá puntos fijos de recogida para quien no pueda acercarse al recorrido.",
+    "## Diciembre en el Gran Poder",
+    "El nombre completo de la corporación, según el cartel, es Antigua Hermandad de Jesús Nazareno y Cofradía de Marineros, Fervorosa Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen. Antes de la cabalgata, la hermandad tiene otra cita: el lunes 14 de diciembre <a href='#gran-poder-san-juan-de-la-cruz-reliquia-14-diciembre-2026'>expondrá su reliquia de San Juan de la Cruz</a> de 19.00 a 20.00, con misa a las 20.00 en su capilla de la parroquia de Santa María de la Estrella.",
+    "La cabalgata coincide con otras campañas solidarias de las hermandades de Coria en estas semanas. La del Rocío <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>recorrerá las calles del 14 al 16 de diciembre para recoger juguetes</a> con su campaña «Rocío de Esperanza».",
+    "<span class='howto'><b>Cabalgata Benéfica de Navidad del Gran Poder.</b> Domingo 20 de diciembre, de 12.00 a 14.00. Salida y llegada: casa hermandad, avenida de Andalucía. Recorrido: Hornos, Betis, Doctor Fleming, Francisco García, Cervantes, Antonio Pérez Tinao, Carretero, Santa Ángela de la Cruz, San Francisco, avenida Primero de Mayo, Cervantes y Batán. Alimentos para las Hermanas de la Cruz; donativos para la Fundación Onuva-Hogar Virgen de las Gracias.</span>"
+   ],
+   "seo": [
+    "cabalgata-benefica-gran-poder-coria-20-diciembre",
+    "Cabalgata benéfica del Gran Poder en Coria: 20 de diciembre",
+    "El Gran Poder de Coria del Río recorre el centro el 20 de diciembre, de 12.00 a 14.00, para recoger alimentos para las Hermanas de la Cruz y donativos.",
+    [
+     "Hermandad del Gran Poder",
+     "cabalgata benéfica",
+     "Hermanas de la Cruz",
+     "Fundación Onuva",
+     "Navidad en Coria",
+     "caridad"
+    ]
+   ]
+  },
+  {
+   "id": "san-jose-renueva-arriate-martes-santo-2027-iguala-piedad",
+   "sec": "hermandades",
+   "kicker": "Hermandad de San José",
+   "iso": "2026-12-12",
+   "hora": "23:05",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122285997194059882&set=a.122107473038059882",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "San José renueva con la banda del Rosario de Arriate para acompañar al Señor de la Paz el Martes Santo",
+   "sub": "La hermandad celebró además la igualá de la cuadrilla de la Piedad, con su capataz Álvaro Pastor Alés, para el Sábado Santo de 2027",
+   "caption": "Miembros de la Hermandad Sacramental de San José y de la Banda de Cornetas y Tambores Nuestra Señora del Rosario de Arriate, en la imagen difundida con el anuncio de la renovación.",
+   "foto": "san-jose-arriate-martes-santo-2027-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "claves": [
+    "La Hermandad Sacramental de San José de Coria del Río ha renovado su acuerdo con la Banda de Cornetas y Tambores Nuestra Señora del Rosario de Arriate (Málaga).",
+    "La banda seguirá tras Nuestro Padre Jesús de la Paz en su Presentación al Pueblo en la estación de penitencia del Martes Santo.",
+    "La cuadrilla de costaleros de la Piedad hizo su igualá el viernes 11 de diciembre con el capataz Álvaro Pastor Alés."
+   ],
+   "body": [
+    "La Hermandad Sacramental de San José de Coria del Río ha renovado su acuerdo con la Banda de Cornetas y Tambores Nuestra Señora del Rosario de Arriate, de la provincia de Málaga, para que siga acompañando el Martes Santo a Nuestro Padre Jesús de la Paz en su Presentación al Pueblo. La Junta de Gobierno lo comunicó el sábado 12 de diciembre en su perfil de Facebook.",
+    "En el comunicado, la hermandad dice que la renovación confirma su confianza en la formación y da continuidad a una relación que se ha ido consolidando. La Junta agradece a la dirección y a los músicos su disposición y la forma en que acompañan al titular, y desea que la unión se mantenga en los próximos años. No ha detallado la duración del nuevo acuerdo.",
+    "## Igualá de la Piedad",
+    "La noche del viernes 11 de diciembre, la hermandad celebró la igualá de la cuadrilla de costaleros del paso de la Piedad, que lleva al Santísimo Cristo de la Misericordia y a Nuestra Señora de los Dolores. La dirigió el capataz, <a href='#san-jose-nuevo-capataz-piedad'>Álvaro Pastor Alés, nombrado en noviembre</a>, con su equipo de auxiliares.",
+    "Según la corporación, acudieron muchos costaleros y aspirantes. La hermandad no ha dado una cifra. Al terminar, los asistentes se reunieron en el bar de la casa hermandad. La Piedad saldrá el Sábado Santo de 2027, el 27 de marzo, con un acompañamiento musical nuevo: la hermandad <a href='#san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027'>anunció el 6 de diciembre que irá la Banda de Música de La Puebla del Río</a>.",
+    "## Formación en la Estrella",
+    "Ese mismo sábado por la mañana, una representación de San José participó en el encuentro de hermandades y cofradías celebrado en la parroquia de Santa María de la Estrella. Lo dirigió el párroco, Antonio Santos Moreno, director espiritual del Consejo General de Hermandades y Cofradías. Según la hermandad, se habló de cuidar el sentido religioso de los cultos y de las manifestaciones de piedad popular.",
+    "La hermandad está en pleno <a href='#san-jose-triduo-gracia-esperanza-2026-peana-borriquita'>triduo a María Santísima de Gracia y Esperanza</a>, que termina el domingo 13. Ese día, tras el tercer día de cultos, abrirá el bar de la casa hermandad con tapas a precios populares. La función solemne y el besamanos serán el viernes 18 de diciembre."
+   ],
+   "seo": [
+    "san-jose-coria-banda-arriate-martes-santo-2027",
+    "San José de Coria renueva con la banda de Arriate",
+    "La Hermandad de San José de Coria del Río renueva con la banda del Rosario de Arriate para el Martes Santo e iguala la cuadrilla de la Piedad.",
+    [
+     "Hermandad Sacramental de San José",
+     "Rosario de Arriate",
+     "Martes Santo",
+     "Jesús de la Paz",
+     "igualá",
+     "Álvaro Pastor Alés"
+    ]
+   ]
+  },
+  {
+   "id": "fuente-parque-adolfo-cantalejo-reparacion-2026",
+   "sec": "coria",
+   "kicker": "Parque Adolfo Cantalejo",
+   "iso": "2026-12-12",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02KtcE3Z2ewqSspm33YTbVvVMTmyaXRRQjVZ1AxfVU7vsp8WdmRfbTN6Mp8nJXN4tbl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La fuente del parque Adolfo Cantalejo de Coria del Río vuelve a funcionar tras reparar fontanería y luces",
+   "sub": "Los niños que jugaban en el parque pulsaron el botón de encendido el viernes; el Ayuntamiento pide a los vecinos que la cuiden",
+   "caption": "La fuente del parque Adolfo Cantalejo, iluminada de noche tras su reparación.",
+   "foto": "fuente-parque-adolfo-cantalejo-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La fuente del parque Adolfo Cantalejo de Coria del Río volvió a funcionar el viernes 11 de diciembre.",
+    "El Ayuntamiento ha reparado su sistema de fontanería y su iluminación.",
+    "La fuente tiene ahora una programación cambiante de luces y chorros de agua."
+   ],
+   "body": [
+    "La fuente del parque Adolfo Cantalejo de Coria del Río volvió a funcionar el viernes 11 de diciembre después de una reparación integral de su sistema de fontanería y de su iluminación, según ha publicado el Ayuntamiento en su perfil de Facebook.",
+    "El encendido no tuvo acto oficial. Según el Ayuntamiento, fueron los niños del barrio que jugaban esa tarde en el parque quienes pulsaron el botón que puso en marcha la fuente.",
+    "## Luces y chorros programados",
+    "La fuente funciona ahora con una programación que alterna luces de colores y distintos juegos de chorros de agua. Las fotografías difundidas por el Ayuntamiento la muestran de noche con un chorro central alto y anillos de surtidores más bajos, iluminados en rojo, verde, azul y morado.",
+    "El Ayuntamiento ha hecho un llamamiento al civismo para que la fuente no sufra desperfectos y se mantenga en buen estado. La publicación municipal no detalla cuánto ha costado la reparación, quién la ha ejecutado ni cuánto tiempo estuvo la fuente fuera de servicio.",
+    "## Un parque con inversiones previstas",
+    "El parque Adolfo Cantalejo aparece en otros proyectos municipales recientes. Una de las <a href='#modificaciones-credito-1393000-euros-remanente-piscina-bop'>modificaciones de crédito que el BOP publicó como definitivas a comienzos de diciembre</a> reserva 22.000 euros para el parque Jardín de la Libertad y el Adolfo Cantalejo.",
+    "Además, el <a href='#plan-edil-coria-del-rio-avanza-7445900-euros'>plan «Coria del Río Avanza»</a>, con el que el Ayuntamiento opta a 7,4 millones de euros de fondos europeos, incluye entre sus líneas la digitalización del municipio y propone empezar por este parque."
+   ],
+   "seo": [
+    "fuente-parque-adolfo-cantalejo-coria-reparada",
+    "La fuente del parque Adolfo Cantalejo de Coria, reparada",
+    "La fuente del parque Adolfo Cantalejo de Coria del Río vuelve a funcionar desde el 11 de diciembre tras reparar su fontanería y su iluminación.",
+    [
+     "parque Adolfo Cantalejo",
+     "fuente",
+     "Ayuntamiento de Coria del Río",
+     "parques",
+     "mantenimiento urbano"
+    ]
+   ]
+  },
   {
    "id": "san-jose-triduo-gracia-esperanza-2026-peana-borriquita",
    "sec": "hermandades",
