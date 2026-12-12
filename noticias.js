@@ -1,17 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "11 dic, 21.00",
-   "que": "Igualá de la cuadrilla de la Piedad (Hermandad de San José)",
-   "donde": "Casa hermandad de San José, calle Pepe Hillo, 8",
-   "noticia": "gran-poder-toma-posesion-junta-san-jose-igualas",
-   "hasta": "2026-12-11"
-  },
   {
    "cuando": "12 dic, 11.30",
    "que": "IX Belén Viviente",
@@ -34,6 +27,13 @@ window.EP = {
    "hasta": "2026-12-12"
   },
   {
+   "cuando": "12 dic, 18.45",
+   "que": "Fénix - CB Coria (Tercera FEB, jornada 11)",
+   "donde": "Pabellón Campoamor, Ceuta",
+   "noticia": "cb-coria-fenix-ceuta-bonares-candray-12-13-diciembre",
+   "hasta": "2026-12-12"
+  },
+  {
    "cuando": "11 a 13 dic",
    "que": "Triduo a María Santísima de Gracia y Esperanza (Hermandad de San José)",
    "donde": "Parroquia de San José",
@@ -45,6 +45,20 @@ window.EP = {
    "que": "Fútbol: Coria CF - Rayo Sanluqueño (División de Honor)",
    "donde": "Estadio Guadalquivir",
    "noticia": "coria-cf-gana-aroche-2-4",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "13 dic, 12.30",
+   "que": "CB Coria - Candray (N1 femenino)",
+   "donde": "Pabellón Municipal de Coria del Río",
+   "noticia": "cb-coria-fenix-ceuta-bonares-candray-12-13-diciembre",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "11-13 dic, 18.30",
+   "que": "Triduo a María Santísima de Gracia y Esperanza",
+   "donde": "Parroquia de San José",
+   "noticia": "san-jose-triduo-gracia-esperanza-2026-peana-borriquita",
    "hasta": "2026-12-13"
   },
   {
@@ -196,6 +210,98 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "san-jose-triduo-gracia-esperanza-2026-peana-borriquita",
+   "sec": "hermandades",
+   "kicker": "Hermandad de San José",
+   "iso": "2026-12-12",
+   "hora": "08:05",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122285877734059882",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "San José celebra hasta el domingo el triduo a la Virgen de Gracia y Esperanza sobre la peana de la Borriquita",
+   "sub": "El primer día hubo rosario a las 18.30 y misa a las 19.00 en la parroquia de San José; la función solemne y el besamanos serán el viernes 18",
+   "caption": "María Santísima de Gracia y Esperanza en el altar de cultos montado para su triduo en la parroquia de San José de Coria del Río.",
+   "foto": "san-jose-triduo-gracia-esperanza-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "claves": [
+    "La Hermandad Sacramental de San José de Coria del Río celebra del viernes 11 al domingo 13 de diciembre el triduo a María Santísima de Gracia y Esperanza.",
+    "El viernes 11, primer día, el rosario y el ejercicio de triduo empezaron a las 18.30 y la misa a las 19.00, en la parroquia de San José.",
+    "La Virgen preside los cultos sobre la peana que ha cedido la Hermandad de la Borriquita.",
+    "El viernes 18 de diciembre la hermandad celebra la función solemne y el besamanos."
+   ],
+   "body": [
+    "La Hermandad Sacramental de San José de Coria del Río celebra desde el viernes 11 hasta el domingo 13 de diciembre el triduo en honor a María Santísima de Gracia y Esperanza, su titular mariana, en la parroquia de San José. La Virgen preside los cultos sobre una peana prestada por la Hermandad de la Borriquita, según ha publicado la corporación en su perfil de Facebook.",
+    "El primer día, el viernes 11, el rezo del rosario y el ejercicio de triduo empezaron a las 18.30 y la misa, a las 19.00. La hermandad no ha publicado un horario distinto para el sábado y el domingo. Predica el sacerdote José Iván Martín Pascual, párroco de San José y hermano de la corporación, que estará también en la función solemne del viernes 18.",
+    "## Un altar con la peana de la Borriquita",
+    "La hermandad ha difundido una imagen del altar de cultos montado por su priostía. La Virgen aparece en alto, con manto verde y saya granate, rodeada de candelería y de flores blancas. En su mensaje, la corporación agradece a la Hermandad de la Borriquita la cesión de la peana, que estará en la parroquia mientras duren los cultos.",
+    "Las dos hermandades comparten la parroquia de San José. En noviembre, la Borriquita <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>celebró allí los 25 años del Cristo de la Salud</a> en una misa que presidió el mismo sacerdote.",
+    "## Diciembre en San José",
+    "El triduo abre un mes cargado para la hermandad del barrio. El viernes 11, a las 21.00, citó en su casa hermandad de la calle Pepe Hillo a la cuadrilla de costaleros de la Piedad para la igualá de cara al Sábado Santo de 2027, que tendrá un acompañamiento musical nuevo: la corporación anunció la salida de De Profundis y después <a href='#san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027'>el acuerdo con la Banda de Música de La Puebla del Río</a>.",
+    "El viernes 18, festividad de la Expectación del Parto de la Virgen, la hermandad celebrará la función solemne y el besamanos a María Santísima de Gracia y Esperanza. El sábado 19, desde las 12.30, organiza su XIV Jornada Navideña en la plaza de San José.",
+    "<span class='howto'><b>Triduo a María Santísima de Gracia y Esperanza.</b> Del viernes 11 al domingo 13 de diciembre, parroquia de San José (Coria del Río). Horario del primer día: 18.30, rosario y ejercicio de triduo; 19.00, misa. Predica José Iván Martín Pascual. Viernes 18: función solemne y besamanos. Sábado 19, desde las 12.30: XIV Jornada Navideña en la plaza de San José.</span>"
+   ],
+   "seo": [
+    "triduo-gracia-esperanza-san-jose-coria-del-rio-2026",
+    "Triduo a Gracia y Esperanza en San José de Coria del Río",
+    "La Hermandad de San José de Coria del Río celebra del 11 al 13 de diciembre el triduo a la Virgen de Gracia y Esperanza, con la peana de la Borriquita.",
+    [
+     "Hermandad de San José",
+     "Gracia y Esperanza",
+     "Borriquita",
+     "triduo",
+     "José Iván Martín Pascual",
+     "Adviento"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-fenix-ceuta-bonares-candray-12-13-diciembre",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-12-12",
+   "hora": "08:05",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1839262744870719",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Coria juega en Ceuta este sábado a las 18.45 la undécima jornada de Tercera FEB",
+   "sub": "El N1 masculino visita Bonares el mismo sábado y el N1 femenino recibe al Candray el domingo a las 12.30 en Coria del Río",
+   "caption": "Cartel del partido de Tercera FEB entre el Fénix y el Club Baloncesto Coria en Ceuta.",
+   "foto": "cb-coria-fenix-ceuta-bonares-candray-cartel-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "encuadre": "contain",
+   "claves": [
+    "El equipo de Tercera FEB del Club Baloncesto Coria juega el sábado 12 de diciembre a las 18.45 ante el Fénix en Ceuta, en la undécima jornada.",
+    "El N1 masculino visita al Club Baloncesto Bonares el sábado 12 a las 20.00 en el Nuevo Pabellón Municipal de Bonares (Huelva).",
+    "El N1 femenino recibe al Candray el domingo 13 a las 12.30 en el Pabellón Municipal de Coria del Río, en la undécima jornada."
+   ],
+   "body": [
+    "El equipo de Tercera FEB del Club Baloncesto Coria, de Coria del Río, juega este sábado 12 de diciembre a las 18.45 en Ceuta, en la undécima jornada de la liga. Su rival es el Fénix y el partido se disputa en el pabellón Campoamor, según el cartel que el club ha publicado en su perfil de Facebook.",
+    "El club presenta el viaje como un partido «exigente fuera de casa» con el que quiere prolongar su buena racha. A finales de noviembre y comienzos de diciembre, el equipo <a href='#cb-coria-gana-badajoz-68-85-quinta-victoria'>ganó 68-85 en Badajoz</a> el 29 de noviembre y <a href='#cb-coria-gana-derbi-dos-hermanas-75-70-despide-navas'>75-70 al Ciudad de Dos Hermanas</a> el 2 de diciembre, en la despedida de Miguel Navas.",
+    "## El N1 masculino, en Bonares",
+    "El equipo masculino de Liga Nacional N1 también juega fuera el sábado. Visita al Club Baloncesto Bonares a las 20.00 en el Nuevo Pabellón Municipal de Bonares (Huelva), según el cartel del club. A mediados de noviembre, este equipo <a href='#cb-coria-n1-masculino-gana-huelva'>ganó 91-45 al Huelva La Luz</a> y era segundo de su grupo.",
+    "## El femenino, en casa el domingo",
+    "El único partido del fin de semana en Coria del Río es el del N1 femenino. El equipo recibe al Candray el domingo 13 de diciembre a las 12.30 en el Pabellón Municipal, en la undécima jornada de su liga. El club ha pedido a su afición que acuda a la grada.",
+    "La <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida de alimentos</a> que el club mantiene para el Banco de Alimentos de Sevilla, a la que se ha sumado el Ayuntamiento, sigue abierta: las donaciones se pueden entregar en el Pabellón Municipal C.B. Coria hasta el lunes 14 de diciembre.",
+    "<span class='howto'><b>Baloncesto, fin de semana del 12 y 13 de diciembre.</b> Sábado 12, 18.45: Fénix - CB Coria (Tercera FEB, jornada 11), pabellón Campoamor, Ceuta. Sábado 12, 20.00: CB Bonares - CB Coria (N1 masculino), Nuevo Pabellón Municipal de Bonares. Domingo 13, 12.30: CB Coria - Candray (N1 femenino, jornada 11), Pabellón Municipal de Coria del Río.</span>"
+   ],
+   "seo": [
+    "cb-coria-fenix-ceuta-tercera-feb-jornada-11",
+    "CB Coria juega en Ceuta la jornada 11 de Tercera FEB",
+    "El CB Coria visita al Fénix en Ceuta el sábado 12 de diciembre a las 18.45; el N1 masculino va a Bonares y el femenino recibe al Candray el domingo.",
+    [
+     "Club Baloncesto Coria",
+     "Tercera FEB",
+     "Ceuta",
+     "Fénix",
+     "Liga Nacional N1",
+     "Bonares",
+     "Candray"
+    ]
+   ]
+  },
   {
    "id": "navidad-en-tu-barrio-lucero-2026",
    "sec": "cultura",

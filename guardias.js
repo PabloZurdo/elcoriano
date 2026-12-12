@@ -6,7 +6,7 @@ window.GUARDIAS = {
   "dia": "9.30 a 22.00",
   "noche": "22.00 a 9.30"
  },
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-12",
  "dias": {
   "2026-12-04": {
    "dia": [
@@ -297,6 +297,24 @@ window.GUARDIAS = {
     {
      "dir": "Sor Angela de la Cruz, 48",
      "tel": "954770269"
+    }
+   ]
+  },
+  "2026-12-18": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Blanca Paloma, 9A",
+     "tel": "954770682"
     }
    ]
   }
