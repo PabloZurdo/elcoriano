@@ -6,7 +6,7 @@ window.GUARDIAS = {
   "dia": "9.30 a 22.00",
   "noche": "22.00 a 9.30"
  },
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "dias": {
   "2026-12-04": {
    "dia": [
@@ -315,6 +315,104 @@ window.GUARDIAS = {
     {
      "dir": "Blanca Paloma, 9A",
      "tel": "954770682"
+    }
+   ]
+  },
+  "2026-12-19": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ]
+  },
+  "2026-12-20": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    },
+    {
+     "dir": "Av. Primero de Mayo, 104",
+     "tel": "954770479"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Av. Primero de Mayo, 104",
+     "tel": "954770479"
+    }
+   ]
+  },
+  "2026-12-21": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    }
+   ]
+  },
+  "2026-12-22": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    },
+    {
+     "dir": "Cantalobos, 8",
+     "tel": "954778722"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Cantalobos, 8",
+     "tel": "954778722"
+    }
+   ]
+  },
+  "2026-12-23": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Cervantes, 70",
+     "tel": "954770934"
     }
    ]
   }

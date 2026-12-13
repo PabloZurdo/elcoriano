@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -196,6 +196,142 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "estrella-junta-martin-cano-toma-posesion-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-13",
+   "hora": "08:08",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/100064653221271/videos/3417604645090723/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "José Manuel Martín Cano toma posesión como hermano mayor de la Estrella, patrona de Coria del Río",
+   "sub": "La hermandad despide a la junta saliente, encabezada por Joaquín Cano González y Estrella Romero Granado, y le atribuye la Coronación Canónica de la Virgen.",
+   "caption": "La toma de posesión de la nueva Junta de Gobierno, ante el altar mayor de la parroquia de Santa María de la Estrella, con la Virgen de la Estrella al fondo.",
+   "foto": "estrella-toma-posesion-junta-2026-12-12-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "encuadre": "contain",
+   "claves": [
+    "La nueva Junta de Gobierno de la Hermandad de la Estrella, encabezada por José Manuel Martín Cano, tomó posesión el sábado 12 de diciembre.",
+    "El acto se celebró ante el altar mayor de la parroquia de Santa María de la Estrella y la hermandad lo retransmitió en directo por Facebook.",
+    "La corporación ha despedido a la junta saliente, que encabezaron Joaquín Cano González, ya fallecido, y Estrella Romero Granado."
+   ],
+   "body": [
+    "La nueva Junta de Gobierno de la Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, tomó posesión el sábado 12 de diciembre en la parroquia de Santa María de la Estrella. La encabeza José Manuel Martín Cano, que juró el cargo de hermano mayor junto al resto de sus miembros.",
+    "La hermandad retransmitió el acto en directo en su perfil de Facebook, en un vídeo de casi una hora grabado ante el altar mayor del templo, donde recibe culto la Virgen de la Estrella. Martín Cano fue <a href='#estrella-martin-cano-hermano-mayor'>elegido hermano mayor en noviembre</a>, y la corporación había <a href='#estrella-toma-posesion-junta-12-diciembre'>anunciado a comienzos de mes</a> la fecha del juramento.",
+    "## Despedida a la junta saliente",
+    "El mismo sábado, la hermandad publicó en sus redes un mensaje de agradecimiento a la Junta de Gobierno que deja el cargo. Según ese texto, la encabezaron Joaquín Cano González, ya fallecido, y Estrella Romero Granado.",
+    "La corporación atribuye a esa junta «años de entrega» y señala como el hito principal de su mandato la Coronación Canónica de la Virgen de la Estrella, que según la hermandad «unió para siempre el sentir de todo un pueblo». El mensaje sostiene que la junta saliente deja una hermandad «más viva, más fuerte y más grande».",
+    "La hermandad no ha difundido por ahora la composición completa de la nueva junta ni las líneas de trabajo de su mandato.",
+    "## Relevo en las hermandades",
+    "La Estrella tiene su sede en la parroquia de Santa María de la Estrella, de la que es párroco Antonio Santos Moreno. Su cambio de junta se suma al de otras corporaciones de Coria del Río este otoño, como el Gran Poder, cuya <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>nueva junta tomó posesión el 28 de noviembre</a>.",
+    "<span class='howto'>Hermandad Sacramental de Nuestra Señora de la Estrella Coronada. Sede: parroquia de Santa María de la Estrella, Coria del Río. Hermano mayor desde el 12 de diciembre de 2026: José Manuel Martín Cano. El vídeo de la toma de posesión está en el perfil de Facebook de la hermandad.</span>"
+   ],
+   "seo": [
+    "estrella-coria-martin-cano-toma-posesion-hermano-mayor",
+    "Martín Cano toma posesión en la Estrella de Coria del Río",
+    "José Manuel Martín Cano jura como hermano mayor de la Hermandad de la Estrella, patrona de Coria del Río, que despide a la junta de la Coronación.",
+    [
+     "Hermandad de la Estrella",
+     "José Manuel Martín Cano",
+     "Junta de Gobierno",
+     "Santa María de la Estrella",
+     "Estrella Romero Granado",
+     "Coronación Canónica"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-rayo-sanluqueno-13-diciembre-2026",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-13",
+   "hora": "08:08",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACFOFICIAL/posts/pfbid027nc5NobMPP91MSZNXDmU6871SGte7sRBjbA6fzBw9UstZL3bzBmsUr2FY9W3cc6Fl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coria CF recibe hoy al Rayo Sanluqueño a las 12.00 en busca de su tercera victoria seguida",
+   "sub": "Es el último partido del año en el Estadio Guadalquivir, que después acoge cuatro encuentros de la cantera hasta la noche.",
+   "caption": "Cartel del Coria CF que anuncia el partido ante el Rayo Sanluqueño de la jornada 16 de la División de Honor Sénior.",
+   "foto": "coria-cf-rayo-sanluqueno-cartel-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "El Coria CF juega este domingo 13 de diciembre a las 12.00 ante el Rayo Sanluqueño en el Estadio Guadalquivir.",
+    "Es la jornada 16 de la División de Honor Sénior y el último partido del año en casa, según el club.",
+    "El equipo llega con 25 puntos tras ganar 3-0 al Almodóvar del Río y 2-4 en Aroche."
+   ],
+   "body": [
+    "El Coria CF recibe este domingo 13 de diciembre al Rayo Sanluqueño a las 12.00 en el Estadio Guadalquivir de Coria del Río, en la jornada 16 de la División de Honor Sénior. El club lo presenta como el partido que cierra el año en su campo y como la oportunidad de lograr la tercera victoria consecutiva.",
+    "El Coria CF ha difundido la convocatoria en su perfil de Facebook, donde ha pedido a la afición que acuda al estadio. El equipo llega con 25 puntos después de una semana con dos partidos de liga y seis puntos sumados.",
+    "## Dos victorias en cuatro días",
+    "El sábado 5 de diciembre, el Coria CF <a href='#coria-cf-gana-almodovar-3-0'>ganó 3-0 al Almodóvar del Río</a> en el Estadio Guadalquivir. Tres días después, el martes 8, <a href='#coria-cf-gana-aroche-2-4'>remontó en Aroche y ganó 2-4</a> con goles de Gonzalo, Julio, Sarmiento Jr. y Arana.",
+    "Sarmiento Jr., que llegó al club a finales de noviembre, ha marcado en sus dos primeros partidos con la camiseta del Coria CF, como ha destacado la propia entidad.",
+    "## La cantera, por la tarde",
+    "El fútbol sigue en el Estadio Guadalquivir después del primer equipo. El club ha programado cuatro partidos de sus categorías inferiores: el infantil de Segunda Andaluza contra el Bellavista a las 14.15; el infantil de Cuarta Andaluza contra el Espartinas a las 15.45; el cadete de Cuarta Andaluza contra el Tomares a las 17.30, y el juvenil de Cuarta Andaluza contra la Peña Rociera a las 19.30.",
+    "La mañana deportiva en Coria del Río incluye también baloncesto: el Nacional femenino del Club Baloncesto Coria <a href='#cb-coria-fenix-ceuta-bonares-candray-12-13-diciembre'>juega a las 12.30 ante el Candray</a> en el Pabellón Municipal.",
+    "<span class='howto'><b>Partido.</b> Coria CF - Rayo Sanluqueño CD. División de Honor Sénior, jornada 16. Domingo 13 de diciembre, 12.00, Estadio Guadalquivir. <b>Cantera, en el mismo estadio:</b> 14.15, infantil (Segunda Andaluza) ante el Bellavista; 15.45, infantil (Cuarta Andaluza) ante el Espartinas; 17.30, cadete ante el Tomares; 19.30, juvenil ante la Peña Rociera.</span>"
+   ],
+   "seo": [
+    "coria-cf-rayo-sanluqueno-division-honor-jornada-16",
+    "Coria CF - Rayo Sanluqueño: hoy a las 12.00 en Coria",
+    "El Coria CF recibe al Rayo Sanluqueño el domingo 13 de diciembre a las 12.00 en el Estadio Guadalquivir y busca su tercera victoria seguida en Honor.",
+    [
+     "Coria CF",
+     "Rayo Sanluqueño",
+     "División de Honor Sénior",
+     "Estadio Guadalquivir",
+     "Cantera Coria CF",
+     "Sarmiento Jr."
+    ]
+   ]
+  },
+  {
+   "id": "flores-pascua-navidad-vandalismo-coria-2026",
+   "sec": "coria",
+   "kicker": "Parques y Jardines",
+   "iso": "2026-12-13",
+   "hora": "08:08",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02nj55DD9jut1WXV97QwPNvMAJm9Z7GS5xAcRG5fzRnYDgJ7tyEsKgnamHT5kkX7Vul",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río planta flores de Pascua por Navidad y avisa de que algunas ya han sufrido actos vandálicos",
+   "sub": "El Ayuntamiento pide a los vecinos que respeten las plantas, colocadas en maceteros y zonas verdes por el Área de Parques y Jardines.",
+   "caption": "Flores de Pascua plantadas en un arriate de Coria del Río dentro de la campaña navideña del Área de Parques y Jardines.",
+   "foto": "flores-pascua-navidad-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Área de Parques y Jardines del Ayuntamiento de Coria del Río ha plantado flores de Pascua en maceteros y zonas verdes por la Navidad.",
+    "Según el Ayuntamiento, algunas de esas flores ya han sido objeto de actos vandálicos.",
+    "El Consistorio ha hecho un llamamiento al civismo para cuidar las plantas y el mobiliario urbano."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha colocado flores de Pascua en maceteros y zonas verdes del municipio con motivo de la Navidad, y ha advertido de que algunas de esas plantas ya han sufrido actos vandálicos. La actuación corresponde al Área de Parques y Jardines.",
+    "El Consistorio lo ha comunicado en su perfil de Facebook, en una publicación del jueves 10 de diciembre acompañada de fotografías de varios arriates con las plantas ya colocadas. Según el texto, el objetivo es dar color y ambiente navideño a calles, plazas y espacios públicos durante las fiestas.",
+    "## Llamamiento al civismo",
+    "El Ayuntamiento pide a los vecinos que respeten y cuiden las flores y el mobiliario urbano y que hagan un buen uso de los espacios públicos. «La imagen de Coria es tarea de todos», sostiene la publicación municipal, que presenta el cuidado de las calles como una responsabilidad compartida.",
+    "La nota no detalla cuántas plantas se han colocado, en qué calles se han producido los daños ni si se ha presentado alguna denuncia.",
+    "## Otros avisos de estas fiestas",
+    "El mensaje se suma a otros llamamientos municipales de estos días. El Ayuntamiento pidió también civismo al <a href='#fuente-parque-adolfo-cantalejo-reparacion-2026'>poner de nuevo en marcha la fuente del parque Adolfo Cantalejo</a> tras su reparación, y ha recordado en un <a href='#bando-pirotecnia-navidad-coria-2026'>bando las normas sobre petardos y pirotecnia</a>, cuyo incumplimiento puede acarrear multas de hasta 300 euros.",
+    "<span class='howto'>Quien vea daños en plantas, arriates o mobiliario urbano puede comunicarlo al Ayuntamiento de Coria del Río (calle Cervantes, 69; teléfono 954 77 00 50).</span>"
+   ],
+   "seo": [
+    "flores-pascua-coria-del-rio-navidad-vandalismo",
+    "Flores de Pascua en Coria del Río: daños por vandalismo",
+    "El Ayuntamiento de Coria del Río planta flores de Pascua en maceteros y zonas verdes por Navidad y avisa de que algunas ya han sufrido actos vandálicos.",
+    [
+     "Flores de Pascua",
+     "Parques y Jardines",
+     "Ayuntamiento de Coria del Río",
+     "Navidad 2026",
+     "Civismo",
+     "Vandalismo"
+    ]
+   ]
+  },
   {
    "id": "arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026",
    "sec": "coria",
