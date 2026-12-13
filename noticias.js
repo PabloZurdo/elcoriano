@@ -209,9 +209,8 @@ window.EP = {
    "title": "José Manuel Martín Cano toma posesión como hermano mayor de la Estrella, patrona de Coria del Río",
    "sub": "La hermandad despide a la junta saliente, encabezada por Joaquín Cano González y Estrella Romero Granado, y le atribuye la Coronación Canónica de la Virgen.",
    "caption": "La toma de posesión de la nueva Junta de Gobierno, ante el altar mayor de la parroquia de Santa María de la Estrella, con la Virgen de la Estrella al fondo.",
-   "foto": "estrella-toma-posesion-junta-2026-12-12-of.jpg",
+   "foto": "estrella-toma-posesion-junta-2026-12-12-169-of.jpg",
    "fotocredito": "Facebook de la Hermandad de la Estrella",
-   "encuadre": "contain",
    "claves": [
     "La nueva Junta de Gobierno de la Hermandad de la Estrella, encabezada por José Manuel Martín Cano, tomó posesión el sábado 12 de diciembre.",
     "El acto se celebró ante el altar mayor de la parroquia de Santa María de la Estrella y la hermandad lo retransmitió en directo por Facebook.",
