@@ -6,41 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "11 a 13 dic",
-   "que": "Triduo a María Santísima de Gracia y Esperanza (Hermandad de San José)",
-   "donde": "Parroquia de San José",
-   "noticia": "san-jose-de-profundis-deja-piedad-2027",
-   "hasta": "2026-12-13"
-  },
-  {
-   "cuando": "13 dic, 12.00",
-   "que": "Fútbol: Coria CF - Rayo Sanluqueño (División de Honor)",
-   "donde": "Estadio Guadalquivir",
-   "noticia": "coria-cf-gana-aroche-2-4",
-   "hasta": "2026-12-13"
-  },
-  {
-   "cuando": "13 dic, 12.30",
-   "que": "CB Coria - Candray (N1 femenino)",
-   "donde": "Pabellón Municipal de Coria del Río",
-   "noticia": "cb-coria-fenix-ceuta-bonares-candray-12-13-diciembre",
-   "hasta": "2026-12-13"
-  },
-  {
-   "cuando": "11-13 dic, 18.30",
-   "que": "Triduo a María Santísima de Gracia y Esperanza",
-   "donde": "Parroquia de San José",
-   "noticia": "san-jose-triduo-gracia-esperanza-2026-peana-borriquita",
-   "hasta": "2026-12-13"
-  },
-  {
-   "cuando": "11 a 13 dic",
-   "que": "Árbol de la Esperanza de la asociación Puentes de Vida",
-   "donde": "Paseo Martínez de León",
-   "noticia": "arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026",
-   "hasta": "2026-12-13"
-  },
-  {
    "cuando": "14 dic, 19.00",
    "que": "Exposición de la reliquia de San Juan de la Cruz y misa a las 20.00 (Gran Poder)",
    "donde": "Capilla del Gran Poder, parroquia de Santa María de la Estrella",
@@ -196,6 +161,96 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz",
+   "sec": "cultura",
+   "kicker": "Carpintería de ribera",
+   "iso": "2026-12-13",
+   "hora": "23:05",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02fCLfNjy1MpAbM1DrqvGsRxUP2EpqvvwtiWrEfsanEhLUvwRMAJqWugkX5E4axyzgl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río instalará en la rotonda del Lidl un barco de acero de nueve metros en homenaje a la carpintería de ribera",
+   "sub": "La escultura, obra de Chiqui Díaz, autor del esturión de la entrada desde Sevilla, está en su última fase y tendrá mástil e iluminación.",
+   "caption": "El alcalde, Modesto González, y la delegada Teresa Estévez, con el escultor Chiqui Díaz junto al casco del barco en su taller.",
+   "foto": "barco-carpinteria-ribera-rotonda-lidl-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "Coria del Río instalará en la rotonda del Lidl una escultura con forma de barco en construcción, de unos nueve metros de largo.",
+    "La obra es del escultor Chiqui Díaz, autor del esturión de la rotonda de entrada desde la carretera de Sevilla.",
+    "El alcalde, Modesto González, visitó el taller esta semana; la pieza tendrá mástil e iluminación propia."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río instalará en la rotonda del Lidl una escultura con forma de barco en construcción, de unos nueve metros de longitud, en homenaje a la carpintería de ribera. Así lo ha anunciado el Consistorio en su perfil de Facebook el domingo 13 de diciembre, tras una visita del alcalde al taller del escultor.",
+    "El alcalde, Modesto González Márquez (AxSí), y la delegada de Servicios Generales, Teresa Estévez, visitaron esta semana el taller de Chiqui Díaz, autor de la obra. Según el Ayuntamiento, la escultura está en su última fase: comprobaron el tratamiento que se aplica a las piezas de acero y el proceso de ensamblado.",
+    "## Un casco de acero con mástil y luz propia",
+    "Las fotos difundidas por el Ayuntamiento muestran el casco del barco en el taller, con las cuadernas, las piezas curvas que forman el esqueleto de una embarcación, montadas en acero. Una vez terminada, la obra tendrá un mástil y una iluminación especial, según el Consistorio.",
+    "Chiqui Díaz es también el autor del esturión que recibe a quienes entran en Coria desde la carretera de Sevilla, en la primera rotonda, a la altura del Paseo Marítimo y la Gran Avenida. El Ayuntamiento no ha dado la fecha de instalación ni el coste de la nueva escultura; solo indica que se colocará «próximamente».",
+    "## Un oficio que se estudia en Coria",
+    "El homenaje llega dos semanas después de que el Ayuntamiento <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>presentara el libro «La carpintería de ribera y la cultura fluvial en Coria del Río»</a> y abriera una exposición sobre el oficio. La carpintería de ribera es la construcción artesanal de barcos de madera en la orilla del río, un trabajo ligado durante generaciones al Guadalquivir y a la pesca en Coria.",
+    "El Consistorio presenta la obra como una forma de poner en valor la identidad del municipio y su relación con el río, y de reconocer a través del arte un oficio que considera parte de la memoria colectiva de Coria."
+   ],
+   "seo": [
+    "escultura-barco-carpinteria-ribera-rotonda-lidl-coria",
+    "Un barco escultura para la rotonda del Lidl en Coria del Río",
+    "Coria del Río instalará en la rotonda del Lidl un barco de acero de nueve metros de Chiqui Díaz en homenaje a la carpintería de ribera, con mástil y luz.",
+    [
+     "Carpintería de ribera",
+     "Chiqui Díaz",
+     "Escultura",
+     "Rotonda del Lidl",
+     "Modesto González",
+     "Teresa Estévez",
+     "Guadalquivir"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-pierde-rayo-sanluqueno-1-2",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-13",
+   "hora": "23:05",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACFOFICIAL/posts/pfbid07u3ssDfKSARe72NosdYpJ1ZiUCri8nZLtGVCVzLcjpbiiqe81GqCbLEAYjr6x4P3l",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coria CF pierde 1-2 ante el Rayo Sanluqueño y corta su racha en el último partido del año en casa",
+   "sub": "Gonzalo Carrascal adelantó al equipo en el minuto 21, pero el conjunto visitante empató al filo del descanso y remontó en el 72.",
+   "caption": "Gráfico del Coria CF con el resultado final del partido ante el Rayo Sanluqueño en el Estadio Guadalquivir.",
+   "foto": "coria-cf-rayo-sanluqueno-1-2-final-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "El Coria CF perdió 1-2 ante el Rayo Sanluqueño el domingo 13 de diciembre en el Estadio Guadalquivir.",
+    "Gonzalo Carrascal marcó el 1-0 en el minuto 21; el Rayo Sanluqueño empató en el 45 y marcó el segundo en el 72.",
+    "La derrota corta una racha de dos victorias seguidas; el próximo rival es el Isla Cristina FC, el sábado."
+   ],
+   "body": [
+    "El Coria CF perdió 1-2 ante el Rayo Sanluqueño el domingo 13 de diciembre en el Estadio Guadalquivir de Coria del Río, en la jornada 16 de la División de Honor Sénior. Era el último partido del año en casa y el equipo buscaba su tercera victoria consecutiva.",
+    "Según ha publicado el club en su perfil de Facebook, el Coria CF tuvo más ocasiones que su rival, pero no las aprovechó, mientras que el equipo visitante sí convirtió las suyas. El club lo resume así: el equipo ribereño «no concretó sus ocasiones» y eso le penalizó.",
+    "## Un gol antes del descanso que cambió el partido",
+    "El Coria CF hizo una primera parte que el club califica de «solvente». Gonzalo Carrascal abrió el marcador en el minuto 21. Cuando el árbitro estaba a punto de señalar el descanso, en el minuto 45, el Rayo Sanluqueño empató.",
+    "En la segunda mitad, según la crónica del club, el equipo de Coria no encontró la forma de convertir sus llegadas y el Rayo Sanluqueño se sintió más cómodo en el campo. En el minuto 72, el conjunto sanluqueño marcó el 1-2. El equipo que entrena Dioni buscó el empate hasta el final del partido, que se alargó hasta el minuto 95, sin conseguirlo.",
+    "La derrota corta una racha de dos victorias seguidas. El Coria CF había <a href='#coria-cf-gana-almodovar-3-0'>ganado 3-0 al Almodóvar del Río</a> el 5 de diciembre y <a href='#coria-cf-gana-aroche-2-4'>2-4 en Aroche</a> el 8 de diciembre. Con el resultado de este domingo, el equipo se queda con los 25 puntos con los que <a href='#coria-cf-rayo-sanluqueno-13-diciembre-2026'>llegaba al partido</a>.",
+    "El club ya mira al siguiente encuentro: el Coria CF se enfrenta el sábado 19 de diciembre al Isla Cristina FC. La entidad no ha publicado todavía la hora ni el campo.",
+    "<span class='howto'><b>Resultado.</b> Coria CF 1 - Rayo Sanluqueño 2. División de Honor Sénior, jornada 16. Domingo 13 de diciembre, Estadio Guadalquivir. Goles: 1-0, Gonzalo Carrascal (21); 1-1 (45); 1-2 (72). <b>Próximo partido:</b> ante el Isla Cristina FC, sábado 19 de diciembre (hora y campo por confirmar).</span>"
+   ],
+   "seo": [
+    "coria-cf-rayo-sanluqueno-1-2-division-honor",
+    "Coria CF 1-2 Rayo Sanluqueño: derrota en el Guadalquivir",
+    "El Coria CF cae 1-2 ante el Rayo Sanluqueño en el Estadio Guadalquivir tras adelantarse con un gol de Gonzalo Carrascal y corta su racha de victorias.",
+    [
+     "Coria CF",
+     "Rayo Sanluqueño",
+     "División de Honor Sénior",
+     "Estadio Guadalquivir",
+     "Gonzalo Carrascal",
+     "Isla Cristina FC"
+    ]
+   ]
+  },
   {
    "id": "estrella-junta-martin-cano-toma-posesion-2026",
    "sec": "hermandades",
