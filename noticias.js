@@ -162,6 +162,52 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "psoe-coria-parlamento-europeo-bruselas-eficiencia-energetica",
+   "sec": "politica",
+   "kicker": "PSOE en Bruselas",
+   "iso": "2026-12-14",
+   "hora": "23:03",
+   "src": "PSOE de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1201298485658874/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El PSOE de Coria del Río lleva a Bruselas la carpintería de ribera y la eficiencia energética de Riopudio",
+   "sub": "El portavoz socialista, David Díaz, dice que las dos propuestas serán la base de su programa para las municipales de 2027",
+   "caption": "David Díaz, portavoz del PSOE de Coria del Río, en el hemiciclo del Parlamento Europeo en Bruselas, en una imagen del vídeo difundido por su partido.",
+   "foto": "psoe-david-diaz-parlamento-europeo-bruselas-of.jpg",
+   "fotocredito": "Facebook del PSOE de Coria del Río",
+   "claves": [
+    "Una delegación del grupo municipal del PSOE de Coria del Río, encabezada por su portavoz, David Díaz García, ha estado en el Parlamento Europeo en Bruselas.",
+    "Según el partido, presentó dos proyectos: recuperar la memoria de la Plaza Carpinteros de Ribera y mejorar la eficiencia energética del Polígono Riopudio y la barriada Gutiérrez Pérez.",
+    "El PSOE afirma que esas propuestas serán la base de su programa electoral para las municipales de mayo de 2027."
+   ],
+   "body": [
+    "Una delegación del grupo municipal del PSOE de Coria del Río, encabezada por su portavoz, David Díaz García, ha participado en reuniones y sesiones de trabajo en el Parlamento Europeo, en Bruselas. Así lo ha publicado el partido este lunes 14 de diciembre en su perfil de Facebook, junto a un vídeo de casi un minuto grabado en la sede de la Eurocámara.",
+    "Según los socialistas, el viaje sirvió para defender ante parlamentarios europeos dos proyectos para el municipio: «recuperar la memoria y poner en valor la Plaza Carpinteros de Ribera» e «impulsar la eficiencia energética en barriadas vulnerables», en concreto el Polígono Riopudio y la barriada Gutiérrez Pérez.",
+    "## Tres ejes y un programa electoral",
+    "El PSOE enmarca la visita en tres asuntos: eficiencia energética, sostenibilidad y cambio climático. En el vídeo, Díaz aparece en el hemiciclo y explica que lo tratado servirá para trasladarlo al programa electoral de las municipales de 2027. El partido lo resume en su publicación: son proyectos que «serán base fundamental» de su candidatura.",
+    "Díaz García es secretario general del PSOE local y será su candidato a la Alcaldía en las elecciones municipales de mayo de 2027. En el vídeo intervienen también otras dos integrantes de la delegación socialista ante la entrada del Parlamento. La publicación no detalla las fechas del viaje, con qué eurodiputados se reunieron ni en qué comisiones participaron.",
+    "## La carpintería de ribera, en la agenda",
+    "La carpintería de ribera, el oficio de construir y reparar barcos de madera en la orilla del Guadalquivir, centra varias iniciativas recientes en Coria. El Ayuntamiento <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>presentó el 2 de diciembre un libro y una exposición</a> sobre el oficio, y el pasado domingo anunció que <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>instalará en la rotonda del Lidl un barco de acero de nueve metros</a> en su homenaje.",
+    "La rehabilitación energética también figura en el plan con el que el gobierno municipal de Andalucía por Sí (AxSí) <a href='#plan-edil-coria-del-rio-avanza-7445900-euros'>opta a los fondos europeos EDIL</a>, de 7.445.900 euros entre 2026 y 2030, aunque ese plan se centra en el colegio Manuel Gómez y en edificios municipales.",
+    "Andalucía por Sí gobierna el Ayuntamiento con mayoría absoluta y no ha publicado en sus redes ninguna valoración sobre la visita de los socialistas a Bruselas."
+   ],
+   "seo": [
+    "psoe-coria-del-rio-parlamento-europeo-bruselas",
+    "PSOE de Coria lleva sus proyectos al Parlamento Europeo",
+    "El PSOE de Coria del Río presentó en Bruselas sus planes para la Plaza Carpinteros de Ribera y la eficiencia energética de Riopudio y Gutiérrez Pérez.",
+    [
+     "PSOE de Coria del Río",
+     "David Díaz García",
+     "Parlamento Europeo",
+     "carpintería de ribera",
+     "eficiencia energética",
+     "Polígono Riopudio",
+     "elecciones municipales 2027"
+    ]
+   ]
+  },
+  {
    "id": "escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz",
    "sec": "cultura",
    "kicker": "Carpintería de ribera",
