@@ -1,19 +1,12 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
   {
-   "cuando": "14 dic, 19.00",
-   "que": "Exposición de la reliquia de San Juan de la Cruz y misa a las 20.00 (Gran Poder)",
-   "donde": "Capilla del Gran Poder, parroquia de Santa María de la Estrella",
-   "noticia": "gran-poder-san-juan-de-la-cruz-reliquia-14-diciembre-2026",
-   "hasta": "2026-12-14"
-  },
-  {
-   "cuando": "14 a 16 dic, desde las 18.00",
+   "cuando": "15 y 16 dic, desde las 18.00",
    "que": "Cuestación solidaria «Rocío de Esperanza» para comprar juguetes (Hermandad del Rocío)",
    "donde": "Calles de Coria del Río (recorrido por anunciar)",
    "noticia": "rocio-coria-recogida-juguetes-rocio-de-esperanza-2026",
@@ -34,6 +27,20 @@ window.EP = {
    "hasta": "2026-12-18"
   },
   {
+   "cuando": "Hasta el 18 dic",
+   "que": "Preinscripción en la Escuela de Valores de Navidad (niños de 3 a 15 años, gratuita)",
+   "donde": "En línea (QR del cartel municipal)",
+   "noticia": "escuela-de-valores-navidad-2026-ninos-3-15-anos",
+   "hasta": "2026-12-18"
+  },
+  {
+   "cuando": "18 dic, 20.30",
+   "que": "Misa de Navidad y Hermandad del Rocío",
+   "donde": "Capilla de la Hermandad del Rocío",
+   "noticia": "rocio-coria-misa-navidad-hermandad-18-diciembre-2026",
+   "hasta": "2026-12-18"
+  },
+  {
    "cuando": "19 dic",
    "que": "Sorteo de 4.500 euros en cheques regalo de «Navidad a todo Río»",
    "donde": "Kiosco de la Música",
@@ -44,7 +51,7 @@ window.EP = {
    "cuando": "19 dic, 12.30",
    "que": "XIV Jornada Navideña de la Hermandad de San José",
    "donde": "Plaza de San José",
-   "noticia": "san-jose-de-profundis-deja-piedad-2027",
+   "noticia": "san-jose-xiv-jornada-navidena-19-diciembre-2026",
    "hasta": "2026-12-19"
   },
   {
@@ -73,6 +80,20 @@ window.EP = {
    "que": "Cabalgata Benéfica de Navidad del Gran Poder",
    "donde": "Salida de la casa hermandad (avenida de Andalucía)",
    "noticia": "gran-poder-cabalgata-benefica-navidad-20-diciembre-2026",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "19 y 20 dic",
+   "que": "Visitas al «Real Fernando» (sábado, 16.00 a 18.00; domingo, 10.00 a 14.00)",
+   "donde": "Embarcadero de Coria del Río",
+   "noticia": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "20 dic, 14.00",
+   "que": "Travesía Coria-Sevilla en el «Real Fernando», con invitación (salida a las 14.50)",
+   "donde": "Embarcadero de Coria del Río",
+   "noticia": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
    "hasta": "2026-12-20"
   },
   {
@@ -161,6 +182,281 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
+   "sec": "rio",
+   "kicker": "Real Fernando",
+   "iso": "2026-12-15",
+   "hora": "08:45",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1486353786960620",
+   "title": "El «Real Fernando», réplica del primer vapor español, llega a Coria del Río el 19 de diciembre",
+   "sub": "Se podrá visitar en el embarcadero el sábado y el domingo, y habrá una travesía gratuita hasta Sevilla con invitaciones que se recogen desde hoy",
+   "caption": "Cartel del viaje del «Real Fernando» a Coria del Río, los días 19 y 20 de diciembre de 2026.",
+   "foto": "real-fernando-coria-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El «Real Fernando», recreación del primer barco de vapor construido en España, llegará a Coria del Río el sábado 19 de diciembre sobre las 13.50.",
+    "Se podrá visitar en el embarcadero el sábado de 16.00 a 18.00 y el domingo 20 de 10.00 a 14.00.",
+    "El domingo hará el trayecto de Coria a Sevilla, con vuelta en autobús y aforo limitado.",
+    "Las invitaciones para la travesía son gratuitas y se retiran desde el martes 15 de diciembre en la Oficina de Turismo del Ayuntamiento."
+   ],
+   "body": [
+    "El «Real Fernando», una recreación del primer barco de vapor construido en España, llegará a Coria del Río el sábado 19 de diciembre, en torno a las 13.50. Se podrá visitar en el embarcadero ese día y el domingo 20, y el domingo hará una travesía hasta Sevilla con invitaciones gratuitas, según ha publicado el Ayuntamiento en su perfil de Facebook.",
+    "Las visitas al barco serán el sábado de 16.00 a 18.00 y el domingo de 10.00 a 14.00. El sábado a las 18.30 habrá una conferencia a bordo, «De Sevilla a la Mar: viaje gráfico por la ría del Guadalquivir».",
+    "## De Coria a Sevilla por el río",
+    "La travesía del domingo sale de Coria y termina en Sevilla. El punto de encuentro es el embarcadero, a las 14.00; el barco zarpa a las 14.50 y la llegada está prevista a las 17.00. La vuelta a Coria se hace en un autobús que sale de Sevilla a las 17.30. El cartel sitúa la salida del barco a las 14.00, la hora que el texto municipal da para el encuentro de los pasajeros.",
+    "Las invitaciones se pueden retirar desde este martes 15 de diciembre en la Oficina de Turismo del Ayuntamiento. El aforo es limitado. El Consistorio no ha indicado cuántas plazas hay ni cuántas invitaciones puede recoger cada persona.",
+    "## Un barco de 1817 con motor eléctrico",
+    "El barco original se botó el 30 de mayo de 1817 en el astillero de Los Remedios, en Triana, por encargo de la Real Compañía de Navegación del Guadalquivir, según la Fundación Nao Victoria, que ha construido la réplica. Ese verano empezó a cubrir una línea regular de pasajeros entre Sevilla, Sanlúcar de Barrameda y Cádiz.",
+    "La recreación mide 32 metros de eslora y 10,6 de manga, y tiene capacidad para 150 pasajeros. Conserva las ruedas de palas laterales como elemento visual, pero navega con propulsión eléctrica. La fundación la presentó en junio de 2026 en el Muelle de las Delicias de Sevilla, tras más de 30 meses de trabajos.",
+    "La llegada de la navegación a vapor es uno de los cambios que recoge <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>el libro sobre la carpintería de ribera y la cultura fluvial de Coria</a>, presentado el 2 de diciembre.",
+    "El fin de semana coincide con otras citas en el municipio: el sábado es <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>el sorteo de la campaña del comercio local</a> y el domingo sale <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a>.",
+    "<span class='howto'><b>El «Real Fernando» en Coria del Río.</b> Llegada: sábado 19 de diciembre, sobre las 13.50. Visitas en el embarcadero: sábado, de 16.00 a 18.00; domingo 20, de 10.00 a 14.00. Conferencia a bordo: sábado, 18.30. Travesía Coria-Sevilla: domingo, encuentro a las 14.00 y salida a las 14.50; llegada a las 17.00 y regreso en autobús a las 17.30. Invitaciones gratuitas: Oficina de Turismo del Ayuntamiento, desde el martes 15 de diciembre.</span>"
+   ],
+   "seo": [
+    "real-fernando-barco-vapor-coria-del-rio-travesia-sevilla",
+    "El barco «Real Fernando» llega a Coria: visitas y travesía",
+    "El «Real Fernando» se podrá visitar en Coria del Río el 19 y 20 de diciembre y hará una travesía gratuita a Sevilla con invitaciones de aforo limitado.",
+    [
+     "Real Fernando",
+     "Fundación Nao Victoria",
+     "Guadalquivir",
+     "barco de vapor",
+     "travesía Coria-Sevilla",
+     "Oficina de Turismo"
+    ]
+   ]
+  },
+  {
+   "id": "escuela-de-valores-navidad-2026-ninos-3-15-anos",
+   "sec": "coria",
+   "kicker": "Navidad 2026",
+   "iso": "2026-12-15",
+   "hora": "08:45",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1486463413616324",
+   "title": "Coria del Río abre hasta el viernes la inscripción en su Escuela de Valores gratuita de Navidad",
+   "sub": "El servicio es para niños de 3 a 15 años y funcionará siete mañanas, del 28 de diciembre al 8 de enero, en el centro de adultos de la calle Cervantes",
+   "caption": "Cartel de la Escuela de Valores de Navidad del Ayuntamiento de Coria del Río.",
+   "foto": "escuela-de-valores-navidad-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Coria del Río organiza una Escuela de Valores gratuita para niños de 3 a 15 años durante las vacaciones de Navidad.",
+    "Funcionará los días 28, 29 y 30 de diciembre de 2026 y 4, 5, 7 y 8 de enero de 2027, de 9.00 a 14.00.",
+    "La preinscripción se hace en internet y termina el viernes 18 de diciembre."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha abierto la preinscripción en la Escuela de Valores de Navidad, un servicio gratuito para niños de 3 a 15 años durante las vacaciones escolares. El plazo termina el viernes 18 de diciembre y la solicitud se hace por internet, según ha publicado el Consistorio en su perfil de Facebook.",
+    "La escuela funcionará siete días: 28, 29 y 30 de diciembre de 2026 y 4, 5, 7 y 8 de enero de 2027. El horario es de 9.00 a 14.00, con un aula matinal opcional desde las 8.00 para las familias que necesiten dejar antes a los menores.",
+    "Las actividades serán en el CEPER Ribera del Guadalquivir, el centro de educación permanente de adultos, en el número 8 de la calle Cervantes. El Ayuntamiento habla de propuestas educativas y de ocio para trabajar el compañerismo, la autonomía, la responsabilidad y el trabajo en equipo, y encuadra la iniciativa en la conciliación familiar.",
+    "## Cómo apuntarse",
+    "La preinscripción se hace en un formulario en línea. Se llega a él con el código QR del cartel o con el enlace que acompaña a la publicación municipal. El anuncio no dice cuántas plazas hay ni cómo se repartirán si se presentan más solicitudes que puestos.",
+    "Quien se apunte a todo el periodo debe contar con que no hay servicio el 31 de diciembre ni el 6 de enero. El 5 de enero sí abre, la misma fecha en la que sale por la tarde la Cabalgata de los Reyes Magos, para la que el Ayuntamiento <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>tiene abierta otra inscripción, dirigida a niños de 4 a 12 años</a>.",
+    "## Otras citas infantiles de estas fiestas",
+    "La escuela se suma a las actividades para menores <a href='#programacion-navidad-coria-2026'>del programa municipal de Navidad</a>. Este miércoles 16 de diciembre hay un cuentacuentos a las 18.00 en la Biblioteca Municipal, y el viernes 18 llega a la plaza del Cautivo «Navidad en tu barrio», que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó en El Lucero con talleres e hinchables</a>. La pista de patinaje sobre hielo abrirá el sábado 19 en el Prado de la Soledad.",
+    "<span class='howto'><b>Escuela de Valores de Navidad.</b> Para quién: niños de 3 a 15 años. Cuándo: 28, 29 y 30 de diciembre; 4, 5, 7 y 8 de enero. Horario: de 9.00 a 14.00, con aula matinal opcional desde las 8.00. Dónde: CEPER Ribera del Guadalquivir, calle Cervantes, 8. Precio: gratuita. Preinscripción: en línea, hasta el viernes 18 de diciembre, con el código QR del cartel o el <a href='https://www.facebook.com/photo/?fbid=1486463413616324'>enlace de la publicación del Ayuntamiento</a>.</span>"
+   ],
+   "seo": [
+    "escuela-de-valores-navidad-coria-del-rio-2026",
+    "Escuela de Valores de Navidad en Coria: plazo y horario",
+    "Coria del Río ofrece una escuela de Navidad gratuita para niños de 3 a 15 años, de 9.00 a 14.00. La preinscripción termina el viernes 18 de diciembre.",
+    [
+     "Escuela de Valores",
+     "Navidad 2026",
+     "conciliación familiar",
+     "CEPER Ribera del Guadalquivir",
+     "vacaciones escolares",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "vera-cruz-belen-viviente-2026-figurantes-album-fotos",
+   "sec": "hermandades",
+   "kicker": "Belén Viviente",
+   "iso": "2026-12-15",
+   "hora": "08:45",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=yx9DSTZdTKE&t=46",
+   "title": "Las figurantes del Belén Viviente de Coria recuerdan que empezó solo en el patio de la ermita",
+   "sub": "La Vera-Cruz abre un álbum en internet para que los visitantes suban y descarguen las fotografías de la novena edición",
+   "caption": "Las lavanderas del Belén Viviente de la Hermandad de la Vera-Cruz, en la calle San Juan de Coria del Río.",
+   "foto": "vera-cruz-belen-viviente-2026-lavanderas-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "El Belén Viviente de la Vera-Cruz de Coria del Río nació hace nueve años en el patio de la Ermita de San Juan Bautista y hoy ocupa la calle San Juan.",
+    "La novena edición se celebró el sábado 12 de diciembre de 2026 en el Cerro de San Juan.",
+    "La hermandad ha abierto un álbum digital donde los visitantes pueden ver, descargar y subir fotografías."
+   ],
+   "body": [
+    "El Belén Viviente de la Hermandad de la Vera-Cruz de Coria del Río empezó hace nueve años en el patio de la Ermita de San Juan Bautista y hoy llena de escenas la calle San Juan. Lo recuerdan las figurantes que participan desde la primera edición, en declaraciones a El Coriano durante la jornada del sábado 12 de diciembre.",
+    "«El primer año fue solo el patio de la ermita y las escenas dentro», cuenta una de ellas. La idea salió de un grupo de participantes que pensó que «el marco ya lo tenemos», en referencia al Cerro, y se la propuso al hermano mayor. Desde entonces, dice, «esto ha ido cuesta abajo y sin frenos».",
+    "Manoli, otra de las que pusieron en marcha el montaje, lo resume así: «Nueve años llevamos montando y todos los años un poquito más». Este año interpretaba uno de los papeles del recorrido.",
+    "## Un pueblo con animales, pan y teatro",
+    "El recorrido combina oficios, animales y pequeñas representaciones. Había alfareras que sacaban brillo a las piezas y las vendían, un grupo que amasaba pan y otro que despachaba orejitas, un dulce tradicional. En un puesto se vendía miel de eucalipto, de azahar y de mil flores producida en Coria. Entre los animales estaban los conejos y unas cabras de raza florida.",
+    "María y José recorrían la calle en busca de posada, y el posadero les respondía: «Ya no tenemos habitaciones, estamos al completo». Otra escena llevaba al público al palacio de Herodes, preocupado por el niño que podía quitarle el trono. A los más pequeños, los Reyes les daban chucherías, y en un puesto podían ver su nombre escrito en latín.",
+    "La jornada <a href='#vera-cruz-ix-belen-viviente-cerro-2026-inauguracion'>se abrió por la mañana con un rezo por los cristianos perseguidos</a> y la visita de la corporación municipal. Las participantes explican que la mañana arrancó más tranquila y que la calle se fue llenando con el paso de las horas.",
+    "## Un álbum compartido",
+    "La hermandad ha anunciado en su perfil de Facebook un álbum digital con las fotografías del día. Cualquiera puede verlas, descargar las que quiera y añadir las suyas, con un máximo de diez imágenes por envío.",
+    "<span class='howto'><b>Álbum del Belén Viviente 2026.</b> Dirección: <a href='https://belenveracruz.vercel.app/album'>belenveracruz.vercel.app/album</a>. Permite ver y descargar fotografías, y subir hasta diez de una vez. La hermandad también ha puesto el enlace en su perfil y en la historia destacada «Belén Viviente 2026».</span>"
+   ],
+   "seo": [
+    "belen-viviente-coria-vera-cruz-figurantes-album",
+    "Belén Viviente de Coria: nueve años y un álbum de fotos",
+    "Las figurantes del Belén Viviente de la Vera-Cruz de Coria del Río recuerdan cómo empezó hace nueve años en la ermita; ya hay un álbum para ver las fotos.",
+    [
+     "Belén Viviente",
+     "Hermandad de la Vera-Cruz",
+     "Cerro de San Juan",
+     "Ermita de San Juan Bautista",
+     "Navidad en Coria"
+    ]
+   ]
+  },
+  {
+   "id": "san-jose-xiv-jornada-navidena-19-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "San José",
+   "iso": "2026-12-15",
+   "hora": "08:45",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122286201218059882",
+   "title": "San José celebra el sábado su XIV Jornada Navideña con paella, campanilleros y tamborileros",
+   "sub": "La cita es a partir de las 12.30 en la plaza de San José, con churros con chocolate, ambigú y animación infantil",
+   "caption": "Cartel de la XIV Jornada Navideña de la Hermandad Sacramental de San José de Coria del Río.",
+   "foto": "san-jose-xiv-jornada-navidena-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad Sacramental de San José de Coria del Río celebra su XIV Jornada Navideña el sábado 19 de diciembre desde las 12.30.",
+    "Actuarán el Coro de Campanilleros «San Sebastián» de La Puebla del Río y los Tamborileros de Coria por Navidad.",
+    "El viernes 18, la hermandad celebra la función solemne y el besamanos de María Santísima de Gracia y Esperanza."
+   ],
+   "body": [
+    "La Hermandad Sacramental de San José de Coria del Río celebrará el sábado 19 de diciembre, a partir de las 12.30, su XIV Jornada Navideña en la plaza de San José. Habrá comida, actuaciones musicales y animación infantil, según ha publicado la corporación en su perfil de Facebook.",
+    "En la música participan dos formaciones: el Coro de Campanilleros «San Sebastián», de La Puebla del Río, y los Tamborileros de Coria por Navidad. La hermandad ofrecerá churros con chocolate, una paella y servicio de ambigú. La invitación está abierta a hermanos, feligreses y vecinos. El anuncio no incluye la hora de cada actuación ni los precios.",
+    "## Una semana de cultos y convivencia",
+    "La jornada llega un día después de la función solemne y el besamanos de María Santísima de Gracia y Esperanza, titular mariana de la hermandad, previstos para el viernes 18 en la parroquia de San José. La corporación terminó el domingo 13 <a href='#san-jose-triduo-gracia-esperanza-2026-peana-borriquita'>el triduo en honor de la Virgen</a>, que presidió su director espiritual, José Iván Martín Pascual.",
+    "La relación con La Puebla del Río se amplía así en pocas semanas. La hermandad anunció a principios de mes que <a href='#san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027'>la Banda de Música de ese municipio acompañará a la Piedad</a> el Sábado Santo de 2027. También ha renovado con <a href='#san-jose-renueva-arriate-martes-santo-2027-iguala-piedad'>la banda del Rosario de Arriate</a> para el Martes Santo.",
+    "## Otras jornadas navideñas de hermandades",
+    "San José abre una serie de citas parecidas en las corporaciones de Coria. El domingo 20 de diciembre, la Soledad celebra <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>su Exaltación de la Navidad y una zambomba en la plazoleta</a>. El sábado 26, desde las 12.00, el Cautivo organiza <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>su Zambombá con la visita del Cartero Real</a> en la calle Guadiamar.",
+    "El mismo sábado 19 se celebra en el Kiosco de la Música el sorteo de la campaña comercial «Navidad a todo Río» y llega al embarcadero <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>el «Real Fernando», réplica del primer barco de vapor español</a>.",
+    "<span class='howto'><b>XIV Jornada Navideña de San José.</b> Sábado 19 de diciembre de 2026, desde las 12.30, plaza de San José (Coria del Río). Churros con chocolate, paella, ambigú y animación infantil. Actuaciones: Coro de Campanilleros «San Sebastián» de La Puebla del Río y Tamborileros de Coria por Navidad.</span>"
+   ],
+   "seo": [
+    "jornada-navidena-hermandad-san-jose-coria-2026",
+    "XIV Jornada Navideña de San José en Coria, el sábado 19",
+    "La Hermandad de San José de Coria del Río celebra el 19 de diciembre, desde las 12.30, su XIV Jornada Navideña con paella, campanilleros y tamborileros.",
+    [
+     "Hermandad de San José",
+     "Jornada Navideña",
+     "plaza de San José",
+     "Campanilleros San Sebastián",
+     "Tamborileros de Coria por Navidad"
+    ]
+   ]
+  },
+  {
+   "id": "rocio-coria-misa-navidad-hermandad-18-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Rocío",
+   "iso": "2026-12-15",
+   "hora": "08:45",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1620555000111210",
+   "title": "La Hermandad del Rocío de Coria del Río celebra su Misa de Navidad el viernes 18 a las 20.30",
+   "sub": "Predicará en la capilla Antonio Santos Moreno, párroco de Santa María de la Estrella, dos días después de que acabe la cuestación para comprar juguetes",
+   "caption": "Convocatoria de la Misa de Navidad y Hermandad de la Hermandad del Rocío de Coria del Río.",
+   "foto": "rocio-coria-misa-navidad-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Rocío de Coria del Río celebra su Misa de Navidad y Hermandad el viernes 18 de diciembre a las 20.30 en su capilla.",
+    "Predica Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad.",
+    "La cuestación «Rocío de Esperanza» para comprar juguetes sigue por las calles el 15 y el 16 de diciembre desde las 18.00."
+   ],
+   "body": [
+    "La Hermandad de Nuestra Señora del Rocío de Coria del Río celebrará su Misa de Navidad y Hermandad el viernes 18 de diciembre a las 20.30 en su capilla, en la plaza de Nuestra Señora del Rocío. Lo ha anunciado la corporación en su perfil de Facebook.",
+    "Predicará Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad. El mismo sacerdote presidió el sábado 12 <a href='#estrella-junta-martin-cano-toma-posesion-2026'>la toma de posesión de la nueva Junta de Gobierno de la Estrella</a>, patrona del municipio.",
+    "## Dos tardes más de recogida para juguetes",
+    "La misa llega al final de la semana de la cuestación «Rocío de Esperanza. Ningún niño sin juguete». La hermandad tiene previsto salir con huchas y tamborileros este martes 15 y el miércoles 16 de diciembre desde las 18.00, después de la primera tarde, fijada para el lunes. El dinero se destina a <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>comprar juguetes para niños de familias con pocos recursos</a>.",
+    "También se pueden entregar juguetes nuevos y no bélicos en la capilla. La campaña incluye una gran recogida el sábado 26 de diciembre en el mismo lugar.",
+    "## Ayuda a la Brigada Nocturna",
+    "La corporación ha informado además de que el 8 de diciembre, festividad de la Inmaculada Concepción, acompañó y asistió a la Brigada Nocturna en una jornada que define como de «convivencia y compromiso». No es la única hermandad de Coria que colabora con ese grupo: la Soledad también <a href='#soledad-caridad-banco-alimentos-brigada-nocturna'>lo incluye entre las acciones de su área de caridad</a>.",
+    "La hermandad ha avisado asimismo de que su lotería de Navidad está a punto de agotarse. El sorteo se celebra el 22 de diciembre.",
+    "<span class='howto'><b>Misa de Navidad y Hermandad del Rocío.</b> Viernes 18 de diciembre de 2026, 20.30, capilla de la hermandad, plaza de Nuestra Señora del Rocío (Coria del Río). Predica Antonio Santos Moreno. <b>Rocío de Esperanza:</b> cuestación el 15 y el 16 de diciembre desde las 18.00; gran recogida de juguetes el sábado 26 en la capilla.</span>"
+   ],
+   "seo": [
+    "misa-navidad-hermandad-rocio-coria-del-rio-2026",
+    "Misa de Navidad del Rocío de Coria, el viernes 18",
+    "La Hermandad del Rocío de Coria del Río celebra el 18 de diciembre a las 20.30 su Misa de Navidad en la capilla, con Antonio Santos Moreno como predicador.",
+    [
+     "Hermandad del Rocío",
+     "Misa de Navidad",
+     "Antonio Santos Moreno",
+     "Rocío de Esperanza",
+     "Brigada Nocturna"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-infantil-invicto-gines-torneo-navidad-seis-equipos",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-12-15",
+   "hora": "08:45",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1843064037823923",
+   "title": "El infantil masculino del CB Coria gana a Gines y sigue invicto en la primera fase",
+   "sub": "El club presenta el cartel de su Torneo de Navidad de minibasket, que reunirá a seis equipos del 26 al 28 de diciembre",
+   "caption": "El equipo infantil masculino del Club Baloncesto Coria, con la bandera del club tras su partido.",
+   "foto": "cb-coria-infantil-invicto-gines-2026-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "claves": [
+    "El infantil masculino del Club Baloncesto Coria ganó a Gines y sigue sin perder en la primera fase.",
+    "El infantil femenino L también venció a Gines, en un partido que se decidió en el último segundo, según el club.",
+    "El Primer Torneo de Navidad de minibasket reunirá a seis equipos sub-12 masculinos del 26 al 28 de diciembre."
+   ],
+   "body": [
+    "El equipo infantil masculino del Club Baloncesto Coria, de Coria del Río, ha ganado a Gines y sigue invicto en la primera fase de su competición. El club lo ha publicado el lunes 14 de diciembre en su perfil de Facebook, junto al balance de otros equipos de su cantera. No ha difundido los marcadores.",
+    "El equipo mantiene así la línea de noviembre, cuando <a href='#cb-coria-cantera-cierre-primera-fase'>sumaba cinco victorias en cinco partidos</a>. El club describe el último encuentro como «un partidazo» y habla de una victoria importante.",
+    "## Triunfos en el último segundo y partidos dobles",
+    "El infantil femenino L también ganó a Gines, en un partido que, según el club, «no se decidió hasta el último segundo». El equipo maxi femenino, el de las veteranas, suma otra victoria en su competición.",
+    "Dos equipos jugaron dos veces en la semana. El preinfantil masculino perdió el sábado ante el Náutico y ganó el domingo a Gines. El mini femenino XL cayó «por la mínima» ante Dos Hermanas el jueves y venció el viernes al Betis Academy Beaterio.",
+    "Los más pequeños también tuvieron partido: el premini masculino se midió a Gelves y el premini femenino, al Náutico. De esos encuentros, el club no ha comunicado el resultado.",
+    "## Seis equipos en el Torneo de Navidad",
+    "El club ha presentado además el cartel oficial de su Primer Torneo de Navidad, <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>que anunció a finales de noviembre</a>. Participarán seis equipos de categoría U12 mini masculino los días 26, 27 y 28 de diciembre. El Ayuntamiento de Coria del Río patrocina la competición. El cartel no recoge los nombres de los equipos ni los horarios.",
+    "El torneo arranca un día antes que <a href='#san-silvestre-coriana-2026'>la San Silvestre Coriana</a>, la carrera del domingo 27 de diciembre.",
+    "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026. Categoría: U12 mini masculino. Equipos: seis. Organiza: Club Baloncesto Coria, con el patrocinio del Ayuntamiento de Coria del Río. Horarios y rivales: por anunciar.</span>"
+   ],
+   "seo": [
+    "cb-coria-infantil-invicto-torneo-navidad-minibasket",
+    "CB Coria: el infantil sigue invicto y hay cartel navideño",
+    "El infantil masculino del CB Coria gana a Gines y sigue sin perder; el club reunirá a seis equipos en su Torneo de Navidad del 26 al 28 de diciembre.",
+    [
+     "Club Baloncesto Coria",
+     "Baloncesto base",
+     "Minibasket",
+     "Torneo de Navidad",
+     "Gines"
+    ]
+   ]
+  },
   {
    "id": "psoe-coria-parlamento-europeo-bruselas-eficiencia-energetica",
    "sec": "politica",
@@ -264,14 +560,13 @@ window.EP = {
    "elaboracion": "ia",
    "title": "El Coria CF pierde 1-2 ante el Rayo Sanluqueño y corta su racha en el último partido del año en casa",
    "sub": "Gonzalo Carrascal adelantó al equipo en el minuto 21, pero el conjunto visitante empató al filo del descanso y remontó en el 72.",
-   "caption": "Gráfico del Coria CF con el resultado final del partido ante el Rayo Sanluqueño en el Estadio Guadalquivir.",
-   "foto": "coria-cf-rayo-sanluqueno-1-2-final-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "encuadre": "contain",
+   "caption": "Los capitanes del Coria CF y del Rayo Sanluqueño, con el equipo arbitral, antes del partido en el Estadio Guadalquivir.",
+   "foto": "coria-cf-rayo-sanluqueno-1-2-capitanes-of.jpg",
+   "fotocredito": "Llano Sosa / Facebook del Coria CF",
    "claves": [
     "El Coria CF perdió 1-2 ante el Rayo Sanluqueño el domingo 13 de diciembre en el Estadio Guadalquivir.",
     "Gonzalo Carrascal marcó el 1-0 en el minuto 21; el Rayo Sanluqueño empató en el 45 y marcó el segundo en el 72.",
-    "La derrota corta una racha de dos victorias seguidas; el próximo rival es el Isla Cristina FC, el sábado."
+    "La derrota corta una racha de dos victorias seguidas; el equipo cierra el año el sábado 19 a las 18.00 en el campo del Isla Cristina FC."
    ],
    "body": [
     "El Coria CF perdió 1-2 ante el Rayo Sanluqueño el domingo 13 de diciembre en el Estadio Guadalquivir de Coria del Río, en la jornada 16 de la División de Honor Sénior. Era el último partido del año en casa y el equipo buscaba su tercera victoria consecutiva.",
@@ -280,8 +575,8 @@ window.EP = {
     "El Coria CF hizo una primera parte que el club califica de «solvente». Gonzalo Carrascal abrió el marcador en el minuto 21. Cuando el árbitro estaba a punto de señalar el descanso, en el minuto 45, el Rayo Sanluqueño empató.",
     "En la segunda mitad, según la crónica del club, el equipo de Coria no encontró la forma de convertir sus llegadas y el Rayo Sanluqueño se sintió más cómodo en el campo. En el minuto 72, el conjunto sanluqueño marcó el 1-2. El equipo que entrena Dioni buscó el empate hasta el final del partido, que se alargó hasta el minuto 95, sin conseguirlo.",
     "La derrota corta una racha de dos victorias seguidas. El Coria CF había <a href='#coria-cf-gana-almodovar-3-0'>ganado 3-0 al Almodóvar del Río</a> el 5 de diciembre y <a href='#coria-cf-gana-aroche-2-4'>2-4 en Aroche</a> el 8 de diciembre. Con el resultado de este domingo, el equipo se queda con los 25 puntos con los que <a href='#coria-cf-rayo-sanluqueno-13-diciembre-2026'>llegaba al partido</a>.",
-    "El club ya mira al siguiente encuentro: el Coria CF se enfrenta el sábado 19 de diciembre al Isla Cristina FC. La entidad no ha publicado todavía la hora ni el campo.",
-    "<span class='howto'><b>Resultado.</b> Coria CF 1 - Rayo Sanluqueño 2. División de Honor Sénior, jornada 16. Domingo 13 de diciembre, Estadio Guadalquivir. Goles: 1-0, Gonzalo Carrascal (21); 1-1 (45); 1-2 (72). <b>Próximo partido:</b> ante el Isla Cristina FC, sábado 19 de diciembre (hora y campo por confirmar).</span>"
+    "El último partido del año será a domicilio: el Coria CF visita al Isla Cristina FC el sábado 19 de diciembre a las 18.00, según ha publicado el club.",
+    "<span class='howto'><b>Resultado.</b> Coria CF 1 - Rayo Sanluqueño 2. División de Honor Sénior, jornada 16. Domingo 13 de diciembre, Estadio Guadalquivir. Goles: 1-0, Gonzalo Carrascal (21); 1-1 (45); 1-2 (72). <b>Próximo partido:</b> Isla Cristina FC - Coria CF, sábado 19 de diciembre, 18.00.</span>"
    ],
    "seo": [
     "coria-cf-rayo-sanluqueno-1-2-division-honor",
@@ -295,7 +590,8 @@ window.EP = {
      "Gonzalo Carrascal",
      "Isla Cristina FC"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-15T08:45"
   },
   {
    "id": "estrella-junta-martin-cano-toma-posesion-2026",
