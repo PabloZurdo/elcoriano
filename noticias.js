@@ -6,6 +6,13 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "16 dic, 18.00",
+   "que": "«La Nave de los Cuentos»: última sesión de 2026",
+   "donde": "Biblioteca Municipal",
+   "noticia": "nave-de-los-cuentos-biblioteca-16-diciembre-blanca-paloma-18",
+   "hasta": "2026-12-16"
+  },
+  {
    "cuando": "15 y 16 dic, desde las 18.00",
    "que": "Cuestación solidaria «Rocío de Esperanza» para comprar juguetes (Hermandad del Rocío)",
    "donde": "Calles de Coria del Río (recorrido por anunciar)",
@@ -21,8 +28,8 @@ window.EP = {
   },
   {
    "cuando": "18 dic, 16.30",
-   "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
-   "donde": "Plaza del Cautivo",
+   "que": "«Navidad en tu barrio»: hinchables, baile, pintacaras y Papá Noel",
+   "donde": "Plaza de Jesús Cautivo (Blanca Paloma)",
    "noticia": "navidad-en-tu-barrio-lucero-2026",
    "hasta": "2026-12-18"
   },
@@ -62,6 +69,13 @@ window.EP = {
    "hasta": "2026-12-19"
   },
   {
+   "cuando": "19 dic, 20.00",
+   "que": "Baloncesto: CB Coria - ULB La Línea (Tercera FEB)",
+   "donde": "Pabellón Municipal CB Coria",
+   "noticia": "cb-coria-gana-ceuta-fenix-57-80-jornada-11",
+   "hasta": "2026-12-19"
+  },
+  {
    "cuando": "Hasta el 20 dic",
    "que": "Reserva del boletín cuaresmal de San José",
    "donde": "secretario@sanjosecoria.org",
@@ -95,6 +109,13 @@ window.EP = {
    "donde": "Embarcadero de Coria del Río",
    "noticia": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
    "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "21 dic, 20.30",
+   "que": "Misa de Navidad por los grupos auxiliares de la Soledad",
+   "donde": "Capilla de Nuestra Señora de la Soledad",
+   "noticia": "soledad-misa-navidad-grupos-auxiliares-21-diciembre-2026",
+   "hasta": "2026-12-21"
   },
   {
    "cuando": "23 dic, 16.30",
@@ -137,6 +158,13 @@ window.EP = {
    "donde": "Prado de la Soledad",
    "noticia": "programacion-navidad-coria-2026",
    "hasta": "2026-12-31"
+  },
+  {
+   "cuando": "Hasta el 3 ene",
+   "que": "Donativos para la campaña de ropa infantil de la Borriquita y Cáritas",
+   "donde": "Hermandad de la Borriquita (tel. 693 71 43 36)",
+   "noticia": "borriquita-caritas-campana-ropa-ninos-hasta-3-enero",
+   "hasta": "2027-01-03"
   },
   {
    "cuando": "Desde el 9 dic, 9.00 a 14.00",
@@ -182,6 +210,407 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "poligono-el-rocio-cierre-nocturno-vehiculos-21-diciembre",
+   "sec": "economia",
+   "kicker": "Polígono El Rocío",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1487727226823276&set=pcb.1487727356823263",
+   "title": "El polígono El Rocío de Coria del Río cerrará al tráfico de 22.00 a 6.00 desde el lunes 21 de diciembre",
+   "sub": "El Ayuntamiento ha entregado a los empresarios los mandos de la puerta de vehículos, que también se podrá abrir con el teléfono móvil",
+   "caption": "Reunión informativa con empresarios y trabajadores del polígono El Rocío, en las instalaciones de Nuevo Taller, en Coria del Río.",
+   "foto": "poligono-el-rocio-cierre-nocturno-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El polígono industrial El Rocío de Coria del Río permanecerá cerrado al tráfico de vehículos de 22.00 a 6.00 desde el lunes 21 de diciembre de 2026.",
+    "El Ayuntamiento entregó el martes 15 de diciembre a los empresarios los mandos a distancia de la puerta de acceso.",
+    "Las empresas podrán abrir y cerrar la puerta desde el móvil durante el horario de cierre."
+   ],
+   "body": [
+    "El polígono industrial El Rocío de Coria del Río quedará cerrado al tráfico de vehículos entre las 22.00 y las 6.00 a partir del lunes 21 de diciembre. El Ayuntamiento entregó el martes 15 a los empresarios los mandos a distancia de la puerta de acceso, según ha publicado en su perfil de Facebook.",
+    "El cierre dura ocho horas cada noche. El Consistorio sostiene que la medida servirá para reforzar la seguridad de las empresas, proteger sus instalaciones y evitar el uso indebido del recinto durante la madrugada.",
+    "## Cómo entrarán las empresas de noche",
+    "Los negocios del polígono que necesiten entrar o salir con vehículos en las horas de cierre tendrán dos opciones. La primera es el mando a distancia, que recibirán todas las empresas. La segunda es un servicio digital que permite abrir y cerrar la puerta de forma remota desde el teléfono móvil.",
+    "El funcionamiento del sistema se explicó a los empresarios en una reunión celebrada en las instalaciones de Nuevo Taller. El Ayuntamiento ha agradecido la colaboración de esta empresa. Las fotografías difundidas muestran a los asistentes, algunos con ropa de trabajo.",
+    "La publicación se refiere solo al acceso de vehículos. No concreta cómo entrarán durante la noche los proveedores o clientes que no tengan mando, ni cuánto ha costado la instalación.",
+    "## Más medidas de vigilancia en el municipio",
+    "El Ayuntamiento presenta el cierre como una medida de apoyo al suelo industrial y al tejido económico local. No ha aportado datos sobre robos o daños en el polígono.",
+    "El anuncio llega en la misma semana en que se conoce el resultado de la <a href='#policia-local-diez-plazas-fase-oposicion-curso-ingreso'>oposición para diez plazas de Policía Local</a>. En noviembre, los agentes municipales pusieron <a href='#policia-local-balance-noviembre-2026-patinetes'>más de 25 denuncias administrativas por incumplir ordenanzas</a> y montaron ocho controles de vehículos y conductores, según el último balance mensual.",
+    "<span class='howto'><b>Cierre nocturno del polígono El Rocío.</b> Desde el lunes 21 de diciembre de 2026. Horario: de 22.00 a 6.00. Afecta a la entrada y salida de vehículos. Las empresas pueden abrir la puerta con el mando a distancia o desde el teléfono móvil.</span>"
+   ],
+   "seo": [
+    "poligono-el-rocio-coria-del-rio-cierre-nocturno",
+    "Polígono El Rocío de Coria: cierre nocturno desde el 21",
+    "El polígono industrial El Rocío cerrará al tráfico de 22.00 a 6.00 desde el lunes 21 de diciembre; las empresas de Coria tendrán mando o acceso por móvil.",
+    [
+     "Polígono El Rocío",
+     "Seguridad",
+     "Empresas de Coria",
+     "Suelo industrial",
+     "Nuevo Taller"
+    ]
+   ]
+  },
+  {
+   "id": "policia-local-diez-plazas-fase-oposicion-curso-ingreso",
+   "sec": "coria",
+   "kicker": "Policía Local",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río",
+   "fuente_url": "https://sede.coriadelrio.es/tablon-1.0/do/entradaPublica?ine=41034",
+   "title": "Diez aspirantes pasan al curso de ingreso en la Policía Local de Coria del Río tras casi tres años de proceso",
+   "sub": "Once personas han superado la oposición para diez plazas, convocada con bases de diciembre de 2023; la nota más alta es un 8,35",
+   "caption": "Un agente de la Policía Local de Coria del Río durante un servicio nocturno, en una imagen de archivo.",
+   "foto": "policia-local-oposicion-diez-plazas-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El tribunal de la oposición a diez plazas de Policía Local de Coria del Río ha propuesto a diez aspirantes para realizar el curso de ingreso.",
+    "Once personas han aprobado la fase de oposición, con notas entre 5,60 y 8,35.",
+    "Los propuestos tienen veinte días hábiles para presentar la documentación en el Ayuntamiento."
+   ],
+   "body": [
+    "El tribunal que selecciona a diez policías locales para Coria del Río ha dado por terminada la fase de oposición y propone a diez aspirantes para el curso de ingreso. El anuncio se publicó el martes 15 de diciembre de 2026 en el tablón electrónico del Ayuntamiento, con los resultados del examen médico, la última prueba.",
+    "Once personas pasaron el reconocimiento médico los días 1 y 3 de diciembre y las once han sido declaradas aptas. Todas han aprobado la fase de oposición, con puntuaciones finales que van de 5,60 a 8,35. Como hay diez plazas, el tribunal propone a las diez con mejor nota.",
+    "## Qué falta para que patrullen",
+    "Aprobar la oposición no da acceso directo a la plaza. Los diez propuestos tienen ahora veinte días hábiles, contados desde el día siguiente a la publicación del anuncio, para entregar en el Ayuntamiento la documentación que piden las bases. Quien no la presente o no cumpla los requisitos no podrá ser nombrado funcionario en prácticas.",
+    "Después tendrán que hacer el curso de ingreso, previsto en la base 8.2 de la convocatoria. El anuncio no indica cuándo empezará.",
+    "Los acuerdos se tomaron en la reunión del tribunal del 10 de diciembre, ratificados al día siguiente. Contra ellos cabe recurso de alzada ante la Alcaldía en el plazo de un mes desde su publicación.",
+    "## Un proceso abierto en 2023",
+    "Las plazas corresponden a las ofertas de empleo público de 2020, 2021 y 2023 y se cubren por turno libre. Las bases salieron en el Boletín Oficial de la Provincia de Sevilla el 30 de diciembre de 2023, y el plazo para presentarse se abrió en febrero de 2024, tras el anuncio en el Boletín Oficial del Estado. Entre la publicación de las bases y la propuesta del tribunal han pasado casi tres años.",
+    "Los nuevos agentes se sumarán a una plantilla que en noviembre tramitó, entre otras actuaciones, <a href='#policia-local-balance-noviembre-2026-patinetes'>49 denuncias por el uso de patinetes eléctricos</a>. Estas Navidades, la Policía Local tiene además el encargo de vigilar que se cumpla el <a href='#bando-pirotecnia-navidad-coria-2026'>bando municipal sobre petardos</a>.",
+    "<span class='howto'><b>Oposición a diez plazas de Policía Local.</b> Expediente 2023/SEL_01/000852. La relación de aprobados y propuestos está en el <a href='https://sede.coriadelrio.es/tablon-1.0/do/entradaPublica?ine=41034'>tablón electrónico del Ayuntamiento de Coria del Río</a>. Documentación: veinte días hábiles desde el día siguiente a la publicación (15 de diciembre de 2026). Recurso de alzada: un mes.</span>"
+   ],
+   "seo": [
+    "policia-local-coria-del-rio-diez-plazas-oposicion",
+    "Policía Local de Coria del Río: diez propuestos",
+    "El tribunal propone a diez aspirantes para el curso de ingreso en la Policía Local de Coria del Río; once han aprobado la oposición convocada en 2023.",
+    [
+     "Policía Local",
+     "Oposiciones",
+     "Empleo público",
+     "Ayuntamiento de Coria del Río",
+     "Curso de ingreso"
+    ]
+   ]
+  },
+  {
+   "id": "ana-mestre-museo-autonomia-casa-blas-infante-coria",
+   "sec": "cultura",
+   "kicker": "Casa de Blas Infante",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Fundación Centro de Estudios Andaluces",
+   "fuente_url": "https://www.centrodeestudiosandaluces.es/noticias/la-presidenta-del-parlamento-visita-el-museo-de-la-autonomia-de-andalucia-y-la-casa-de-blas-infante",
+   "title": "La presidenta del Parlamento andaluz, Ana Mestre, visita la Casa de Blas Infante en Coria del Río",
+   "sub": "Recorrió la sala que guarda la primera bandera de Andalucía, los jardines y la vivienda que Infante levantó entre 1931 y 1933",
+   "caption": "Ana Mestre, tercera por la izquierda, con responsables y patronos de la Fundación CENTRA ante la Casa de Blas Infante, en Coria del Río.",
+   "foto": "ana-mestre-casa-blas-infante-coria-2026-of.jpg",
+   "fotocredito": "Fundación Centro de Estudios Andaluces",
+   "claves": [
+    "La presidenta del Parlamento de Andalucía, Ana Mestre, visitó el martes 15 de diciembre de 2026 el Museo de la Autonomía y la Casa de Blas Infante, en Coria del Río.",
+    "La Sala 28F del museo conserva la primera bandera de Andalucía, una versión original del escudo y la partitura primitiva del himno.",
+    "La casa se visita siempre con guía y reserva previa."
+   ],
+   "body": [
+    "La presidenta del Parlamento de Andalucía, Ana Mestre, visitó el martes 15 de diciembre el Museo de la Autonomía de Andalucía y la Casa de Blas Infante, en Coria del Río. Fue una visita institucional para conocer el recinto, según ha informado la Fundación Centro de Estudios Andaluces (CENTRA), que lo gestiona.",
+    "La recibieron el director de la fundación, Tristán Pertíñez; la subdirectora de Investigación y Transferencia del Conocimiento, Eladia Illescas; el vicepresidente segundo y secretario general técnico de Presidencia, Álvaro Díaz, y los patronos Javier Delmás Infante y Francisco Revuelta.",
+    "## La primera bandera y las pizarras de los referéndums",
+    "El recorrido incluyó la exposición permanente. La Sala 28F conserva la primera bandera de Andalucía, una versión original del escudo y la partitura primitiva del himno. También guarda las pizarras de los referéndums de 1980 y 1981, que abrieron el paso al autogobierno y al primer Estatuto de Autonomía.",
+    "De allí, la comitiva cruzó los jardines que unen el museo con la vivienda. Ocupan unos 20.000 metros cuadrados y nacieron del jardín que Infante plantó en 1931 junto a su casa para reunir la vegetación de Andalucía.",
+    "## La Casa de la Alegría",
+    "Blas Infante construyó la Casa de la Alegría entre 1931 y 1933 como residencia de su familia. Allí vivió hasta que fue detenido en agosto de 1936, pocos días antes de ser fusilado. Mestre recorrió sus estancias y subió a la terraza, desde la que se ve Coria.",
+    "La presidenta pasó después por el centro de investigación y la biblioteca, y por las exposiciones temporales: «Paseo poético por Andalucía. Imagen y verso» y «Memoria gráfica de la emigración y el retorno de Andalucía», dedicada a la emigración de las décadas de 1950, 1960 y 1970. La fundación le regaló una réplica en cerámica del escudo que presidió la casa y un grabado hecho con su plancha original.",
+    "<span class='howto'><b>Visitar el museo y la Casa de Blas Infante.</b> De martes a sábado, de 10.00 a 14.00 y de 17.00 a 20.00; domingos, de 10.00 a 14.00. Cierra los lunes y, estas fiestas, los días 24, 25 y 31 de diciembre y 1 y 6 de enero. Hace falta reservar en <a href='https://www.museodelaautonomia.es/'>museodelaautonomia.es</a>; las visitas a la casa son guiadas. Grupos: 955 65 69 90.</span>"
+   ],
+   "seo": [
+    "ana-mestre-casa-blas-infante-coria-del-rio",
+    "Ana Mestre visita la Casa de Blas Infante en Coria del Río",
+    "La presidenta del Parlamento de Andalucía recorrió el 15 de diciembre el Museo de la Autonomía y la Casa de la Alegría, en Coria. Horarios y cómo reservar.",
+    [
+     "Blas Infante",
+     "Museo de la Autonomía de Andalucía",
+     "Ana Mestre",
+     "Parlamento de Andalucía",
+     "Casa de la Alegría"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-gana-ceuta-fenix-57-80-jornada-11",
+   "sec": "deportes",
+   "kicker": "Baloncesto",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1844974080966252&set=pcb.1844974140966246",
+   "title": "El CB Coria gana 57-80 al Fénix en Ceuta y llega con siete victorias al último partido del año en Tercera FEB",
+   "sub": "Said Laghridat capturó 24 rebotes; el equipo recibe el sábado 19 a las 20.00 al ULB de La Línea en su pabellón",
+   "caption": "Gráfico del Club Baloncesto Coria con el resultado de la jornada 11 ante el Fénix y su próximo rival.",
+   "foto": "cb-coria-fenix-57-80-jornada-11-2026-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "encuadre": "contain",
+   "claves": [
+    "El CB Coria ganó 57-80 al CB Fénix el sábado 12 de diciembre de 2026 en Ceuta, en la jornada 11 de Tercera FEB.",
+    "El equipo suma siete victorias y tres derrotas en la liga regular, según la Federación Española de Baloncesto.",
+    "El próximo partido es el sábado 19 de diciembre a las 20.00 en Coria del Río."
+   ],
+   "body": [
+    "El Club Baloncesto Coria, de Coria del Río, ganó 57-80 al CB Fénix el sábado 12 de diciembre en el pabellón Campoamor de Ceuta, en la jornada 11 de Tercera FEB. Con ese resultado suma siete victorias y tres derrotas en el grupo D-B, según los datos de la Federación Española de Baloncesto (FEB).",
+    "El club celebró el martes 15 en su perfil de Facebook el «doblete de victorias» de las jornadas 10 y 11, y cuenta ya seis triunfos consecutivos. En la jornada anterior había <a href='#cb-coria-gana-derbi-dos-hermanas-75-70-despide-navas'>ganado 75-70 al Ciudad de Dos Hermanas</a>, y antes <a href='#cb-coria-gana-badajoz-68-85-quinta-victoria'>68-85 en Badajoz</a>.",
+    "## Siempre por delante",
+    "El CB Coria no estuvo por detrás en ningún momento. El acta de la FEB no recoge cambios de líder ni empates, y la máxima ventaja fue de 23 puntos, los mismos con los que acabó. Los parciales fueron 9-17, 20-20, 19-26 y 9-17.",
+    "El partido se decidió bajo los aros. El equipo coriano capturó 63 rebotes por 33 del Fénix, 21 de ellos en el aro contrario, y anotó 50 puntos en la zona. Compensó así una mala tarde desde fuera: metió 2 de sus 24 triples.",
+    "## Los 24 rebotes de Laghridat",
+    "Said Laghridat fue el jugador más valorado, con 31 puntos de valoración. Terminó con 10 puntos y 24 rebotes. Los máximos anotadores del CB Coria fueron J. Robles y M. Ramos, con 13 puntos cada uno, y J. Morales añadió 11. En el Fénix destacó D. Essoh, con 24 puntos y 10 rebotes.",
+    "La plantilla despide el año en casa. El sábado 19 de diciembre recibe en la jornada 12 al ULB de La Línea, y no volverá a jugar hasta el domingo 10 de enero, cuando visite a San Fernando. Entre medias, el pabellón acogerá del 26 al 28 de diciembre el <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>Torneo de Navidad de minibasket</a>.",
+    "<span class='howto'><b>Próximo partido.</b> CB Coria - ULB (La Línea). Sábado 19 de diciembre de 2026, 20.00. Pabellón Municipal CB Coria, calle Josefa Navarro. Tercera FEB, grupo D-B, jornada 12.</span>"
+   ],
+   "seo": [
+    "cb-coria-gana-fenix-ceuta-57-80-tercera-feb",
+    "CB Coria gana 57-80 al Fénix en Ceuta en Tercera FEB",
+    "El CB Coria venció 57-80 al Fénix en Ceuta, con 24 rebotes de Said Laghridat, y cierra el año en casa el sábado 19 de diciembre ante el ULB de La Línea.",
+    [
+     "CB Coria",
+     "Tercera FEB",
+     "Baloncesto",
+     "Said Laghridat",
+     "CB Fénix Ceuta"
+    ]
+   ]
+  },
+  {
+   "id": "arbol-esperanza-puentes-de-vida-balance-pilar-cebolla",
+   "sec": "coria",
+   "kicker": "Árbol de la Esperanza",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=JTkpLzZT3fg&t=180",
+   "title": "Puentes de Vida llena de deseos su Árbol de la Esperanza en Coria: «Se ha convertido en algo muy bonito»",
+   "sub": "La asociación vendió bolas solidarias a cinco euros, dulces y adornos hechos a mano durante el fin de semana en el Paseo Martínez de León",
+   "caption": "Bolas con deseos y figuras navideñas en el Árbol de la Esperanza, en el Paseo Martínez de León de Coria del Río.",
+   "foto": "arbol-esperanza-puentes-de-vida-2026-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "La asociación Puentes de Vida instaló el Árbol de la Esperanza del 11 al 13 de diciembre de 2026 en el Paseo Martínez de León de Coria del Río.",
+    "Las bolas solidarias se vendieron a cinco euros y los vecinos colgaron en ellas sus deseos.",
+    "La vocal Pilar Cebolla atribuye la iniciativa al empuje de la presidenta, Charo Ramírez."
+   ],
+   "body": [
+    "La asociación Puentes de Vida reunió del 11 al 13 de diciembre en el Paseo Martínez de León de Coria del Río a vecinos que compraron una bola, escribieron un deseo y lo colgaron en su Árbol de la Esperanza. «Cuando nos vimos estaba todo manga por hombro y esto se ha convertido en algo muy bonito», resume la presidenta, Charo Ramírez, en declaraciones a El Coriano.",
+    "La vocal Pilar Cebolla cuenta que Ramírez les contagió la ilusión por lo que quería hacer en el pueblo y que al principio la idea les pareció enorme. «Charo, esto es muy grande lo que tú quieres hacer», recuerda que le dijeron. «Ha convertido todo lo que le ha pasado en acción. Y hay un equipo muy bueno detrás», añade.",
+    "## Una bola, cinco euros",
+    "Las bolas solidarias costaban cinco euros. Había redondas y con forma de corazón, de oso, de campana y de árbol. Los participantes metían en ellas su mensaje antes de colgarlas en el árbol, decorado con un gran lazo rojo, soldados de madera y un caballito dorado.",
+    "En las carpas, las voluntarias vendían además dulces caseros, elaborados a mano con una receta tradicional de Coria, y adornos para el hogar. Entre ellos había un pequeño árbol para montar en casa, con una base, un palo y piezas que se van encajando.",
+    "## El apoyo del alcalde",
+    "El alcalde, Modesto González Márquez, escribió también su deseo y lo colgó. En declaraciones a El Coriano, definió la propuesta como «una iniciativa magnífica» que parte de mujeres muy conocidas en el pueblo y que estaba «condenada a tener éxito».",
+    "El Ayuntamiento había detallado la <a href='#arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026'>inauguración del árbol, el viernes 11</a>, con los futbolistas Mario Díaz y Fran García como padrinos. Ramírez expresó entonces su deseo de repetir la cita cada año.",
+    "El mismo paseo acogerá el domingo 20 de diciembre, a las 17.30, la Zambomba coriana, dentro de la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>."
+   ],
+   "seo": [
+    "arbol-de-la-esperanza-puentes-de-vida-coria",
+    "Árbol de la Esperanza de Puentes de Vida en Coria del Río",
+    "La asociación Puentes de Vida vendió bolas solidarias a cinco euros en el Paseo Martínez de León de Coria. La vocal Pilar Cebolla cuenta cómo nació.",
+    [
+     "Puentes de Vida",
+     "Árbol de la Esperanza",
+     "Charo Ramírez",
+     "Pilar Cebolla",
+     "Navidad en Coria"
+    ]
+   ]
+  },
+  {
+   "id": "borriquita-caritas-campana-ropa-ninos-hasta-3-enero",
+   "sec": "hermandades",
+   "kicker": "Campaña solidaria",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Borriquita de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1607176608118667&set=pcb.1607187724784222",
+   "title": "La Borriquita y Cáritas piden ayuda en Coria del Río para comprar ropa y zapatillas a niños que lo necesitan",
+   "sub": "La hermandad ha pactado precios con un comercio local: 15 euros por una sudadera o un pantalón y 25 por unas zapatillas",
+   "caption": "Cartel de la campaña «No todos los regalos son juguetes», de la Hermandad de la Borriquita y Cáritas.",
+   "foto": "borriquita-campana-ropa-ninos-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Borriquita de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Borriquita de Coria del Río y Cáritas recogen donativos para comprar ropa a niños que la necesitan hasta el 3 de enero de 2027.",
+    "Se puede pagar una prenda completa o una parte: 15 euros la sudadera, 15 el pantalón y 25 las zapatillas.",
+    "Las prendas se compran en un comercio local con precios acordados."
+   ],
+   "body": [
+    "La Hermandad de la Borriquita de Coria del Río ha abierto con Cáritas una campaña para comprar ropa y calzado a niños que lo necesitan. Se llama «No todos los regalos son juguetes» y estará abierta hasta el 3 de enero de 2027, según ha publicado la corporación el martes 15 de diciembre en su perfil de Facebook.",
+    "La iniciativa es de la Diputación de Caridad de la hermandad, el área que se ocupa de la ayuda social. Cáritas participa a través de la Parroquia de Santa María de la Estrella, cuyo nombre aparece en el cartel.",
+    "## Lo que cuesta cada prenda",
+    "La hermandad ha acordado los precios con un comercio de Coria, al que no identifica. Una sudadera cuesta 15 euros, un pantalón otros 15 y unas zapatillas deportivas, 25. Vestir a un niño con las tres prendas supone 55 euros.",
+    "Quien quiera colaborar puede pagar una prenda entera o solo una parte. La Borriquita explica que ha elegido una tienda local por las dificultades que atraviesa el comercio, de modo que el dinero de los donativos se gaste en el pueblo.",
+    "La publicación no dice a cuántos niños se quiere llegar ni cuándo se entregarán las prendas.",
+    "## Otras recogidas de estas fiestas",
+    "La campaña coincide con otras iniciativas solidarias de las hermandades corianas. La del Rocío termina el miércoles 16 de diciembre su <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>cuestación por las calles para comprar juguetes</a> y hará una gran recogida el día 26. El Gran Poder saldrá el domingo 20 con una <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>cabalgata benéfica para reunir alimentos</a>.",
+    "La Borriquita ha dedicado los últimos meses a celebrar el aniversario de uno de sus titulares. El 22 de noviembre conmemoró <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>los 25 años de la llegada del Cristo de la Salud</a> a Coria.",
+    "<span class='howto'><b>Cómo colaborar.</b> Campaña «No todos los regalos son juguetes», hasta el 3 de enero de 2027. Sudadera, 15 euros; pantalón, 15 euros; zapatillas deportivas, 25 euros. Se admite el pago de una parte. Contacto: Hermandad de la Borriquita, teléfono 693 71 43 36.</span>"
+   ],
+   "seo": [
+    "borriquita-caritas-ropa-ninos-coria-del-rio",
+    "Borriquita y Cáritas recogen ropa para niños en Coria",
+    "La Hermandad de la Borriquita y Cáritas recogen donativos en Coria del Río hasta el 3 de enero para comprar sudaderas, pantalones y zapatillas a niños.",
+    [
+     "Hermandad de la Borriquita",
+     "Cáritas",
+     "Campaña solidaria",
+     "Donativos",
+     "Navidad en Coria"
+    ]
+   ]
+  },
+  {
+   "id": "nave-de-los-cuentos-biblioteca-16-diciembre-blanca-paloma-18",
+   "sec": "cultura",
+   "kicker": "Navidad infantil",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1487331033529562&set=a.413911460871530",
+   "title": "La Biblioteca de Coria del Río despide el 16 de diciembre «La Nave de los Cuentos» con una sesión navideña",
+   "sub": "La entrada es libre hasta completar el aforo; el viernes 18, «Navidad en tu barrio» lleva hinchables y a Papá Noel a la Blanca Paloma",
+   "caption": "Cartel de la sesión de «La Nave de los Cuentos» del 16 de diciembre en la Biblioteca Municipal de Coria del Río.",
+   "foto": "nave-de-los-cuentos-16-diciembre-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "«La Nave de los Cuentos» celebra su última sesión de 2026 el miércoles 16 de diciembre a las 18.00 en la Biblioteca Municipal de Coria del Río.",
+    "La entrada es libre hasta completar el aforo.",
+    "«Navidad en tu barrio» llega el viernes 18 de diciembre a la plaza de Jesús Cautivo, desde las 16.30."
+   ],
+   "body": [
+    "La Biblioteca Pública Municipal «Maestro Antonio Pineda» de Coria del Río acoge el miércoles 16 de diciembre, a las 18.00, la última sesión de 2026 de «La Nave de los Cuentos». Será una tarde de «aventuras navideñas» y el taller no volverá hasta 2027, según ha publicado el Ayuntamiento en su perfil de Facebook.",
+    "La entrada es libre hasta completar el aforo, de modo que no hace falta inscribirse. El cartel presenta la actividad como un taller de cuentacuentos dinamizado por Cangiaventura. No indica la edad recomendada ni cuántas plazas hay.",
+    "La sesión figura en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, que arrancó el 2 de diciembre con otro cuentacuentos en la misma biblioteca.",
+    "## El viernes, en la Blanca Paloma",
+    "La siguiente cita para los niños es el viernes 18 de diciembre. «Navidad en tu barrio» se instala desde las 16.30 en la plaza de Jesús Cautivo, en la Blanca Paloma, con hinchables, baile, pintacaras y fotomatón. El Ayuntamiento ha anunciado también la visita de Papá Noel.",
+    "Es la segunda de las tres tardes de esta actividad, que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó el 10 de diciembre en El Lucero</a> con talleres y bailes. La última será el miércoles 23 en el parque Joaquín Herrera, en la Barriada Guadalquivir, a la misma hora.",
+    "## También el viernes acaba un plazo",
+    "Las familias que busquen actividades para las vacaciones tienen hasta ese mismo viernes 18 para preinscribirse en la <a href='#escuela-de-valores-navidad-2026-ninos-3-15-anos'>Escuela de Valores de Navidad</a>. Es gratuita, está dirigida a niños de 3 a 15 años y se celebrará por las mañanas en el CEPER Ribera del Guadalquivir, entre el 28 de diciembre y el 8 de enero.",
+    "<span class='howto'><b>La Nave de los Cuentos.</b> Miércoles 16 de diciembre, 18.00. Biblioteca Pública Municipal «Maestro Antonio Pineda», Coria del Río. Entrada libre hasta completar aforo. <b>Navidad en tu barrio.</b> Viernes 18 de diciembre, desde las 16.30. Plaza de Jesús Cautivo.</span>"
+   ],
+   "seo": [
+    "nave-de-los-cuentos-biblioteca-coria-16-diciembre",
+    "La Nave de los Cuentos, el día 16 en la Biblioteca de Coria",
+    "Última sesión de 2026 de La Nave de los Cuentos el 16 de diciembre a las 18.00 en la Biblioteca de Coria del Río, con entrada libre hasta completar aforo.",
+    [
+     "La Nave de los Cuentos",
+     "Biblioteca Municipal",
+     "Cuentacuentos",
+     "Navidad en tu barrio",
+     "Blanca Paloma"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-alevin-femenino-subcampeon-torneo-pilas",
+   "sec": "deportes",
+   "kicker": "Fútbol femenino",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122109096009570402&set=pcb.122109098283570402",
+   "title": "El alevín femenino del Coria CF, subcampeón en Pilas tras caer en los penaltis ante el Córdoba CF",
+   "sub": "Las jugadoras empataron 2-2 en la final y recibieron un pasillo de honor el domingo en el Estadio Guadalquivir",
+   "caption": "Los jugadores del Coria CF y del Rayo Sanluqueño hacen el pasillo al alevín femenino en el Estadio Guadalquivir.",
+   "foto": "coria-cf-alevin-femenino-pilas-2026-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "El equipo alevín femenino del Coria CF quedó subcampeón de la quinta edición del Torneo de Fútbol Femenino de Pilas.",
+    "La final ante el Córdoba CF acabó 2-2 y se decidió en la tanda de penaltis.",
+    "Las jugadoras recibieron un pasillo de honor el domingo 13 de diciembre de 2026 en el Estadio Guadalquivir."
+   ],
+   "body": [
+    "El equipo alevín femenino del Coria CF, de Coria del Río, ha quedado subcampeón del Torneo de Fútbol Femenino de Pilas. Empató 2-2 con el Córdoba CF en la final y perdió en los penaltis, según ha publicado el club el martes 15 de diciembre en su perfil de Facebook.",
+    "Era la primera vez que el Coria CF participaba con su alevín femenino en este torneo, que ha celebrado su quinta edición. El club no ha detallado la fecha de la final, quién marcó los goles ni el resultado de la tanda.",
+    "## Un pasillo en el Guadalquivir",
+    "El Coria CF reconoció a las jugadoras el domingo 13 de diciembre en el Estadio Guadalquivir, antes del partido del primer equipo contra el Rayo Sanluqueño. Los futbolistas de los dos equipos, el equipo arbitral y otros niños formaron un pasillo en el centro del campo y las recibieron con aplausos.",
+    "El club felicita también al cuerpo técnico y a su filial, el Fútbol Base Coria, por el trabajo de formación. Aquel partido <a href='#coria-cf-pierde-rayo-sanluqueno-1-2'>acabó con derrota del Coria CF por 1-2</a>.",
+    "## Un equipo con convocadas en la selección sevillana",
+    "El alevín femenino compite esta temporada en Segunda Andaluza. A comienzos de diciembre era sexto, con 10 puntos, y el club lo describía como un equipo «en pleno crecimiento».",
+    "El 3 de diciembre, el Coria CF había anunciado que <a href='#coria-cf-alevin-femenina-convocadas-seleccion-sevillana'>cuatro alevines del club y de su filial</a> iban convocadas con la selección sevillana: Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera. También fue llamada la prebenjamín Marta Méndez.",
+    "En cuanto al primer equipo, cierra el año fuera de casa. Juega el sábado 19 de diciembre a las 18.00 en el campo del Isla Cristina FC."
+   ],
+   "seo": [
+    "coria-cf-alevin-femenino-subcampeon-pilas",
+    "Coria CF: el alevín femenino, subcampeón en Pilas",
+    "El alevín femenino del Coria CF empató 2-2 con el Córdoba CF en la final del torneo de Pilas y cayó en los penaltis. Tuvo su pasillo en el Guadalquivir.",
+    [
+     "Coria CF",
+     "Fútbol femenino",
+     "Alevín femenino",
+     "Torneo de Pilas",
+     "Fútbol Base Coria"
+    ]
+   ]
+  },
+  {
+   "id": "soledad-misa-navidad-grupos-auxiliares-21-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Soledad",
+   "iso": "2026-12-15",
+   "hora": "23:15",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Soledad de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1600916328739062&set=a.547616217402417",
+   "title": "La Soledad de Coria del Río dedica a sus grupos auxiliares la misa de Navidad del lunes 21 de diciembre",
+   "sub": "La oficia el párroco Antonio Santos Moreno a las 20.30 en la capilla, un día después de la Exaltación de la Navidad",
+   "caption": "Cartel de la Santa Misa de Navidad por los grupos auxiliares de la Hermandad de la Soledad.",
+   "foto": "soledad-misa-grupos-auxiliares-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Soledad",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Soledad de Coria del Río celebra su misa de Navidad por los grupos auxiliares el lunes 21 de diciembre de 2026 a las 20.30.",
+    "La preside el sacerdote Antonio Santos Moreno en la capilla de Nuestra Señora de la Soledad."
+   ],
+   "body": [
+    "La Hermandad de la Soledad de Coria del Río celebrará el lunes 21 de diciembre, a las 20.30, la misa de Navidad dedicada a sus grupos auxiliares. Será en la capilla de Nuestra Señora de la Soledad y la presidirá Antonio Santos Moreno, párroco de Santa María de la Estrella, según ha publicado la corporación en su perfil de Facebook.",
+    "La hermandad celebra esta misa cada año. Con ella da las gracias a los hermanos que trabajan en esos grupos, una labor que describe como «desinteresada», necesaria y «a veces, poco visible».",
+    "## El cierre de una semana de citas",
+    "La misa llega un día después del acto central de la Navidad de la Soledad. El domingo 20, a las 12.30, Daniel Aráez Córdoba pronuncia en la misma capilla la <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>XXVIII Exaltación de la Navidad</a>, y al terminar habrá una zambomba en la plazoleta con ambigú, tómbola y la visita del Cartero Real.",
+    "En la capilla sigue instalado el <a href='#soledad-coria-bendice-nacimiento-monumental-2026'>Nacimiento monumental que la hermandad bendijo el 8 de diciembre</a>, abierto al público de lunes a viernes.",
+    "La siguiente cita de la corporación en la calle será el sábado 2 de enero de 2027, con la procesión del Niño Jesús. Sus costaleros empezaron a prepararla con la <a href='#soledad-nino-jesus-iguala-costaleros-2027'>igualá y el primer ensayo del 29 de noviembre</a>.",
+    "Antonio Santos oficia tres días antes otra misa navideña de una hermandad coriana, la <a href='#rocio-coria-misa-navidad-hermandad-18-diciembre-2026'>del Rocío, el viernes 18 a las 20.30</a>.",
+    "<span class='howto'><b>Misa de Navidad por los grupos auxiliares.</b> Lunes 21 de diciembre de 2026, 20.30. Capilla de Nuestra Señora de la Soledad, Coria del Río. Preside Antonio Santos Moreno.</span>"
+   ],
+   "seo": [
+    "soledad-coria-misa-navidad-grupos-auxiliares",
+    "Soledad de Coria: misa de Navidad el 21 de diciembre",
+    "La Hermandad de la Soledad de Coria del Río celebra el lunes 21 de diciembre a las 20.30 la misa de Navidad por sus grupos auxiliares, en su capilla.",
+    [
+     "Hermandad de la Soledad",
+     "Misa de Navidad",
+     "Grupos auxiliares",
+     "Antonio Santos Moreno",
+     "Capilla de la Soledad"
+    ]
+   ]
+  },
   {
    "id": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
    "sec": "rio",
@@ -483,6 +912,9 @@ window.EP = {
     "## Tres ejes y un programa electoral",
     "El PSOE enmarca la visita en tres asuntos: eficiencia energética, sostenibilidad y cambio climático. En el vídeo, Díaz aparece en el hemiciclo y explica que lo tratado servirá para trasladarlo al programa electoral de las municipales de 2027. El partido lo resume en su publicación: son proyectos que «serán base fundamental» de su candidatura.",
     "Díaz García es secretario general del PSOE local y será su candidato a la Alcaldía en las elecciones municipales de mayo de 2027. En el vídeo intervienen también otras dos integrantes de la delegación socialista ante la entrada del Parlamento. La publicación no detalla las fechas del viaje, con qué eurodiputados se reunieron ni en qué comisiones participaron.",
+    "## Qué propone para la plaza",
+    "El PSOE detalló el martes 15 de diciembre, en otra publicación en Facebook, el proyecto de la Plaza de los Carpinteros de Ribera, que presenta como una iniciativa piloto. Plantea conservar el taller, el porche y la maquinaria del oficio, con un «Muro de la Memoria», y convertir la explanada en una zona verde con sombra, suelo permeable y mirador al río.",
+    "El partido lo enmarca en una futura red municipal de refugios climáticos y reclama financiación y respaldo institucional. La imagen que ha difundido es una recreación conceptual; no da presupuesto ni plazos.",
     "## La carpintería de ribera, en la agenda",
     "La carpintería de ribera, el oficio de construir y reparar barcos de madera en la orilla del Guadalquivir, centra varias iniciativas recientes en Coria. El Ayuntamiento <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>presentó el 2 de diciembre un libro y una exposición</a> sobre el oficio, y el pasado domingo anunció que <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>instalará en la rotonda del Lidl un barco de acero de nueve metros</a> en su homenaje.",
     "La rehabilitación energética también figura en el plan con el que el gobierno municipal de Andalucía por Sí (AxSí) <a href='#plan-edil-coria-del-rio-avanza-7445900-euros'>opta a los fondos europeos EDIL</a>, de 7.445.900 euros entre 2026 y 2030, aunque ese plan se centra en el colegio Manuel Gómez y en edificios municipales.",
@@ -501,7 +933,8 @@ window.EP = {
      "Polígono Riopudio",
      "elecciones municipales 2027"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-15T23:15"
   },
   {
    "id": "escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz",
