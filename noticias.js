@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -111,6 +111,13 @@ window.EP = {
    "hasta": "2026-12-20"
   },
   {
+   "cuando": "20 dic, 19.30",
+   "que": "XXVI Concierto de Navidad del Coro Santa María (entrada gratuita)",
+   "donde": "Parroquia de San José",
+   "noticia": "coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026",
+   "hasta": "2026-12-20"
+  },
+  {
    "cuando": "21 dic, 20.30",
    "que": "Misa de Navidad por los grupos auxiliares de la Soledad",
    "donde": "Capilla de Nuestra Señora de la Soledad",
@@ -123,6 +130,13 @@ window.EP = {
    "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
    "noticia": "navidad-en-tu-barrio-lucero-2026",
    "hasta": "2026-12-23"
+  },
+  {
+   "cuando": "Hasta el 24 dic",
+   "que": "Alegaciones al reparto provisional de las subvenciones deportivas de 2026",
+   "donde": "Registro o sede electrónica del Ayuntamiento",
+   "noticia": "subvenciones-deporte-coria-2026-clubes-deportistas",
+   "hasta": "2026-12-24"
   },
   {
    "cuando": "26 dic, 12.00",
@@ -202,6 +216,13 @@ window.EP = {
    "hasta": "2027-01-25"
   },
   {
+   "cuando": "28 feb 2027",
+   "que": "Entrega del Camarón de Oro de AxSí a Tejiendo Futuro",
+   "donde": "Centro Andaluz",
+   "noticia": "axsi-camaron-de-oro-tejiendo-futuro-arbol-ganchillo",
+   "hasta": "2027-02-28"
+  },
+  {
    "cuando": "6 mar 2027",
    "que": "Concierto de presentación de la Banda de Música de La Puebla del Río, nuevo acompañamiento de la Piedad (Hermandad de San José)",
    "donde": "Por confirmar",
@@ -210,6 +231,195 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "subvenciones-deporte-coria-2026-clubes-deportistas",
+   "sec": "deportes",
+   "kicker": "Subvenciones deportivas",
+   "iso": "2026-12-16",
+   "hora": "08:06",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río",
+   "fuente_url": "https://sede.coriadelrio.es/tablon-1.0/do/entradaPublica?ine=41034",
+   "title": "Coria del Río propone repartir 33.107 euros entre once clubes y diez deportistas del municipio",
+   "sub": "La Juventud Atlética Coriana, con 6.549 euros, recibe la ayuda más alta; el reparto es provisional y admite alegaciones",
+   "caption": "Reparto provisional de las subvenciones deportivas de 2026 entre los once clubes solicitantes.",
+   "foto": "subvenciones-deporte-coria-2026-gfx.jpg",
+   "fotocredito": "Gráfico: El Coriano",
+   "claves": [
+    "La Junta de Gobierno Local de Coria del Río aprobó el 3 de diciembre de 2026 el reparto provisional de 33.107,66 euros en subvenciones deportivas.",
+    "Once clubes suman 27.507,66 euros y diez deportistas, 5.600 euros.",
+    "Los desplazamientos a competiciones pesan el 65 % en la ayuda a los clubes.",
+    "Los solicitantes tienen diez días hábiles para presentar alegaciones y justificar el gasto."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha publicado la propuesta provisional de sus subvenciones deportivas de 2026, que reparte 33.107,66 euros entre once clubes y diez deportistas del municipio. La Junta de Gobierno Local la aprobó el 3 de diciembre por unanimidad de sus ocho miembros asistentes, y el acuerdo está en el tablón electrónico desde el día 10.",
+    "Los clubes se llevan 27.507,66 euros. La mayor ayuda es para la Juventud Atlética Coriana, con 6.549,27 euros. Le siguen Lonewolf, con 4.554,56; el Club Atletismo Coria, que organiza la <a href='#san-silvestre-coriana-2026'>San Silvestre Coriana del 27 de diciembre</a>, con 4.363,78; y Boxeo Coria, con 3.114,45.",
+    "## El resto de los clubes",
+    "Tecnificación Casado recibiría 2.384,80 euros; el Club Tenis Coria, 1.937,36; Taekwondo Korya, 1.340,34; Rico Sport, 1.189,55; el Club Deportivo Hispanos, 1.073,94; Coria Tenis Mesa, 696,80; y Buchón Rafeño, 302,81.",
+    "Los diez deportistas que pidieron la ayuda a título individual se reparten otros 5.600 euros. Las cantidades van de 156,56 a 843,01 euros. Cuatro de ellos reciben la cifra más alta, al haber obtenido 70 puntos en la valoración.",
+    "## Los kilómetros pesan el 65 %",
+    "Las bases destinan el 84 % del dinero a clubes que participan en competiciones de al menos seis meses. El 16 % restante es para deportistas individuales y para entidades que organizan actividades más cortas.",
+    "En el caso de los clubes, lo que más cuenta son los desplazamientos, con un 65 % de la ayuda. Los once declararon 693.459 kilómetros recorridos, que el informe calcula sumando los de cada deportista. La Juventud Atlética Coriana justificó 205.936 y Lonewolf, 195.739,8.",
+    "Otro 15 % depende de los equipos inscritos y un 10 %, de las licencias. El resto se reparte por el fomento de la participación de la mujer (5 %), la repercusión social (3 %) y la integración de personas con diversidad funcional (2 %).",
+    "## Una ayuda recortada y una solicitud excluida",
+    "El presupuesto municipal reservaba 35.000 euros para esta convocatoria. Quedan 1.892,34 sin asignar porque a Lonewolf le correspondían 6.446,90 euros según el baremo, pero el club había pedido 4.554,56. Las bases impiden conceder más de lo solicitado.",
+    "La Asociación Cultural Amigos de la Bici Manuel Sardina ha quedado excluida «por no cumplir los requisitos», según el acuerdo, que no precisa cuáles.",
+    "Las bases que regulan estas ayudas son de 2021. El Pleno aprobó de forma inicial el 5 de noviembre una ordenanza general de subvenciones, que está en fase de información pública.",
+    "<span class='howto'><b>Alegaciones.</b> Plazo: diez días hábiles desde el día siguiente a la publicación o la notificación del acuerdo. Contados desde la publicación en el tablón, el 10 de diciembre, terminan el 24 de diciembre. En ese plazo hay que justificar también el gasto. El acuerdo completo, con el baremo de cada club, está en el tablón de la sede electrónica: sede.coriadelrio.es.</span>"
+   ],
+   "seo": [
+    "subvenciones-deportivas-coria-del-rio-2026-clubes",
+    "Subvenciones deportivas 2026 en Coria: 33.107 euros",
+    "Coria del Río propone dar 33.107 euros a once clubes y diez deportistas en 2026. La Juventud Atlética Coriana recibe la mayor ayuda: 6.549 euros.",
+    [
+     "Subvenciones deportivas",
+     "Juventud Atlética Coriana",
+     "Club Atletismo Coria",
+     "Lonewolf",
+     "Boxeo Coria",
+     "Junta de Gobierno Local",
+     "deporte base"
+    ]
+   ]
+  },
+  {
+   "id": "coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026",
+   "sec": "cultura",
+   "kicker": "Concierto de Navidad",
+   "iso": "2026-12-16",
+   "hora": "08:06",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Coro Santa María de Coria del Río",
+   "fuente_url": "https://corosantamaria.org/event/xxvi-concierto-de-navidad-en-coria-del-rio/",
+   "title": "El Coro Santa María ofrece el domingo 20 de diciembre en San José su XXVI Concierto de Navidad",
+   "sub": "Once piezas, dos de ellas del director Sergio Asián, con quinteto de cuerdas y piano; la entrada es libre hasta completar aforo",
+   "caption": "El Coro Santa María, con los músicos que lo acompañaron, en una imagen de 2025.",
+   "foto": "coro-santa-maria-concierto-navidad-2026-of.jpg",
+   "fotocredito": "Coro Santa María de Coria del Río",
+   "claves": [
+    "El Coro Santa María celebra su XXVI Concierto de Navidad el domingo 20 de diciembre de 2026 a las 19.30 en la parroquia de San José de Coria del Río.",
+    "Sergio Asián dirige al coro, acompañado por el quinteto de cuerdas Da Capo y el pianista Óscar Vicente.",
+    "El acceso es gratuito hasta completar aforo."
+   ],
+   "body": [
+    "El Coro Santa María de Coria del Río ofrecerá el domingo 20 de diciembre, a las 19.30, su XXVI Concierto de Navidad en la parroquia de San José. Lo dirigirá Sergio Asián y lo acompañarán el quinteto de cuerdas Da Capo y el pianista Óscar Vicente. La entrada será gratuita hasta completar el aforo, según ha anunciado la asociación en su web.",
+    "El programa de mano recoge once piezas bajo el título «La Navidad de nuestras vidas». Hay villancicos populares como «Campana sobre campana», en la versión de Jimmy Bass; «Los pastores a Belén», de T. Cunningham; «A la nanita nana» y «Estrella blanca», de Víctor C. Johnson; y «Fum, fum, fum», de Greg Gilpin.",
+    "## Dos obras del director",
+    "Se suman «Esta noche», de Andy Beck; «A la puerta del cielo», de Audrey Snyder; «Eterna Navidad», de Rolando Suffos; y «Ale pun», de Ruth Elaine Schram. Otras dos llevan la firma de Sergio Asián: «Nana de Jerez» y «Ojos de mar», una habanera navideña que cierra el programa.",
+    "El concierto cuenta con la colaboración del Ayuntamiento y de la parroquia, y figura en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>.",
+    "## Un ciclo que empezó en 1998",
+    "El coro nació el 21 de noviembre de 1993 y Asián lo dirige desde 1995. Su primer concierto navideño en San José fue en enero de 1998. La formación reúne a cantores de varios pueblos del Aljarafe y participa en los cultos de las hermandades corianas. En esa misma parroquia cantó en la <a href='#san-jose-bendicion-virgen-refugio'>bendición de la Virgen del Refugio</a>, el 28 de noviembre.",
+    "Un día antes del concierto de Coria, el sábado 19 a las 20.00, el coro cantará en Sevilla con fines benéficos, en la iglesia del convento de la Visitación, las Salesas. También será con entrada gratuita.",
+    "El domingo coincide con otras citas en Coria. La <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>cabalgata benéfica del Gran Poder</a> recorre las calles de 12.00 a 14.00 y la Zambomba coriana empieza a las 17.30 en el Paseo Martínez de León.",
+    "<span class='howto'><b>XXVI Concierto de Navidad del Coro Santa María.</b> Domingo 20 de diciembre de 2026, 19.30. Parroquia de San José, Coria del Río. Entrada gratuita hasta completar aforo. El programa de mano se puede descargar en corosantamaria.org.</span>"
+   ],
+   "seo": [
+    "coro-santa-maria-concierto-navidad-2026-coria-del-rio",
+    "Concierto de Navidad del Coro Santa María en Coria",
+    "El Coro Santa María canta el domingo 20 de diciembre a las 19.30 en la parroquia de San José de Coria del Río, con quinteto de cuerdas y entrada libre.",
+    [
+     "Coro Santa María",
+     "Concierto de Navidad",
+     "Sergio Asián",
+     "Da Capo",
+     "Óscar Vicente",
+     "Parroquia de San José"
+    ]
+   ]
+  },
+  {
+   "id": "estrella-ratifica-joaquin-gomez-vestidor-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-16",
+   "hora": "08:06",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1636313578533734&set=pcb.1630957385736020",
+   "title": "La nueva Junta de la Estrella mantiene a Joaquín Gómez como vestidor de la patrona de Coria del Río",
+   "sub": "La decisión se tomó el 14 de diciembre, dos días después de que José Manuel Martín Cano jurara como hermano mayor",
+   "caption": "Joaquín Gómez, vestidor de la Virgen de la Estrella, en una imagen difundida por la hermandad.",
+   "foto": "estrella-vestidor-joaquin-gomez-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "claves": [
+    "La Junta de Gobierno de la Hermandad de la Estrella de Coria del Río ratificó el 14 de diciembre de 2026 a Joaquín Gómez como vestidor de la Virgen.",
+    "Es una de las primeras decisiones de la junta que encabeza José Manuel Martín Cano, que tomó posesión el 12 de diciembre."
+   ],
+   "body": [
+    "La Hermandad Sacramental de Nuestra Señora de la Estrella Coronada ha ratificado a Joaquín Gómez como vestidor de la patrona de Coria del Río. El acuerdo lo adoptó la Junta de Gobierno en el cabildo de oficiales del lunes 14 de diciembre, según el comunicado que la corporación publicó el martes en su perfil de Facebook.",
+    "Es una de las primeras decisiones que se conocen de la nueva junta, que <a href='#estrella-junta-martin-cano-toma-posesion-2026'>tomó posesión el sábado 12 de diciembre</a> en la parroquia de Santa María de la Estrella con José Manuel Martín Cano como hermano mayor. El nombramiento da continuidad a Gómez, que ya se encargaba de vestir a la imagen.",
+    "## El agradecimiento de la hermandad",
+    "La corporación agradece a Joaquín Gómez su «entrega y dedicación» y destaca «la sensibilidad, delicadeza y respeto» con que viste a la Virgen. La junta afirma que con esta ratificación «renueva su plena confianza» en él.",
+    "El vestidor es la persona que coloca a la imagen la ropa, el manto, los encajes y las joyas, y que los cambia según el tiempo litúrgico y los cultos. En la Estrella, la decisión corresponde a la Junta de Gobierno.",
+    "La Virgen de la Estrella fue coronada canónicamente en junio de 2025, durante el mandato de la junta anterior.",
+    "## Otras hermandades con vestidor confirmado",
+    "La Estrella no es la única corporación coriana que ha decidido este otoño quién viste a sus imágenes. La Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó en noviembre a sus dos vestidores</a>, Leandro González Ruiz y Rafael López Tello, también con una junta recién llegada.",
+    "En la Soledad, el vestidor de la Virgen, Fernando Rasero, <a href='#soledad-entrega-jarrillo-soleaero-fernando-rasero'>recibió en noviembre el V Jarrillo Soleaero</a>, el reconocimiento que entrega la hermandad, por esa labor y por su trabajo en el taller de bordados.",
+    "<span class='howto'><b>Hermandad de la Estrella.</b> Sede: parroquia de Santa María de la Estrella, Coria del Río. Hermano mayor: José Manuel Martín Cano, desde el 12 de diciembre de 2026. Vestidor de la Virgen: Joaquín Gómez, ratificado el 14 de diciembre.</span>"
+   ],
+   "seo": [
+    "estrella-coria-del-rio-ratifica-vestidor-joaquin-gomez",
+    "Joaquín Gómez sigue como vestidor de la Estrella de Coria",
+    "La nueva Junta de la Hermandad de la Estrella, patrona de Coria del Río, ratifica a Joaquín Gómez como vestidor en su cabildo del 14 de diciembre de 2026.",
+    [
+     "Hermandad de la Estrella",
+     "Joaquín Gómez",
+     "vestidor",
+     "José Manuel Martín Cano",
+     "Patrona de Coria del Río",
+     "Junta de Gobierno"
+    ]
+   ]
+  },
+  {
+   "id": "axsi-camaron-de-oro-tejiendo-futuro-arbol-ganchillo",
+   "sec": "coria",
+   "kicker": "Tejiendo Futuro",
+   "iso": "2026-12-16",
+   "hora": "08:06",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "AxSí Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1480648060875943&set=pcb.1480649627542453",
+   "title": "AxSí concede el Camarón de Oro a las tejedoras del árbol de ganchillo de Coria del Río",
+   "sub": "El partido del alcalde entregará el galardón a las mujeres de Tejiendo Futuro el 28 de febrero, Día de Andalucía",
+   "caption": "El encuentro de AxSí con las mujeres de Tejiendo Futuro en el que se les comunicó el galardón.",
+   "foto": "camaron-de-oro-tejiendo-futuro-2026-of.jpg",
+   "fotocredito": "Facebook de AxSí Coria",
+   "claves": [
+    "Andalucía Por Sí (AxSí) de Coria del Río ha concedido su Camarón de Oro a las mujeres de Tejiendo Futuro.",
+    "El grupo tejió el árbol de ganchillo de cinco metros de la plaza del Ayuntamiento.",
+    "La entrega será el 28 de febrero de 2027 en el Centro Andaluz."
+   ],
+   "body": [
+    "Andalucía Por Sí (AxSí) de Coria del Río ha concedido el Camarón de Oro a las mujeres de Tejiendo Futuro, el grupo que confeccionó el árbol de Navidad de ganchillo instalado en la plaza del Ayuntamiento. El partido, al que pertenece el alcalde, Modesto González Márquez, lo comunicó el 2 de diciembre en su perfil de Facebook.",
+    "La entrega será el 28 de febrero de 2027, Día de Andalucía, en el Centro Andaluz de Coria del Río. AxSí ha invitado a los vecinos a acudir y anuncia para ese día una jornada de convivencia. Todavía no ha publicado la hora.",
+    "Los responsables del partido dieron la noticia en persona a las tejedoras. En las fotografías del encuentro, muchas de ellas llevan una camiseta blanca con el dibujo del árbol.",
+    "## Un árbol de cinco metros",
+    "El árbol mide cinco metros y está hecho con cientos de cuadrados de ganchillo cosidos uno a uno sobre una estructura metálica. El Coriano <a href='#arbol-navidad-ganchillo-coria-2026'>contó en noviembre cómo lo preparaban</a> en la Casa de Barrio y en la Asociación Victoria 10, donde la idea empezó a tomar forma en mayo. Una de las colaboradoras explicó entonces que al principio «era como un sueño».",
+    "Las tejedoras trabajaron contra el reloj en las últimas semanas porque la estructura llegó tarde. El árbol se estrenó el 26 de noviembre, en el <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendido del alumbrado navideño</a>, cuando el alcalde agradeció su trabajo al grupo.",
+    "Tejiendo Futuro es un taller gratuito impulsado por el Ayuntamiento, que lo presentó en abril como una actividad para fomentar la convivencia entre los vecinos.",
+    "## El galardón de AxSí por el 28F",
+    "El Camarón de Oro de AxSí reconoce a entidades y vecinos del municipio. Comparte nombre con la distinción que se entrega a artistas en la Noche Flamenca de Coria. En febrero de 2024 lo recibió el Coro Santa María por sus 30 años de trayectoria, también en un acto por el Día de Andalucía, según informó entonces la propia formación musical. El coro <a href='#coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026'>canta este domingo en la parroquia de San José</a>.",
+    "<span class='howto'><b>Entrega del Camarón de Oro.</b> Domingo 28 de febrero de 2027. Centro Andaluz de Coria del Río. Acto abierto a los vecinos, según AxSí. El árbol de ganchillo se puede ver en la plaza del Ayuntamiento, en la calle Cervantes.</span>"
+   ],
+   "seo": [
+    "axsi-camaron-de-oro-tejiendo-futuro-coria-del-rio",
+    "Camarón de Oro para las tejedoras del árbol de Coria",
+    "AxSí premia con el Camarón de Oro a las mujeres de Tejiendo Futuro, que tejieron el árbol de ganchillo de Coria del Río. Se entrega el 28 de febrero.",
+    [
+     "Camarón de Oro",
+     "Tejiendo Futuro",
+     "Andalucía Por Sí",
+     "árbol de ganchillo",
+     "Día de Andalucía",
+     "Centro Andaluz"
+    ]
+   ]
+  },
   {
    "id": "poligono-el-rocio-cierre-nocturno-vehiculos-21-diciembre",
    "sec": "economia",
