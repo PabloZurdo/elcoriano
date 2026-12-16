@@ -6,20 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "16 dic, 18.00",
-   "que": "«La Nave de los Cuentos»: última sesión de 2026",
-   "donde": "Biblioteca Municipal",
-   "noticia": "nave-de-los-cuentos-biblioteca-16-diciembre-blanca-paloma-18",
-   "hasta": "2026-12-16"
-  },
-  {
-   "cuando": "15 y 16 dic, desde las 18.00",
-   "que": "Cuestación solidaria «Rocío de Esperanza» para comprar juguetes (Hermandad del Rocío)",
-   "donde": "Calles de Coria del Río (recorrido por anunciar)",
-   "noticia": "rocio-coria-recogida-juguetes-rocio-de-esperanza-2026",
-   "hasta": "2026-12-16"
-  },
-  {
    "cuando": "18 dic",
    "que": "Función solemne y besamanos de María Santísima de Gracia y Esperanza",
    "donde": "Parroquia de San José",
@@ -66,6 +52,13 @@ window.EP = {
    "que": "Sorteo de la campaña comercial «Navidad a todo Río», con pasacalles y espectáculos",
    "donde": "Quiosco de la Música",
    "noticia": "navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "19 dic, 18.00",
+   "que": "Fútbol: Isla Cristina FC - Coria CF (División de Honor)",
+   "donde": "Complejo Deportivo El Candel (Isla Cristina)",
+   "noticia": "coria-cf-cantera-resultados-11-13-diciembre-2026",
    "hasta": "2026-12-19"
   },
   {
@@ -231,6 +224,235 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "bolsa-ayuda-domicilio-lista-actualizada-diciembre-2026",
+   "sec": "economia",
+   "kicker": "Ayuda a domicilio",
+   "iso": "2026-12-16",
+   "hora": "23:04",
+   "src": "Ayuntamiento de Coria del Río",
+   "fuente_url": "https://sede.coriadelrio.es/tablon-1.0/do/entradaPublica?ine=41034",
+   "title": "La bolsa de ayuda a domicilio de Coria del Río tiene 153 personas trabajando y 56 pendientes de llamada",
+   "sub": "El Ayuntamiento actualiza la lista que usa desde julio de 2025, distinta de la bolsa nueva que admite solicitudes hasta enero",
+   "caption": "Situación de las 364 personas que figuran en la bolsa de auxiliares de ayuda a domicilio de Coria del Río, según la lista del 15 de diciembre de 2026.",
+   "foto": "bolsa-ayuda-domicilio-lista-diciembre-2026-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río publicó el miércoles 16 de diciembre la lista actualizada de su bolsa de auxiliares de ayuda a domicilio.",
+    "De las 364 personas de la lista, 153 trabajan ahora en el servicio y 56 esperan a que las llamen.",
+    "Otras 65 figuran como no disponibles y 90 están excluidas.",
+    "Esta lista es distinta de la bolsa nueva, cuyo plazo de 20 días hábiles empezó el 3 de diciembre."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río publicó el miércoles 16 de diciembre la lista actualizada de su bolsa de empleo de auxiliares de ayuda a domicilio. Figuran 364 personas: 153 trabajan ahora en el servicio y 56 están pendientes de que las llamen, según el recuento de El Coriano sobre el documento municipal.",
+    "La resolución 4310/2026 la firmó el martes 15 la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán. Recoge las renuncias, las bajas por enfermedad y los llamamientos registrados desde la última lista, del 7 de octubre. Está en el tablón de la sede electrónica municipal.",
+    "## Qué significa cada situación",
+    "La lista asigna a cada persona una de cuatro situaciones. «Activo» es quien trabaja actualmente en el Ayuntamiento. «Disponible», quien espera una llamada, que se hace por el orden de la bolsa. «No disponible», quien ha rechazado alguna oferta con una causa justificada; son 65 personas.",
+    "Las 90 restantes están excluidas. El documento agrupa ahí a quienes no cumplen las normas de la bolsa y a quienes ya han conseguido una plaza fija, sea en el proceso de estabilización o en el concurso-oposición. No indica cuántas personas hay en cada caso.",
+    "## Dos bolsas distintas",
+    "Esta bolsa procede del concurso para estabilizar 66 plazas de auxiliar. La forman quienes se presentaron y no obtuvieron plaza, y se publicó por primera vez en julio de 2025. Desde entonces el Ayuntamiento la ha revisado varias veces para reflejar los cambios.",
+    "La lista no tiene que ver con la bolsa que el Ayuntamiento convocó en noviembre. Esa segunda bolsa, que se resolverá por concurso de méritos, sigue abierta: <a href='#bolsa-ayuda-domicilio-nuevo-plazo-20-dias-bop'>el nuevo plazo de 20 días hábiles empezó el 3 de diciembre</a> y se prolonga hasta después de las fiestas. La resolución de esta semana no explica cómo se coordinarán las dos listas cuando la nueva esté lista.",
+    "El servicio está además pendiente de un cambio de plantilla. El Ayuntamiento <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>aprobó de forma inicial la creación de 130 plazas de auxiliar de ayuda a domicilio</a>.",
+    "<span class='howto'><b>Cómo consultar la lista.</b> Tablón de la sede electrónica del Ayuntamiento de Coria del Río (sede.coriadelrio.es), anuncio «Publicación movimientos bolsa SAD», del 16 de diciembre de 2026; estará expuesto hasta el 31 de diciembre. <b>Bolsa nueva:</b> solicitudes en la sede electrónica o en el Registro del Ayuntamiento, calle Cervantes, 69.</span>"
+   ],
+   "seo": [
+    "bolsa-ayuda-domicilio-coria-del-rio-lista-diciembre-2026",
+    "Bolsa de ayuda a domicilio de Coria: lista de diciembre",
+    "El Ayuntamiento de Coria del Río actualiza la bolsa de ayuda a domicilio: 153 personas trabajan, 56 esperan llamada, 65 no disponibles y 90 excluidas.",
+    [
+     "Ayuda a domicilio",
+     "Bolsa de empleo",
+     "Silvia Gracia Galán",
+     "Empleo público",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ],
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia"
+  },
+  {
+   "id": "carpinteria-ribera-exposicion-visitas-colegios-vicente-neria",
+   "sec": "cultura",
+   "kicker": "Carpintería de ribera",
+   "iso": "2026-12-16",
+   "hora": "23:04",
+   "src": "Turismo Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1609549847886155&set=pcb.1609550054552801",
+   "title": "El CEIP Vicente Neria abre las visitas escolares a la exposición de carpintería de ribera de Coria del Río",
+   "sub": "Los colegios del municipio pasarán por la Sala Martínez de León durante diciembre y enero",
+   "caption": "Escolares sentados junto a una barca de madera en la exposición sobre la carpintería de ribera, en la Sala Martínez de León de Coria del Río.",
+   "foto": "carpinteria-ribera-visitas-escolares-vicente-neria-2026-of.jpg",
+   "fotocredito": "Facebook de Turismo Coria del Río",
+   "claves": [
+    "El alumnado del CEIP Vicente Neria ha sido el primero en visitar con su colegio la exposición sobre la carpintería de ribera de Coria del Río.",
+    "Los escolares completan fichas didácticas en la sala a partir de las piezas, las fotografías y los paneles.",
+    "Las visitas de los colegios del municipio seguirán durante diciembre y enero."
+   ],
+   "body": [
+    "El alumnado del CEIP Vicente Neria ha inaugurado esta semana las visitas escolares a la exposición «La carpintería de ribera y la cultura fluvial en Coria del Río». Lo ha publicado la Delegación de Turismo del Ayuntamiento el miércoles 16 de diciembre en su perfil de Facebook. Los demás colegios de Coria irán pasando por la sala durante diciembre y enero.",
+    "El delegado de Cultura y Turismo, Victoriano Cancelo, recibió a los alumnos y a sus profesores en la Sala Martínez de León, en la Biblioteca Pública Municipal Maestro Antonio Pineda. La publicación no concreta de qué cursos eran ni qué colegios irán después.",
+    "## Preguntas delante de una barca",
+    "La visita parte de preguntas sencillas: cómo se construía una barca de madera, qué herramientas se usaban y para qué servían estas embarcaciones en el Guadalquivir. Los escolares observan las piezas, buscan las respuestas en las fotografías y los paneles y completan sus fichas didácticas en la propia sala.",
+    "Las imágenes difundidas por el Ayuntamiento muestran una barca colocada en el centro de la sala y una vitrina con herramientas del oficio, alrededor de la cual los niños siguen las explicaciones.",
+    "La Delegación explica que la actividad sirve para trabajar varias asignaturas a la vez. La construcción de una barca permite hablar de la madera y de cómo se trabaja, y sus usos ayudan a entender cómo el río ha marcado la historia y el trabajo de muchas familias corianas.",
+    "## Una exposición ligada a un libro",
+    "La muestra <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>se inauguró el 2 de diciembre, el mismo día que se presentó el libro del mismo título</a>, un estudio coordinado por el geógrafo Juan Manuel Suárez Japón. Reúne diez paneles y 24 fotografías de paisajes, embarcaciones y escenas de trabajo en la ribera, y la comisaría Antonio Bizcocho Pacheco.",
+    "El oficio tendrá también una escultura en la calle. El Ayuntamiento <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>instalará en la rotonda del Lidl un barco de acero de unos nueve metros</a>, obra de Chiqui Díaz, dedicado a los carpinteros de ribera.",
+    "<span class='howto'><b>Exposición «La carpintería de ribera y la cultura fluvial en Coria del Río».</b> Sala de Exposiciones Andrés Martínez de León, en la Biblioteca Pública Municipal Maestro Antonio Pineda. Horario anunciado en la inauguración: de lunes a viernes, de 11.00 a 13.30 y de 17.00 a 20.00. Visitas de colegios: durante diciembre de 2026 y enero de 2027.</span>"
+   ],
+   "seo": [
+    "exposicion-carpinteria-ribera-coria-visitas-colegios",
+    "Carpintería de ribera en Coria: visitas de los colegios",
+    "El CEIP Vicente Neria inicia las visitas escolares a la exposición de carpintería de ribera de Coria del Río, que recibirá colegios hasta enero de 2027.",
+    [
+     "Carpintería de ribera",
+     "CEIP Vicente Neria",
+     "Victoriano Cancelo",
+     "Sala Martínez de León",
+     "Guadalquivir",
+     "Exposiciones"
+    ]
+   ],
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia"
+  },
+  {
+   "id": "ies-san-jose-plantacion-naranjos-fresno-patio-2026",
+   "sec": "coria",
+   "kicker": "Arbolado",
+   "iso": "2026-12-16",
+   "hora": "23:04",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1488448270084505&set=pcb.1488448833417782",
+   "title": "El IES San José de Coria del Río planta dos naranjos y un fresno para dar sombra a su patio",
+   "sub": "Alumnos del centro ayudaron a nivelar los árboles y a echar la tierra en una actuación del Ayuntamiento",
+   "caption": "Plantación de uno de los árboles en el patio del IES San José de Coria del Río.",
+   "foto": "ies-san-jose-plantacion-arboles-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río plantó el miércoles 16 de diciembre dos naranjos y un fresno en el patio del IES San José.",
+    "Los árboles buscan dar más sombra natural a la zona exterior del instituto.",
+    "Alumnos del aula específica participaron en la plantación."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río plantó el miércoles 16 de diciembre dos naranjos y un fresno en el patio del IES San José. El objetivo es que la zona exterior del instituto tenga más sombra natural a medida que los árboles crezcan, según ha publicado el Consistorio en su perfil de Facebook.",
+    "En la plantación colaboraron alumnos del aula específica del centro. Ayudaron a nivelar los árboles, para que quedaran rectos, y a rellenar los hoyos con tierra. Las fotos municipales muestran los alcorques abiertos en el pavimento del patio y a un grupo de estudiantes alrededor de los operarios.",
+    "## Sombra a largo plazo",
+    "El efecto no será inmediato. El propio Ayuntamiento habla de «una pequeña actuación que tendrá un gran valor con el paso del tiempo», porque la sombra dependerá del porte que alcancen los ejemplares. El naranjo conserva la hoja todo el año. El fresno la pierde en otoño, de modo que da sombra en los meses de calor y deja pasar el sol en invierno.",
+    "El Consistorio presenta la plantación como una forma de hacer los centros educativos «más sostenibles, agradables y respetuosos con el entorno natural». No ha anunciado si hará lo mismo en otros colegios o institutos del municipio.",
+    "## Otras plantaciones con escolares",
+    "No es la primera plantación con estudiantes de este curso. El 27 de noviembre, <a href='#alumnos-alianza-plantan-fresnos-patrullas-verdes'>los alumnos de sexto del colegio La Alianza plantaron fresnos</a> y apadrinaron otros árboles ya instalados, en una jornada vinculada a las Patrullas Verdes, los grupos de vecinos voluntarios que cuidan el entorno.",
+    "El Ayuntamiento también ha plantado este mes flores de Pascua en varios puntos del municipio con motivo de la Navidad, y ha avisado de que <a href='#flores-pascua-navidad-vandalismo-coria-2026'>algunas han sufrido actos vandálicos</a>.",
+    "<span class='howto'><b>La plantación.</b> Qué: dos naranjos y un fresno. Dónde: patio del IES San José, Coria del Río. Cuándo: miércoles 16 de diciembre de 2026. Quién: Ayuntamiento de Coria del Río, con alumnos del centro.</span>"
+   ],
+   "seo": [
+    "ies-san-jose-coria-del-rio-plantacion-arboles-patio",
+    "IES San José de Coria: tres árboles para dar sombra",
+    "El Ayuntamiento de Coria del Río planta dos naranjos y un fresno en el patio del IES San José para ganar sombra natural, con la ayuda de alumnos.",
+    [
+     "IES San José",
+     "Arbolado",
+     "Sombra natural",
+     "Educación ambiental",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ],
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia"
+  },
+  {
+   "id": "gran-poder-cargos-confianza-vestidores-capataces-pano-humeral-2026",
+   "sec": "hermandades",
+   "kicker": "Gran Poder",
+   "iso": "2026-12-16",
+   "hora": "23:04",
+   "src": "Hermandad del Gran Poder de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1639614204870031&set=pcb.1639614294870022",
+   "title": "El Gran Poder de Coria del Río presenta a sus vestidores, capataces y camareras para el nuevo mandato",
+   "sub": "José Librero Fernández vestirá a la Virgen del Carmen y ha donado un paño humeral bordado en oro que ya se ha estrenado",
+   "caption": "Paño humeral bordado en oro que el Gran Poder de Coria del Río estrenó en la festividad de San Juan de la Cruz.",
+   "foto": "gran-poder-pano-humeral-jose-librero-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder de Coria del Río",
+   "claves": [
+    "Andrés Gandul Navarro será el vestidor de Nuestro Padre Jesús del Gran Poder y José Librero Fernández, el de Nuestra Señora del Carmen.",
+    "Miguel Ángel González Domínguez será el capataz del paso del Señor y Antonio Jesús Gamero Pineda, el del paso de la Virgen.",
+    "La hermandad estrenó en la festividad de San Juan de la Cruz un paño humeral diseñado, bordado y donado por José Librero."
+   ],
+   "body": [
+    "La Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, ha presentado a los hermanos que ocuparán los cargos de confianza de la nueva Junta de Gobierno. La corporación publicó los nombres el miércoles 16 de diciembre en su perfil de Facebook. Incluyen vestidores, capataces, camareras y responsables de capilla y acólitos.",
+    "Andrés Gandul Navarro será el vestidor de Nuestro Padre Jesús del Gran Poder. De vestir a Nuestra Señora del Carmen se encargará José Librero Fernández, que será también el asesor artístico de la hermandad.",
+    "## Los capataces",
+    "El paso del Gran Poder irá a las órdenes de Miguel Ángel González Domínguez, y el de Nuestra Señora del Carmen, a las de Antonio Jesús Gamero Pineda. La publicación no precisa qué cargos se renuevan y cuáles cambian de titular.",
+    "Las camareras serán Mercedes Trinidad Vázquez, Concepción Sosa Salas, Ana Reyes Toro, Manuela Franco Colchero y Rocío Franco Durán. Agustina Sosa Cabello y María del Carmen Ávila Flichy serán las responsables de capilla, y Pablo Romero Gallardo, el de acólitos.",
+    "Los nombramientos llegan menos de tres semanas después de que <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>la nueva Junta de Gobierno tomara posesión</a>, el 28 de noviembre. La hermandad ya ha anunciado también que <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal de 2027</a>.",
+    "## Un paño humeral para las reliquias",
+    "El mismo miércoles, la hermandad dio a conocer un estreno: un paño humeral bordado en oro sobre seda de color blanco marfil. Lo lució en los <a href='#gran-poder-san-juan-de-la-cruz-reliquia-14-diciembre-2026'>cultos de San Juan de la Cruz</a>, cuya festividad es el 14 de diciembre, y está destinado a las reliquias de este santo y de Santa Teresa de Jesús.",
+    "El paño humeral es la pieza con la que el sacerdote se cubre los hombros y las manos para sostener el Santísimo o una reliquia sin tocarlos directamente. El del Gran Poder lo ha diseñado, bordado y donado el propio José Librero, hermano de la corporación. El dibujo es de inspiración tardobarroca, con tallos florales y hojarasca, y se remata con galón de oro y fleco.",
+    "La próxima cita de la hermandad en la calle es su <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>cabalgata benéfica de Navidad</a>, el domingo 20 de diciembre, de 12.00 a 14.00, con salida de la casa hermandad, en la avenida de Andalucía."
+   ],
+   "seo": [
+    "gran-poder-coria-del-rio-vestidores-capataces-camareras",
+    "Gran Poder de Coria: vestidores, capataces y camareras",
+    "La Hermandad del Gran Poder de Coria del Río nombra a sus vestidores, capataces y camareras y estrena un paño humeral bordado por José Librero Fernández.",
+    [
+     "Hermandad del Gran Poder",
+     "Nuestra Señora del Carmen",
+     "José Librero Fernández",
+     "Andrés Gandul Navarro",
+     "Capataces",
+     "Vestidores"
+    ]
+   ],
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia"
+  },
+  {
+   "id": "coria-cf-cantera-resultados-11-13-diciembre-2026",
+   "sec": "deportes",
+   "kicker": "Cantera del Coria CF",
+   "iso": "2026-12-16",
+   "hora": "23:04",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122109570807570402&set=a.122102456169570402",
+   "title": "La cantera del Coria CF gana cinco de sus trece partidos, con un 6-0 del infantil al Espartinas",
+   "sub": "El primer equipo cierra el año el sábado 19 a las 18.00 en el campo del Isla Cristina",
+   "caption": "Cuadro de resultados de la cantera del Coria CF entre el 11 y el 13 de diciembre de 2026.",
+   "foto": "coria-cf-cantera-resultados-11-13-dic-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "Los equipos de cantera del Coria CF ganaron 5 partidos, empataron 3 y perdieron 5 entre el 11 y el 13 de diciembre.",
+    "El infantil de 4.ª Andaluza ganó 6-0 al Espartinas CF y el alevín de 3.ª Andaluza, 7-3 al CD Toro Tocina.",
+    "El primer equipo juega el sábado 19 de diciembre a las 18.00 ante el Isla Cristina FC, en la jornada 17 de División de Honor."
+   ],
+   "body": [
+    "Los equipos de cantera del Coria CF, de Coria del Río, ganaron 5 de los 13 partidos que jugaron entre el viernes 11 y el domingo 13 de diciembre. Empataron 3 y perdieron otros 5, según el cuadro de resultados que el club publicó el miércoles 16 en su perfil de Facebook. Marcaron 30 goles y encajaron 34.",
+    "El juvenil de Liga Nacional, el equipo de más categoría de la cantera, perdió 2-0 en el campo del CDF Juanín y Diego. Hace dos semanas <a href='#coria-cf-cantera-resultados-28-29-noviembre'>había caído 0-1 en casa ante el Algeciras</a>.",
+    "## Cuatro victorias en casa",
+    "Los equipos que jugaron como locales ganaron 4 de sus 6 encuentros. El infantil de 4.ª Andaluza firmó el resultado más amplio, un 6-0 al Espartinas CF. El alevín de 3.ª Andaluza ganó 7-3 al CD Toro Tocina, y el juvenil y el cadete de 4.ª Andaluza vencieron por 2-0 a la Peña Rociera y a la UD Tomares.",
+    "El infantil de 2.ª Andaluza empató 1-1 con la UD Bellavista. La única derrota en casa fue la del benjamín, que cayó 2-6 ante el Castilleja CF.",
+    "## Una victoria fuera",
+    "A domicilio solo ganó el alevín de 2.ª Andaluza, 2-4 en el campo del Atlético Algabeño. Empataron el cadete de 2.ª Andaluza, 2-2 ante el CDA Deportiva Nervión, y el infantil de 3.ª, 1-1 ante la UD Tomares. Perdieron el juvenil de 2.ª (6-0 en Écija), el cadete de 3.ª (3-2 en Bormujos) y el alevín femenino (8-1 ante la Juventud Deportiva Gines), que acaba de ser <a href='#coria-cf-alevin-femenino-subcampeon-torneo-pilas'>subcampeón del torneo de Pilas</a>.",
+    "## El primer equipo, en Isla Cristina",
+    "El primer equipo, que viene de <a href='#coria-cf-pierde-rayo-sanluqueno-1-2'>perder 1-2 ante el Rayo Sanluqueño</a>, juega su último partido del año el sábado 19 de diciembre. Visita al Isla Cristina FC a las 18.00 en el Complejo Deportivo El Candel, en la jornada 17 de División de Honor. La entrada general cuesta 7 euros y los menores de 16 años entran gratis, según el cartel del club onubense.",
+    "<span class='howto'><b>Próximo partido.</b> Isla Cristina FC - Coria CF. División de Honor, jornada 17. Sábado 19 de diciembre de 2026, 18.00. Complejo Deportivo El Candel, Isla Cristina (Huelva). Entrada: 7 euros; gratis para menores de 16 años.</span>"
+   ],
+   "seo": [
+    "coria-cf-cantera-resultados-11-13-diciembre-2026",
+    "Cantera del Coria CF: resultados del 11 al 13 de diciembre",
+    "La cantera del Coria CF suma cinco victorias, tres empates y cinco derrotas del 11 al 13 de diciembre. El primer equipo visita el sábado al Isla Cristina.",
+    [
+     "Coria CF",
+     "Cantera",
+     "Isla Cristina FC",
+     "División de Honor",
+     "Fútbol base",
+     "Liga Nacional Juvenil"
+    ]
+   ],
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia"
+  },
   {
    "id": "subvenciones-deporte-coria-2026-clubes-deportistas",
    "sec": "deportes",
