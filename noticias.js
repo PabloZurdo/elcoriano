@@ -1,10 +1,17 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
+  {
+   "cuando": "17 dic, 19.00",
+   "que": "Junta general de la Comunidad de Regantes La Vega de Coria del Río (solo asociados)",
+   "donde": "Avenida de Andalucía, 110",
+   "noticia": "regantes-vega-coria-junta-general-17-diciembre-2026",
+   "hasta": "2026-12-17"
+  },
   {
    "cuando": "18 dic",
    "que": "Función solemne y besamanos de María Santísima de Gracia y Esperanza",
@@ -58,7 +65,7 @@ window.EP = {
    "cuando": "19 dic, 18.00",
    "que": "Fútbol: Isla Cristina FC - Coria CF (División de Honor)",
    "donde": "Complejo Deportivo El Candel (Isla Cristina)",
-   "noticia": "coria-cf-cantera-resultados-11-13-diciembre-2026",
+   "noticia": "coria-cf-isla-cristina-previa-19-diciembre-2026",
    "hasta": "2026-12-19"
   },
   {
@@ -72,7 +79,7 @@ window.EP = {
    "cuando": "Hasta el 20 dic",
    "que": "Reserva del boletín cuaresmal de San José",
    "donde": "secretario@sanjosecoria.org",
-   "noticia": "san-jose-nuevo-capataz-piedad",
+   "noticia": "san-jose-renueva-vestidores-capataces",
    "hasta": "2026-12-20"
   },
   {
@@ -224,6 +231,146 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad",
+   "sec": "coria",
+   "kicker": "El tiempo",
+   "iso": "2026-12-17",
+   "hora": "08:11",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "AEMET",
+   "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/coria-del-rio-id41034",
+   "title": "La Aemet prevé lluvia en Coria del Río el viernes y el sábado, con varios actos de Navidad al aire libre",
+   "sub": "La probabilidad baja al 5 % el domingo, día de la cabalgata del Gran Poder y de la travesía del «Real Fernando»",
+   "caption": "Probabilidad de lluvia en Coria del Río del jueves 17 al domingo 20 de diciembre de 2026, según la Aemet.",
+   "foto": "lluvia-fin-de-semana-19-diciembre-2026-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos de la Aemet",
+   "claves": [
+    "La Aemet da un 100 % de probabilidad de lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre de 2026.",
+    "El sábado se esperan rachas de viento de hasta 60 kilómetros por hora por la tarde.",
+    "El domingo 20 la probabilidad de lluvia cae al 5 %, con cielo poco nuboso."
+   ],
+   "body": [
+    "La Agencia Estatal de Meteorología (Aemet) prevé lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre, con una probabilidad del 100 % los dos días. La previsión coincide con varios actos navideños al aire libre. El domingo 20 la probabilidad baja al 5 %.",
+    "Los datos son de la predicción para el municipio que la Aemet elaboró el miércoles 16 a las 20.53. Puede cambiar en las próximas actualizaciones. En la mañana de este jueves 17 de diciembre no había avisos por fenómenos adversos para la provincia de Sevilla hasta el final del sábado.",
+    "## Día a día",
+    "Este jueves la lluvia se concentra en la madrugada y, desde las 6.00, la probabilidad es del 0 %. Por la noche puede haber niebla. Las temperaturas irán de 8 a 18 grados.",
+    "El viernes estará cubierto con lluvia durante todo el día, entre 7 y 19 grados. La probabilidad es del 80 % hasta las 12.00 y del 100 % desde esa hora. El sábado seguirá lloviendo por la mañana y por la tarde, con una máxima de 22 grados y viento del suroeste y del oeste, con rachas de 40 kilómetros por hora por la mañana y de 60 por la tarde.",
+    "El domingo habrá pocas nubes, entre 8 y 18 grados, con rachas de viento de 50 kilómetros por hora.",
+    "## Qué hay previsto en la calle",
+    "El viernes, desde las 16.30, la plaza de Jesús Cautivo acoge la segunda tarde de <a href='#navidad-en-tu-barrio-lucero-2026'>«Navidad en tu barrio»</a>, con hinchables, baile y la visita de Papá Noel. El sábado, a partir de las 12.30, la Hermandad de San José celebra <a href='#san-jose-xiv-jornada-navidena-19-diciembre-2026'>su XIV Jornada Navideña</a> en la plaza de San José.",
+    "También el sábado se celebra en el Quiosco de la Música <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>el sorteo de «Navidad a todo Río»</a>, con pasacalles, y llega al embarcadero <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>el «Real Fernando»</a>, que se podrá visitar de 16.00 a 18.00. A primera hora de este jueves, ni el Ayuntamiento ni la hermandad habían anunciado cambios en sus perfiles de Facebook.",
+    "La previsión es mejor para el domingo, cuando sale de 12.00 a 14.00 <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> y el «Real Fernando» navega hasta Sevilla, con salida a las 14.50.",
+    "<span class='howto'><b>Previsión de la Aemet para Coria del Río.</b> Jueves 17: lluvia hasta las 6.00, de 8 a 18 grados. Viernes 18: lluvia (100 %), de 7 a 19. Sábado 19: lluvia (100 %), de 10 a 22, con rachas de 60 km/h. Domingo 20: poco nuboso, lluvia al 5 %, de 8 a 18. Consulta actualizada: aemet.es, municipio de Coria del Río.</span>"
+   ],
+   "seo": [
+    "lluvia-coria-del-rio-18-19-diciembre-aemet",
+    "Lluvia en Coria del Río el viernes y el sábado, según Aemet",
+    "La Aemet da un 100 % de probabilidad de lluvia en Coria del Río el 18 y el 19 de diciembre, con actos de Navidad en la calle; el domingo baja al 5 %.",
+    [
+     "Aemet",
+     "lluvia",
+     "previsión del tiempo",
+     "Navidad 2026",
+     "Navidad en tu barrio",
+     "Real Fernando"
+    ]
+   ]
+  },
+  {
+   "id": "regantes-vega-coria-junta-general-17-diciembre-2026",
+   "sec": "economia",
+   "kicker": "Regantes",
+   "iso": "2026-12-17",
+   "hora": "08:11",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOE",
+   "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40937",
+   "title": "Los regantes de la Vega de Coria del Río votan hoy su presupuesto para 2027",
+   "sub": "La junta general es a las 19.00 en la avenida de Andalucía e incluye el estado de un expediente, el M-6220/2024-Ing",
+   "caption": "Trabajos con una grúa en la captación de agua del Guadalquivir, con Coria del Río al fondo, en una imagen de la web de la comunidad de regantes.",
+   "foto": "regantes-vega-coria-junta-2026-of.jpg",
+   "fotocredito": "Comunidad de Regantes La Vega de Coria",
+   "claves": [
+    "La Comunidad de Regantes La Vega de Coria del Río celebra su junta general ordinaria el jueves 17 de diciembre de 2026.",
+    "La sesión empieza a las 19.00 en primera convocatoria y a las 19.30 en segunda, en la avenida de Andalucía, 110.",
+    "Los asociados examinan y votan los presupuestos de ingresos y gastos de 2027.",
+    "La entidad gestiona el riego de 1.367,21 hectáreas con agua del Guadalquivir."
+   ],
+   "body": [
+    "La Comunidad de Regantes La Vega de Coria del Río celebra este jueves 17 de diciembre de 2026 su junta general ordinaria, en la que los asociados votarán los presupuestos de 2027. La sesión es a las 19.00 en primera convocatoria y a las 19.30 en segunda, en el salón de actos de la entidad, en el número 110 de la avenida de Andalucía.",
+    "La convocatoria, firmada el 3 de diciembre por el presidente de la comunidad, Rafael Bohórquez Rodríguez, se publicó en el Boletín Oficial del Estado (BOE) del lunes 14. Si no hay mayoría de asistentes en la primera convocatoria, los acuerdos de la segunda serán válidos con cualquier número de participantes.",
+    "## Cuentas, presupuesto y un expediente",
+    "El orden del día tiene cinco puntos. Tras la lectura del acta anterior, la comunidad informará del estado de sus cuentas, con los ingresos y los gastos. Después se examinarán y se someterán a aprobación los presupuestos del próximo ejercicio.",
+    "El cuarto punto es la información sobre el expediente M-6220/2024-Ing. La junta podrá adoptar acuerdos sobre él si lo considera necesario. El anuncio del BOE no explica en qué consiste. La sesión termina con los ruegos y preguntas.",
+    "## Más de 1.300 hectáreas junto al Guadalquivir",
+    "La comunidad es una corporación de derecho público que reparte el agua de riego entre los agricultores de la vega. Según su web, gestiona 1.367,21 hectáreas en la margen izquierda del Guadalquivir, dedicadas sobre todo a naranjos, algodón, maíz y patata. El agua se toma del río con una estación de bombeo y se distribuye por 13,4 kilómetros de acequias de hormigón.",
+    "La entidad está cambiando esas acequias por tuberías enterradas y a presión, para reducir las pérdidas por filtración y evaporación. También está incorporando dos campos solares para alimentar los bombeos. La obra salió a concurso en marzo de 2023 por 8.060.387,65 euros, IVA incluido, y con un plazo máximo de 18 meses, según el anuncio del Boletín Oficial de la Junta de Andalucía (BOJA). El proyecto tiene subvención de la Junta y fondos europeos Feader.",
+    "<span class='howto'><b>Junta general de la Comunidad de Regantes La Vega de Coria del Río.</b> Jueves 17 de diciembre de 2026, 19.00 en primera convocatoria y 19.30 en segunda. Salón de actos de la comunidad, avenida de Andalucía, 110. Convocados: los asociados de la comunidad.</span>"
+   ],
+   "seo": [
+    "regantes-vega-coria-del-rio-junta-presupuesto-2027",
+    "Regantes de la Vega de Coria: junta y presupuesto de 2027",
+    "La Comunidad de Regantes La Vega de Coria del Río vota el 17 de diciembre de 2026 sus presupuestos de 2027 en junta general, a las 19.00 en su sede.",
+    [
+     "Comunidad de Regantes La Vega de Coria",
+     "regadío",
+     "Guadalquivir",
+     "agricultura",
+     "Rafael Bohórquez Rodríguez",
+     "presupuestos 2027"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-isla-cristina-previa-19-diciembre-2026",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-17",
+   "hora": "08:11",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACFOFICIAL/posts/pfbid02nxPwesneXguHMfN55tqCXGGCR9DYxiDooAe3wpEvQq1XhhMtdSYScqNhBeUwbhnul",
+   "title": "El Coria CF cierra el año en Isla Cristina, a un punto del sexto puesto de la División de Honor",
+   "sub": "El partido es el sábado 19 a las 18.00 en El Candel ante un rival que ha perdido sus tres últimos encuentros",
+   "caption": "Cartel del Isla Cristina FC para el partido ante el Coria CF, correspondiente a la jornada 17 de la División de Honor Sénior.",
+   "foto": "isla-cristina-coria-cf-jornada-17-cartel-of.jpg",
+   "fotocredito": "Facebook del Isla Cristina FC",
+   "encuadre": "contain",
+   "claves": [
+    "El Coria CF visita al Isla Cristina FC el sábado 19 de diciembre de 2026 a las 18.00, en la jornada 17 de la División de Honor Sénior.",
+    "El equipo coriano es séptimo con 25 puntos, uno menos que el Cabecense, que es sexto.",
+    "El Isla Cristina es decimocuarto con 15 puntos y ha perdido sus tres últimos partidos.",
+    "La entrada general cuesta 7 euros y los menores de 16 años pasan gratis."
+   ],
+   "body": [
+    "El Coria CF, de Coria del Río, juega el sábado 19 de diciembre de 2026 a las 18.00 en el campo del Isla Cristina FC su último partido del año, correspondiente a la jornada 17 de la División de Honor Sénior. El equipo llega séptimo en el grupo 1, con 25 puntos, a uno del Cabecense, que es sexto.",
+    "El club ha anunciado el desplazamiento en su perfil de Facebook, donde ha compartido el cartel del equipo onubense. El encuentro es en el Complejo Deportivo El Candel. La entrada general cuesta 7 euros y los menores de 16 años entran gratis.",
+    "## Cuatro victorias fuera de casa",
+    "El Coria CF ha jugado siete partidos a domicilio esta temporada, con cuatro victorias y tres derrotas. Ha ganado en los campos del Viso, el Cádiz C, la Rinconada y el Aroche, donde <a href='#coria-cf-gana-aroche-2-4'>remontó para imponerse 2-4</a> el 8 de diciembre. Perdió ante el Montilla, el Arcos y el Montalbeño.",
+    "El balance total es de siete victorias, cuatro empates y cuatro derrotas en 15 partidos, con 24 goles a favor y 16 en contra. El domingo 13, el equipo <a href='#coria-cf-pierde-rayo-sanluqueno-1-2'>perdió 1-2 en casa ante el Rayo Sanluqueño</a> y cortó una racha de dos triunfos seguidos.",
+    "## Un rival en mala racha",
+    "El Isla Cristina es decimocuarto, con 15 puntos en 15 partidos: cuatro victorias, tres empates y ocho derrotas. Ha encajado 32 goles, el doble que el Coria CF. En las tres últimas jornadas ha perdido 5-0 con la Lebrijana, 1-3 con el Atlético Palma del Río, que es el líder, y 3-0 con el Viso.",
+    "Como local ha sumado 10 de sus 15 puntos: tres victorias, un empate y tres derrotas en siete partidos.",
+    "Después llega el descanso navideño. El calendario sitúa la jornada 18 el domingo 3 de enero, con el Coria CF en el Estadio Guadalquivir ante el Inter de Sevilla. El equipo no juega en casa hasta entonces. La cantera, que tuvo <a href='#coria-cf-cantera-resultados-11-13-diciembre-2026'>cinco victorias en trece partidos</a> el último fin de semana, comparte ese campo.",
+    "<span class='howto'><b>Partido.</b> Isla Cristina FC - Coria CF. División de Honor Sénior, grupo 1, jornada 17. Sábado 19 de diciembre de 2026, 18.00. Complejo Deportivo El Candel, Isla Cristina (Huelva). Entrada general, 7 euros; menores de 16 años, gratis.</span>"
+   ],
+   "seo": [
+    "coria-cf-isla-cristina-division-honor-jornada-17",
+    "Isla Cristina - Coria CF: hora, campo y entradas",
+    "El Coria CF, séptimo con 25 puntos, visita al Isla Cristina el sábado 19 de diciembre a las 18.00 en El Candel. Es el último partido de liga del año.",
+    [
+     "Coria CF",
+     "Isla Cristina FC",
+     "División de Honor Sénior",
+     "Complejo Deportivo El Candel",
+     "Fútbol andaluz"
+    ]
+   ]
+  },
   {
    "id": "bolsa-ayuda-domicilio-lista-actualizada-diciembre-2026",
    "sec": "economia",
@@ -1756,7 +1903,7 @@ window.EP = {
     "La Hermandad Sacramental de San José de Coria del Río ha renovado su acuerdo con la Banda de Cornetas y Tambores Nuestra Señora del Rosario de Arriate, de la provincia de Málaga, para que siga acompañando el Martes Santo a Nuestro Padre Jesús de la Paz en su Presentación al Pueblo. La Junta de Gobierno lo comunicó el sábado 12 de diciembre en su perfil de Facebook.",
     "En el comunicado, la hermandad dice que la renovación confirma su confianza en la formación y da continuidad a una relación que se ha ido consolidando. La Junta agradece a la dirección y a los músicos su disposición y la forma en que acompañan al titular, y desea que la unión se mantenga en los próximos años. No ha detallado la duración del nuevo acuerdo.",
     "## Igualá de la Piedad",
-    "La noche del viernes 11 de diciembre, la hermandad celebró la igualá de la cuadrilla de costaleros del paso de la Piedad, que lleva al Santísimo Cristo de la Misericordia y a Nuestra Señora de los Dolores. La dirigió el capataz, <a href='#san-jose-nuevo-capataz-piedad'>Álvaro Pastor Alés, nombrado en noviembre</a>, con su equipo de auxiliares.",
+    "La noche del viernes 11 de diciembre, la hermandad celebró la igualá de la cuadrilla de costaleros del paso de la Piedad, que lleva al Santísimo Cristo de la Misericordia y a Nuestra Señora de los Dolores. La dirigió el capataz, Álvaro Pastor Alés, nombrado en noviembre, con su equipo de auxiliares.",
     "Según la corporación, acudieron muchos costaleros y aspirantes. La hermandad no ha dado una cifra. Al terminar, los asistentes se reunieron en el bar de la casa hermandad. La Piedad saldrá el Sábado Santo de 2027, el 27 de marzo, con un acompañamiento musical nuevo: la hermandad <a href='#san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027'>anunció el 6 de diciembre que irá la Banda de Música de La Puebla del Río</a>.",
     "## Formación en la Estrella",
     "Ese mismo sábado por la mañana, una representación de San José participó en el encuentro de hermandades y cofradías celebrado en la parroquia de Santa María de la Estrella. Lo dirigió el párroco, Antonio Santos Moreno, director espiritual del Consejo General de Hermandades y Cofradías. Según la hermandad, se habló de cuidar el sentido religioso de los cultos y de las manifestaciones de piedad popular.",
@@ -2294,7 +2441,7 @@ window.EP = {
     "## Siete días hábiles más",
     "La Ley 39/2015 de Procedimiento Administrativo Común permite ampliar un plazo hasta la mitad de su duración. Como el plazo inicial era de 15 días hábiles, la prórroga máxima es de siete días hábiles, que van del 10 al 18 de diciembre. El Ayuntamiento justifica la ampliación por interés público y sostiene que no perjudica a terceros.",
     "## Qué cursos tienen plazas",
-    "La prórroga afecta a los cuatro itinerarios de la <a href='#inserta2-septima-convocatoria'>séptima convocatoria</a>: dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales, para colectivos más alejados del mercado laboral; socorrismo en instalaciones acuáticas, y operaciones básicas de albañilería. La formación sociosanitaria es la que habilita para trabajar en residencias y centros de día.",
+    "La prórroga afecta a los cuatro itinerarios de la séptima convocatoria: dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales, para colectivos más alejados del mercado laboral; socorrismo en instalaciones acuáticas, y operaciones básicas de albañilería. La formación sociosanitaria es la que habilita para trabajar en residencias y centros de día.",
     "Inserta2 se financia con el Fondo Social Europeo Plus (FSE+) del periodo 2021-2027, a través del Programa de Empleo, Educación, Formación y Economía Social (ÉFESO). Está dirigido a personas desempleadas del municipio.",
     "<span class='howto'><b>Inserta2-Coria del Río, 7.ª convocatoria.</b> Nuevo plazo de solicitudes: del 10 al 18 de diciembre de 2026. Itinerarios: atención sociosanitaria a personas dependientes (dos ediciones), socorrismo en instalaciones acuáticas y operaciones básicas de albañilería. Bases: Base de Datos Nacional de Subvenciones, código 822544. Información: Ayuntamiento de Coria del Río.</span>"
    ],
@@ -2943,7 +3090,7 @@ window.EP = {
     "En el comunicado, la Junta de Gobierno agradece a la banda de La Puebla del Río su disposición y expresa su deseo de que la relación se mantenga en el tiempo. La Puebla del Río es el municipio vecino de Coria aguas abajo del Guadalquivir.",
     "## Relevo tras diez años con De Profundis",
     "El acuerdo llega cinco días después de que la hermandad <a href='#san-jose-de-profundis-deja-piedad-2027'>anunciara que el Grupo Vocal e Instrumental De Profundis dejaría de ir tras la Piedad</a> a partir de 2027, después de diez años juntos. Entonces la Junta de Gobierno explicó la decisión por «una nueva orientación en el acompañamiento musical» de sus titulares, sin decir qué formación tomaría el relevo.",
-    "San José encadena varios cambios este otoño. En noviembre <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a>, cuya cuadrilla tiene la igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad de la calle Pepe Hillo, 8. El sábado 5 de diciembre la parroquia sacó en rosario por el barrio a la <a href='#virgen-refugio-rosario-barrio-san-jose-2026'>nueva imagen de Nuestra Señora del Refugio</a>.",
+    "San José encadena varios cambios este otoño. En noviembre nombró a Álvaro Pastor Alés capataz del paso de la Piedad, cuya cuadrilla tiene la igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad de la calle Pepe Hillo, 8. El sábado 5 de diciembre la parroquia sacó en rosario por el barrio a la <a href='#virgen-refugio-rosario-barrio-san-jose-2026'>nueva imagen de Nuestra Señora del Refugio</a>.",
     "<span class='howto'><b>Próximas citas de la Hermandad de San José.</b> Viernes 11 de diciembre, 21.00: igualá de la cuadrilla de la Piedad (casa hermandad, calle Pepe Hillo, 8). Del 11 al 13 de diciembre: triduo a María Santísima de Gracia y Esperanza. Sábado 19 de diciembre, desde las 12.30: XIV Jornada Navideña en la plaza de San José. Sábado 6 de marzo de 2027: concierto de presentación de la Banda de Música de La Puebla del Río (hora y lugar por confirmar).</span>"
    ],
    "seo": [
@@ -3864,7 +4011,7 @@ window.EP = {
     "La relación entre la cofradía y la formación ha durado diez años. La Junta de Gobierno explica que la decisión es «fruto de la reflexión» de sus miembros y que responde a «una nueva orientación en el acompañamiento musical» de sus titulares durante la salida procesional. La hermandad no ha dicho qué formación acompañará a la Piedad a partir de 2027.",
     "El comunicado agradece a los integrantes de De Profundis su trabajo en estos años y menciona en particular a su director, Sergio Asián Almanza. La hermandad añade que espera volver a contar con el grupo en futuros cultos de la corporación.",
     "## Un otoño de cambios en San José",
-    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a> y <a href='#san-jose-renueva-vestidores-capataces'>renovó vestidores y capataces</a>. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia <a href='#san-jose-bendicion-virgen-refugio'>bendijo la nueva imagen de Nuestra Señora del Refugio</a>, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
+    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad y <a href='#san-jose-renueva-vestidores-capataces'>renovó vestidores y capataces</a>. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia <a href='#san-jose-bendicion-virgen-refugio'>bendijo la nueva imagen de Nuestra Señora del Refugio</a>, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
     "## Cultos y convivencia en diciembre",
     "La hermandad ha publicado también su calendario de diciembre. Del viernes 11 al domingo 13 celebra el triduo en honor de María Santísima de Gracia y Esperanza, y el viernes 18, festividad de la Expectación del Parto de la Virgen, la función solemne y el besamanos. Predica en todos esos cultos el sacerdote José Iván Martín Pascual, hermano de la corporación. La convocatoria no detalla los horarios.",
     "El sábado 19 de diciembre, a partir de las 12.30, la plaza de San José acoge la XIV Jornada Navideña de la hermandad. El programa incluye churros con chocolate, una paella, servicio de ambigú, un coro de campanilleros, los Tamborileros de Coria y animación infantil. La hermandad organiza la jornada con la colaboración del Ayuntamiento de Coria del Río y la abre a hermanos y vecinos.",
@@ -4786,7 +4933,7 @@ window.EP = {
     "## Qué aprendieron",
     "Durante la jornada, los alumnos conocieron por qué se han elegido especies como el fresno y el álamo, cómo es el proceso de plantación y por qué es importante proteger el patrimonio natural, según explica el Consistorio. El Ayuntamiento confía en que los escolares trasladen lo aprendido a sus familias, sus compañeros y sus vecinos.",
     "## Las Patrullas Verdes",
-    "El Ayuntamiento <a href='#patrullas-verdes-coria'>presentó las Patrullas Verdes a mediados de noviembre</a> como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla <a href='#patrullas-verdes-primera-batida-lucero'>hizo su primera batida de limpieza en el barrio del Lucero</a>, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
+    "El Ayuntamiento presentó las Patrullas Verdes a mediados de noviembre como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla <a href='#patrullas-verdes-primera-batida-lucero'>hizo su primera batida de limpieza en el barrio del Lucero</a>, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
     "No es la primera actividad ambiental con escolares de Coria este otoño: alumnos de primero de ESO del IES Rodrigo Caro <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>recogieron basura en la ribera del Guadalquivir</a> este mes.",
     "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio.</span>"
    ],
@@ -4874,7 +5021,7 @@ window.EP = {
    ],
    "body": [
     "Las Patrullas Verdes de Coria del Río, los grupos de vecinos voluntarios que el Ayuntamiento promueve para cuidar el municipio, han hecho su primera batida de limpieza en el barrio del Lucero. Así lo ha publicado el Consistorio este sábado 28 de noviembre en su perfil de Facebook, donde invita a otros colectivos a formar sus propias patrullas.",
-    "Según la publicación municipal, la salida a la calle se hizo después de un taller formativo celebrado en la Casa de Barrio. El Ayuntamiento <a href='#patrullas-verdes-coria'>presentó la iniciativa el 16 de noviembre</a> y convocó esa jornada de formación para el martes 24, a las 16.30. Tras la charla, los participantes recibieron el material y recorrieron el barrio del Lucero recogiendo residuos.",
+    "Según la publicación municipal, la salida a la calle se hizo después de un taller formativo celebrado en la Casa de Barrio. El Ayuntamiento presentó la iniciativa el 16 de noviembre y convocó esa jornada de formación para el martes 24, a las 16.30. Tras la charla, los participantes recibieron el material y recorrieron el barrio del Lucero recogiendo residuos.",
     "## Quién participó",
     "El Consistorio explica que en la batida tomaron parte vecinos y jóvenes del propio barrio, junto a varios delegados municipales encabezados por el alcalde, Modesto González Márquez. La publicación no precisa cuántas personas participaron ni qué calles se limpiaron. Las imágenes del taller que acompañan el mensaje llevan los logotipos de la estrategia ERACIS, de los fondos europeos y de la Consejería de Servicios Sociales, Familias e Igualdad de la Junta de Andalucía.",
     "Las patrullas tendrán, según el Ayuntamiento, varias tareas: acciones de sensibilización ambiental, batidas de limpieza en espacios naturales y urbanos, vigilancia del buen uso del patrimonio común y otras iniciativas para mantener el pueblo más limpio. Cuando las presentó, el Consistorio citó también la promoción del reciclaje y el cuidado de parques, jardines y zonas comunes.",
@@ -5010,7 +5157,7 @@ window.EP = {
     "## Rosario por las calles del barrio",
     "La imagen saldrá a la calle el sábado 5 de diciembre. La hermandad anunció primero el rosario vespertino para el final de la misa de las 19.00 y, en su última publicación, lo sitúa a las 19.30, ya como rosario vespertino cantado por las calles del barrio de San José.",
     "El recorrido previsto parte de la plaza de San José y sigue por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz. Desde allí vuelve por Duero, la avenida Primero de Mayo, Padre Suárez Sosa, Pascual Márquez, Juan Belmonte y Montes Paquiro, para regresar a la plaza de San José.",
-    "La Hermandad de San José vive un mes de cambios: el 16 de noviembre <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a> y dos días después <a href='#san-jose-renueva-vestidores-capataces'>renovó a sus vestidores y a los capataces del palio y del Señor de la Paz</a>.",
+    "La Hermandad de San José vive un mes de cambios: el 16 de noviembre nombró a Álvaro Pastor Alés capataz del paso de la Piedad y dos días después <a href='#san-jose-renueva-vestidores-capataces'>renovó a sus vestidores y a los capataces del palio y del Señor de la Paz</a>.",
     "Ese mismo sábado 5 de diciembre, a las 19.30, la Hermandad de la Estrella celebra en el altar mayor de la parroquia de Santa María de la Estrella una sabatina en honor de la patrona, con rosario y eucaristía presidida por el párroco, Antonio Santos Moreno, según ha anunciado en su perfil de Facebook.",
     "<span class='howto'>Nuestra Señora del Refugio: en el altar mayor de la parroquia de San José hasta el viernes 4 de diciembre. Rosario vespertino cantado: sábado 5 de diciembre, a las 19.30, tras la misa de las 19.00, con salida y llegada en la plaza de San José.</span>"
    ],
@@ -5645,7 +5792,7 @@ window.EP = {
     "El Gran Poder cerró este mismo mes sus cultos de noviembre con la <a href='#gran-poder-requiem-difuntos-2026'>misa por sus hermanos difuntos</a>, celebrada el viernes 20 en la capilla de la hermandad.",
     "## San José fija el calendario de sus cuadrillas",
     "La Hermandad Sacramental de San José, que estrenó Junta de Gobierno el 13 de noviembre, ha hecho público en Facebook el calendario de igualás y ensayos de sus cuadrillas de costaleros para la Semana Santa de 2027.",
-    "La cuadrilla de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, que sale el Sábado Santo, trabajará ya a las órdenes de su <a href='#san-jose-nuevo-capataz-piedad'>nuevo capataz, Álvaro Pastor Alés</a>. La igualá será el viernes 11 de diciembre a las 21.00, y los ensayos, los sábados 30 de enero y 13 de febrero a las 16.30 y el sábado 13 de marzo a las 17.30.",
+    "La cuadrilla de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, que sale el Sábado Santo, trabajará ya a las órdenes de su nuevo capataz, Álvaro Pastor Alés. La igualá será el viernes 11 de diciembre a las 21.00, y los ensayos, los sábados 30 de enero y 13 de febrero a las 16.30 y el sábado 13 de marzo a las 17.30.",
     "El paso de palio de María Santísima de Gracia y Esperanza, que hará estación de penitencia el Martes Santo, empezará más tarde. La igualá y el primer ensayo coincidirán el sábado 9 de enero de 2027 a las 16.30; el segundo ensayo será el sábado 23 de enero y el tercero, el domingo 21 de febrero, ambos también a las 16.30. Todas las citas de las dos cuadrillas serán en la casa hermandad.",
     "San José ha convocado además a los hermanos interesados en formar parte del cuerpo de acólitos a una reunión el domingo 29 de noviembre a las 11.45 en el salón de juntas de la casa hermandad, en la calle Pepe Hillo, 8.",
     "Las cofradías de Coria encaran así el arranque de la preparación de la Cuaresma. El Cautivo ya había anunciado que los costaleros de la Virgen del Dulce Nombre tendrán <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>su igualá el 25 de enero</a>.",
@@ -6288,7 +6435,7 @@ window.EP = {
     "Según el Coria CF, los dos conjuntos tuvieron ocasiones para desempatar, pero los porteros evitaron el gol en ambas áreas. Por parte coriana, las oportunidades más claras fueron de Andrés Terán y Angelma, señala el club.",
     "## Tres puntos de distancia",
     "El partido enfrentaba a dos equipos de la zona alta. El Coria llegaba con 18 puntos y La Palma, con 21, de modo que una victoria local habría igualado a los dos en la clasificación, como se adelantó en la <a href='#coria-cf-la-palma-domingo-guadalquivir'>previa de la jornada</a>. Con el empate, el conjunto ribereño suma 19 puntos y el visitante, 22: la distancia entre ambos sigue siendo de tres puntos.",
-    "El Coria venía de <a href='#coria-cf-gana-rinconada'>ganar 0-2 en La Rinconada</a> el domingo 15 de noviembre. Tras el empate, el club insiste en que el objetivo es seguir peleando por los puestos altos de la tabla.",
+    "El Coria venía de ganar 0-2 en La Rinconada el domingo 15 de noviembre. Tras el empate, el club insiste en que el objetivo es seguir peleando por los puestos altos de la tabla.",
     "## Próxima jornada en Montalbán",
     "El equipo jugará la próxima jornada fuera de casa, en Montalbán. El club no ha detallado todavía el día ni la hora del encuentro.",
     "<span class='howto'><b>Resultado.</b> Coria CF 0 - La Palma CF 0 (División de Honor Sénior, jornada 12). Domingo 22 de noviembre, Estadio Guadalquivir. Próximo partido: en Montalbán.</span>"
@@ -6512,7 +6659,7 @@ window.EP = {
    "body": [
     "El Coria CF recibe el domingo 22 de noviembre, a las 12.00, a La Palma CF en el Estadio Guadalquivir de Coria del Río, en la duodécima jornada de la División de Honor Sénior. El club, que ha anunciado la jornada en su perfil de Facebook, presenta el partido como relevante en la pelea por la cabeza de la liga.",
     "El partido terminó con <a href='#coria-cf-empata-la-palma'>empate a cero</a>: el Coria suma 19 puntos y La Palma, 22.",
-    "El conjunto ribereño llega con 18 puntos y el visitante, con 21. Una victoria coriana dejaría a los dos equipos empatados en la clasificación. El Coria viene de <a href='#coria-cf-gana-rinconada'>ganar 0-2 en La Rinconada</a> el domingo 15 de noviembre, con goles de Carlos Rojas y Segua.",
+    "El conjunto ribereño llega con 18 puntos y el visitante, con 21. Una victoria coriana dejaría a los dos equipos empatados en la clasificación. El Coria viene de ganar 0-2 en La Rinconada el domingo 15 de noviembre, con goles de Carlos Rojas y Segua.",
     "## Cuatro partidos en el Guadalquivir",
     "El del primer equipo no es el único encuentro del día en el estadio coriano. A las 14.15, el Infantil B del Coria CF juega en Tercera Andaluza ante el tercer clasificado de su grupo. Según el club, el equipo encadena tres jornadas seguidas sin perder.",
     "A las 17.30 se disputa en Coria un partido de Segunda Andaluza Sénior en el que no participa ningún equipo local: el Puebla CF-Villanueva. El club de La Puebla del Río juega esta jornada en el Estadio Guadalquivir porque el césped de su campo, el Estadio San Sebastián, está en resiembra, explica el Coria CF.",
@@ -6561,7 +6708,7 @@ window.EP = {
     "## Cultura y turismo",
     "Según el Consistorio, el acuerdo responde a su interés por difundir la cultura japonesa, que considera parte de la historia y la identidad de Coria, y sirve además para reforzar la agenda cultural local y el turismo internacional, porque atrae cada año a visitantes de otros países.",
     "El vínculo de Coria con Japón se remonta a 1614, cuando la embajada de Hasekura Tsunenaga hizo escala en el municipio. Parte de la comitiva se quedó a vivir en Coria y el apellido Japón es hoy frecuente entre sus vecinos.",
-    "La firma llega pocas semanas después de que el municipio celebrara la decimonovena Semana de la Cultura Japonesa y días después de la <a href='#minamishimabara-visita-coria'>visita de una delegación de la ciudad japonesa de Minamishimabara</a>, encabezada por su alcalde, Aikawa Taketoshi, a la que también recibieron Modesto González y Victoriano Cancelo."
+    "La firma llega pocas semanas después de que el municipio celebrara la decimonovena Semana de la Cultura Japonesa y días después de la visita de una delegación de la ciudad japonesa de Minamishimabara, encabezada por su alcalde, Aikawa Taketoshi, a la que también recibieron Modesto González y Victoriano Cancelo."
    ],
    "seo": [
     "convenio-subvencion-asociacion-hasekura-coria-2026",
@@ -6648,7 +6795,7 @@ window.EP = {
     "La Hermandad de San José ha felicitado públicamente a Martín Cano porque forma parte de su Junta de Gobierno, en la que ocupa el cargo de secretario primero. Según su publicación, del viernes 20, seguirá desempeñando esa responsabilidad en la corporación de la Parroquia de San José a la vez que asume la dirección de la hermandad de la patrona.",
     "## Una sola candidatura",
     "La elección no tuvo competencia. La Hermandad de la Estrella informó en su perfil de Facebook el miércoles 18, una vez cerrado el plazo de presentación, de que solo se había registrado una candidatura, la encabezada por Martín Cano. En ese comunicado la hermandad precisó que la lista estaba pendiente de la aprobación de la autoridad eclesiástica y convocó el cabildo para el jueves 19, de 19.00 a 21.30, en la casa hermandad.",
-    "El cabildo, que El Coriano <a href='#borriquita-xxv-aniversario-cristo-salud'>incluyó el miércoles en su agenda cofrade</a>, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó el miércoles a sus vestidores y a dos de sus capataces</a>, días después de nombrar a un <a href='#san-jose-nuevo-capataz-piedad'>nuevo capataz para el paso de la Piedad</a>.",
+    "El cabildo, que El Coriano <a href='#borriquita-xxv-aniversario-cristo-salud'>incluyó el miércoles en su agenda cofrade</a>, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó el miércoles a sus vestidores y a dos de sus capataces</a>, días después de nombrar a un nuevo capataz para el paso de la Piedad.",
     "La Hermandad de la Estrella no había detallado en sus redes, a primera hora del sábado 21, el resultado de la votación ni la composición completa de la nueva junta de gobierno.",
     "## Agradecimiento del nuevo hermano mayor",
     "Martín Cano ha respondido a la felicitación en la misma publicación de la Hermandad de San José. «Me siento profundamente agradecido por tantas palabras de afecto y buenos deseos», escribió el nuevo hermano mayor, que dio las gracias a la corporación y a quienes le han hecho llegar su enhorabuena."
@@ -6738,7 +6885,7 @@ window.EP = {
     "Para participar hay que escribir a la dirección medioambiente@coriadelrio.es con el asunto «Campaña de apadrinamiento de cajas nido de vencejos». En el mensaje se deben indicar el nombre completo, la dirección de la vivienda o del local y un teléfono de contacto.",
     "Los vencejos son aves migratorias que pasan en la península la primavera y el verano, y crían en huecos de edificios y tejados. Las cajas nido les ofrecen un lugar para anidar en el casco urbano.",
     "Los vencejos son aves migratorias que pasan en la península la primavera y el verano, y anidan en huecos de edificios. Las cajas nido les ofrecen un lugar para criar en zonas urbanas.",
-    "La campaña se suma a otras iniciativas ambientales municipales de las últimas semanas, como las <a href='#patrullas-verdes-coria'>Patrullas Verdes formadas por vecinos</a>.",
+    "La campaña se suma a otras iniciativas ambientales municipales de las últimas semanas, como las Patrullas Verdes formadas por vecinos.",
     "<span class='howto'>Plazo: hasta el 4 de diciembre de 2026. Solicitud: correo a medioambiente@coriadelrio.es con el asunto «Campaña de apadrinamiento de cajas nido de vencejos», indicando nombre completo, dirección y teléfono. Una caja por vivienda o local, por orden de llegada.</span>"
    ],
    "seo": [
@@ -6784,7 +6931,7 @@ window.EP = {
     "El partido del sábado corresponde a la octava jornada de Tercera FEB, en la que el equipo coriano busca su cuarta victoria, según el club. El domingo 22 juega en casa el equipo de Primera Nacional masculino, que recibe a Labradores en un encuentro que el club presenta como de los que «marcan el camino». Ese equipo viene de <a href='#cb-coria-n1-masculino-gana-huelva'>ganar 91-45 al Huelva La Luz</a>. El equipo femenino, por su parte, juega fuera este fin de semana, en Gines.",
     "El Club Baloncesto Coria también ha presentado el I Torneo de Navidad U12, que se disputará los días 26, 27 y 28 de diciembre. El club anuncia que quedan las últimas plazas y que irá dando a conocer en las próximas semanas los equipos participantes, los horarios y las actividades.",
     "## El Coria CF, ante La Palma",
-    "En fútbol, el Coria CF juega su próximo partido en el Estadio Guadalquivir a las 12.00 ante La Palma CF, al que el club presenta en sus redes como un rival directo de la parte alta de la clasificación. El equipo llega tras <a href='#coria-cf-gana-rinconada'>ganar 0-2 en La Rinconada</a>.",
+    "En fútbol, el Coria CF juega su próximo partido en el Estadio Guadalquivir a las 12.00 ante La Palma CF, al que el club presenta en sus redes como un rival directo de la parte alta de la clasificación. El equipo llega tras ganar 0-2 en La Rinconada.",
     "<span class='howto'>Recogida de alimentos del Club Baloncesto Coria: del 21 de noviembre al 14 de diciembre. Partido de Tercera FEB del sábado 21: entrada gratuita, con alimento solidario. I Torneo de Navidad U12: 26, 27 y 28 de diciembre, inscripción a través del club. Coria CF-La Palma CF: 12.00, Estadio Guadalquivir.</span>"
    ],
    "seo": [
@@ -6832,7 +6979,7 @@ window.EP = {
     "Los propios alumnos reconocieron que el problema empieza dentro del instituto, donde también se recoge mucha basura del suelo pese a que hay papeleras. «Las papeleras no están de decoración, están para tirar las cosas», resumió uno de ellos, que pidió al resto de compañeros del Rodrigo Caro que colaboren porque los residuos acaban en las pistas donde se dan las clases de Educación Física.",
     "## Presencia municipal",
     "El Ayuntamiento ha difundido la jornada en su perfil de Facebook. Según su publicación, en ella participaron el alcalde, Modesto González, y los delegados María José Cantón, Silvia Gracia, Juan Manuel Cordero y Teresa Estévez, que recogieron con los jóvenes «decenas de bolsas de basura» de la ribera. El Ayuntamiento atribuye la suciedad del río a la basura que se arroja en ese espacio y defiende la concienciación como herramienta contra el incivismo.",
-    "La actividad coincide con otras actuaciones municipales contra los vertidos, como la <a href='#retirada-escombros-alhambra-virgen-salud'>retirada de escombros entre las calles Alhambra y Virgen de la Salud</a> de esta misma semana y la creación de las <a href='#patrullas-verdes-coria'>Patrullas Verdes de vecinos</a>.",
+    "La actividad coincide con otras actuaciones municipales contra los vertidos, como la <a href='#retirada-escombros-alhambra-virgen-salud'>retirada de escombros entre las calles Alhambra y Virgen de la Salud</a> de esta misma semana y la creación de las Patrullas Verdes de vecinos.",
     "<span class='howto'>El reportaje completo de la jornada se puede ver en el canal de YouTube de Coriavisión. Para deshacerse de muebles y enseres sin dejarlos en la calle, el Ayuntamiento ofrece recogida gratuita a domicilio en el 955 891 091.</span>"
    ],
    "seo": [
@@ -6968,7 +7115,7 @@ window.EP = {
     "Según el Ayuntamiento, estos vertidos perjudican la salubridad, la imagen del municipio y el medio ambiente. El Consistorio atribuye el problema a que no se deposita la basura en su sitio ni se pide la recogida de los objetos voluminosos, un servicio que el propio Ayuntamiento presta sin coste.",
     "## Un servicio gratuito",
     "Los vecinos que quieran deshacerse de muebles o enseres pueden llamar al teléfono municipal 955 891 091 para que se los recojan en la puerta de casa. El Consistorio acompaña sus publicaciones sobre limpieza con las etiquetas #OletuCoriadelRio y #Coriacomounapatena.",
-    "La actuación coincide con otras iniciativas municipales sobre el cuidado del espacio público, como las <a href='#patrullas-verdes-coria'>Patrullas Verdes</a>, un grupo de vecinos voluntarios que el Ayuntamiento presentó el lunes 16 de noviembre y que tiene una jornada formativa el martes 24 en la Casa de Barrio.",
+    "La actuación coincide con otras iniciativas municipales sobre el cuidado del espacio público, como las Patrullas Verdes, un grupo de vecinos voluntarios que el Ayuntamiento presentó el lunes 16 de noviembre y que tiene una jornada formativa el martes 24 en la Casa de Barrio.",
     "<span class='howto'><b>Recogida de muebles y enseres.</b> Servicio municipal gratuito, en la puerta de casa. Se solicita en el teléfono 955 891 091.</span>"
    ],
    "seo": [
@@ -7008,7 +7155,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ha abierto hasta el miércoles 9 de diciembre de 2026 el plazo de inscripción en los cursos presenciales para personas desempleadas del proyecto Inserta2-Coria del Río. Lo ha anunciado este miércoles, 18 de noviembre, en su perfil de Facebook.",
-    "Es la primera fecha de cierre que se conoce para la nueva tanda de formación del proyecto. El extracto de la <a href='#inserta2-septima-convocatoria'>séptima convocatoria de Inserta2</a>, publicado en el Boletín Oficial de la Provincia (BOP) de Sevilla del lunes 16 de noviembre, fijaba el inicio de la recogida de solicitudes ese mismo día, pero no indicaba cuándo terminaba.",
+    "Es la primera fecha de cierre que se conoce para la nueva tanda de formación del proyecto. El extracto de la séptima convocatoria de Inserta2, publicado en el Boletín Oficial de la Provincia (BOP) de Sevilla del lunes 16 de noviembre, fijaba el inicio de la recogida de solicitudes ese mismo día, pero no indicaba cuándo terminaba.",
     "## Qué ofrece la última convocatoria",
     "La publicación municipal no detalla qué cursos incluye esta inscripción. La séptima convocatoria, la última que ha aparecido en el boletín provincial, recoge cuatro itinerarios: socorrismo en instalaciones acuáticas, operaciones básicas de albañilería y dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales, la formación que habilita para trabajar como auxiliar en residencias y centros de día.",
     "Según ese extracto, quienes ya pidieron plaza en alguno de estos itinerarios dentro de la quinta convocatoria no tienen que volver a hacerlo, porque sus solicitudes siguen siendo válidas. Las bases completas están en la <a href='https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/822544'>Base de Datos Nacional de Subvenciones (BDNS), con el código 822544</a>.",
@@ -7058,7 +7205,7 @@ window.EP = {
     "En los pasos, Mario Álvarez Abad, hermano de la corporación, mantiene la dirección del paso de palio de María Santísima de Gracia y Esperanza. Miguel Ángel Pérez Pascual seguirá como capataz del paso de Nuestro Padre Jesús de la Paz en su Presentación al Pueblo.",
     "Según la hermandad, la renovación busca dar continuidad a quienes ya venían ejerciendo estas responsabilidades. La Junta de Gobierno les ha agradecido públicamente su trabajo y su disposición a seguir.",
     "## El nuevo capataz de la Piedad",
-    "El único relevo en los martillos se produjo dos días antes. El lunes 16 de noviembre la hermandad <a href='#san-jose-nuevo-capataz-piedad'>nombró a Álvaro Pastor Alés capataz del paso de la Piedad</a> del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, en sustitución de Javier Jiménez.",
+    "El único relevo en los martillos se produjo dos días antes. El lunes 16 de noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, en sustitución de Javier Jiménez.",
     "La Parroquia de San José acogerá además el domingo 22 de noviembre, a las 12.00, la misa por el <a href='#borriquita-xxv-aniversario-cristo-salud'>XXV aniversario del Santísimo Cristo de la Salud</a>, titular de la Hermandad de la Borriquita, seguida de una convivencia en la nueva casa hermandad de San José.",
     "<span class='howto'><b>Hermandad Sacramental de San José.</b> Misa por el XXV aniversario del Cristo de la Salud (Borriquita): domingo 22 de noviembre, 12.00, Parroquia de San José. Reserva del boletín cuaresmal 2027: hasta el 20 de diciembre en secretario@sanjosecoria.org.</span>"
    ],
@@ -7424,7 +7571,7 @@ window.EP = {
     "## Próximos partidos",
     "El N1 masculino visita el domingo 22 de noviembre, a las 12.30, al Real Círculo de Labradores en el CD Mar de Plata de Sevilla. El N1 femenino juega ese mismo día, a las 17.00, en el Pabellón Municipal de Gines ante el CD Gines Baloncesto.",
     "El sénior masculino tiene dos partidos seguidos: el domingo 22, a las 11.15, ante el Grupo Optik El Reverso CB en el pabellón del CD Bellavista, y el lunes 23, a las 20.30, recibe al Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
-    "El fin de semana deportivo en Coria lo completa el Coria CF, que tras <a href='#coria-cf-gana-rinconada'>ganar 0-2 en La Rinconada</a> recibe a La Palma CF en el Estadio Guadalquivir, según ha anunciado el club.",
+    "El fin de semana deportivo en Coria lo completa el Coria CF, que tras ganar 0-2 en La Rinconada recibe a La Palma CF en el Estadio Guadalquivir, según ha anunciado el club.",
     "<span class='howto'><b>Próximos partidos.</b> Domingo 22 de noviembre: Real Círculo de Labradores - CB Coria (N1 masculino), 12.30, CD Mar de Plata; CD Gines Baloncesto - CB Coria (N1 femenino), 17.00, Pabellón Municipal de Gines; Grupo Optik El Reverso CB - CB Coria (sénior masculino), 11.15, CD Bellavista. Lunes 23: CB Coria - CB Los Palacios (sénior masculino), 20.30, pabellón municipal de Coria.</span>"
    ],
    "seo": [
@@ -7466,7 +7613,7 @@ window.EP = {
     "La corporación se sumará a la misa parroquial de las 12.00, en la que se darán gracias por los 25 años de culto a la imagen y se recordará a las personas que han contribuido en este tiempo a su culto y a la vida de la hermandad.",
     "## Convivencia en la casa hermandad",
     "Al terminar la misa, la Hermandad Sacramental de San José organiza una convivencia en su nueva casa hermandad. Será un encuentro abierto a toda la comunidad parroquial, en el que los hermanos de San José compartirán la jornada con los de la Borriquita.",
-    "La Hermandad de San José, que <a href='#san-jose-nuevo-capataz-piedad'>estrenó Junta de Gobierno y nombró nuevo capataz para el paso de la Piedad</a> la semana pasada, presenta su colaboración en el aniversario como una forma de estrechar los lazos entre ambas corporaciones y la parroquia.",
+    "La Hermandad de San José, que estrenó Junta de Gobierno y nombró nuevo capataz para el paso de la Piedad la semana pasada, presenta su colaboración en el aniversario como una forma de estrechar los lazos entre ambas corporaciones y la parroquia.",
     "## Agenda cofrade de la semana",
     "El aniversario cierra una semana con otras citas en las hermandades de Coria. La Hermandad de la Estrella, patrona de Coria del Río, celebra el jueves 19 de noviembre su cabildo general de elecciones, de 19.00 a 21.30, en la casa hermandad, según el aviso publicado en su web.",
     "Al día siguiente, el viernes 20, la Hermandad del Gran Poder celebra a las 20.45 en su capilla la <a href='#gran-poder-requiem-difuntos-2026'>misa de réquiem por sus hermanos difuntos</a>.",
@@ -7645,7 +7792,7 @@ window.EP = {
     "## La Soledad, con el Cristo Yacente",
     "La Hermandad de la Soledad celebró el domingo 15 de noviembre la función principal de los cultos en honor al Santísimo Cristo Yacente, según ha contado la propia hermandad en sus redes sociales, donde ha publicado una crónica gráfica del acto firmada por el fotógrafo Pedro Sánchez.",
     "La función la presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la Soledad. La hermandad ha agradecido en esa publicación la colaboración de quienes hicieron posible la celebración.",
-    "La Hermandad Sacramental de San José, por su parte, celebró su misa de réquiem el viernes 13 de noviembre. Al terminar, tomó posesión su nueva Junta de Gobierno, presidida por el hermano mayor José Gómez Alfaro, como <a href='#san-jose-nuevo-capataz-piedad'>contó El Coriano</a> al informar del nombramiento del nuevo capataz de la Piedad.",
+    "La Hermandad Sacramental de San José, por su parte, celebró su misa de réquiem el viernes 13 de noviembre. Al terminar, tomó posesión su nueva Junta de Gobierno, presidida por el hermano mayor José Gómez Alfaro, como contó El Coriano al informar del nombramiento del nuevo capataz de la Piedad.",
     "## Aniversario del Señor de la Salud",
     "El domingo 22 de noviembre, solemnidad de Cristo Rey, la Hermandad de la Borriquita se sumará a la misa parroquial de las 12.00 en la Parroquia de San José para conmemorar el XXV aniversario del Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén, su titular, según ha publicado la Hermandad Sacramental de San José en Facebook.",
     "Tras la misa habrá una convivencia en la nueva casa hermandad de San José, abierta a toda la comunidad parroquial y compartida por las dos corporaciones.",
@@ -7693,7 +7840,7 @@ window.EP = {
     "El equipo Maxi masculino disputó la primera jornada de su liga y la cerró con su primera victoria de la temporada. El club lo ha resumido en sus redes como el «mejor estreno» posible.",
     "Otros cuatro equipos del club ganaron el fin de semana: el Mini femenino XL, el infantil femenino XL, que según la entidad sigue «avanzando en la competición», el preinfantil masculino XL y las jugadoras infantiles que compiten en la categoría cadete, un escalón por encima de su edad.",
     "En las categorías más pequeñas, el premini masculino se midió al CD Gines Baloncesto en un partido que el club califica de «partidazo», sin dar el resultado, y el premini femenino sigue, según la entidad, «disfrutando del baloncesto» y creciendo partido a partido.",
-    "El fútbol coriano también sumó el fin de semana: el Coria CF logró una <a href='#coria-cf-gana-rinconada'>victoria por 0-2 en La Rinconada</a> y recibirá a La Palma CF el domingo 22 de noviembre a las 12.00 en el Estadio Guadalquivir, según ha anunciado el club en sus redes."
+    "El fútbol coriano también sumó el fin de semana: el Coria CF logró una victoria por 0-2 en La Rinconada y recibirá a La Palma CF el domingo 22 de noviembre a las 12.00 en el Estadio Guadalquivir, según ha anunciado el club en sus redes."
    ],
    "seo": [
     "club-baloncesto-coria-infantil-lider-invicto",
@@ -7707,277 +7854,6 @@ window.EP = {
      "Cantera"
     ]
    ]
-  },
-  {
-   "id": "inserta2-septima-convocatoria",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "iso": "2026-11-16",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-16_11_2026-7e0d80bf-e0e6-11f1-9250-0050569ff69d-1794787269725.pdf",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río abre la séptima convocatoria de Inserta2 con cursos de albañilería, socorrismo y dependencia",
-   "sub": "El plazo para pedir plaza en los cuatro itinerarios de inserción laboral empezó este lunes; las solicitudes de la quinta convocatoria siguen valiendo",
-   "caption": "Fachada del Ayuntamiento de Coria del Río, en una imagen de archivo.",
-   "foto": "inserta2-of.jpg",
-   "fotocredito": "CarlosVdeHabsburgo / Wikimedia Commons (CC BY-SA 4.0)",
-   "claves": [
-    "El BOP de Sevilla del 16 de noviembre de 2026 publica la séptima convocatoria del proyecto de empleo Inserta2-Coria del Río.",
-    "Ofrece cuatro itinerarios: socorrismo en instalaciones acuáticas, operaciones básicas de albañilería y dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales.",
-    "La recogida de solicitudes empezó el 16 de noviembre en los cuatro itinerarios.",
-    "El programa se financia con el Fondo Social Europeo Plus a través del programa ÉFESO."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha abierto la séptima convocatoria de Inserta2, su proyecto de formación e inserción laboral, con cuatro itinerarios: socorrismo en instalaciones acuáticas, operaciones básicas de albañilería y dos ediciones de atención sociosanitaria a personas dependientes. El extracto aparece en el Boletín Oficial de la Provincia (BOP) de Sevilla número 221, del lunes 16 de noviembre.",
-    "El plazo de recogida de solicitudes empezó ese mismo lunes, 16 de noviembre, en los cuatro itinerarios. El extracto lo firma el alcalde, Modesto González Márquez, con fecha del 10 de noviembre.",
-    "## Cuatro itinerarios",
-    "El primero es el de socorrismo en instalaciones acuáticas, que corresponde al certificado de profesionalidad AFDP0109. El segundo, la segunda edición de operaciones básicas de albañilería, está dirigido a los colectivos más alejados del mercado laboral.",
-    "Los otros dos son la quinta y la sexta edición del itinerario de atención sociosanitaria a personas dependientes en instituciones sociales (certificado SSCS0208), también pensado para personas más alejadas del mercado de trabajo. Es la formación que habilita para trabajar como auxiliar en residencias y centros de día.",
-    "Quienes ya pidieron plaza en alguno de estos itinerarios dentro de la quinta convocatoria no tienen que volver a hacerlo: según el extracto, sus solicitudes mantienen su vigencia y se suman a este nuevo procedimiento.",
-    "## Fondos europeos",
-    "Inserta2 se financia con el Fondo Social Europeo Plus (FSE+) del periodo 2021-2027, dentro del Programa de Empleo, Educación, Formación y Economía Social (ÉFESO), al amparo de una resolución del 17 de octubre de 2023. El extracto no recoge el número de plazas, los requisitos de los participantes, si hay ayuda económica ni la fecha de cierre del plazo, y remite al texto completo en la <a href='https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/822544'>Base de Datos Nacional de Subvenciones (BDNS), con el código 822544</a>.",
-    "La convocatoria anterior, la sexta, se publicó en el BOP del 13 de octubre con tres itinerarios ligados al deporte: sala de entrenamiento polivalente, instalaciones deportivas y socorrismo acuático.",
-    "<span class='howto'><b>Inserta2, séptima convocatoria.</b> Solicitudes desde el lunes 16 de noviembre de 2026. Itinerarios: socorrismo en instalaciones acuáticas; operaciones básicas de albañilería; atención sociosanitaria a personas dependientes en instituciones sociales (dos ediciones). Bases y requisitos: BDNS 822544 y Ayuntamiento de Coria del Río.</span>"
-   ],
-   "seo": [
-    "inserta2-coria-del-rio-septima-convocatoria-empleo",
-    "Inserta2 Coria del Río: séptima convocatoria de empleo",
-    "Coria del Río abre la séptima convocatoria de Inserta2: socorrismo, albañilería y atención a dependientes, con solicitudes desde el 16 de noviembre.",
-    [
-     "Inserta2",
-     "empleo",
-     "Fondo Social Europeo Plus",
-     "programa ÉFESO",
-     "atención sociosanitaria",
-     "albañilería",
-     "socorrismo"
-    ]
-   ],
-   "hora": "14:15"
-  },
-  {
-   "id": "minamishimabara-visita-coria",
-   "sec": "cultura",
-   "kicker": "Coria y Japón",
-   "iso": "2026-11-16",
-   "hora": "22:58",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1457193726543293",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Una delegación de Minamishimabara encabezada por su alcalde, Aikawa Taketoshi, visita Coria del Río",
-   "sub": "El alcalde Modesto González y el delegado de Turismo y Cultura, Victoriano Cancelo, recibieron a la comitiva japonesa en el Ayuntamiento",
-   "caption": "Saludo entre representantes municipales y la delegación de Minamishimabara.",
-   "foto": "minamishimabara-visita-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "Una delegación institucional de la ciudad japonesa de Minamishimabara, encabezada por su alcalde, Aikawa Taketoshi, visitó el Ayuntamiento de Coria del Río el lunes 16 de noviembre de 2026.",
-    "La recibieron el alcalde, Modesto González, y el delegado municipal de Turismo y Cultura, Victoriano Cancelo.",
-    "En la reunión se habló del Tōrō Nagashi, la Embajada Keicho, la figura de Hasekura Tsunenaga y posibles colaboraciones en cultura, turismo, deporte y economía, con atención al cultivo del arroz en las marismas."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río recibió en la mañana del lunes 16 de noviembre a una delegación de Minamishimabara, en la prefectura japonesa de Nagasaki, encabezada por su alcalde, Aikawa Taketoshi. Así lo ha publicado el Consistorio en su perfil de Facebook, donde explica que el objetivo del encuentro era reforzar los vínculos entre ambos municipios y estudiar vías de colaboración.",
-    "La comitiva fue recibida por el alcalde de Coria del Río, Modesto González Márquez, y por el delegado municipal de Turismo y Cultura, Victoriano Cancelo. Según la nota municipal, en la reunión se repasaron los puntos de conexión entre las dos localidades, desde su pasado histórico hasta posibles líneas de cooperación cultural, turística y económica.",
-    "## Del Tōrō Nagashi a la Embajada Keicho",
-    "Uno de los asuntos que el Ayuntamiento destaca es el Tōrō Nagashi, la ceremonia japonesa de farolillos flotantes que Coria ha incorporado a su calendario cultural. También se habló de la Embajada Keicho y de la figura de Hasekura Tsunenaga, cuya comitiva hizo escala en Coria del Río en 1614 y dejó parte de sus miembros en el municipio, origen del apellido Japón que hoy llevan muchos corianos.",
-    "La agenda incluyó además la Semana de la Cultura Japonesa, cuya decimonovena edición se inauguró en octubre, las actividades de la Asociación Hasekura y la posibilidad de colaborar en el ámbito deportivo.",
-    "## Turismo, agricultura y arroz",
-    "El Consistorio señala que las dos delegaciones compartieron experiencias en turismo, agricultura y economía local, con especial atención a la producción y la cultura del arroz en las marismas del Guadalquivir, su gastronomía y el paisaje que forma este cultivo en el entorno de Coria. La nota no concreta ningún acuerdo firmado ni fechas para próximos encuentros.",
-    "Como recuerdo de la visita, Modesto González entregó al alcalde japonés varios libros sobre la historia de Coria del Río y su relación con Japón, un licor elaborado en la localidad y una pieza de cerámica con la imagen del municipio. El Ayuntamiento presenta la visita como una oportunidad para mantener viva esa historia compartida y abrir nuevas vías de intercambio entre Coria y Japón."
-   ],
-   "seo": [
-    "minamishimabara-alcalde-visita-coria-del-rio-japon",
-    "Minamishimabara visita Coria del Río: lazos con Japón",
-    "El alcalde de Minamishimabara, Aikawa Taketoshi, visitó el Ayuntamiento de Coria del Río para reforzar los lazos con Japón y explorar vías de cooperación.",
-    [
-     "Coria y Japón",
-     "Minamishimabara",
-     "Aikawa Taketoshi",
-     "Modesto González",
-     "Victoriano Cancelo",
-     "Hasekura Tsunenaga",
-     "Tōrō Nagashi"
-    ]
-   ]
-  },
-  {
-   "id": "gala-leyendas-futbol-coriano",
-   "sec": "deportes",
-   "kicker": "Gala de Leyendas",
-   "iso": "2026-11-16",
-   "hora": "22:58",
-   "src": "El Coriano",
-   "fuente_url": "https://www.youtube.com/watch?v=HAGdgqphHjE&t=0s",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río celebra su primera Gala de Leyendas del fútbol coriano, organizada por el PSOE local",
-   "sub": "Los organizadores anuncian nuevas ediciones tras recibir decenas de mensajes con nombres de futbolistas que no fueron homenajeados",
-   "caption": "Una de las homenajeadas levanta su reconocimiento durante la gala.",
-   "foto": "gala-leyendas-futbol-coriano-tv.jpg",
-   "fotocredito": "Coriavisión",
-   "claves": [
-    "Coria del Río ha celebrado la primera Gala de Leyendas del fútbol coriano, organizada por el PSOE de Coria del Río.",
-    "La gala reconoció a futbolistas corianos de varias generaciones, algunos de los cuales llegaron a jugar en Primera División.",
-    "Los organizadores quieren convertirla en una serie de galas para homenajear a más jugadores."
-   ],
-   "body": [
-    "Coria del Río ha celebrado la primera Gala de Leyendas del fútbol coriano, un acto de reconocimiento a futbolistas de la localidad organizado por el PSOE de Coria del Río. El partido ha felicitado en su perfil de Facebook a los galardonados, a los que llama «leyenda del fútbol coriano», y ha agradecido la asistencia a la jornada.",
-    "En el acto se subrayó que el homenaje no era solo deportivo, sino a personas que llevaron el nombre de Coria por campos de toda España. Algunos de los homenajeados llegaron a jugar en Primera División; otros se quedaron donde el fútbol les permitió y otros dedicaron su carrera a un solo club e incluso a un barrio.",
-    "## Una idea de hace dos años",
-    "Uno de los organizadores explicó a El Coriano que la idea llevaba un par de años sobre la mesa y que arrancó a raíz de una conversación con Antonio Cordero, conocido como el Arnao. «Hoy es el primer evento, primera gala, y espero y deseo que no sea la última», afirmó.",
-    "Entre los premiados hubo reconocimientos a título póstumo. Antonia recogió el de su hermano, que, según contó a El Coriano, vivía para el fútbol: «Me ha hecho muy feliz, y a mis hermanas también». También subió al escenario un matrimonio en el que ambos fueron jugadores y que, según relataron, se conoció en el instituto y suma cerca de 60 años de vida en común.",
-    "## Más galas en camino",
-    "La organización da por hecho que habrá continuación. Otro de los organizadores contó que en los días previos recibió «decenas y decenas de mensajes» con nombres de futbolistas que no estaban en la lista. «Hay muchos futbolistas en Coria que merecen ese homenaje», señaló, y presentó esta edición como el inicio de una serie de galas para llegar al mayor número posible de personas que han dedicado su vida al fútbol y a Coria del Río.",
-    "<span class='howto'><b>Vídeo.</b> El reportaje completo de la gala puede verse en el canal de YouTube de Coriavisión.</span>"
-   ],
-   "seo": [
-    "gala-leyendas-futbol-coriano-coria-del-rio",
-    "Gala de Leyendas del fútbol coriano en Coria del Río",
-    "Coria del Río celebra la primera Gala de Leyendas del fútbol coriano, organizada por el PSOE local, que homenajea a jugadores de varias generaciones.",
-    [
-     "Gala de Leyendas",
-     "fútbol coriano",
-     "PSOE de Coria del Río",
-     "homenaje",
-     "futbolistas corianos"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-gana-rinconada",
-   "sec": "deportes",
-   "kicker": "Fútbol",
-   "iso": "2026-11-16",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2068308761037804",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF gana 0-2 en La Rinconada con goles de Carlos Rojas y Segua",
-   "sub": "El equipo de Dioni Arroyo, sexto con 18 puntos, recibe el domingo 22 de noviembre a La Palma, segunda con 21, en el Estadio Guadalquivir",
-   "caption": "Un partido del Coria CF en el Estadio Guadalquivir, en una imagen de archivo.",
-   "foto": "coria-cf-club.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "claves": [
-    "El Coria CF ganó 0-2 a la UD Rinconada el domingo 15 de noviembre de 2026 en el estadio Leonardo Ramos.",
-    "Los goles fueron de Carlos Rojas y Segua.",
-    "El próximo partido es el domingo 22 de noviembre, a las 12.00, en el Estadio Guadalquivir, contra La Palma CF, segunda con 21 puntos; el Coria es sexto con 18."
-   ],
-   "body": [
-    "El Coria CF ganó 0-2 a la UD Rinconada el domingo 15 de noviembre en el estadio Leonardo Ramos, en La Rinconada, en un partido de liga que empezó a las 12.00. Así lo ha publicado el club coriano en su perfil de Facebook, donde define la actuación del equipo como «seria y solvente».",
-    "Los goles del conjunto ribereño los marcaron Carlos Rojas y Segua. El club no ha detallado en qué minutos llegaron. El encuentro se prolongó hasta el minuto 94, según el parte final publicado por la entidad.",
-    "## Declaraciones tras el partido",
-    "El entrenador del Coria, Dioni Arroyo, atendió a los medios locales de La Rinconada al acabar el encuentro, y el jugador Andrés Terán también hizo declaraciones tras el pitido final. El club ha difundido los dos vídeos en sus redes sociales.",
-    "Con esta victoria a domicilio, el equipo suma tres puntos antes de volver a casa. El Coria también ha publicado este lunes los resultados de su cantera en los partidos disputados entre el viernes 13 y el domingo 15 de noviembre.",
-    "## Cita en el Guadalquivir",
-    "El próximo compromiso es en el Estadio Guadalquivir. El Coria CF, sexto clasificado con 18 puntos, recibe el domingo 22 de noviembre, a las 12.00, a La Palma CF, segunda con 21 puntos, según ha publicado el club este martes. Una victoria dejaría al Coria a la misma puntuación que su rival.",
-    "<span class='howto'><b>Próximo partido.</b> Coria CF - La Palma, domingo 22 de noviembre de 2026, a las 12.00, en el Estadio Guadalquivir de Coria del Río.</span>"
-   ],
-   "seo": [
-    "coria-cf-gana-rinconada-carlos-rojas-segua",
-    "El Coria CF gana 0-2 en La Rinconada",
-    "El Coria CF gana 0-2 a la UD Rinconada con goles de Carlos Rojas y Segua y recibe a La Palma el domingo 22 de noviembre en el Estadio Guadalquivir.",
-    [
-     "Coria CF",
-     "UD Rinconada",
-     "Dioni Arroyo",
-     "Estadio Guadalquivir",
-     "La Palma",
-     "fútbol andaluz"
-    ]
-   ],
-   "hora": "14:15",
-   "actualizada": "2026-11-17T23:00"
-  },
-  {
-   "id": "san-jose-nuevo-capataz-piedad",
-   "sec": "hermandades",
-   "kicker": "Hermandad de San José",
-   "iso": "2026-11-16",
-   "src": "Hermandad Sacramental de San José (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0pQafrd9Fx1wKrk2D5mcMHPuMqZPVXnTK1vAavwKSpK8ihKG1V36hiWYKqgFZcX2al&id=61551796482920",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Álvaro Pastor Alés, nuevo capataz del paso de la Piedad de la Hermandad de San José de Coria",
-   "sub": "Sustituye a Javier Jiménez tres días después de que la nueva Junta de Gobierno, presidida por José Gómez Alfaro, tomara posesión",
-   "caption": "Álvaro Pastor Alés, nuevo capataz del paso de la Piedad.",
-   "foto": "san-jose-capataz-piedad-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de San José",
-   "claves": [
-    "La Hermandad Sacramental de San José ha nombrado a Álvaro Pastor Alés capataz del paso de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores.",
-    "Sustituye a Javier Jiménez, capataz saliente.",
-    "La nueva Junta de Gobierno, presidida por el hermano mayor José Gómez Alfaro, tomó posesión el viernes 13 de noviembre en la Parroquia de San José."
-   ],
-   "body": [
-    "La Hermandad Sacramental de San José de Coria del Río ha nombrado a Álvaro Pastor Alés nuevo capataz del paso de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores. La decisión la ha tomado su Junta de Gobierno y la hermandad la ha anunciado este lunes, 16 de noviembre, en su perfil de Facebook.",
-    "Pastor Alés, natural de Coria, dirigirá a la cuadrilla de costaleros del paso. Sustituye a Javier Jiménez, a quien la hermandad agradece públicamente su trabajo durante los años en que ha estado al frente de la cuadrilla.",
-    "## Trayectoria del nuevo capataz",
-    "Según la corporación, el nuevo capataz fue costalero de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, y durante cuatro años ejerció como capataz de su paso. También ha sido costalero en Sevilla y forma parte de la Junta de Gobierno de la Hermandad de Madre de Dios del Rosario de Triana, patrona de capataces y costaleros de la capital, donde ocupa el cargo de diputado mayor de gobierno.",
-    "## Nueva Junta de Gobierno",
-    "El nombramiento llega tres días después de la toma de posesión de la nueva Junta de Gobierno de San José, presidida por el hermano mayor, José Gómez Alfaro. El acto se celebró el viernes 13 de noviembre en la Parroquia de San José, al terminar la misa de réquiem por los hermanos difuntos. Los miembros de la junta juraron sus cargos ante los titulares de la hermandad, con la asistencia del Consejo General de Hermandades y Cofradías, y la jornada terminó con una convivencia en la casa hermandad.",
-    "La hermandad tiene abierto, además, hasta el 20 de diciembre el plazo para reservar el boletín cuaresmal de 2027. Los hermanos deben pedirlo por correo electrónico con su nombre, apellidos y DNI. Los mayores de 60 años lo recibirán en casa sin necesidad de reserva.",
-    "La Parroquia de San José acogerá también el domingo 22 de noviembre, festividad de Cristo Rey, a las 12.00, una misa de acción de gracias por el XXV aniversario del Señor de la Hermandad de la Borriquita junto a la comunidad parroquial, según ha publicado esa hermandad en sus redes. La presidirá el párroco de San José, José Iván Martín Pascual.",
-    "<span class='howto'><b>Boletín cuaresmal 2027.</b> Reserva hasta el 20 de diciembre de 2026 por correo electrónico a secretario@sanjosecoria.org, indicando nombre, apellidos y DNI. Recogida en la casa hermandad, en fechas por anunciar. Mayores de 60 años: envío a domicilio sin reserva.</span>"
-   ],
-   "seo": [
-    "alvaro-pastor-ales-capataz-piedad-san-jose-coria",
-    "Álvaro Pastor Alés, nuevo capataz de la Piedad en Coria",
-    "La Hermandad Sacramental de San José de Coria del Río nombra a Álvaro Pastor Alés capataz del paso de la Piedad tras la toma de posesión de su junta.",
-    [
-     "Hermandad Sacramental de San José",
-     "Álvaro Pastor Alés",
-     "capataz",
-     "Cristo de la Misericordia",
-     "José Gómez Alfaro",
-     "Semana Santa 2027"
-    ]
-   ],
-   "hora": "14:15",
-   "encuadre": "center 22%"
-  },
-  {
-   "id": "patrullas-verdes-coria",
-   "sec": "coria",
-   "kicker": "Medio ambiente",
-   "iso": "2026-11-16",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1456774326585233",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río crea Patrullas Verdes de vecinos y las forma el 24 de noviembre",
-   "sub": "La jornada formativa será a las 16.30 en la Casa de Barrio; el grupo se dedicará a reciclaje, parques y limpieza",
-   "caption": "Cartel informativo de las Patrullas Verdes.",
-   "foto": "patrullas-verdes-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ha presentado las Patrullas Verdes, un grupo de participación ciudadana para el cuidado del entorno.",
-    "La jornada formativa es el martes 24 de noviembre de 2026, a las 16.30, en la Casa de Barrio.",
-    "Sus objetivos son promover el reciclaje, cuidar parques y jardines y sensibilizar sobre la limpieza del municipio."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha presentado este lunes, 16 de noviembre, las Patrullas Verdes, una iniciativa de participación ciudadana para que los vecinos colaboren en el cuidado de los barrios, los parques y los espacios públicos. Así lo ha anunciado en su perfil de Facebook, donde convoca una jornada formativa el martes 24 de noviembre.",
-    "La sesión será a las 16.30 en la Casa de Barrio de Coria del Río. El Consistorio invita a acudir a quienes quieran sumarse al grupo.",
-    "## Cuatro objetivos",
-    "Según la publicación municipal, las Patrullas Verdes tendrán cuatro tareas: promover el reciclaje y las buenas prácticas ambientales; cuidar parques, jardines y zonas comunes; sensibilizar a los vecinos sobre la importancia de mantener limpio el municipio, e implicar al conjunto de la ciudadanía en el cuidado de Coria.",
-    "El Ayuntamiento enmarca la iniciativa en la Agenda 2030 y sostiene que un pueblo más limpio y sostenible empieza con pequeños gestos. El anuncio no detalla cuántas personas pueden participar, si hace falta inscribirse antes, qué delegación municipal coordinará el grupo ni con qué frecuencia actuarán las patrullas una vez formadas.",
-    "La convocatoria se suma a otras iniciativas municipales de participación vecinal de este otoño, como los caminos escolares del Barrio del Lucero contra el absentismo.",
-    "<span class='howto'><b>Patrullas Verdes.</b> Jornada formativa el martes 24 de noviembre de 2026, a las 16.30, en la Casa de Barrio de Coria del Río. Abierta a los vecinos que quieran participar. Información: Ayuntamiento de Coria del Río.</span>"
-   ],
-   "seo": [
-    "patrullas-verdes-coria-del-rio-jornada-formativa",
-    "Patrullas Verdes de Coria: formación el 24 de noviembre",
-    "El Ayuntamiento de Coria del Río crea las Patrullas Verdes para cuidar parques y fomentar el reciclaje; la jornada formativa es el 24 de noviembre.",
-    [
-     "Patrullas Verdes",
-     "medio ambiente",
-     "reciclaje",
-     "participación ciudadana",
-     "Casa de Barrio",
-     "Agenda 2030"
-    ]
-   ],
-   "hora": "14:15",
-   "encuadre": "contain"
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",

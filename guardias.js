@@ -6,7 +6,7 @@ window.GUARDIAS = {
   "dia": "9.30 a 22.00",
   "noche": "22.00 a 9.30"
  },
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-17",
  "dias": {
   "2026-12-04": {
    "dia": [
@@ -413,6 +413,90 @@ window.GUARDIAS = {
     {
      "dir": "Cervantes, 70",
      "tel": "954770934"
+    }
+   ]
+  },
+  "2026-12-24": {
+   "dia": [
+    {
+     "dir": "Zurbaran, 12",
+     "tel": "954770170"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Zurbaran, 12",
+     "tel": "954770170"
+    }
+   ]
+  },
+  "2026-12-25": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 1",
+     "tel": "954770069"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Carretero, 1",
+     "tel": "954770069"
+    }
+   ]
+  },
+  "2026-12-26": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Pza. Pedro Romero, 1",
+     "tel": "954770407"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Pza. Pedro Romero, 1",
+     "tel": "954770407"
+    }
+   ]
+  },
+  "2026-12-27": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Sor Angela de la Cruz, 48",
+     "tel": "954770269"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Sor Angela de la Cruz, 48",
+     "tel": "954770269"
     }
    ]
   }

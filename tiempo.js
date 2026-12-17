@@ -1,49 +1,49 @@
 window.TIEMPO = {
  "fuente": "AEMET",
  "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/coria-del-rio-id41034",
- "elaborado": "2026-12-15T20:47:09",
+ "elaborado": "2026-12-16T20:53:08",
  "dias": [
-  {
-   "fecha": "2026-12-16",
-   "cielo": "Intervalos nubosos con lluvia",
-   "max": 20,
-   "min": 5,
-   "lluvia": 100
-  },
   {
    "fecha": "2026-12-17",
    "cielo": "Intervalos nubosos con lluvia",
-   "max": 17,
+   "max": 18,
    "min": 8,
-   "lluvia": 85
+   "lluvia": 100
   },
   {
    "fecha": "2026-12-18",
-   "cielo": "Muy nuboso con lluvia",
+   "cielo": "Cubierto con lluvia",
    "max": 19,
-   "min": 10,
+   "min": 7,
    "lluvia": 100
   },
   {
    "fecha": "2026-12-19",
-   "cielo": "Muy nuboso con lluvia escasa",
-   "max": 21,
-   "min": 8,
+   "cielo": "Intervalos nubosos con lluvia",
+   "max": 22,
+   "min": 10,
    "lluvia": 100
   },
   {
    "fecha": "2026-12-20",
-   "cielo": "Intervalos nubosos",
+   "cielo": "Poco nuboso",
    "max": 18,
    "min": 8,
-   "lluvia": 15
+   "lluvia": 5
   },
   {
    "fecha": "2026-12-21",
-   "cielo": "Poco nuboso",
+   "cielo": "Nuboso",
    "max": 18,
-   "min": 6,
+   "min": 5,
    "lluvia": 0
+  },
+  {
+   "fecha": "2026-12-22",
+   "cielo": "Nuboso",
+   "max": 21,
+   "min": 8,
+   "lluvia": 5
   }
  ]
 };
