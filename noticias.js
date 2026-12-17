@@ -6,24 +6,10 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "17 dic, 19.00",
-   "que": "Junta general de la Comunidad de Regantes La Vega de Coria del Río (solo asociados)",
-   "donde": "Avenida de Andalucía, 110",
-   "noticia": "regantes-vega-coria-junta-general-17-diciembre-2026",
-   "hasta": "2026-12-17"
-  },
-  {
    "cuando": "18 dic",
    "que": "Función solemne y besamanos de María Santísima de Gracia y Esperanza",
    "donde": "Parroquia de San José",
    "noticia": "san-jose-de-profundis-deja-piedad-2027",
-   "hasta": "2026-12-18"
-  },
-  {
-   "cuando": "18 dic, 16.30",
-   "que": "«Navidad en tu barrio»: hinchables, baile, pintacaras y Papá Noel",
-   "donde": "Plaza de Jesús Cautivo (Blanca Paloma)",
-   "noticia": "navidad-en-tu-barrio-lucero-2026",
    "hasta": "2026-12-18"
   },
   {
@@ -48,13 +34,6 @@ window.EP = {
    "hasta": "2026-12-19"
   },
   {
-   "cuando": "19 dic, 12.30",
-   "que": "XIV Jornada Navideña de la Hermandad de San José",
-   "donde": "Plaza de San José",
-   "noticia": "san-jose-xiv-jornada-navidena-19-diciembre-2026",
-   "hasta": "2026-12-19"
-  },
-  {
    "cuando": "19 dic",
    "que": "Sorteo de la campaña comercial «Navidad a todo Río», con pasacalles y espectáculos",
    "donde": "Quiosco de la Música",
@@ -72,7 +51,7 @@ window.EP = {
    "cuando": "19 dic, 20.00",
    "que": "Baloncesto: CB Coria - ULB La Línea (Tercera FEB)",
    "donde": "Pabellón Municipal CB Coria",
-   "noticia": "cb-coria-gana-ceuta-fenix-57-80-jornada-11",
+   "noticia": "cb-coria-ulb-la-linea-previa-19-diciembre-2026",
    "hasta": "2026-12-19"
   },
   {
@@ -125,6 +104,13 @@ window.EP = {
    "hasta": "2026-12-21"
   },
   {
+   "cuando": "22 dic, 16.30",
+   "que": "«Navidad en tu barrio»: pintacaras, baile, talleres y Papá Noel (aplazado desde el 18 por la lluvia)",
+   "donde": "Plaza de Jesús Cautivo (Blanca Paloma)",
+   "noticia": "lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026",
+   "hasta": "2026-12-22"
+  },
+  {
    "cuando": "23 dic, 16.30",
    "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
    "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
@@ -137,6 +123,20 @@ window.EP = {
    "donde": "Registro o sede electrónica del Ayuntamiento",
    "noticia": "subvenciones-deporte-coria-2026-clubes-deportistas",
    "hasta": "2026-12-24"
+  },
+  {
+   "cuando": "Hasta el 25 dic",
+   "que": "Inscripción en el torneo de cubo de Rubik «Coria SoR al Albur 2027» (10 euros, 50 plazas)",
+   "donde": "worldcubeassociation.org",
+   "noticia": "cubo-rubik-coria-sor-al-albur-2-3-enero-2027",
+   "hasta": "2026-12-25"
+  },
+  {
+   "cuando": "26 dic, 12.30",
+   "que": "XIV Jornada Navideña de la Hermandad de San José (aplazada desde el 19 por la lluvia)",
+   "donde": "Plaza de San José",
+   "noticia": "lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026",
+   "hasta": "2026-12-26"
   },
   {
    "cuando": "26 dic, 12.00",
@@ -167,10 +167,10 @@ window.EP = {
    "hasta": "2026-12-28"
   },
   {
-   "cuando": "Del 19 al 31 dic",
-   "que": "Pista de patinaje sobre hielo",
+   "cuando": "Del 20 al 31 dic",
+   "que": "Pista de patinaje sobre hielo (gratuita; el 25, cerrada)",
    "donde": "Prado de la Soledad",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026",
    "hasta": "2026-12-31"
   },
   {
@@ -178,6 +178,13 @@ window.EP = {
    "que": "Donativos para la campaña de ropa infantil de la Borriquita y Cáritas",
    "donde": "Hermandad de la Borriquita (tel. 693 71 43 36)",
    "noticia": "borriquita-caritas-campana-ropa-ninos-hasta-3-enero",
+   "hasta": "2027-01-03"
+  },
+  {
+   "cuando": "2 y 3 ene, 9.00",
+   "que": "Torneo oficial de cubo de Rubik «Coria SoR al Albur 2027» (público, entrada gratuita)",
+   "donde": "CEIP Maestro Manuel Gómez (entrada por calle Seguiriyas)",
+   "noticia": "cubo-rubik-coria-sor-al-albur-2-3-enero-2027",
    "hasta": "2027-01-03"
   },
   {
@@ -232,6 +239,193 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026",
+   "sec": "coria",
+   "kicker": "Navidad 2026",
+   "iso": "2026-12-17",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1489357509993581&set=a.413911460871530",
+   "title": "La lluvia aplaza «Navidad en tu barrio» al martes 22 y la Jornada Navideña de San José al sábado 26",
+   "sub": "El Ayuntamiento y la hermandad cambian las citas al aire libre del viernes y el sábado por la previsión de la Aemet",
+   "caption": "Cartel municipal con el aplazamiento de «Navidad en tu barrio» en la Blanca Paloma al martes 22 de diciembre de 2026.",
+   "foto": "navidad-en-tu-barrio-aplazada-22-diciembre-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "«Navidad en tu barrio» en la Blanca Paloma, prevista para el viernes 18 de diciembre de 2026, pasa al martes 22, desde las 16.30.",
+    "La XIV Jornada Navideña de la Hermandad de San José se traslada del sábado 19 al sábado 26 de diciembre, desde las 12.30.",
+    "La Aemet mantiene un 100 % de probabilidad de lluvia en Coria del Río el viernes y el sábado."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha aplazado al martes 22 de diciembre la tarde de «Navidad en tu barrio» prevista para este viernes 18 en la Blanca Paloma. La Hermandad de San José ha trasladado al sábado 26 la Jornada Navideña que iba a celebrar el sábado 19. Los dos lo han anunciado en sus perfiles de Facebook y atribuyen el cambio a la previsión de lluvia.",
+    "La Agencia Estatal de Meteorología (Aemet) <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>da un 100 % de probabilidad de lluvia</a> en el municipio los dos días. El viernes llueve sobre todo de 12.00 a 18.00, la franja en la que empezaba la actividad infantil.",
+    "## La Blanca Paloma, el martes 22",
+    "La cita municipal conserva el lugar y la hora: la plaza de Jesús Cautivo, desde las 16.30. El Ayuntamiento anuncia pintacaras, baile, atracciones, talleres, fotomatón y un encuentro con Papá Noel. Es la segunda de las tres tardes de esta actividad, que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó el 10 de diciembre en El Lucero</a>.",
+    "Con el cambio, las dos tardes que faltan quedan en días seguidos. La última sigue fijada para el miércoles 23, también a las 16.30, en el parque Joaquín Herrera, en la Barriada Guadalquivir.",
+    "El martes 22 hay más actos en el <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>. El videomapping se proyecta en la plaza del Ayuntamiento a las 19.00, a las 19.45 y a las 20.30, y la Banda Municipal toca a las 20.00 en la parroquia de Santa María de la Estrella. La Aemet da por ahora un 5 % de probabilidad de lluvia para ese día.",
+    "## San José coincide con el Cautivo",
+    "La Hermandad Sacramental de San José mantiene la hora y el sitio de <a href='#san-jose-xiv-jornada-navidena-19-diciembre-2026'>su XIV Jornada Navideña</a>: a partir de las 12.30 en la plaza de San José. El nuevo cartel incluye churros con chocolate, paella, ambigú y animación infantil. Actuarán el Coro de Campanilleros «San Sebastián», de La Puebla del Río, y la Escuela de Tamborileros Antonio Díaz «El Manriqueño».",
+    "La nueva fecha coincide con <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá de la Hermandad del Cautivo</a>, que empieza ese mismo sábado a las 12.00 en la calle Guadiamar, con la visita del Cartero Real de 15.00 a 18.00.",
+    "<span class='howto'><b>Nuevas fechas.</b> «Navidad en tu barrio» en la Blanca Paloma: martes 22 de diciembre de 2026, desde las 16.30, plaza de Jesús Cautivo. XIV Jornada Navideña de San José: sábado 26 de diciembre, desde las 12.30, plaza de San José.</span>"
+   ],
+   "seo": [
+    "lluvia-aplaza-navidad-barrio-jornada-san-jose-coria",
+    "La lluvia aplaza dos citas de Navidad en Coria del Río",
+    "Coria del Río pasa al 22 de diciembre «Navidad en tu barrio» en la Blanca Paloma, y San José traslada su Jornada Navideña al sábado 26 por la lluvia.",
+    [
+     "Navidad en tu barrio",
+     "Blanca Paloma",
+     "Hermandad de San José",
+     "Jornada Navideña",
+     "lluvia",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026",
+   "sec": "cultura",
+   "kicker": "Pista de hielo",
+   "iso": "2026-12-17",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1489785219950810&set=a.413911467538196",
+   "title": "La pista de patinaje sobre hielo de Coria del Río abre el domingo 20 y será gratuita hasta el día 31",
+   "sub": "Estará en el Prado de la Soledad, con horario de tarde entre semana y de mañana y tarde los fines de semana",
+   "caption": "Cartel de la pista de patinaje sobre hielo del Prado de la Soledad, con su horario.",
+   "foto": "pista-patinaje-prado-soledad-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La pista de patinaje sobre hielo de Coria del Río abre del 20 al 31 de diciembre de 2026 en el Prado de la Soledad.",
+    "El uso es gratuito, según el Ayuntamiento.",
+    "Abre de lunes a viernes de 16.00 a 21.00, y sábados y domingos también de 10.00 a 14.00.",
+    "El 24 y el 31 de diciembre funciona de 10.00 a 16.00, y el 25 cierra."
+   ],
+   "body": [
+    "La pista de patinaje sobre hielo de Coria del Río abrirá el domingo 20 de diciembre en el Prado de la Soledad y funcionará hasta el jueves 31. Se podrá usar de forma gratuita, según ha publicado el Ayuntamiento este jueves 17 en su perfil de Facebook, donde ha difundido también los horarios.",
+    "La apertura llega un día después de lo previsto. La <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, presentada el 30 de noviembre, situaba el estreno de la pista el sábado 19. La Aemet prevé <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>lluvia y rachas de viento de 65 kilómetros por hora</a> para ese día, aunque el Ayuntamiento no ha explicado el motivo del cambio.",
+    "## Horario de la pista de hielo",
+    "De lunes a viernes se podrá patinar de 16.00 a 21.00. Los sábados y domingos habrá dos turnos, de 10.00 a 14.00 y de 16.00 a 21.00. La apertura del domingo 20 sigue ese segundo horario.",
+    "Hay tres días con un régimen distinto. El 24 y el 31 de diciembre, Nochebuena y Nochevieja, la pista abre de 10.00 a 16.00. El 25, día de Navidad, permanecerá cerrada. En total son 11 días de apertura.",
+    "El anuncio dice que se podrá disfrutar de la pista «sin límites». No detalla la edad mínima, si los patines se prestan allí ni si hay que reservar.",
+    "## Más citas en el mismo recinto",
+    "El Prado de la Soledad acogerá además el «X-Mas Challenge» los días 26 y 27 de diciembre, de 16.00 a 20.00, según el programa municipal. Esa franja coincide con el turno de tarde de la pista.",
+    "El domingo 20 reúne otros actos en el municipio. Los Reyes Magos se presentan a las 11.00 en la parroquia de Santa María de la Estrella, <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> recorre las calles de 12.00 a 14.00 y la Soledad celebra a las 12.30 <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>su Exaltación de la Navidad y una zambomba</a>. Por la tarde, a las 17.30, hay Zambomba coriana en el Paseo Martínez de León.",
+    "<span class='howto'><b>Pista de patinaje sobre hielo.</b> Prado de la Soledad, Coria del Río. Del 20 al 31 de diciembre de 2026. Gratuita. Lunes a viernes: de 16.00 a 21.00. Sábados y domingos: de 10.00 a 14.00 y de 16.00 a 21.00. Días 24 y 31: de 10.00 a 16.00. Día 25: cerrada.</span>"
+   ],
+   "seo": [
+    "pista-patinaje-hielo-coria-del-rio-prado-soledad-2026",
+    "Pista de hielo de Coria del Río: gratis del 20 al 31",
+    "La pista de patinaje sobre hielo de Coria del Río abre gratis del 20 al 31 de diciembre de 2026 en el Prado de la Soledad. Estos son los horarios.",
+    [
+     "pista de hielo",
+     "patinaje",
+     "Prado de la Soledad",
+     "Navidad 2026",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "cubo-rubik-coria-sor-al-albur-2-3-enero-2027",
+   "sec": "cultura",
+   "kicker": "Cubo de Rubik",
+   "iso": "2026-12-17",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "World Cube Association",
+   "fuente_url": "https://www.worldcubeassociation.org/competitions/CoriaSoRalAlbur2027",
+   "title": "Coria del Río acoge el 2 y 3 de enero un torneo oficial de cubo de Rubik con el estreno del octaedro",
+   "sub": "El «Coria SoR al Albur 2027» se disputa en el CEIP Maestro Manuel Gómez, con 18 pruebas, 50 plazas y entrada libre para el público",
+   "caption": "Un octaedro de caras giratorias (FTO), el rompecabezas que se estrena como prueba oficial en enero de 2027.",
+   "foto": "coria-sor-al-albur-2027-octaedro.jpg",
+   "fotocredito": "Unicornbetrayal / Wikimedia Commons (CC BY-SA 4.0), recortada",
+   "claves": [
+    "El «Coria SoR al Albur 2027», torneo oficial de cubo de Rubik, se celebra el 2 y 3 de enero de 2027 en el CEIP Maestro Manuel Gómez de Coria del Río.",
+    "El octaedro de caras giratorias puede usarse en pruebas oficiales desde el 2 de enero, el mismo día en que empieza el torneo.",
+    "La inscripción cuesta 10 euros y está abierta hasta el 25 de diciembre; el público entra gratis."
+   ],
+   "body": [
+    "Coria del Río acogerá el sábado 2 y el domingo 3 de enero de 2027 el «Coria SoR al Albur 2027», un torneo oficial de resolución rápida del cubo de Rubik y otros rompecabezas. Se disputará en el gimnasio del CEIP Maestro Manuel Gómez y figura en el calendario de la World Cube Association (WCA), la entidad que regula estas competiciones en el mundo.",
+    "Lo organiza la Asociación Española de Speedcubing. El programa tiene 18 pruebas, entre ellas los cubos desde 2x2x2 hasta 7x7x7, la resolución con una mano y varias modalidades a ciegas.",
+    "## El octaedro, primera prueba del sábado",
+    "La principal novedad es el octaedro de caras giratorias, conocido por sus siglas en inglés, FTO. La WCA permite incluirlo en torneos oficiales desde el 2 de enero de 2027, el día en que empieza el de Coria. Es la primera prueba que la asociación incorpora desde 2014, cuando sumó el Skewb.",
+    "En Coria abrirá la competición, el sábado a las 9.30, y tendrá tres rondas. La final está prevista para el domingo a las 13.55. Otras competiciones del mundo lo estrenan ese mismo fin de semana; en España también lo incluyen las de Bilbao e Ivars d'Urgell (Lleida).",
+    "## Gana el más completo",
+    "Las siglas «SoR» del nombre corresponden a «Sum of Ranks», la suma de los puestos que cada participante logra en todas las pruebas. Quien menos puntos acumula queda mejor. La organización hará un podio con esa clasificación, aunque el ganador del conjunto no tiene carácter oficial. Habrá además tres clasificaciones por grupos de pruebas.",
+    "El límite es de 50 competidores y este jueves 17 de diciembre quedaban 19 plazas. No hay categorías por edad. La inscripción se hace en la web de la WCA, cuesta 10 euros y no se podrá formalizar el mismo día del torneo. El sábado a las 9.15 habrá una explicación para quienes compitan por primera vez.",
+    "La cita coincide con los últimos actos de la <a href='#programacion-navidad-coria-2026'>programación navideña del municipio</a>: el Heraldo Real sale del Ayuntamiento el domingo 3 de enero a las 17.30.",
+    "<span class='howto'><b>Coria SoR al Albur 2027.</b> CEIP Maestro Manuel Gómez, entrada por la calle Seguiriyas (Coria del Río). Sábado 2 de enero, de 9.00 a 20.25; domingo 3, desde las 9.00, con entrega de premios a las 14.25. Público: entrada gratuita. Inscripción para competir: 10 euros, hasta las 23.59 del 25 de diciembre, en worldcubeassociation.org.</span>"
+   ],
+   "seo": [
+    "torneo-cubo-rubik-coria-del-rio-enero-2027",
+    "Torneo de cubo de Rubik en Coria del Río, 2 y 3 de enero",
+    "Coria del Río acoge el 2 y 3 de enero de 2027 un torneo oficial de cubo de Rubik con 18 pruebas, el estreno del octaedro y entrada gratis para el público.",
+    [
+     "cubo de Rubik",
+     "speedcubing",
+     "World Cube Association",
+     "Coria SoR al Albur 2027",
+     "octaedro FTO",
+     "CEIP Maestro Manuel Gómez"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-ulb-la-linea-previa-19-diciembre-2026",
+   "sec": "deportes",
+   "kicker": "CB Coria",
+   "iso": "2026-12-17",
+   "hora": "23:05",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1847370137393313&set=pcb.1847370184059975",
+   "title": "El CB Coria cierra el año en casa ante la ULB de La Línea para ponerse a un triunfo del líder",
+   "sub": "El partido es el sábado a las 20.00; el club pide ir con gorro de Papá Noel y anuncia a El Palo como primer equipo de su torneo de minibasket",
+   "caption": "Cartel del CB Coria para el partido de la jornada 12 de Tercera FEB ante la ULB de La Línea.",
+   "foto": "cb-coria-ulb-la-linea-jornada-12-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "encuadre": "contain",
+   "claves": [
+    "El CB Coria recibe a la ULB de La Línea el sábado 19 de diciembre de 2026 a las 20.00, en la jornada 12 de Tercera FEB.",
+    "El equipo es cuarto del grupo D-B, con siete victorias y tres derrotas, y suma seis triunfos seguidos.",
+    "El Club Baloncesto El Palo, de Málaga, es el primer equipo confirmado del torneo U12 del 26 al 28 de diciembre."
+   ],
+   "body": [
+    "El Club Baloncesto Coria, de Coria del Río, recibe el sábado 19 de diciembre a las 20.00 a la Unión Linense de Baloncesto (ULB), de La Línea de la Concepción (Cádiz). Es la jornada 12 del grupo D-B de Tercera FEB y el último partido del año para el equipo, que llega con seis victorias consecutivas.",
+    "El club ha pedido a la afición, en su perfil de Facebook, que acuda con gorro de Papá Noel o jersey navideño. Insinúa que habrá algún premio para quien lo haga, sin dar detalles.",
+    "## A un partido del San Fernando",
+    "El CB Coria es cuarto, con siete victorias y tres derrotas, según la clasificación de la Federación Española de Baloncesto (FEB). Tiene el mismo balance que la Gymnástica Portuense, el Sagrado Cáceres y el CBA Spain. El líder, el San Fernando, suma nueve triunfos y dos derrotas y no juega esta jornada.",
+    "Si gana, el conjunto coriano se queda con ocho victorias y tres derrotas, a un solo triunfo del primero. La Gymnástica y el Sagrado Cáceres se enfrentan entre sí el sábado a la misma hora, de modo que uno de los dos perderá. La plantilla ha encajado 690 puntos en diez partidos, la media más baja del grupo.",
+    "## Un rival con cinco victorias",
+    "La ULB es octava, con cinco triunfos y cinco derrotas. El sábado pasado perdió 64-98 en su pista ante el San Fernando. El CB Coria viene de <a href='#cb-coria-gana-ceuta-fenix-57-80-jornada-11'>ganar 57-80 al Fénix en Ceuta</a>. Después de esta jornada la liga para hasta el 10 de enero.",
+    "## El Palo, primer equipo del torneo de Navidad",
+    "El club ha confirmado también el primer participante de <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>su Torneo de Navidad de minibasket</a>, que se juega los días 26, 27 y 28 de diciembre. Es el Club Baloncesto El Palo, de Málaga, con su equipo U12. La competición tendrá seis conjuntos y se organiza en colaboración con el Ayuntamiento de Coria del Río.",
+    "<span class='howto'><b>CB Coria - ULB La Línea.</b> Sábado 19 de diciembre de 2026, 20.00. Pabellón Municipal CB Coria, calle Josefa Navarro (Coria del Río). Tercera FEB, grupo D-B, jornada 12.</span>"
+   ],
+   "seo": [
+    "cb-coria-ulb-la-linea-tercera-feb-19-diciembre",
+    "CB Coria - ULB La Línea: horario y previa en Tercera FEB",
+    "El CB Coria recibe a la ULB de La Línea el sábado 19 de diciembre a las 20.00 en Tercera FEB, con seis victorias seguidas y a la caza del líder.",
+    [
+     "CB Coria",
+     "Tercera FEB",
+     "Unión Linense de Baloncesto",
+     "baloncesto",
+     "Torneo de Navidad",
+     "CB El Palo"
+    ]
+   ]
+  },
+  {
    "id": "lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad",
    "sec": "coria",
    "kicker": "El tiempo",
@@ -241,28 +435,28 @@ window.EP = {
    "elaboracion": "ia",
    "src": "AEMET",
    "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/coria-del-rio-id41034",
-   "title": "La Aemet prevé lluvia en Coria del Río el viernes y el sábado, con varios actos de Navidad al aire libre",
+   "title": "La Aemet mantiene la lluvia en Coria del Río el viernes y el sábado, con dos actos de Navidad aplazados",
    "sub": "La probabilidad baja al 5 % el domingo, día de la cabalgata del Gran Poder y de la travesía del «Real Fernando»",
-   "caption": "Probabilidad de lluvia en Coria del Río del jueves 17 al domingo 20 de diciembre de 2026, según la Aemet.",
-   "foto": "lluvia-fin-de-semana-19-diciembre-2026-gfx.jpg",
+   "caption": "Probabilidad de lluvia en Coria del Río del viernes 18 al lunes 21 de diciembre de 2026, según la Aemet.",
+   "foto": "lluvia-fin-de-semana-19-diciembre-2026-v2-gfx.jpg",
    "fotocredito": "Gráfico de El Coriano con datos de la Aemet",
    "claves": [
     "La Aemet da un 100 % de probabilidad de lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre de 2026.",
-    "El sábado se esperan rachas de viento de hasta 60 kilómetros por hora por la tarde.",
+    "El sábado se esperan rachas de viento de hasta 65 kilómetros por hora desde el mediodía.",
+    "El Ayuntamiento y la Hermandad de San José han aplazado sus actos al aire libre del viernes y el sábado.",
     "El domingo 20 la probabilidad de lluvia cae al 5 %, con cielo poco nuboso."
    ],
    "body": [
-    "La Agencia Estatal de Meteorología (Aemet) prevé lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre, con una probabilidad del 100 % los dos días. La previsión coincide con varios actos navideños al aire libre. El domingo 20 la probabilidad baja al 5 %.",
-    "Los datos son de la predicción para el municipio que la Aemet elaboró el miércoles 16 a las 20.53. Puede cambiar en las próximas actualizaciones. En la mañana de este jueves 17 de diciembre no había avisos por fenómenos adversos para la provincia de Sevilla hasta el final del sábado.",
+    "La Agencia Estatal de Meteorología (Aemet) prevé lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre, con una probabilidad del 100 % los dos días. La previsión ha llevado a aplazar dos actos navideños al aire libre. El domingo 20 la probabilidad baja al 5 %.",
+    "Los datos son de la predicción para el municipio que la Aemet elaboró este jueves 17 a las 21.03. Puede cambiar en las próximas actualizaciones.",
     "## Día a día",
-    "Este jueves la lluvia se concentra en la madrugada y, desde las 6.00, la probabilidad es del 0 %. Por la noche puede haber niebla. Las temperaturas irán de 8 a 18 grados.",
-    "El viernes estará cubierto con lluvia durante todo el día, entre 7 y 19 grados. La probabilidad es del 80 % hasta las 12.00 y del 100 % desde esa hora. El sábado seguirá lloviendo por la mañana y por la tarde, con una máxima de 22 grados y viento del suroeste y del oeste, con rachas de 40 kilómetros por hora por la mañana y de 60 por la tarde.",
-    "El domingo habrá pocas nubes, entre 8 y 18 grados, con rachas de viento de 50 kilómetros por hora.",
-    "## Qué hay previsto en la calle",
-    "El viernes, desde las 16.30, la plaza de Jesús Cautivo acoge la segunda tarde de <a href='#navidad-en-tu-barrio-lucero-2026'>«Navidad en tu barrio»</a>, con hinchables, baile y la visita de Papá Noel. El sábado, a partir de las 12.30, la Hermandad de San José celebra <a href='#san-jose-xiv-jornada-navidena-19-diciembre-2026'>su XIV Jornada Navideña</a> en la plaza de San José.",
-    "También el sábado se celebra en el Quiosco de la Música <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>el sorteo de «Navidad a todo Río»</a>, con pasacalles, y llega al embarcadero <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>el «Real Fernando»</a>, que se podrá visitar de 16.00 a 18.00. A primera hora de este jueves, ni el Ayuntamiento ni la hermandad habían anunciado cambios en sus perfiles de Facebook.",
-    "La previsión es mejor para el domingo, cuando sale de 12.00 a 14.00 <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> y el «Real Fernando» navega hasta Sevilla, con salida a las 14.50.",
-    "<span class='howto'><b>Previsión de la Aemet para Coria del Río.</b> Jueves 17: lluvia hasta las 6.00, de 8 a 18 grados. Viernes 18: lluvia (100 %), de 7 a 19. Sábado 19: lluvia (100 %), de 10 a 22, con rachas de 60 km/h. Domingo 20: poco nuboso, lluvia al 5 %, de 8 a 18. Consulta actualizada: aemet.es, municipio de Coria del Río.</span>"
+    "El viernes puede haber niebla de madrugada y lluvia escasa por la mañana, con una probabilidad del 60 % entre las 6.00 y las 12.00. Sube al 100 % de 12.00 a 18.00, con rachas de viento de 50 kilómetros por hora, y baja al 75 % por la noche. Las temperaturas irán de 7 a 19 grados.",
+    "El sábado la probabilidad es del 100 % tanto por la mañana como por la tarde, entre 10 y 22 grados y con rachas de 65 kilómetros por hora desde el mediodía. El domingo habrá pocas nubes, entre 8 y 18 grados, con rachas de 45. Para el lunes 21 la Aemet no espera lluvia.",
+    "## Qué cambia y qué sigue",
+    "El Ayuntamiento ha pasado al martes 22 la tarde de «Navidad en tu barrio» que iba a celebrarse el viernes en la Blanca Paloma. La Hermandad de San José ha movido al sábado 26 la Jornada Navideña del sábado. Las nuevas fechas están en <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la noticia de los aplazamientos</a>.",
+    "Siguen convocados para el sábado, sin cambios anunciados hasta la noche de este jueves en el perfil de Facebook del Ayuntamiento, <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>el sorteo de «Navidad a todo Río»</a>, en el Quiosco de la Música, y la llegada al embarcadero <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>del «Real Fernando»</a>, que se podrá visitar de 16.00 a 18.00.",
+    "La previsión es mejor para el domingo, cuando abre <a href='#pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026'>la pista de hielo del Prado de la Soledad</a>, sale de 12.00 a 14.00 <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> y el «Real Fernando» navega hasta Sevilla, con salida a las 14.50.",
+    "<span class='howto'><b>Previsión de la Aemet para Coria del Río.</b> Viernes 18: lluvia (100 %), de 7 a 19 grados. Sábado 19: lluvia (100 %), de 10 a 22, con rachas de 65 km/h. Domingo 20: poco nuboso, lluvia al 5 %, de 8 a 18. Lunes 21: nuboso, sin lluvia, de 6 a 18. Consulta actualizada: aemet.es, municipio de Coria del Río.</span>"
    ],
    "seo": [
     "lluvia-coria-del-rio-18-19-diciembre-aemet",
@@ -276,7 +470,8 @@ window.EP = {
      "Navidad en tu barrio",
      "Real Fernando"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-17T23:05"
   },
   {
    "id": "regantes-vega-coria-junta-general-17-diciembre-2026",
@@ -1069,7 +1264,7 @@ window.EP = {
    "src": "Ayuntamiento de Coria del Río (Facebook)",
    "fuente_url": "https://www.facebook.com/photo/?fbid=1487331033529562&set=a.413911460871530",
    "title": "La Biblioteca de Coria del Río despide el 16 de diciembre «La Nave de los Cuentos» con una sesión navideña",
-   "sub": "La entrada es libre hasta completar el aforo; el viernes 18, «Navidad en tu barrio» lleva hinchables y a Papá Noel a la Blanca Paloma",
+   "sub": "La entrada es libre hasta completar el aforo; «Navidad en tu barrio» lleva hinchables y a Papá Noel a la Blanca Paloma el martes 22, tras aplazarse por la lluvia",
    "caption": "Cartel de la sesión de «La Nave de los Cuentos» del 16 de diciembre en la Biblioteca Municipal de Coria del Río.",
    "foto": "nave-de-los-cuentos-16-diciembre-2026-cartel-of.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
@@ -1077,18 +1272,18 @@ window.EP = {
    "claves": [
     "«La Nave de los Cuentos» celebra su última sesión de 2026 el miércoles 16 de diciembre a las 18.00 en la Biblioteca Municipal de Coria del Río.",
     "La entrada es libre hasta completar el aforo.",
-    "«Navidad en tu barrio» llega el viernes 18 de diciembre a la plaza de Jesús Cautivo, desde las 16.30."
+    "«Navidad en tu barrio» en la plaza de Jesús Cautivo se aplaza por la lluvia del viernes 18 al martes 22 de diciembre, desde las 16.30."
    ],
    "body": [
     "La Biblioteca Pública Municipal «Maestro Antonio Pineda» de Coria del Río acoge el miércoles 16 de diciembre, a las 18.00, la última sesión de 2026 de «La Nave de los Cuentos». Será una tarde de «aventuras navideñas» y el taller no volverá hasta 2027, según ha publicado el Ayuntamiento en su perfil de Facebook.",
     "La entrada es libre hasta completar el aforo, de modo que no hace falta inscribirse. El cartel presenta la actividad como un taller de cuentacuentos dinamizado por Cangiaventura. No indica la edad recomendada ni cuántas plazas hay.",
     "La sesión figura en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, que arrancó el 2 de diciembre con otro cuentacuentos en la misma biblioteca.",
-    "## El viernes, en la Blanca Paloma",
-    "La siguiente cita para los niños es el viernes 18 de diciembre. «Navidad en tu barrio» se instala desde las 16.30 en la plaza de Jesús Cautivo, en la Blanca Paloma, con hinchables, baile, pintacaras y fotomatón. El Ayuntamiento ha anunciado también la visita de Papá Noel.",
+    "## El martes 22, en la Blanca Paloma",
+    "La siguiente cita para los niños estaba prevista para el viernes 18 de diciembre, pero el Ayuntamiento la <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>ha aplazado al martes 22 por la lluvia</a>. «Navidad en tu barrio» se instala ese día desde las 16.30 en la plaza de Jesús Cautivo, en la Blanca Paloma, con hinchables, baile, pintacaras y fotomatón. El Ayuntamiento ha anunciado también la visita de Papá Noel.",
     "Es la segunda de las tres tardes de esta actividad, que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó el 10 de diciembre en El Lucero</a> con talleres y bailes. La última será el miércoles 23 en el parque Joaquín Herrera, en la Barriada Guadalquivir, a la misma hora.",
-    "## También el viernes acaba un plazo",
-    "Las familias que busquen actividades para las vacaciones tienen hasta ese mismo viernes 18 para preinscribirse en la <a href='#escuela-de-valores-navidad-2026-ninos-3-15-anos'>Escuela de Valores de Navidad</a>. Es gratuita, está dirigida a niños de 3 a 15 años y se celebrará por las mañanas en el CEPER Ribera del Guadalquivir, entre el 28 de diciembre y el 8 de enero.",
-    "<span class='howto'><b>La Nave de los Cuentos.</b> Miércoles 16 de diciembre, 18.00. Biblioteca Pública Municipal «Maestro Antonio Pineda», Coria del Río. Entrada libre hasta completar aforo. <b>Navidad en tu barrio.</b> Viernes 18 de diciembre, desde las 16.30. Plaza de Jesús Cautivo.</span>"
+    "## El viernes acaba un plazo",
+    "Las familias que busquen actividades para las vacaciones tienen hasta el viernes 18 de diciembre para preinscribirse en la <a href='#escuela-de-valores-navidad-2026-ninos-3-15-anos'>Escuela de Valores de Navidad</a>. Es gratuita, está dirigida a niños de 3 a 15 años y se celebrará por las mañanas en el CEPER Ribera del Guadalquivir, entre el 28 de diciembre y el 8 de enero.",
+    "<span class='howto'><b>La Nave de los Cuentos.</b> Miércoles 16 de diciembre, 18.00. Biblioteca Pública Municipal «Maestro Antonio Pineda», Coria del Río. Entrada libre hasta completar aforo. <b>Navidad en tu barrio.</b> Martes 22 de diciembre, desde las 16.30. Plaza de Jesús Cautivo.</span>"
    ],
    "seo": [
     "nave-de-los-cuentos-biblioteca-coria-16-diciembre",
@@ -1101,7 +1296,8 @@ window.EP = {
      "Navidad en tu barrio",
      "Blanca Paloma"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-17T23:05"
   },
   {
    "id": "coria-cf-alevin-femenino-subcampeon-torneo-pilas",
