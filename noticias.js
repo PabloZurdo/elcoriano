@@ -14,6 +14,13 @@ window.EP = {
   },
   {
    "cuando": "Hasta el 18 dic",
+   "que": "Solicitudes para los cursos gratuitos de Inserta2 (atención sociosanitaria, socorrismo y albañilería)",
+   "donde": "Centro Tecnológico (tel. 954 77 92 22)",
+   "noticia": "plazos-18-diciembre-inserta2-escuela-de-valores",
+   "hasta": "2026-12-18"
+  },
+  {
+   "cuando": "Hasta el 18 dic",
    "que": "Preinscripción en la Escuela de Valores de Navidad (niños de 3 a 15 años, gratuita)",
    "donde": "En línea (QR del cartel municipal)",
    "noticia": "escuela-de-valores-navidad-2026-ninos-3-15-anos",
@@ -163,7 +170,7 @@ window.EP = {
    "cuando": "26 a 28 dic",
    "que": "Primer Torneo de Navidad de minibasket del CB Coria (U12 masculino)",
    "donde": "Coria del Río",
-   "noticia": "cb-coria-torneo-navidad-u12-26-28-diciembre",
+   "noticia": "cb-coria-torneo-navidad-mini-el-palo-malaga",
    "hasta": "2026-12-28"
   },
   {
@@ -212,7 +219,7 @@ window.EP = {
    "cuando": "8 ene, 21.00",
    "que": "Igualá de costaleros de Jesús Cautivo",
    "donde": "Casa hermandad del Cautivo",
-   "noticia": "cautivo-iguala-ensayos-costaleros-2027",
+   "noticia": "cautivo-dulce-nombre-iguala-costaleros-2027",
    "hasta": "2027-01-08"
   },
   {
@@ -238,6 +245,181 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "plazos-18-diciembre-inserta2-escuela-de-valores",
+   "sec": "coria",
+   "kicker": "Último día",
+   "iso": "2026-12-18",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1852337602707258/",
+   "title": "Coria del Río cierra hoy el plazo de los cursos gratuitos de Inserta2 y de la Escuela de Valores de Navidad",
+   "sub": "La formación para desempleados tiene de 264 a 529 horas; en la escuela infantil tienen prioridad las familias en las que trabajan los dos progenitores",
+   "caption": "Alumnos en una clase de atención sociosanitaria del proyecto Inserta2-Coria del Río, en una imagen del vídeo municipal.",
+   "foto": "plazos-18-diciembre-inserta2-aula-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El viernes 18 de diciembre de 2026 termina el plazo para pedir plaza en los cursos gratuitos de Inserta2-Coria del Río para personas desempleadas.",
+    "Los cursos son de atención sociosanitaria (529 horas), socorrismo en instalaciones acuáticas (419) y operaciones básicas de albañilería (264).",
+    "El mismo día acaba la preinscripción en la Escuela de Valores de Navidad, gratuita y para niños de 3 a 15 años empadronados en el municipio.",
+    "Las bases de la Escuela de Valores no admiten solicitudes fuera de plazo."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río cierra este viernes 18 de diciembre de 2026 dos plazos de inscripción: el de los cursos gratuitos de Inserta2 para personas desempleadas y el de la Escuela de Valores de Navidad, para niños de 3 a 15 años. El Consistorio ha avisado en su perfil de Facebook de que en los cursos quedan «las últimas plazas».",
+    "## Cursos de 264 a 529 horas",
+    "Inserta2 ofrece dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales, una en horario de mañana y otra de tarde, de 529 horas cada una. El curso de socorrismo en instalaciones acuáticas es por la tarde y dura 419 horas. El de operaciones básicas de albañilería es por la mañana, con 264 horas.",
+    "El plazo acababa el 9 de diciembre y el Ayuntamiento <a href='#inserta2-septima-convocatoria-plazo-ampliado-18-diciembre'>lo amplió hasta hoy porque faltaban solicitudes</a>. El proyecto se financia con el Fondo Social Europeo Plus. La información se da en el Centro Tecnológico, por teléfono y por correo electrónico.",
+    "## Quién tiene prioridad en la Escuela de Valores",
+    "La preinscripción en la <a href='#escuela-de-valores-navidad-2026-ninos-3-15-anos'>Escuela de Valores</a> se hace por internet, con el código QR del cartel. Las bases exigen que el menor esté empadronado en Coria. Quedan exceptuados los menores en acogida o adopción y los hijos de víctimas de violencia de género. Estas mujeres tienen además prioridad sobre el resto, si aportan la documentación.",
+    "Después, el orden es este: familias en las que trabajan los dos progenitores o tutores, o el único que hay si es monoparental; familias en las que trabaja uno, y, si sobran plazas, aquellas en las que no trabaja ninguno. Los empates se resuelven por orden de llegada. La situación laboral se justifica con el encabezamiento de la nómina, la vida laboral o un certificado de empresa.",
+    "Enviar el formulario no garantiza la plaza. La empresa que gestiona el servicio contactará con las familias admitidas y les mandará por correo electrónico el documento de matrícula.",
+    "<span class='howto'><b>Inserta2.</b> Solicitudes hasta el viernes 18 de diciembre de 2026. Información: Centro Tecnológico, teléfonos 954 77 92 22 y 660 74 17 66, formacioncoriadelrio@gmail.com. <b>Escuela de Valores.</b> Preinscripción en línea hasta el mismo día, con el QR del <a href='https://www.facebook.com/photo/?fbid=1486463413616324'>cartel municipal</a>. Días: 28, 29 y 30 de diciembre y 4, 5, 7 y 8 de enero, de 9.00 a 14.00, con aula matinal desde las 8.00. Lugar: CEPER Ribera del Guadalquivir, calle Cervantes, 8.</span>"
+   ],
+   "seo": [
+    "inserta2-escuela-de-valores-coria-ultimo-dia-plazo",
+    "Inserta2 y Escuela de Valores: hoy acaba el plazo en Coria",
+    "Coria del Río cierra el 18 de diciembre la inscripción en los cursos gratuitos de Inserta2 para desempleados y en la Escuela de Valores de Navidad.",
+    [
+     "Inserta2",
+     "Escuela de Valores",
+     "formación para desempleados",
+     "atención sociosanitaria",
+     "Navidad 2026",
+     "Centro Tecnológico"
+    ]
+   ]
+  },
+  {
+   "id": "opaef-calendario-tributario-2027-coria-ibi-coche",
+   "sec": "economia",
+   "kicker": "Impuestos 2027",
+   "iso": "2026-12-18",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Diputación de Sevilla",
+   "fuente_url": "https://www.dipusevilla.es/comunicacion/noticias/El-OPAEF-aprueba-el-calendario-tributario-de-cobro-en-voluntaria-para-2027-ampliando-asi-seguridad-juridica-para-la-ciudadania/",
+   "title": "El OPAEF cobrará los recibos municipales de Coria del Río desde el 1 de abril y el 1 de septiembre de 2027",
+   "sub": "El organismo de la Diputación fija los periodos voluntarios, que en 2026 incluyeron el IBI en dos mitades y el impuesto de vehículos en primavera",
+   "caption": "Reunión del Consejo Rector del OPAEF que aprobó el calendario de cobro de 2027, en la sede de la Diputación de Sevilla.",
+   "foto": "opaef-calendario-2027-consejo-rector-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "El OPAEF cobrará los tributos semestrales y anuales de 2027 del 1 de abril al 8 de junio y del 1 de septiembre al 5 de noviembre.",
+    "El Ayuntamiento de Coria del Río tiene delegada en este organismo de la Diputación la recaudación del IBI, el IAE y el impuesto de vehículos, además de varias tasas.",
+    "En 2026, los vecinos de Coria pagaron el IBI urbano en dos mitades y el impuesto de vehículos en el primer periodo."
+   ],
+   "body": [
+    "El Organismo Provincial de Asistencia Económica y Fiscal (OPAEF) de la Diputación de Sevilla ha aprobado el calendario de 2027 para pagar los impuestos y tasas municipales que recauda, entre ellos los de Coria del Río. Los recibos semestrales y anuales se cobrarán en periodo voluntario del 1 de abril al 8 de junio y del 1 de septiembre al 5 de noviembre.",
+    "El acuerdo es del Consejo Rector del organismo, que preside Javier Fernández, presidente de la Diputación. Según la institución, publicar las fechas con antelación permite a los contribuyentes prever sus pagos.",
+    "## Qué se paga en cada periodo en Coria",
+    "El Ayuntamiento de Coria tiene delegada en el OPAEF la recaudación del impuesto sobre bienes inmuebles (IBI), el de actividades económicas (IAE) y el de vehículos. También la de varias tasas, como las de entrada de vehículos y quioscos. La basura solo entra en los inmuebles que no la pagan con el recibo del agua.",
+    "La Diputación no ha detallado todavía qué recibos se cobrarán en cada tramo de 2027 por municipios. En 2026, según los anuncios publicados en el Boletín Oficial de la Provincia (BOP), los vecinos de Coria pagaron en primavera la primera mitad del IBI urbano, el IBI rústico y el impuesto de vehículos. En otoño llegaron la segunda mitad del IBI urbano, el IAE y las tasas de vados, quioscos y basura.",
+    "## Otro calendario para los recibos trimestrales",
+    "Las tasas trimestrales o cuatrimestrales tienen cuatro periodos en 2027: del 7 de enero al 9 de marzo, del 1 de abril al 8 de junio, del 5 de julio al 7 de septiembre y del 5 de octubre al 9 de diciembre. Los anuncios de cobro de la primavera y el otoño de 2026 no recogían recibos de ese tipo en Coria.",
+    "## Si se pasa el plazo",
+    "Cuando acaba el periodo voluntario sin haber pagado, empieza el ejecutivo, con recargos del 5 %, el 10 % o el 20 %, intereses de demora y, en su caso, costas. Si la carta de pago que llega a casa indica una fecha límite posterior a la general, vale la de la carta. Quien no reciba el aviso puede pedir un duplicado en cualquier oficina del organismo.",
+    "<span class='howto'><b>Calendario de 2027.</b> Recibos semestrales y anuales: del 1 de abril al 8 de junio y del 1 de septiembre al 5 de noviembre. <b>Oficina del OPAEF en Coria del Río:</b> calle Panamá, 2, local 1; teléfono 900 70 01 00; oaccoria@dipusevilla.es. Trámites de 9.00 a 13.30; registro, hasta las 14.00. Pago y domiciliación en línea: opaef.es.</span>"
+   ],
+   "seo": [
+    "opaef-calendario-2027-ibi-vehiculos-coria-del-rio",
+    "IBI y coche en Coria del Río: fechas de pago de 2027",
+    "El OPAEF cobrará en 2027 los recibos municipales de Coria del Río del 1 de abril al 8 de junio y del 1 de septiembre al 5 de noviembre, como el IBI.",
+    [
+     "OPAEF",
+     "IBI",
+     "impuesto de vehículos",
+     "calendario tributario 2027",
+     "Diputación de Sevilla",
+     "tasas municipales"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-torneo-navidad-mini-el-palo-malaga",
+   "sec": "deportes",
+   "kicker": "Torneo de Navidad",
+   "iso": "2026-12-18",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Club Baloncesto Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1847407054056288&set=pcb.1847407104056283",
+   "title": "El Club Baloncesto El Palo, de Málaga, primer equipo confirmado en el Torneo de Navidad del CB Coria",
+   "sub": "La competición de minibasket reunirá a seis equipos sub-12 masculinos en Coria del Río del 26 al 28 de diciembre",
+   "caption": "El equipo U12 del Club Baloncesto El Palo, de Málaga, en la imagen con la que el CB Coria ha anunciado su participación.",
+   "foto": "cb-coria-torneo-navidad-el-palo-u12-of.jpg",
+   "fotocredito": "Facebook del Club Baloncesto Coria",
+   "claves": [
+    "El Club Baloncesto El Palo, de Málaga, es el primer participante confirmado del Torneo de Navidad de minibasket del CB Coria.",
+    "El torneo se juega en Coria del Río los días 26, 27 y 28 de diciembre de 2026, con seis equipos U12 masculinos.",
+    "El club lo organiza con el patrocinio del Ayuntamiento de Coria del Río."
+   ],
+   "body": [
+    "El Club Baloncesto El Palo, de Málaga, será uno de los seis equipos del Primer Torneo de Navidad de minibasket del Club Baloncesto Coria, que se juega en Coria del Río los días 26, 27 y 28 de diciembre de 2026. Es el primer participante que confirma el club coriano, que lo anunció el jueves 17 en su perfil de Facebook.",
+    "El conjunto malagueño viajará con su equipo U12, de jugadores menores de 12 años. El CB Coria ha publicado la foto del grupo y su lista, con 14 jugadores y tres entrenadores: Antonio García Aguilar, Alberto Gómez Montañez y Aurora Sola Millán.",
+    "## Cinco equipos por anunciar",
+    "El club <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>presentó el torneo a finales de noviembre</a> y el lunes 14 mostró el cartel oficial, que ya fijaba <a href='#cb-coria-infantil-invicto-gines-torneo-navidad-seis-equipos'>la participación de seis equipos</a> de categoría mini masculino. Los nombres de los demás irán saliendo en sus redes sociales. Los horarios y la pista de los partidos siguen pendientes.",
+    "El Ayuntamiento de Coria del Río colabora en la organización y figura como patrocinador. El torneo coincide el domingo 27 con <a href='#san-silvestre-coriana-2026'>la San Silvestre Coriana</a>, la carrera de cinco kilómetros por el Paseo Fluvial.",
+    "## Antes, el primer equipo",
+    "El CB Coria tiene otra cita en casa este sábado 19 de diciembre a las 20.00, cuando su equipo de Tercera FEB <a href='#cb-coria-ulb-la-linea-previa-19-diciembre-2026'>recibe a la ULB de La Línea</a> en el último partido del año. El club ha pedido a los aficionados que vayan con gorro de Papá Noel o jersey navideño y anima a llevar panderetas.",
+    "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12 mini masculino. Equipos: seis; confirmado, Club Baloncesto El Palo (Málaga). Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
+   ],
+   "seo": [
+    "cb-coria-torneo-navidad-minibasket-el-palo-malaga",
+    "CB Coria: El Palo de Málaga jugará el Torneo de Navidad",
+    "El Club Baloncesto El Palo, de Málaga, es el primer equipo confirmado del torneo de minibasket del CB Coria, del 26 al 28 de diciembre de 2026.",
+    [
+     "Club Baloncesto Coria",
+     "Club Baloncesto El Palo",
+     "minibasket",
+     "Torneo de Navidad",
+     "baloncesto base"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-calendarios-2027-equipos-venta",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-18",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1711597010367514/",
+   "title": "El Coria CF pone a la venta por tres euros los calendarios de 2027 con las fotos de todos sus equipos",
+   "sub": "Ya están en las oficinas del Estadio Guadalquivir y en enero llegarán a la sede del Fútbol Base Coria en El Cangilón",
+   "caption": "Calendarios de 2027 con las fotos de los equipos del Coria CF y del Fútbol Base Coria.",
+   "foto": "coria-cf-calendarios-2027-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "El Coria CF vende los calendarios de 2027 de todos sus equipos y de su filial, el Fútbol Base Coria.",
+    "Cuestan tres euros y están disponibles en las oficinas del Estadio Guadalquivir.",
+    "A partir de enero se podrán comprar también en la sede del Fútbol Base Coria, en El Cangilón."
+   ],
+   "body": [
+    "El Coria CF, de Coria del Río, ha puesto a la venta los calendarios de 2027 con las fotos de todos sus equipos y de los de su filial, el Fútbol Base Coria. Cuestan tres euros y ya se pueden comprar en las oficinas del Estadio Guadalquivir, según anunció el club el jueves 17 de diciembre de 2026 en su perfil de Facebook.",
+    "A partir de enero estarán también en la sede del Fútbol Base Coria, en El Cangilón. El club los propone como regalo de Navidad y Reyes.",
+    "En el vídeo del anuncio se ven los ejemplares ya impresos. Cada equipo tiene el suyo, con la foto de la plantilla, la categoría en la que juega y la temporada 2026-2027. La cantera del Coria CF y de su filial abarca desde prebenjamines hasta juveniles, con equipos femeninos, y el último fin de semana <a href='#coria-cf-cantera-resultados-11-13-diciembre-2026'>jugó trece partidos</a>.",
+    "El primer equipo se despide del año fuera de casa: el sábado 19 a las 18.00 <a href='#coria-cf-isla-cristina-previa-19-diciembre-2026'>visita al Isla Cristina</a> en la jornada 17 de la División de Honor. No vuelve al Estadio Guadalquivir hasta el domingo 3 de enero, ante el Inter de Sevilla.",
+    "<span class='howto'><b>Calendarios de 2027 del Coria CF y el Fútbol Base Coria.</b> Precio: 3 euros. Dónde: oficinas del Estadio Guadalquivir y, desde enero, sede del Fútbol Base Coria en El Cangilón. Contacto del club: 640 77 79 39 e info@coriacf.es.</span>"
+   ],
+   "seo": [
+    "coria-cf-calendarios-2027-equipos-cantera",
+    "Calendarios 2027 del Coria CF: precio y dónde comprarlos",
+    "El Coria CF vende por tres euros los calendarios de 2027 con las fotos de sus equipos y del Fútbol Base Coria en las oficinas del Estadio Guadalquivir.",
+    [
+     "Coria CF",
+     "Fútbol Base Coria",
+     "calendario 2027",
+     "Estadio Guadalquivir",
+     "El Cangilón"
+    ]
+   ]
+  },
   {
    "id": "lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026",
    "sec": "coria",
@@ -1647,7 +1829,7 @@ window.EP = {
     "La misa llega al final de la semana de la cuestación «Rocío de Esperanza. Ningún niño sin juguete». La hermandad tiene previsto salir con huchas y tamborileros este martes 15 y el miércoles 16 de diciembre desde las 18.00, después de la primera tarde, fijada para el lunes. El dinero se destina a <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>comprar juguetes para niños de familias con pocos recursos</a>.",
     "También se pueden entregar juguetes nuevos y no bélicos en la capilla. La campaña incluye una gran recogida el sábado 26 de diciembre en el mismo lugar.",
     "## Ayuda a la Brigada Nocturna",
-    "La corporación ha informado además de que el 8 de diciembre, festividad de la Inmaculada Concepción, acompañó y asistió a la Brigada Nocturna en una jornada que define como de «convivencia y compromiso». No es la única hermandad de Coria que colabora con ese grupo: la Soledad también <a href='#soledad-caridad-banco-alimentos-brigada-nocturna'>lo incluye entre las acciones de su área de caridad</a>.",
+    "La corporación ha informado además de que el 8 de diciembre, festividad de la Inmaculada Concepción, acompañó y asistió a la Brigada Nocturna en una jornada que define como de «convivencia y compromiso». No es la única hermandad de Coria que colabora con ese grupo: la Soledad también lo incluye entre las acciones de su área de caridad.",
     "La hermandad ha avisado asimismo de que su lotería de Navidad está a punto de agotarse. El sorteo se celebra el 22 de diciembre.",
     "<span class='howto'><b>Misa de Navidad y Hermandad del Rocío.</b> Viernes 18 de diciembre de 2026, 20.30, capilla de la hermandad, plaza de Nuestra Señora del Rocío (Coria del Río). Predica Antonio Santos Moreno. <b>Rocío de Esperanza:</b> cuestación el 15 y el 16 de diciembre desde las 18.00; gran recogida de juguetes el sábado 26 en la capilla.</span>"
    ],
@@ -2416,7 +2598,7 @@ window.EP = {
     "## El vínculo con el Carmelo",
     "San Juan de la Cruz fundó junto a Santa Teresa de Jesús la rama de los Carmelitas Descalzos. La hermandad coriana, cuya titular mariana es Nuestra Señora del Carmen, recuerda en su convocatoria que está hermanada con esa orden desde sus orígenes. Sus escritos, añade la corporación, siguen siendo una referencia para la oración. La publicación cita la frase del santo «En el atardecer de la vida nos examinarán del amor».",
     "Una reliquia ex ossibus es un fragmento de hueso del santo, la categoría que la Iglesia considera de primer grado. La hermandad no detalla en su publicación desde cuándo la posee.",
-    "El culto llega en un mes intenso para el Gran Poder. La hermandad ya ha anunciado que <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal 2027</a>. En noviembre cerró sus cultos de difuntos con una <a href='#gran-poder-requiem-difuntos-2026'>misa de réquiem por sus hermanos fallecidos</a> en la misma capilla.",
+    "El culto llega en un mes intenso para el Gran Poder. La hermandad ya ha anunciado que <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal 2027</a>. En noviembre cerró sus cultos de difuntos con una misa de réquiem por sus hermanos fallecidos en la misma capilla.",
     "<span class='howto'>Cultos de San Juan de la Cruz en el Gran Poder: lunes 14 de diciembre. Exposición de la reliquia, de 19.00 a 20.00; misa, a las 20.00; veneración, al terminar la misa. Lugar: capilla de la hermandad, parroquia de Santa María de la Estrella.</span>"
    ],
    "seo": [
@@ -3241,7 +3423,7 @@ window.EP = {
     "Su trayectoria sale además del municipio. En Sevilla ha sido costalero de Nuestra Señora del Rosario, de la Hermandad de Monte-Sión, y de Nuestra Señora del Socorro, de la Hermandad del Amor. La hermandad añade que formará parte de la cuadrilla fundacional de Nuestra Señora de la Salud, de la Hermandad del Santo Ángel.",
     "## Nueva Junta de Gobierno",
     "El anuncio llega una semana después de que la nueva Junta de Gobierno del Gran Poder jurara sus cargos. La ceremonia se celebró el <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>sábado 28 de noviembre</a> y abrió el mandato 2026-2030, según ha recordado la propia hermandad en sus redes.",
-    "Otras cofradías de Coria también preparan ya la Cuaresma. El Cautivo, donde Sosa ha sido costalero hasta este año, ha fijado el <a href='#cautivo-iguala-ensayos-costaleros-2027'>calendario de igualá y ensayos de sus cuadrillas</a> para 2027.",
+    "Otras cofradías de Coria también preparan ya la Cuaresma. El Cautivo, donde Sosa ha sido costalero hasta este año, ha fijado el calendario de igualá y ensayos de sus cuadrillas para 2027.",
     "<span class='howto'><b>Crónicas de Faja y Costal 2027.</b> Viernes de Dolores, 19 de marzo de 2027, en la casa hermandad del Gran Poder de Coria del Río. Protagonista: José Manuel Sosa Rodríguez. Hora: por confirmar.</span>"
    ],
    "seo": [
@@ -6033,7 +6215,7 @@ window.EP = {
    "body": [
     "La nueva Junta de Gobierno de la Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, jurará sus cargos y tomará posesión el sábado 28 de noviembre durante la misa de las 20.00, según ha anunciado la propia hermandad en su perfil de Facebook.",
     "La corporación ha invitado a todos sus hermanos a acompañar a los nuevos oficiales en el acto, con el que comienza formalmente el mandato del equipo que dirigirá la hermandad en los próximos años. La publicación no detalla la composición de la nueva junta ni quién ocupará el cargo de hermano mayor.",
-    "El Gran Poder cerró este mismo mes sus cultos de noviembre con la <a href='#gran-poder-requiem-difuntos-2026'>misa por sus hermanos difuntos</a>, celebrada el viernes 20 en la capilla de la hermandad.",
+    "El Gran Poder cerró este mismo mes sus cultos de noviembre con la misa por sus hermanos difuntos, celebrada el viernes 20 en la capilla de la hermandad.",
     "## San José fija el calendario de sus cuadrillas",
     "La Hermandad Sacramental de San José, que estrenó Junta de Gobierno el 13 de noviembre, ha hecho público en Facebook el calendario de igualás y ensayos de sus cuadrillas de costaleros para la Semana Santa de 2027.",
     "La cuadrilla de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, que sale el Sábado Santo, trabajará ya a las órdenes de su nuevo capataz, Álvaro Pastor Alés. La igualá será el viernes 11 de diciembre a las 21.00, y los ensayos, los sábados 30 de enero y 13 de febrero a las 16.30 y el sábado 13 de marzo a las 17.30.",
@@ -6172,7 +6354,7 @@ window.EP = {
     "La convocatoria parte del equipo de capataces de la Virgen, que encabeza Héctor García Autor, y mira a la próxima salida procesional de la hermandad el Lunes Santo, que en 2027 se celebra el 22 de marzo.",
     "## Cuatro ensayos, todos en lunes",
     "Tras la igualá, en la que los capataces miden a los costaleros y les asignan su sitio bajo las trabajaderas, la cuadrilla tiene previstos cuatro ensayos: los lunes 8 y 22 de febrero y los lunes 8 y 15 de marzo. Todas las citas son a las 21.00. El último ensayo queda a una semana justa del Lunes Santo.",
-    "El calendario de la Virgen se suma al que la hermandad ya había anunciado para el paso de su titular: los costaleros del Cautivo tienen <a href='#cautivo-iguala-ensayos-costaleros-2027'>su igualá el viernes 8 de enero</a> y tres ensayos en sábado, el 16 de enero, el 6 de febrero y el 13 de marzo. Así, las dos cuadrillas de la corporación ensayarán en días distintos de la semana.",
+    "El calendario de la Virgen se suma al que la hermandad ya había anunciado para el paso de su titular: los costaleros del Cautivo tienen su igualá el viernes 8 de enero y tres ensayos en sábado, el 16 de enero, el 6 de febrero y el 13 de marzo. Así, las dos cuadrillas de la corporación ensayarán en días distintos de la semana.",
     "La hermandad no ha detallado en su publicación el punto de salida ni el recorrido de los ensayos.",
     "<span class='howto'><b>Calendario de la cuadrilla del Dulce Nombre.</b> Igualá: lunes 25 de enero de 2027, 21.00, casa hermandad. Ensayos: lunes 8 y 22 de febrero y lunes 8 y 15 de marzo de 2027, a las 21.00. Lunes Santo: 22 de marzo de 2027.</span>"
    ],
@@ -6401,7 +6583,7 @@ window.EP = {
     "En su mensaje, la Soledad detalla ahora la trayectoria del distinguido: su entrega al taller de bordados de la hermandad y su labor como vestidor de Nuestra Señora de la Soledad Coronada. La corporación destaca también que ha transmitido a su familia la devoción a la Soledad.",
     "La hermandad presenta el reconocimiento como una muestra de gratitud por «tantos años de entrega y fidelidad» y traslada a Rasero su enhorabuena.",
     "## Semanas de actividad",
-    "La entrega cierra unas semanas de actividad para la hermandad del Barrio de la Soledad. A mediados de noviembre, su Diputación de Caridad colaboró en la Gran Recogida del Banco de Alimentos y <a href='#soledad-caridad-banco-alimentos-brigada-nocturna'>donó mantas y ropa de abrigo a La Brigada Nocturna</a>. La corporación ha recuperado además <a href='#soledad-restaura-caliz-plata'>un antiguo cáliz de plata</a>, que volvió a usar el 15 de noviembre en la Función Principal al Santísimo Cristo Yacente.",
+    "La entrega cierra unas semanas de actividad para la hermandad del Barrio de la Soledad. A mediados de noviembre, su Diputación de Caridad colaboró en la Gran Recogida del Banco de Alimentos y donó mantas y ropa de abrigo a La Brigada Nocturna. La corporación ha recuperado además <a href='#soledad-restaura-caliz-plata'>un antiguo cáliz de plata</a>, que volvió a usar el 15 de noviembre en la Función Principal al Santísimo Cristo Yacente.",
     "<span class='howto'><b>Hermandad de la Soledad.</b> Capilla de Nuestra Señora de la Soledad, Barrio de la Soledad, Coria del Río. La hermandad informa de sus actos en su perfil de Facebook.</span>"
    ],
    "seo": [
@@ -6440,7 +6622,7 @@ window.EP = {
    "body": [
     "El equipo infantil masculino XL del Club Baloncesto Coria, de Coria del Río, ha cerrado la primera fase de su competición con cinco victorias en cinco partidos, según ha publicado el club en su perfil de Facebook este lunes 23 de noviembre. No es el único equipo de la cantera que termina la fase sin perder.",
     "El mini femenino XL acaba también invicto, con cuatro victorias en cuatro partidos, y el club anima a sus jugadoras a «seguir trabajando». El infantil femenino, por su parte, ganó su partido del fin de semana ante Estepa y es segundo de su grupo al terminar la primera vuelta. El club no ha publicado los marcadores.",
-    "Hace una semana, la entidad ya había destacado que su infantil masculino <a href='#cb-coria-infantil-lider-invicto'>cerraba la primera vuelta líder y sin derrotas</a>. Entre los mayores, el N1 masculino <a href='#cb-coria-n1-masculino-gana-huelva'>ganó 91-45 al Huelva La Luz</a> el 15 de noviembre y es segundo de su grupo.",
+    "Hace una semana, la entidad ya había destacado que su infantil masculino cerraba la primera vuelta líder y sin derrotas. Entre los mayores, el N1 masculino <a href='#cb-coria-n1-masculino-gana-huelva'>ganó 91-45 al Huelva La Luz</a> el 15 de noviembre y es segundo de su grupo.",
     "El sénior masculino tenía programado para este lunes 23, a las 20.30, el partido ante el Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
     "## El Coria CF, a Montalbán",
     "En fútbol, el Coria CF, que el domingo 22 <a href='#coria-cf-empata-la-palma'>empató 0-0 con La Palma CF</a> en el Estadio Guadalquivir en un duelo de la parte alta de la tabla, visitará Montalbán en la próxima jornada, según ha anunciado el club. La entidad ha publicado también en sus redes los resultados de su cantera del fin de semana del 20 al 22 de noviembre.",
@@ -6635,7 +6817,7 @@ window.EP = {
     "El Coro Chico interpretó durante la celebración el himno al Cristo de la Salud. También tomó la palabra el hermano mayor Joaquín Carrabeo, que dedicó su intervención a los 25 años de la imagen en Coria.",
     "La Hermandad Sacramental de San José, que había anunciado su colaboración en el aniversario, organizaba después de la misa una convivencia en su nueva casa hermandad, abierta a la comunidad parroquial, como se recogió en la <a href='#borriquita-xxv-aniversario-cristo-salud'>previa de la efeméride</a>.",
     "## Una semana de cultos en Coria",
-    "El aniversario del Señor de la Salud cerró una semana con varias citas en las hermandades corianas. La Hermandad de la Estrella, patrona de Coria del Río, eligió nuevo hermano mayor a <a href='#estrella-martin-cano-hermano-mayor'>José Manuel Martín Cano</a>, y el Gran Poder celebró el viernes 20 su <a href='#gran-poder-requiem-difuntos-2026'>misa de réquiem por los hermanos difuntos</a>.",
+    "El aniversario del Señor de la Salud cerró una semana con varias citas en las hermandades corianas. La Hermandad de la Estrella, patrona de Coria del Río, eligió nuevo hermano mayor a <a href='#estrella-martin-cano-hermano-mayor'>José Manuel Martín Cano</a>, y el Gran Poder celebró el viernes 20 su misa de réquiem por los hermanos difuntos.",
     "La Borriquita felicitó además ese mismo domingo a las bandas y coros que acompañan a sus titulares con motivo de Santa Cecilia, patrona de los músicos, entre ellos el Coro Chico y la Banda Municipal de Música de Coria del Río.",
     "<span class='howto'><b>Dónde verlo.</b> La homilía del párroco, las palabras del hermano mayor y el himno interpretado por el Coro Chico pueden verse completos en el perfil de Facebook de Coriavisión.</span>"
    ],
@@ -7267,7 +7449,7 @@ window.EP = {
     "El cáliz llegó a la hermandad como una donación hace varios años, pero su estado de deterioro impedía usarlo en las celebraciones litúrgicas. Tras el proceso de restauración, la pieza recupera su función en el altar. La hermandad no ha detallado en su publicación quién se ha encargado del trabajo ni cuánto ha costado.",
     "En su mensaje, la corporación del Barrio de la Soledad presenta la intervención como una forma de poner en valor una pieza de su historia y de asegurar su conservación para que siga al servicio del culto. La hermandad ha acompañado el anuncio con imágenes del fotógrafo Pedro Sánchez.",
     "## Una semana de actos en la Soledad",
-    "La Función Principal del domingo 15, en la que se estrenó el cáliz, cerró los cultos al Cristo Yacente y la presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad. Ese mismo fin de semana, voluntarios de la corporación <a href='#soledad-caridad-banco-alimentos-brigada-nocturna'>colaboraron en la Gran Recogida del Banco de Alimentos</a> y su Diputación de Caridad entregó mantas y ropa de abrigo a La Brigada Nocturna.",
+    "La Función Principal del domingo 15, en la que se estrenó el cáliz, cerró los cultos al Cristo Yacente y la presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad. Ese mismo fin de semana, voluntarios de la corporación colaboraron en la Gran Recogida del Banco de Alimentos y su Diputación de Caridad entregó mantas y ropa de abrigo a La Brigada Nocturna.",
     "La próxima cita es el sábado 21 de noviembre, a las 12.00, en la capilla de Nuestra Señora de la Soledad, donde la hermandad <a href='#soledad-jarrillo-soleaero-2026-fernando-rasero'>entregará el V Jarrillo Soleaero a Fernando Rasero Pérez</a>. Después del acto, la casa hermandad quedará abierta para una convivencia con los asistentes.",
     "<span class='howto'><b>Próximo acto.</b> Entrega del V Jarrillo Soleaero: sábado 21 de noviembre de 2026, a las 12.00, en la capilla de Nuestra Señora de la Soledad (Coria del Río).</span>"
    ],
@@ -7722,7 +7904,7 @@ window.EP = {
     "La concesión la acordó la Junta de Gobierno reunida en cabildo de oficiales. Con este galardón, que llega a su quinta edición, la hermandad reconoce a hermanos con una trayectoria cofrade destacada y con dedicación a la corporación. En el caso de Rasero, la hermandad destaca su esfuerzo y su compromiso continuados.",
     "Al terminar la entrega, la casa hermandad quedará abierta para una convivencia con todos los asistentes.",
     "## Semanas de actividad en la Soledad",
-    "El reconocimiento llega en unas semanas de actividad para la hermandad del Barrio de la Soledad. El fin de semana del 14 y 15 de noviembre, hermanos, devotos y miembros del Grupo Joven participaron como voluntarios en la Gran Recogida del Banco de Alimentos de Sevilla, y su Diputación de Caridad <a href='#soledad-caridad-banco-alimentos-brigada-nocturna'>donó mantas y ropa de abrigo a La Brigada Nocturna</a> para repartir entre personas sin hogar.",
+    "El reconocimiento llega en unas semanas de actividad para la hermandad del Barrio de la Soledad. El fin de semana del 14 y 15 de noviembre, hermanos, devotos y miembros del Grupo Joven participaron como voluntarios en la Gran Recogida del Banco de Alimentos de Sevilla, y su Diputación de Caridad donó mantas y ropa de abrigo a La Brigada Nocturna para repartir entre personas sin hogar.",
     "Este miércoles 18 de noviembre, además, la casa hermandad acogió de 17.00 a 21.00 una campaña de donación de sangre.",
     "La hermandad no ha detallado en su anuncio la trayectoria de Fernando Rasero Pérez ni los cargos que ha ocupado en la corporación.",
     "<span class='howto'><b>V Jarrillo Soleaero.</b> Sábado 21 de noviembre, 12.00. Capilla de Nuestra Señora de la Soledad, Coria del Río. Después, convivencia en la casa hermandad, abierta a todos los asistentes.</span>"
@@ -7811,7 +7993,7 @@ window.EP = {
     "En la misma competición, el equipo femenino perdió ese domingo por 30-80 ante el CB Ciudad de Dos Hermanas.",
     "## Dos victorias del sénior masculino",
     "El sénior masculino cerró la semana con dos triunfos. El jueves 12 de noviembre ganó por 51-56 en la pista de Maristas Maxi y el sábado 14 se impuso por 97-44 al CD Colegio Claret. El club celebró además en sus redes una «nueva victoria» de su equipo de Tercera FEB, la tercera seguida según su mensaje, sin detallar el marcador.",
-    "La cantera también dejó resultados amplios. El junior masculino XL ganó 133-30 al Círculo Mercantil e Industrial; el cadete femenino XL, 103-15 a Transportes Hijos de González La Vega, y el cadete masculino XL, 96-37 al CB Ciudad de Dos Hermanas Blanco. El infantil masculino, como ya contó El Coriano, <a href='#cb-coria-infantil-lider-invicto'>cerró la primera vuelta líder e invicto</a>.",
+    "La cantera también dejó resultados amplios. El junior masculino XL ganó 133-30 al Círculo Mercantil e Industrial; el cadete femenino XL, 103-15 a Transportes Hijos de González La Vega, y el cadete masculino XL, 96-37 al CB Ciudad de Dos Hermanas Blanco. El infantil masculino, como ya contó El Coriano, cerró la primera vuelta líder e invicto.",
     "## Próximos partidos",
     "El N1 masculino visita el domingo 22 de noviembre, a las 12.30, al Real Círculo de Labradores en el CD Mar de Plata de Sevilla. El N1 femenino juega ese mismo día, a las 17.00, en el Pabellón Municipal de Gines ante el CD Gines Baloncesto.",
     "El sénior masculino tiene dos partidos seguidos: el domingo 22, a las 11.15, ante el Grupo Optik El Reverso CB en el pabellón del CD Bellavista, y el lunes 23, a las 20.30, recibe al Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
@@ -7860,7 +8042,7 @@ window.EP = {
     "La Hermandad de San José, que estrenó Junta de Gobierno y nombró nuevo capataz para el paso de la Piedad la semana pasada, presenta su colaboración en el aniversario como una forma de estrechar los lazos entre ambas corporaciones y la parroquia.",
     "## Agenda cofrade de la semana",
     "El aniversario cierra una semana con otras citas en las hermandades de Coria. La Hermandad de la Estrella, patrona de Coria del Río, celebra el jueves 19 de noviembre su cabildo general de elecciones, de 19.00 a 21.30, en la casa hermandad, según el aviso publicado en su web.",
-    "Al día siguiente, el viernes 20, la Hermandad del Gran Poder celebra a las 20.45 en su capilla la <a href='#gran-poder-requiem-difuntos-2026'>misa de réquiem por sus hermanos difuntos</a>.",
+    "Al día siguiente, el viernes 20, la Hermandad del Gran Poder celebra a las 20.45 en su capilla la misa de réquiem por sus hermanos difuntos.",
     "<span class='howto'><b>XXV aniversario del Cristo de la Salud.</b> Domingo 22 de noviembre, a las 12.00, misa en la Parroquia de San José de Coria del Río. Después, convivencia abierta a la comunidad parroquial en la casa hermandad de San José. Cabildo de elecciones de la Estrella: jueves 19, de 19.00 a 21.30, casa hermandad.</span>"
    ],
    "seo": [
@@ -7877,227 +8059,6 @@ window.EP = {
     ]
    ],
    "encuadre": "contain"
-  },
-  {
-   "id": "pgom-avance-territorio-ciudad",
-   "sec": "coria",
-   "kicker": "Plan General",
-   "iso": "2026-11-17",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1458011553128177",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río prevé recibir antes de fin de año el Avance del nuevo Plan General",
-   "sub": "La empresa redactora, Territorio y Ciudad, ha presentado el diagnóstico territorial y la planimetría que delimitará los tipos de suelo del término",
-   "caption": "Reunión de trabajo sobre el Avance del Plan General, en una imagen difundida por el Ayuntamiento.",
-   "foto": "pgom-avance-reunion-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río se reunió el martes 17 de noviembre de 2026 con Territorio y Ciudad, la empresa que redacta el nuevo Plan General de Ordenación Municipal (PGOM).",
-    "El equipo redactor presentó el diagnóstico territorial y la planimetría que servirá para delimitar los tipos de suelo del término municipal.",
-    "El objetivo es que la empresa presente la propuesta de Avance del PGOM antes de que termine 2026.",
-    "El gobierno municipal quiere llevar el Avance al Pleno y abrirlo después a sugerencias de los vecinos, aunque ese trámite no es obligatorio."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río se reunió el martes 17 de noviembre con Territorio y Ciudad, la empresa encargada de redactar el nuevo Plan General de Ordenación Municipal (PGOM), para revisar el estado de los trabajos. Según ha publicado el Ayuntamiento en su perfil de Facebook, el objetivo es que la empresa presente la propuesta de Avance del plan antes de que acabe el año.",
-    "El PGOM es el documento que ordena el suelo de todo el término municipal: dónde se puede construir, qué terrenos quedan protegidos y hacia dónde puede crecer el pueblo. Es la herramienta que fija las reglas del urbanismo coriano para los próximos años.",
-    "## Diagnóstico y áreas de oportunidad",
-    "En la reunión, el equipo redactor presentó el diagnóstico territorial y la planimetría ya elaborada. Ese trabajo permitirá delimitar las distintas tipologías de suelo conforme a la legislación vigente y a las normas urbanísticas aplicables, según la nota municipal.",
-    "Uno de los puntos centrales del documento será la identificación de las futuras zonas de expansión de Coria, lo que en la jerga urbanística se denominan áreas de oportunidad. Son los espacios en los que se estudiará cómo puede crecer la localidad de forma ordenada.",
-    "El Ayuntamiento señala que el término está condicionado por importantes espacios de protección ligados al dominio público del Guadalquivir y por factores climatológicos y naturales que, a su juicio, exigen cautela a la hora de definir los usos del suelo. La nota no detalla cuáles son esas áreas de oportunidad ni su superficie.",
-    "## Un Avance que irá al Pleno",
-    "El Avance es una fase previa del plan. Según el Ayuntamiento, este trámite no es preceptivo ni obligatorio, pero el gobierno municipal, que preside el alcalde Modesto González Márquez (Andalucía por Sí), plantea llevar el documento a aprobación en el Pleno.",
-    "Después, siempre según la nota municipal, el Avance se abriría al conocimiento de los vecinos para que puedan presentar sugerencias y aportaciones antes de que el plan siga su tramitación.",
-    "<span class='howto'><b>Próximo paso.</b> Presentación de la propuesta de Avance del PGOM por parte de Territorio y Ciudad, prevista antes de que termine 2026. El Ayuntamiento quiere llevarla al Pleno y abrir después un periodo de sugerencias de los vecinos, cuyas fechas aún no ha anunciado.</span>"
-   ],
-   "seo": [
-    "pgom-coria-del-rio-avance-territorio-ciudad",
-    "Plan General de Coria del Río: Avance antes de fin de año",
-    "El Ayuntamiento de Coria del Río revisa con Territorio y Ciudad el nuevo Plan General y prevé tener el Avance antes de fin de año para llevarlo al Pleno.",
-    [
-     "PGOM",
-     "Plan General de Ordenación Municipal",
-     "urbanismo",
-     "Territorio y Ciudad",
-     "Guadalquivir",
-     "Pleno"
-    ]
-   ]
-  },
-  {
-   "id": "soledad-caridad-banco-alimentos-brigada-nocturna",
-   "sec": "hermandades",
-   "kicker": "Caridad",
-   "iso": "2026-11-17",
-   "hora": "23:00",
-   "src": "Hermandad de la Soledad (Facebook)",
-   "fuente_url": "https://www.facebook.com/1568403328657029/posts/1569458778551484",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad de la Soledad de Coria del Río colabora en la Gran Recogida y dona mantas a La Brigada Nocturna",
-   "sub": "Hermanos, devotos y el Grupo Joven hicieron de voluntarios en los supermercados del pueblo el pasado fin de semana",
-   "caption": "Voluntarias de la Hermandad de la Soledad, con alimentos de la Gran Recogida en un supermercado de Coria.",
-   "foto": "soledad-caridad-banco-alimentos-brigada-nocturna-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Soledad",
-   "claves": [
-    "La Hermandad de la Soledad de Coria del Río participó el fin de semana del 14 y 15 de noviembre en la Gran Recogida del Banco de Alimentos de Sevilla.",
-    "Hermanos, devotos y miembros del Grupo Joven atendieron como voluntarios los supermercados de la localidad.",
-    "Su Diputación de Caridad recogió mantas y ropa de abrigo que ha donado a La Brigada Nocturna para su reparto entre personas sin hogar."
-   ],
-   "body": [
-    "La Hermandad de la Soledad de Coria del Río colaboró el pasado fin de semana con el Banco de Alimentos de Sevilla en su Gran Recogida de Alimentos, con voluntarios en los distintos supermercados de la localidad. Así lo ha publicado la hermandad en su perfil de Facebook este martes 17 de noviembre.",
-    "Según la corporación, participaron hermanos, devotos y miembros de su Grupo Joven, que se repartieron por los establecimientos para recoger los productos que donaban los clientes. La recogida está destinada a familias que atraviesan dificultades económicas. La hermandad no ha facilitado cuántos kilos se reunieron en Coria.",
-    "## Mantas para personas sin hogar",
-    "Además, la Diputación de Caridad de la Soledad ha organizado una campaña de recogida de mantas y ropa de abrigo. Todo lo reunido se ha entregado a La Brigada Nocturna, una entidad que reparte ayuda por la noche entre personas sin hogar y que se ha encargado de su distribución.",
-    "La hermandad ha agradecido en su publicación la participación de voluntarios y donantes.",
-    "La Soledad cerró también el domingo 15 de noviembre los cultos en honor al Santísimo Cristo Yacente con su Función Principal, que presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad, según ha difundido la propia corporación."
-   ],
-   "seo": [
-    "soledad-coria-gran-recogida-banco-alimentos-brigada-nocturna",
-    "La Soledad de Coria, con la Gran Recogida y los sin hogar",
-    "La Hermandad de la Soledad de Coria del Río fue voluntaria en la Gran Recogida del Banco de Alimentos y donó mantas y ropa de abrigo a La Brigada Nocturna.",
-    [
-     "Hermandad de la Soledad",
-     "Banco de Alimentos de Sevilla",
-     "Gran Recogida",
-     "La Brigada Nocturna",
-     "caridad",
-     "Grupo Joven"
-    ]
-   ]
-  },
-  {
-   "id": "cautivo-iguala-ensayos-costaleros-2027",
-   "sec": "hermandades",
-   "kicker": "Lunes Santo",
-   "iso": "2026-11-17",
-   "hora": "23:00",
-   "src": "Hermandad del Cautivo (Facebook)",
-   "fuente_url": "https://www.facebook.com/1602534325242911/posts/1603564091806601",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad del Cautivo de Coria del Río cita a sus costaleros a la igualá el 8 de enero",
-   "sub": "Los capataces de Nuestro Padre Jesús Cautivo fijan tres ensayos, el 16 de enero, el 6 de febrero y el 13 de marzo, de cara al Lunes Santo",
-   "caption": "Cartel de la igualá y los ensayos de la cuadrilla de costaleros de Nuestro Padre Jesús Cautivo.",
-   "foto": "cautivo-iguala-ensayos-costaleros-2027-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Cautivo",
-   "claves": [
-    "La Hermandad de Nuestro Padre Jesús Cautivo de Coria del Río celebrará la igualá de su cuadrilla de costaleros el viernes 8 de enero de 2027, a las 21.00, en la casa hermandad.",
-    "Los ensayos serán los sábados 16 de enero, 6 de febrero y 13 de marzo de 2027, a las 16.30.",
-    "La convocatoria es del equipo de capataces, de cara a la salida del Lunes Santo."
-   ],
-   "body": [
-    "La Hermandad de Nuestro Padre Jesús Cautivo de Coria del Río ha convocado la igualá de la cuadrilla de costaleros de su titular para el viernes 8 de enero de 2027, a las 21.00, en la casa hermandad. Así lo ha publicado la corporación en su perfil de Facebook, donde ha difundido también el calendario de ensayos.",
-    "La convocatoria la firma el equipo de capataces del Cautivo y mira a la próxima salida procesional de la hermandad, el Lunes Santo, que en 2027 cae el 22 de marzo.",
-    "## Tres ensayos antes de la Semana Santa",
-    "Tras la igualá, en la que los capataces miden a los costaleros y les asignan su sitio bajo el paso, la cuadrilla tiene previstos tres ensayos. Serán el sábado 16 de enero, el sábado 6 de febrero y el sábado 13 de marzo, todos a las 16.30.",
-    "El último ensayo queda a nueve días del Lunes Santo. La hermandad no ha detallado en su publicación el recorrido de los ensayos ni el punto de salida.",
-    "<span class='howto'><b>Calendario de la cuadrilla.</b> Igualá: viernes 8 de enero de 2027, 21.00, casa hermandad. Ensayos: sábados 16 de enero, 6 de febrero y 13 de marzo de 2027, a las 16.30.</span>"
-   ],
-   "seo": [
-    "cautivo-coria-iguala-ensayos-costaleros-lunes-santo",
-    "Cautivo de Coria: igualá de costaleros el 8 de enero",
-    "La Hermandad del Cautivo de Coria del Río cita a sus costaleros a la igualá el 8 de enero de 2027 y fija tres ensayos antes del Lunes Santo, 22 de marzo.",
-    [
-     "Hermandad del Cautivo",
-     "costaleros",
-     "igualá",
-     "Lunes Santo",
-     "Semana Santa 2027",
-     "capataces"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "gran-poder-requiem-difuntos-2026",
-   "sec": "hermandades",
-   "kicker": "Cultos de noviembre",
-   "iso": "2026-11-17",
-   "hora": "07:57",
-   "src": "Hermandad del Gran Poder (Facebook)",
-   "fuente_url": "https://www.facebook.com/1603774695120649/posts/1603799418451510",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad del Gran Poder de Coria del Río celebra el viernes 20 su misa por los hermanos difuntos",
-   "sub": "La Soledad celebró el domingo la función principal al Cristo Yacente, presidida por el párroco Antonio Santos Moreno.",
-   "caption": "Cartel de la misa de réquiem por los hermanos difuntos.",
-   "foto": "gran-poder-requiem-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Gran Poder",
-   "claves": [
-    "La Hermandad del Gran Poder celebra el viernes 20 de noviembre, a las 20.45, una misa por sus hermanos difuntos en su capilla.",
-    "La Hermandad de la Soledad celebró el domingo 15 de noviembre la función principal al Santísimo Cristo Yacente.",
-    "La Borriquita conmemora el domingo 22 de noviembre, a las 12.00, el XXV aniversario del Cristo de la Salud en la Parroquia de San José."
-   ],
-   "body": [
-    "La Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, celebrará el viernes 20 de noviembre, a las 20.45, una misa por el eterno descanso de sus hermanos difuntos en la capilla de la hermandad, según ha publicado la corporación en su perfil de Facebook.",
-    "La Junta de Gobierno pide a los hermanos que acudan al acto con la medalla de la hermandad, como disponen sus reglas. Las misas de réquiem por los hermanos fallecidos se concentran en noviembre, el mes que la Iglesia católica dedica a la memoria de los difuntos.",
-    "## La Soledad, con el Cristo Yacente",
-    "La Hermandad de la Soledad celebró el domingo 15 de noviembre la función principal de los cultos en honor al Santísimo Cristo Yacente, según ha contado la propia hermandad en sus redes sociales, donde ha publicado una crónica gráfica del acto firmada por el fotógrafo Pedro Sánchez.",
-    "La función la presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la Soledad. La hermandad ha agradecido en esa publicación la colaboración de quienes hicieron posible la celebración.",
-    "La Hermandad Sacramental de San José, por su parte, celebró su misa de réquiem el viernes 13 de noviembre. Al terminar, tomó posesión su nueva Junta de Gobierno, presidida por el hermano mayor José Gómez Alfaro, como contó El Coriano al informar del nombramiento del nuevo capataz de la Piedad.",
-    "## Aniversario del Señor de la Salud",
-    "El domingo 22 de noviembre, solemnidad de Cristo Rey, la Hermandad de la Borriquita se sumará a la misa parroquial de las 12.00 en la Parroquia de San José para conmemorar el XXV aniversario del Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén, su titular, según ha publicado la Hermandad Sacramental de San José en Facebook.",
-    "Tras la misa habrá una convivencia en la nueva casa hermandad de San José, abierta a toda la comunidad parroquial y compartida por las dos corporaciones.",
-    "<span class='howto'>Misa por los hermanos difuntos del Gran Poder: viernes 20 de noviembre, 20.45, capilla de la hermandad, con medalla. Misa por el XXV aniversario del Señor de la Salud (Borriquita): domingo 22 de noviembre, 12.00, Parroquia de San José, con convivencia posterior en la casa hermandad de San José.</span>"
-   ],
-   "seo": [
-    "gran-poder-coria-misa-difuntos-soledad-cristo-yacente",
-    "Gran Poder de Coria: misa por los difuntos el viernes 20",
-    "La Hermandad del Gran Poder de Coria del Río celebra el viernes 20 a las 20.45 su misa por los difuntos; la Soledad ya honró al Cristo Yacente.",
-    [
-     "Hermandad del Gran Poder",
-     "Hermandad de la Soledad",
-     "Cristo Yacente",
-     "Hermandad de la Borriquita",
-     "Parroquia de San José",
-     "Cultos"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "cb-coria-infantil-lider-invicto",
-   "sec": "deportes",
-   "kicker": "Baloncesto base",
-   "iso": "2026-11-17",
-   "hora": "07:57",
-   "src": "Club Baloncesto Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/1805624228234571/posts/1806152088181785",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El infantil masculino del Club Baloncesto Coria cierra la primera vuelta líder e invicto",
-   "sub": "El equipo Maxi masculino estrena la liga con victoria y otros cuatro equipos del club ganan el fin de semana.",
-   "caption": "El equipo infantil masculino del Club Baloncesto Coria.",
-   "foto": "cb-coria-infantil-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "claves": [
-    "El infantil masculino del Club Baloncesto Coria termina la primera vuelta como líder de su grupo y sin derrotas.",
-    "El Maxi masculino ganó su partido de la primera jornada de liga.",
-    "El Mini femenino XL, el infantil femenino XL, el preinfantil masculino XL y las infantiles que compiten en cadete también ganaron."
-   ],
-   "body": [
-    "El equipo infantil masculino del Club Baloncesto Coria, de Coria del Río, ha cerrado la primera vuelta de su competición como líder de grupo y sin conocer la derrota, tras ganar su partido del fin de semana del 14 y 15 de noviembre. Así lo ha publicado el club en su perfil de Facebook, donde ha repasado los resultados de sus equipos.",
-    "El club no ha detallado en sus publicaciones los rivales ni los marcadores de esos encuentros. Sí ha destacado del infantil masculino «el trabajo, la constancia y la ambición» de un grupo que, según la entidad, «sigue creciendo».",
-    "## Estreno con victoria del Maxi",
-    "El equipo Maxi masculino disputó la primera jornada de su liga y la cerró con su primera victoria de la temporada. El club lo ha resumido en sus redes como el «mejor estreno» posible.",
-    "Otros cuatro equipos del club ganaron el fin de semana: el Mini femenino XL, el infantil femenino XL, que según la entidad sigue «avanzando en la competición», el preinfantil masculino XL y las jugadoras infantiles que compiten en la categoría cadete, un escalón por encima de su edad.",
-    "En las categorías más pequeñas, el premini masculino se midió al CD Gines Baloncesto en un partido que el club califica de «partidazo», sin dar el resultado, y el premini femenino sigue, según la entidad, «disfrutando del baloncesto» y creciendo partido a partido.",
-    "El fútbol coriano también sumó el fin de semana: el Coria CF logró una victoria por 0-2 en La Rinconada y recibirá a La Palma CF el domingo 22 de noviembre a las 12.00 en el Estadio Guadalquivir, según ha anunciado el club en sus redes."
-   ],
-   "seo": [
-    "club-baloncesto-coria-infantil-lider-invicto",
-    "Club Baloncesto Coria: el infantil, líder e invicto",
-    "El infantil masculino del Club Baloncesto Coria cierra la primera vuelta líder e invicto y el Maxi masculino gana en su estreno liguero en Coria del Río.",
-    [
-     "Club Baloncesto Coria",
-     "Baloncesto",
-     "Deporte base",
-     "Coria CF",
-     "Cantera"
-    ]
-   ]
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
