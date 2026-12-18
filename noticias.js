@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -282,6 +282,54 @@ window.EP = {
      "Jornada Navideña",
      "lluvia",
      "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "coches-coria-del-rio-mitad-15-anos-parque-dgt-2026",
+   "sec": "coria",
+   "kicker": "Parque de coches",
+   "iso": "2026-12-18",
+   "hora": "04:45",
+   "src": "El Coriano",
+   "fuente_url": "https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-parque-de-vehiculos-mensual/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Más de la mitad de los coches de Coria del Río tiene 15 años o más, frente al 28,1 % de 2015",
+   "sub": "La edad media de los turismos sube a 15,8 años y solo el 7,4 % tiene menos de cuatro, según los datos de la DGT a 30 de septiembre de 2026",
+   "caption": "Gráfico con el porcentaje de turismos de 15 años o más domiciliados en Coria del Río desde 2015, según la Dirección General de Tráfico.",
+   "foto": "coches-coria-del-rio-mitad-15-anos-parque-dgt-2026-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "El 50,8 % de los turismos de Coria del Río tenía 15 años o más a 30 de septiembre de 2026, según los ficheros de la Dirección General de Tráfico; en 2015 era el 28,1 %.",
+    "La edad media es de 15,8 años, por encima de la provincia de Sevilla (15,2) y de Camas (15,1) y por debajo de San Juan de Aznalfarache (16,2).",
+    "Coria tiene 77 turismos eléctricos de batería, el 0,5 % del total.",
+    "Al cierre de 2025, 1.317 turismos de menos de 25 años no tenían la ITV en vigor."
+   ],
+   "body": [
+    "Coria del Río tenía 8.243 turismos de 15 años o más a 30 de septiembre de 2026, el 50,8 % de los 16.218 domiciliados en el municipio, según los datos de la Dirección General de Tráfico (DGT) que ha analizado El Coriano. A finales de 2015 eran 3.729, el 28,1 %.",
+    "La edad media de los turismos corianos es de 15,8 años, frente a los 12,8 de 2015. Los que han cumplido 20 años son 4.909, el 30,3 %, cuando hace algo más de una década eran el 11,6 %. En el otro extremo, los que tienen menos de cuatro años son 1.196, el 7,4 % del total.",
+    "El número de coches ha crecido al mismo tiempo. Coria tiene 2.958 turismos más que a finales de 2015, un 22,3 %. Ese aumento no ha rebajado la edad media, porque muchos vehículos antiguos siguen dados de alta.",
+    "## Más viejos que los de Camas y la provincia",
+    "En la provincia de Sevilla, el 47,9 % de los turismos tiene 15 años o más y la edad media es de 15,2 años. En Camas son el 48,6 %, con 15,1 años de media. San Juan de Aznalfarache supera a Coria: el 51,1 % y una media de 16,2 años.",
+    "El diésel mueve 9.887 turismos en Coria, el 61 %, por encima del 57,1 % de la provincia. La gasolina suma 5.272, el 32,5 %. Hay 784 híbridos sin enchufe, 121 híbridos enchufables y 77 eléctricos de batería. Estos últimos eran 52 un año antes y ahora representan el 0,5 % de los turismos, frente al 0,8 % provincial.",
+    "Uno de cada cinco turismos, 3.379, no tiene derecho a ningún distintivo ambiental de la DGT. Otros 5.594 llevan la etiqueta B, el 34,5 %.",
+    "## La ITV, cada año desde los diez",
+    "La antigüedad cuenta para la Inspección Técnica de Vehículos (ITV): los turismos de más de diez años deben pasarla cada año. En Coria han cumplido esa edad 11.192, el 69 %. Al cierre de 2025, 1.317 turismos de menos de 25 años no tenían la inspección en vigor, según las <a href='https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Datos-municipales-informacion-general-2025/'>fichas municipales de la DGT</a>. Eran el 9,2 % de los de esa edad, un porcentaje mayor que el de Camas (8,5 %) y menor que el de San Juan (10,3 %).",
+    "<span class='howto'><b>De dónde salen los datos.</b> DGT, <a href='https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-parque-de-vehiculos-mensual/'>microdatos mensuales del parque de vehículos</a> de septiembre de 2025 y de 2026, que son provisionales, y <a href='https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-parque-de-vehiculos-Anual/'>ficheros anuales</a> de 2015 a 2025 (a 31 de diciembre). <b>Método:</b> se cuentan los turismos domiciliados en el municipio que no están dados de baja, circulen o no. La edad se calcula desde la primera matriculación. La DGT excluye de su media los vehículos de 25 años o más; con ese criterio, la de Coria es de 13,5 años.</span>"
+   ],
+   "seo": [
+    "coches-coria-del-rio-antiguedad-parque-dgt-2026",
+    "Coches en Coria del Río: la mitad tiene 15 años o más",
+    "El 50,8 % de los turismos de Coria del Río tiene 15 años o más y la edad media llega a 15,8 años, según los datos de la DGT de septiembre de 2026.",
+    [
+     "parque de vehículos",
+     "Dirección General de Tráfico",
+     "antigüedad de los coches",
+     "ITV",
+     "Camas",
+     "San Juan de Aznalfarache"
     ]
    ]
   },
