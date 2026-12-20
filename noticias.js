@@ -6,55 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "20 dic, 12.30",
-   "que": "XXVIII Exaltación de la Navidad de la Soledad, a cargo de Daniel Aráez Córdoba, y zambomba en la plazoleta",
-   "donde": "Capilla de Nuestra Señora de la Soledad",
-   "noticia": "soledad-exaltacion-navidad-2026-daniel-araez-zambomba",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "20 dic, 12.00 a 14.00",
-   "que": "Cabalgata Benéfica de Navidad del Gran Poder",
-   "donde": "Salida de la casa hermandad (avenida de Andalucía)",
-   "noticia": "gran-poder-cabalgata-benefica-navidad-20-diciembre-2026",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "20 dic, 10.00 a 14.00",
-   "que": "Visitas gratuitas al «Real Fernando»",
-   "donde": "Embarcadero de Coria del Río",
-   "noticia": "real-fernando-atraca-coria-visitas-travesia-domingo-20-diciembre",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "20 dic, 14.00",
-   "que": "Travesía Coria-Sevilla en el «Real Fernando», con invitación (salida a las 14.50)",
-   "donde": "Embarcadero de Coria del Río",
-   "noticia": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "20 dic, 19.30",
-   "que": "XXVI Concierto de Navidad del Coro Santa María (entrada gratuita)",
-   "donde": "Parroquia de San José",
-   "noticia": "coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "20 dic, 10.45",
-   "que": "Presentación de los Reyes Magos",
-   "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "20 dic, 12.00",
-   "que": "Fútbol: Coria CF - Sevilla FC (Liga Nacional Juvenil)",
-   "donde": "Polideportivo Alcalde Fernando Suárez",
-   "noticia": "cantera-coria-cf-sevilla-fc-partidos-19-20-diciembre-2026",
-   "hasta": "2026-12-20"
-  },
-  {
    "cuando": "21 dic, 20.30",
    "que": "Misa de Navidad por los grupos auxiliares de la Soledad",
    "donde": "Capilla de Nuestra Señora de la Soledad",
@@ -238,6 +189,98 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon",
+   "sec": "cultura",
+   "kicker": "Reyes Magos",
+   "iso": "2026-12-20",
+   "hora": "23:01",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid02RVd34HA41WCqnGQyevx619nUviYwYbx2DMsZSmqgrDJq8KqY2PicB94KXGBaPyTtl",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Una alumna de 10 años del CEIP Andrés Martínez de León firma el cartel de la Cabalgata de Reyes de Coria del Río",
+   "sub": "Andrea Muñoz Almansa recibió un diploma y un cheque de 100 euros en material escolar durante la presentación de los Reyes Magos en Santa María de la Estrella",
+   "caption": "Los Reyes Magos de Coria del Río, sentados en el presbiterio de la parroquia de Santa María de la Estrella durante su presentación, el domingo 20 de diciembre de 2026.",
+   "foto": "reyes-magos-presentacion-estrella-cartel-cabalgata-2027-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "Los Reyes Magos de Coria del Río se presentaron el domingo 20 de diciembre de 2026 en la parroquia de Santa María de la Estrella.",
+    "En el mismo acto se dio a conocer el cartel de la Cabalgata de Reyes, obra de Andrea Muñoz Almansa, alumna de 10 años del CEIP Andrés Martínez de León.",
+    "La autora recibió un diploma y un cheque de 100 euros para material escolar en la papelería San José.",
+    "La Cabalgata sale el martes 5 de enero de 2027 desde el Ayuntamiento a las 18.00."
+   ],
+   "body": [
+    "Andrea Muñoz Almansa, alumna de 10 años del CEIP Andrés Martínez de León, es la autora del cartel de la Cabalgata de los Reyes Magos de Coria del Río de 2027. La obra se dio a conocer el domingo 20 de diciembre en la parroquia de Santa María de la Estrella, durante la presentación de Melchor, Gaspar y Baltasar, según ha publicado el Ayuntamiento en su perfil de Facebook.",
+    "El Ayuntamiento entregó a la autora un diploma y un cheque de 100 euros para canjear por material escolar en la papelería San José de Coria. La nota municipal no detalla cómo se eligió el dibujo ni cuántos trabajos optaban a ser la imagen de la Cabalgata.",
+    "## La presentación de los Reyes",
+    "El acto de este domingo abrió la cuenta atrás de la Cabalgata. El Ayuntamiento lo había <a href='#reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026'>convocado a las 10.45</a>, un cuarto de hora antes de lo que figuraba en el programa de Navidad. Las fotografías difundidas por el Consistorio muestran a los tres Reyes Magos en el presbiterio del templo, ante los bancos ocupados por familias con niños.",
+    "La publicación municipal no da a conocer quiénes encarnan este año a Melchor, Gaspar y Baltasar. El cartel de Andrea Muñoz será la imagen de los actos de Reyes de las próximas semanas.",
+    "## El recorrido del 5 de enero",
+    "Según el <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, los Reyes Magos llegarán el martes 5 de enero de 2027 a las 17.00 por el cruce de la barca y la Cabalgata saldrá del Ayuntamiento a las 18.00. El plazo para que los niños de 4 a 12 años se inscriban para desfilar en las carrozas sigue abierto en la Oficina de Turismo, como contó El Coriano al <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>abrirse la inscripción</a>.",
+    "Antes de esa fecha, la programación navideña de Coria mantiene esta semana el sorteo aplazado de «Navidad a todo Río», el lunes 21 a las 18.00 ante el Ayuntamiento, y las jornadas de «Navidad en tu barrio» de los días 22 y 23.",
+    "<span class='howto'>Cabalgata de los Reyes Magos de Coria del Río: martes 5 de enero de 2027. Llegada de los Reyes por el cruce de la barca a las 17.00 y salida desde el Ayuntamiento a las 18.00. Inscripción de niños de 4 a 12 años para las carrozas: Oficina de Turismo, de 9.00 a 14.00.</span>"
+   ],
+   "seo": [
+    "cartel-cabalgata-reyes-coria-2027-andrea-munoz",
+    "Cartel de la Cabalgata de Reyes de Coria del Río 2027",
+    "Andrea Muñoz, alumna de 10 años del CEIP Andrés Martínez de León, firma el cartel de la Cabalgata de Reyes 2027 de Coria del Río, presentado el domingo.",
+    [
+     "Cabalgata de Reyes",
+     "Reyes Magos",
+     "CEIP Andrés Martínez de León",
+     "Santa María de la Estrella",
+     "Navidad 2026",
+     "cartel"
+    ]
+   ]
+  },
+  {
+   "id": "soledad-exaltacion-navidad-daniel-araez-pronunciada-20-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Exaltación de la Navidad",
+   "iso": "2026-12-20",
+   "hora": "23:01",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=uQ6leH5NKuk&t=0",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Daniel Aráez dedica a la Virgen de la Soledad la XXVIII Exaltación de la Navidad de su hermandad en Coria del Río",
+   "sub": "El exaltador cerró su texto con un juego sobre las palabras de siete letras y terminó con villancicos y guitarras en la capilla",
+   "caption": "Daniel Aráez Córdoba, en el atril de la capilla de Nuestra Señora de la Soledad durante la XXVIII Exaltación de la Navidad, el 20 de diciembre de 2026.",
+   "foto": "soledad-exaltacion-navidad-daniel-araez-2026-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "Daniel Aráez Córdoba pronunció el domingo 20 de diciembre de 2026 la XXVIII Exaltación de la Navidad de la Hermandad de la Soledad de Coria del Río.",
+    "El acto se celebró en la capilla de Nuestra Señora de la Soledad, con la Virgen como eje del texto.",
+    "El exaltador enlazó palabras de siete letras, desde «Itálica» hasta «japonés», y terminó con un «he dicho» entre aplausos.",
+    "Tras la exaltación, un grupo con guitarras cantó villancicos en la capilla."
+   ],
+   "body": [
+    "El hermano Daniel Aráez Córdoba pronunció el domingo 20 de diciembre la XXVIII Exaltación de la Navidad de la Hermandad de la Soledad de Coria del Río, en la capilla de Nuestra Señora de la Soledad. El acto, convocado a las 12.30, abría la jornada navideña de la corporación, que tenía prevista después una zambomba en la plazoleta.",
+    "Las imágenes grabadas por El Coriano muestran al exaltador en un atril junto al altar, con la capilla adornada con flores de Pascua, y a sus espaldas el Cristo yacente. Frente a él se sentaron los asistentes y el grupo de músicos que acompañó el acto con guitarras.",
+    "## Siete letras",
+    "La parte final del texto se construyó sobre el número siete. Aráez enumeró palabras de siete letras ligadas a Sevilla, a la fe y a Coria: Itálica, Adriano y Trajano, marisma, romería, carreta, palmera, hermano o el gentilicio «japonés», en un guiño a la historia del municipio. El juego desembocaba en el nombre de la Virgen. «Si no me creen, pronuncien su nombre y cuenten las letras que tiene», dijo ante la imagen.",
+    "El exaltador recordó también que la devoción le viene de familia. Habló de un amor «adherido al corazón» de su apellido y de «la herencia» que le dejó su padre. En su repaso a la historia de la Soledad citó la ermita levantada en el Prado y la llegada de la embajada japonesa a Coria del Río en el siglo XVII.",
+    "## Un cierre en clave navideña",
+    "Aráez reconoció que el encargo era anunciar el nacimiento de Jesús y que la Virgen había acabado ocupando el centro de su texto. Lo resolvió en los últimos versos: «Que lo parió una coriana, la que alumbra nuestros días, y esa coriana eres tú, Soledad, Virgen mía». Terminó con un «he dicho» y la capilla respondió con aplausos.",
+    "Después, los músicos cantaron villancicos mientras el público acompañaba con palmas y panderetas.",
+    "El cartel de la cita, que El Coriano <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>adelantó el 11 de diciembre</a>, anunciaba que lo presentaría la hermana María Palma Suárez. La Soledad celebra el lunes 21 a las 20.30 la <a href='#soledad-misa-navidad-grupos-auxiliares-21-diciembre-2026'>misa de Navidad dedicada a sus grupos auxiliares</a>.",
+    "<span class='howto'>Próxima cita de la Hermandad de la Soledad: misa de Navidad por los grupos auxiliares, lunes 21 de diciembre, 20.30, capilla de Nuestra Señora de la Soledad. El Nacimiento monumental de la capilla puede visitarse de lunes a viernes.</span>"
+   ],
+   "seo": [
+    "exaltacion-navidad-soledad-coria-2026-daniel-araez",
+    "Exaltación de la Navidad de la Soledad de Coria: D. Aráez",
+    "Daniel Aráez Córdoba pronunció el 20 de diciembre la XXVIII Exaltación de la Navidad de la Hermandad de la Soledad de Coria del Río, centrada en la Virgen.",
+    [
+     "Hermandad de la Soledad",
+     "Exaltación de la Navidad",
+     "Daniel Aráez Córdoba",
+     "Virgen de la Soledad",
+     "Navidad 2026"
+    ]
+   ]
+  },
   {
    "id": "real-fernando-atraca-coria-visitas-travesia-domingo-20-diciembre",
    "sec": "rio",
