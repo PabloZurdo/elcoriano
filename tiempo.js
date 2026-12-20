@@ -1,7 +1,7 @@
 window.TIEMPO = {
  "fuente": "AEMET",
  "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/coria-del-rio-id41034",
- "elaborado": "2026-12-19T20:53:08",
+ "elaborado": "2026-12-20T06:33:10",
  "dias": [
   {
    "fecha": "2026-12-20",

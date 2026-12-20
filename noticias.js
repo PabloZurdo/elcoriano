@@ -6,13 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "Hasta el 20 dic",
-   "que": "Reserva del boletín cuaresmal de San José",
-   "donde": "secretario@sanjosecoria.org",
-   "noticia": "san-jose-renueva-vestidores-capataces",
-   "hasta": "2026-12-20"
-  },
-  {
    "cuando": "20 dic, 12.30",
    "que": "XXVIII Exaltación de la Navidad de la Soledad, a cargo de Daniel Aráez Córdoba, y zambomba en la plazoleta",
    "donde": "Capilla de Nuestra Señora de la Soledad",
@@ -193,6 +186,13 @@ window.EP = {
    "donde": "Cruce de la barca y Ayuntamiento",
    "noticia": "programacion-navidad-coria-2026",
    "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "6 ene 2027",
+   "que": "Sorteo de la Lotería del Niño; el Gran Poder juega el 88.193",
+   "donde": "Participaciones en comercios y bares de Coria",
+   "noticia": "gran-poder-loteria-nino-2027-numero-88193",
+   "hasta": "2027-01-06"
   },
   {
    "cuando": "Desde el 3 dic, 20 días hábiles",
@@ -785,6 +785,52 @@ window.EP = {
      "Misa de Navidad",
      "Santa María de la Estrella",
      "Hermandad de la Soledad"
+    ]
+   ]
+  },
+  {
+   "id": "gran-poder-loteria-nino-2027-numero-88193",
+   "sec": "hermandades",
+   "kicker": "Lotería del Niño",
+   "iso": "2026-12-20",
+   "hora": "08:04",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Gran Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1643329641165154&set=a.456239156540881",
+   "title": "El Gran Poder de Coria del Río vende participaciones del número 88.193 para la Lotería del Niño",
+   "sub": "Se compran a los miembros de la Junta de Gobierno y en comercios y bares del municipio; el sorteo es el 6 de enero",
+   "caption": "Cartel de la Hermandad del Gran Poder con el número que juega en el sorteo del Niño de 2027.",
+   "foto": "gran-poder-loteria-nino-2027-88193-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Gran Poder de Coria del Río juega el número 88.193 en la Lotería del Niño del 6 de enero de 2027.",
+    "Las participaciones las venden los miembros de la Junta de Gobierno y comercios y locales de hostelería de Coria.",
+    "Los premios caducan a los tres meses del sorteo."
+   ],
+   "body": [
+    "La Hermandad del Gran Poder de Coria del Río ha puesto a la venta participaciones del número 88.193 para el sorteo de la Lotería del Niño, que se celebra en Madrid el miércoles 6 de enero de 2027. Lo anunció la corporación el sábado 19 de diciembre en su perfil de Facebook.",
+    "Las participaciones se pueden comprar a los miembros de la Junta de Gobierno y en comercios y locales de hostelería del municipio. El anuncio no indica el precio de cada una, qué parte se juega ni la lista de establecimientos.",
+    "## Qué pasa si el número sale premiado",
+    "La hermandad recuerda que los premios caducan a los tres meses. Contados desde el día del sorteo, el plazo para cobrar termina a principios de abril.",
+    "También avisa de que se aplicará la normativa tributaria, en concreto la disposición adicional 33.ª de la Ley del Impuesto sobre la Renta. Esa norma deja libres de impuestos los primeros 40.000 euros de cada décimo premiado y grava con un 20 % lo que pase de esa cantidad.",
+    "Con las participaciones hay una diferencia práctica. El límite de 40.000 euros es por décimo, y no por persona: si varios juegan el mismo décimo, se reparten la parte exenta en proporción a lo que lleva cada uno.",
+    "## Las otras citas de la hermandad",
+    "El anuncio llega en la víspera de <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a>, que sale este domingo 20 de diciembre de 12.00 a 14.00 para recoger alimentos y donativos. Los alimentos son para el convento de las Hermanas de la Cruz, y el dinero, para la Fundación Onuva-Hogar Virgen de las Gracias. El miércoles 23, a las 20.45, la corporación celebra <a href='#gran-poder-misa-navidad-23-diciembre-2026'>su Misa de Navidad</a>.",
+    "No es la única hermandad de Coria que vende lotería en estas fechas. El Rocío avisó este mes, al convocar <a href='#rocio-coria-misa-navidad-hermandad-18-diciembre-2026'>su Misa de Navidad</a>, de que la suya para el sorteo del 22 de diciembre estaba a punto de agotarse.",
+    "<span class='howto'><b>Lotería del Niño del Gran Poder.</b> Número: 88.193. Sorteo: miércoles 6 de enero de 2027. Dónde se compra: miembros de la Junta de Gobierno y comercios y bares de Coria del Río. Caducidad de los premios: tres meses. Juego solo para mayores de 18 años.</span>"
+   ],
+   "seo": [
+    "loteria-nino-2027-gran-poder-coria-88193",
+    "Lotería del Niño del Gran Poder de Coria: el 88.193",
+    "La Hermandad del Gran Poder de Coria del Río juega el 88.193 en la Lotería del Niño del 6 de enero de 2027. Dónde se compran las participaciones.",
+    [
+     "Hermandad del Gran Poder",
+     "Lotería del Niño 2027",
+     "número 88.193",
+     "participaciones de lotería",
+     "comercio local"
     ]
    ]
   },
@@ -1740,7 +1786,7 @@ window.EP = {
     "El vestidor es la persona que coloca a la imagen la ropa, el manto, los encajes y las joyas, y que los cambia según el tiempo litúrgico y los cultos. En la Estrella, la decisión corresponde a la Junta de Gobierno.",
     "La Virgen de la Estrella fue coronada canónicamente en junio de 2025, durante el mandato de la junta anterior.",
     "## Otras hermandades con vestidor confirmado",
-    "La Estrella no es la única corporación coriana que ha decidido este otoño quién viste a sus imágenes. La Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó en noviembre a sus dos vestidores</a>, Leandro González Ruiz y Rafael López Tello, también con una junta recién llegada.",
+    "La Estrella no es la única corporación coriana que ha decidido este otoño quién viste a sus imágenes. La Hermandad de San José renovó en noviembre a sus dos vestidores, Leandro González Ruiz y Rafael López Tello, también con una junta recién llegada.",
     "En la Soledad, el vestidor de la Virgen, Fernando Rasero, <a href='#soledad-entrega-jarrillo-soleaero-fernando-rasero'>recibió en noviembre el V Jarrillo Soleaero</a>, el reconocimiento que entrega la hermandad, por esa labor y por su trabajo en el taller de bordados.",
     "<span class='howto'><b>Hermandad de la Estrella.</b> Sede: parroquia de Santa María de la Estrella, Coria del Río. Hermano mayor: José Manuel Martín Cano, desde el 12 de diciembre de 2026. Vestidor de la Virgen: Joaquín Gómez, ratificado el 14 de diciembre.</span>"
    ],
@@ -3453,7 +3499,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ha ampliado hasta el viernes 18 de diciembre de 2026 el plazo para pedir plaza en los itinerarios de inserción laboral de la séptima convocatoria del proyecto Inserta2-Coria del Río. El Boletín Oficial de la Provincia (BOP) de Sevilla publica este jueves, 10 de diciembre, el extracto de la ampliación, firmado por el alcalde, Modesto González Márquez, el 3 de diciembre.",
-    "El plazo se abrió el 17 de noviembre y debía cerrar el miércoles 9 de diciembre, como anunció el Ayuntamiento al <a href='#inserta2-inscripcion-cursos-desempleados-9-diciembre'>abrir la inscripción</a>. Según el anuncio, el número de solicitudes registradas es insuficiente para cubrir las plazas vacantes, lo que «compromete gravemente» los objetivos del proyecto.",
+    "El plazo se abrió el 17 de noviembre y debía cerrar el miércoles 9 de diciembre, como anunció el Ayuntamiento al abrir la inscripción. Según el anuncio, el número de solicitudes registradas es insuficiente para cubrir las plazas vacantes, lo que «compromete gravemente» los objetivos del proyecto.",
     "## Siete días hábiles más",
     "La Ley 39/2015 de Procedimiento Administrativo Común permite ampliar un plazo hasta la mitad de su duración. Como el plazo inicial era de 15 días hábiles, la prórroga máxima es de siete días hábiles, que van del 10 al 18 de diciembre. El Ayuntamiento justifica la ampliación por interés público y sostiene que no perjudica a terceros.",
     "## Qué cursos tienen plazas",
@@ -4982,7 +5028,7 @@ window.EP = {
     "## Lo ya presentado sigue valiendo",
     "El nuevo plazo es completo, no una prórroga del anterior. Las solicitudes presentadas, las tasas pagadas, la documentación aportada y las peticiones de exención o bonificación conservan su validez y no hay que repetirlas. Quien ya se inscribió puede, dentro del nuevo plazo, completar la solicitud, aportar más documentos y alegar o acreditar nuevos méritos.",
     "La resolución fija el último día del nuevo plazo como fecha de referencia para cumplir los requisitos, alegar y acreditar méritos y pagar la tasa o justificar la exención. El anuncio no da una fecha de cierre: los 20 días hábiles excluyen sábados, domingos y festivos, por lo que el plazo se prolonga más allá de las fiestas de Navidad.",
-    "El resto de las bases no cambia. Se publicaron en el BOP número 224, del 19 de noviembre, y <a href='#bolsa-auxiliar-ayuda-domicilio-coria-2026'>exigen el título de Graduado en ESO o equivalente</a> y una cualificación sociosanitaria, como el título de Técnico en Atención a Personas en Situación de Dependencia. No hay examen: la selección es un concurso de méritos de hasta 100 puntos, 70 por experiencia y 30 por formación. La tasa es de 30 euros, con exenciones y bonificaciones previstas en las bases. El proceso sigue tramitándose por urgencia.",
+    "El resto de las bases no cambia. Se publicaron en el BOP número 224, del 19 de noviembre, y exigen el título de Graduado en ESO o equivalente y una cualificación sociosanitaria, como el título de Técnico en Atención a Personas en Situación de Dependencia. No hay examen: la selección es un concurso de méritos de hasta 100 puntos, 70 por experiencia y 30 por formación. La tasa es de 30 euros, con exenciones y bonificaciones previstas en las bases. El proceso sigue tramitándose por urgencia.",
     "La bolsa servirá para contrataciones temporales en el servicio de ayuda a domicilio, el mismo para el que el Ayuntamiento <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>aprobó de forma inicial la creación de 130 plazas de auxiliar</a> en la plantilla municipal.",
     "<span class='howto'><b>Cómo inscribirse.</b> Plazo: 20 días hábiles desde el jueves 3 de diciembre de 2026. Requisitos: título de Graduado en ESO o equivalente y cualificación sociosanitaria. Tasa: 30 euros (hay exenciones y bonificaciones). Dónde: sede electrónica (sede.coriadelrio.es) o Registro del Ayuntamiento, calle Cervantes, 69; teléfono 954 77 00 50. Quien ya presentó la solicitud no tiene que repetirla. Expediente 2026/RHU_01/000551.</span>"
    ],
@@ -5027,7 +5073,7 @@ window.EP = {
     "La relación entre la cofradía y la formación ha durado diez años. La Junta de Gobierno explica que la decisión es «fruto de la reflexión» de sus miembros y que responde a «una nueva orientación en el acompañamiento musical» de sus titulares durante la salida procesional. La hermandad no ha dicho qué formación acompañará a la Piedad a partir de 2027.",
     "El comunicado agradece a los integrantes de De Profundis su trabajo en estos años y menciona en particular a su director, Sergio Asián Almanza. La hermandad añade que espera volver a contar con el grupo en futuros cultos de la corporación.",
     "## Un otoño de cambios en San José",
-    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad y <a href='#san-jose-renueva-vestidores-capataces'>renovó vestidores y capataces</a>. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia <a href='#san-jose-bendicion-virgen-refugio'>bendijo la nueva imagen de Nuestra Señora del Refugio</a>, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
+    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad y renovó vestidores y capataces. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia <a href='#san-jose-bendicion-virgen-refugio'>bendijo la nueva imagen de Nuestra Señora del Refugio</a>, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
     "## Cultos y convivencia en diciembre",
     "La hermandad ha publicado también su calendario de diciembre. Del viernes 11 al domingo 13 celebra el triduo en honor de María Santísima de Gracia y Esperanza, y el viernes 18, festividad de la Expectación del Parto de la Virgen, la función solemne y el besamanos. Predica en todos esos cultos el sacerdote José Iván Martín Pascual, hermano de la corporación. La convocatoria no detalla los horarios.",
     "El sábado 19 de diciembre, a partir de las 12.30, la plaza de San José acoge la XIV Jornada Navideña de la hermandad. El programa incluye churros con chocolate, una paella, servicio de ambigú, un coro de campanilleros, los Tamborileros de Coria y animación infantil. La hermandad organiza la jornada con la colaboración del Ayuntamiento de Coria del Río y la abre a hermanos y vecinos.",
@@ -5578,7 +5624,7 @@ window.EP = {
     "## Cómo se presentan reclamaciones",
     "Las personas interesadas pueden examinar el expediente (número 2026/RHU_01/000648) en la Unidad Administrativa de Recursos Humanos del Ayuntamiento, en horario de atención al público, y presentar reclamaciones ante el Pleno. El documento de exposición pública y su anexo también estarán en el tablón de anuncios de la sede electrónica municipal.",
     "Si en ese plazo no hay reclamaciones, la modificación quedará aprobada de forma definitiva sin más trámites. Si las hay, el Pleno tendrá un mes para resolverlas. Firma el anuncio, con fecha del 26 de noviembre, la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán.",
-    "El Servicio de Ayuda a Domicilio tiene abierta además una bolsa de empleo temporal. Sus <a href='#bolsa-auxiliar-ayuda-domicilio-coria-2026'>bases se publicaron el 19 de noviembre</a> y el plazo termina el jueves 3 de diciembre, aunque el Ayuntamiento ha anunciado que <a href='#bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion'>lo ampliará</a>.",
+    "El Servicio de Ayuda a Domicilio tiene abierta además una bolsa de empleo temporal. Sus bases se publicaron el 19 de noviembre y el plazo termina el jueves 3 de diciembre, aunque el Ayuntamiento ha anunciado que <a href='#bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion'>lo ampliará</a>.",
     "## Una arquitecta funcionaria de carrera",
     "El mismo boletín publica otro anuncio de Recursos Humanos de Coria. Por la resolución 3809/2026, del 4 de noviembre, el Ayuntamiento ha nombrado a Eva María Rebull Moreno funcionaria de carrera en la plaza de Arquitecta, del subgrupo A1, tras superar un concurso-oposición por turno libre. La plaza estaba incluida en la Oferta de Empleo Público de 2022. La nueva arquitecta municipal tiene un mes para tomar posesión desde que la resolución se publique en el tablón de la sede electrónica.",
     "<span class='howto'><b>Plantilla 2026: reclamaciones.</b> Plazo: 15 días hábiles desde el martes 1 de diciembre de 2026. Dónde consultar el expediente: Unidad de Recursos Humanos del Ayuntamiento de Coria del Río (calle Cervantes, 69), en horario de atención al público, y tablón de la sede electrónica (sede.coriadelrio.es). Las reclamaciones se dirigen al Pleno municipal.</span>"
@@ -6173,7 +6219,7 @@ window.EP = {
     "## Rosario por las calles del barrio",
     "La imagen saldrá a la calle el sábado 5 de diciembre. La hermandad anunció primero el rosario vespertino para el final de la misa de las 19.00 y, en su última publicación, lo sitúa a las 19.30, ya como rosario vespertino cantado por las calles del barrio de San José.",
     "El recorrido previsto parte de la plaza de San José y sigue por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz. Desde allí vuelve por Duero, la avenida Primero de Mayo, Padre Suárez Sosa, Pascual Márquez, Juan Belmonte y Montes Paquiro, para regresar a la plaza de San José.",
-    "La Hermandad de San José vive un mes de cambios: el 16 de noviembre nombró a Álvaro Pastor Alés capataz del paso de la Piedad y dos días después <a href='#san-jose-renueva-vestidores-capataces'>renovó a sus vestidores y a los capataces del palio y del Señor de la Paz</a>.",
+    "La Hermandad de San José vive un mes de cambios: el 16 de noviembre nombró a Álvaro Pastor Alés capataz del paso de la Piedad y dos días después renovó a sus vestidores y a los capataces del palio y del Señor de la Paz.",
     "Ese mismo sábado 5 de diciembre, a las 19.30, la Hermandad de la Estrella celebra en el altar mayor de la parroquia de Santa María de la Estrella una sabatina en honor de la patrona, con rosario y eucaristía presidida por el párroco, Antonio Santos Moreno, según ha anunciado en su perfil de Facebook.",
     "<span class='howto'>Nuestra Señora del Refugio: en el altar mayor de la parroquia de San José hasta el viernes 4 de diciembre. Rosario vespertino cantado: sábado 5 de diciembre, a las 19.30, tras la misa de las 19.00, con salida y llegada en la plaza de San José.</span>"
    ],
@@ -6300,7 +6346,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ampliará el plazo para inscribirse en la bolsa de empleo de auxiliares de ayuda a domicilio, que ahora termina el jueves 3 de diciembre. Lo ha adelantado la teniente de alcalde delegada de Recursos Humanos y Régimen Interior, Silvia Gracia Galán, en un vídeo que el Ayuntamiento publicó el jueves 26 de noviembre en su perfil de Facebook.",
-    "La delegada no ha concretado hasta qué día se prorrogará la inscripción. La bolsa se abrió el viernes 20 de noviembre, el día después de que sus bases salieran en el Boletín Oficial de la Provincia (BOP) de Sevilla, con un plazo de diez días hábiles, como <a href='#bolsa-auxiliar-ayuda-domicilio-coria-2026'>contó El Coriano al publicarse la convocatoria</a>.",
+    "La delegada no ha concretado hasta qué día se prorrogará la inscripción. La bolsa se abrió el viernes 20 de noviembre, el día después de que sus bases salieran en el Boletín Oficial de la Provincia (BOP) de Sevilla, con un plazo de diez días hábiles, como contó El Coriano al publicarse la convocatoria.",
     "## Quién tiene que inscribirse",
     "Gracia explica en el vídeo que figurar hoy en la bolsa de ayuda a domicilio no exime de apuntarse a la nueva. Según la delegada, las bolsas de empleo tienen caducidad y el Ayuntamiento solo contrata a personas que están en la bolsa actualizada. Puede inscribirse cualquier vecino o vecina que tenga la titulación que piden las bases.",
     "Esas bases exigen el título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente y una cualificación del ámbito sociosanitario, como el título de Técnico en Atención a Personas en Situación de Dependencia o un certificado de profesionalidad de atención sociosanitaria. No hay examen: la selección es un concurso de méritos con un máximo de 100 puntos, 70 por experiencia y 30 por formación.",
@@ -6766,7 +6812,7 @@ window.EP = {
     "Las mujeres son 1.458 de los 2.385 parados, el 61,1 %; los hombres, 927. En el último año el paro femenino ha bajado en 221 personas y el masculino en 64. Los mayores de 45 años suman 1.277 parados, el 53,5 % del total, 190 menos que hace un año. Los menores de 25 son 220, cuatro más que en octubre de 2025.",
     "Por sectores, los servicios concentran 1.657 parados, el 69,5 %. Les siguen la construcción, con 210; la industria, con 150, y la agricultura, con 144. Otras 224 personas buscan su primer empleo. Todos los sectores tienen menos parados que hace un año.",
     "El paro registrado cuenta a las personas inscritas como demandantes de empleo sin trabajo en los servicios públicos de empleo. No es la tasa de paro de la Encuesta de Población Activa (EPA), que se calcula por encuesta y no se publica por municipios. Esta información no incluye la afiliación a la Seguridad Social por municipio. Los ficheros abiertos del SEPE no traen los meses de mayo a diciembre de 2013 ni diciembre de 2020.",
-    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de paro registrado por municipios, octubre de 2026, con la serie desde 2006. Los datos de noviembre por municipios se publicarán en diciembre. Hay plazas abiertas hasta el 9 de diciembre en los <a href='#inserta2-inscripcion-cursos-desempleados-9-diciembre'>cursos de Inserta2 para personas desempleadas</a>.</span>"
+    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de paro registrado por municipios, octubre de 2026, con la serie desde 2006. Los datos de noviembre por municipios se publicarán en diciembre. Hay plazas abiertas hasta el 9 de diciembre en los cursos de Inserta2 para personas desempleadas.</span>"
    ],
    "seo": [
     "paro-coria-del-rio-octubre-2026-sepe",
@@ -7496,7 +7542,7 @@ window.EP = {
     "## Avisos de los vecinos",
     "Las imágenes difundidas por el Consistorio muestran a un operario con equipo de protección tratando el arbolado de una zona verde.",
     "El Ayuntamiento no ha detallado en qué calles o zonas se ha actuado ni cuántos avisos ha recibido. Sí asegura que seguirá atendiendo las necesidades de los vecinos.",
-    "Las actuaciones se suman a otros trabajos municipales de mantenimiento del espacio público de las últimas semanas, como la <a href='#retirada-escombros-alhambra-virgen-salud'>retirada de escombros entre las calles Alhambra y Virgen de la Salud</a>.",
+    "Las actuaciones se suman a otros trabajos municipales de mantenimiento del espacio público de las últimas semanas, como la retirada de escombros entre las calles Alhambra y Virgen de la Salud.",
     "<span class='howto'><b>Cómo avisar.</b> Los vecinos que detecten avisperos o una presencia anómala de avispas pueden comunicarlo al Ayuntamiento de Coria del Río a través de la aplicación Línea Verde o de la Delegación de Medio Ambiente. Teléfono del Ayuntamiento: 954 77 00 50.</span>"
    ],
    "seo": [
@@ -7811,7 +7857,7 @@ window.EP = {
     "La Hermandad de San José ha felicitado públicamente a Martín Cano porque forma parte de su Junta de Gobierno, en la que ocupa el cargo de secretario primero. Según su publicación, del viernes 20, seguirá desempeñando esa responsabilidad en la corporación de la Parroquia de San José a la vez que asume la dirección de la hermandad de la patrona.",
     "## Una sola candidatura",
     "La elección no tuvo competencia. La Hermandad de la Estrella informó en su perfil de Facebook el miércoles 18, una vez cerrado el plazo de presentación, de que solo se había registrado una candidatura, la encabezada por Martín Cano. En ese comunicado la hermandad precisó que la lista estaba pendiente de la aprobación de la autoridad eclesiástica y convocó el cabildo para el jueves 19, de 19.00 a 21.30, en la casa hermandad.",
-    "El cabildo, que El Coriano incluyó el miércoles en su agenda cofrade, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó el miércoles a sus vestidores y a dos de sus capataces</a>, días después de nombrar a un nuevo capataz para el paso de la Piedad.",
+    "El cabildo, que El Coriano incluyó el miércoles en su agenda cofrade, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José renovó el miércoles a sus vestidores y a dos de sus capataces, días después de nombrar a un nuevo capataz para el paso de la Piedad.",
     "La Hermandad de la Estrella no había detallado en sus redes, a primera hora del sábado 21, el resultado de la votación ni la composición completa de la nueva junta de gobierno.",
     "## Agradecimiento del nuevo hermano mayor",
     "Martín Cano ha respondido a la felicitación en la misma publicación de la Hermandad de San José. «Me siento profundamente agradecido por tantas palabras de afecto y buenos deseos», escribió el nuevo hermano mayor, que dio las gracias a la corporación y a quienes le han hecho llegar su enhorabuena."
@@ -7858,7 +7904,7 @@ window.EP = {
     "Según la propia cadena, nueve de cada diez productos que vende son de marca propia y ocho de cada diez proceden de proveedores nacionales. La empresa atribuye a ese modelo un ahorro para las familias de más de 2.400 euros al año en la cesta de la compra, una cifra que es su estimación comercial.",
     "## La cadena en la provincia",
     "Con la tienda de Coria, Aldi suma cerca de 30 supermercados en la provincia de Sevilla, donde trabajan más de 600 personas, según la compañía. En Andalucía supera los 115 establecimientos y los 1.700 empleados, contando sus oficinas centrales y la plataforma logística que tiene en Dos Hermanas. Andalucía es la comunidad autónoma con más tiendas de la marca en España, a la que llegó en 2002.",
-    "La apertura se produce en una semana de noticias de empleo en el municipio. El Ayuntamiento mantiene abierta hasta el 9 de diciembre la <a href='#inserta2-inscripcion-cursos-desempleados-9-diciembre'>inscripción en los cursos de Inserta2</a> para personas desempleadas y ha publicado en el Boletín Oficial de la Provincia las bases de una <a href='#bolsa-auxiliar-ayuda-domicilio-coria-2026'>bolsa de empleo de auxiliares de ayuda a domicilio</a>.",
+    "La apertura se produce en una semana de noticias de empleo en el municipio. El Ayuntamiento mantiene abierta hasta el 9 de diciembre la inscripción en los cursos de Inserta2 para personas desempleadas y ha publicado en el Boletín Oficial de la Provincia las bases de una bolsa de empleo de auxiliares de ayuda a domicilio.",
     "<span class='howto'><b>Nuevo Aldi de Coria del Río.</b> Continuación de la calle Córdoba, s/n. Abre desde el viernes 20 de noviembre de 2026, de lunes a sábado, de 9.00 a 21.30. Aparcamiento de 78 plazas.</span>"
    ],
    "seo": [
@@ -7995,7 +8041,7 @@ window.EP = {
     "Los propios alumnos reconocieron que el problema empieza dentro del instituto, donde también se recoge mucha basura del suelo pese a que hay papeleras. «Las papeleras no están de decoración, están para tirar las cosas», resumió uno de ellos, que pidió al resto de compañeros del Rodrigo Caro que colaboren porque los residuos acaban en las pistas donde se dan las clases de Educación Física.",
     "## Presencia municipal",
     "El Ayuntamiento ha difundido la jornada en su perfil de Facebook. Según su publicación, en ella participaron el alcalde, Modesto González, y los delegados María José Cantón, Silvia Gracia, Juan Manuel Cordero y Teresa Estévez, que recogieron con los jóvenes «decenas de bolsas de basura» de la ribera. El Ayuntamiento atribuye la suciedad del río a la basura que se arroja en ese espacio y defiende la concienciación como herramienta contra el incivismo.",
-    "La actividad coincide con otras actuaciones municipales contra los vertidos, como la <a href='#retirada-escombros-alhambra-virgen-salud'>retirada de escombros entre las calles Alhambra y Virgen de la Salud</a> de esta misma semana y la creación de las Patrullas Verdes de vecinos.",
+    "La actividad coincide con otras actuaciones municipales contra los vertidos, como la retirada de escombros entre las calles Alhambra y Virgen de la Salud de esta misma semana y la creación de las Patrullas Verdes de vecinos.",
     "<span class='howto'>El reportaje completo de la jornada se puede ver en el canal de YouTube de Coriavisión. Para deshacerse de muebles y enseres sin dejarlos en la calle, el Ayuntamiento ofrece recogida gratuita a domicilio en el 955 891 091.</span>"
    ],
    "seo": [
@@ -8055,190 +8101,6 @@ window.EP = {
      "Barrio de la Soledad"
     ]
    ]
-  },
-  {
-   "id": "bolsa-auxiliar-ayuda-domicilio-coria-2026",
-   "sec": "economia",
-   "kicker": "Bolsa de empleo",
-   "iso": "2026-11-19",
-   "hora": "23:00",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795046436467-final-747bb4ce.pdf",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río abre una bolsa de empleo de auxiliares de ayuda a domicilio",
-   "sub": "Las solicitudes se presentan en diez días hábiles desde el 20 de noviembre y la selección es por concurso de méritos, sin examen.",
-   "caption": "Gráfico con los datos principales de la bolsa de Auxiliar del Servicio de Ayuda a Domicilio.",
-   "foto": "bolsa-auxiliar-ayuda-domicilio-coria-2026-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Coria del Río crea una bolsa para contratar de forma temporal a auxiliares del Servicio de Ayuda a Domicilio, según las bases publicadas el 19 de noviembre en el BOP de Sevilla.",
-    "El plazo de solicitud es de diez días hábiles a contar desde el 20 de noviembre.",
-    "Se exige el título de ESO o equivalente y una cualificación sociosanitaria, y la tasa es de 30 euros.",
-    "La selección es por concurso: hasta 70 puntos por experiencia y 30 por formación."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha convocado una bolsa de trabajo para contratar como personal laboral temporal a auxiliares del Servicio de Ayuda a Domicilio. Las bases se publicaron el jueves 19 de noviembre en el Boletín Oficial de la Provincia (BOP) de Sevilla, y el plazo para presentar solicitudes es de diez días hábiles desde el día siguiente.",
-    "La bolsa servirá para cubrir necesidades temporales del servicio, como sustituciones o vacantes mientras se resuelve un proceso de selección. Las plazas son de categoría C2. Las bases dejan claro que no es una vía para ocupar puestos definitivos y que figurar en ella no da derecho por sí mismo a un contrato. La jornada y el salario se remiten al convenio colectivo del personal laboral del Ayuntamiento.",
-    "## Requisitos",
-    "Las personas aspirantes deben tener al menos 16 años, el título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente y una cualificación profesional del ámbito sociosanitario. Valen, entre otros, los títulos de Técnico en Cuidados Auxiliares de Enfermería o de Técnico en Atención a Personas en Situación de Dependencia, los certificados de profesionalidad de atención sociosanitaria a personas en el domicilio o en instituciones y la habilitación excepcional o provisional que concede la Junta de Andalucía. Las bases no admiten sustituir el título por experiencia.",
-    "## Cómo se puntúa",
-    "No hay examen. La selección es un concurso de méritos con un máximo de 100 puntos. La experiencia suma hasta 70: 0,50 puntos por mes completo como auxiliar de ayuda a domicilio en una administración pública, 0,30 en otras entidades del sector público, 0,20 en empresas privadas y 0,15 en puestos de funciones parecidas, como gerocultor o auxiliar de enfermería. La formación suma hasta 30 puntos, según la duración de cada curso; los de menos de 25 horas no cuentan.",
-    "La tasa es de 30 euros. Están exentas, entre otras, las personas demandantes de empleo que cumplan los requisitos de la ordenanza fiscal y las que tengan una discapacidad igual o superior al 33 %. Las familias numerosas de categoría general pagan la mitad, 15 euros, y las de categoría especial no pagan.",
-    "Firma la resolución, del 16 de noviembre, la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán. Las listas de admitidos y de puntuaciones se publicarán en el tablón de la sede electrónica municipal, con cinco días hábiles para reclamar.",
-    "<span class='howto'><b>Cómo presentarse.</b> Solicitud (anexo I) y autobaremación (anexo II) dirigidas al alcalde, con la titulación, los méritos y el justificante de la tasa. En el Registro General del Ayuntamiento (calle Cervantes, 69), en la sede electrónica (sede.coriadelrio.es) o por los medios de la Ley 39/2015. Plazo: diez días hábiles desde el 20 de noviembre; si no hay días inhábiles intermedios, termina el jueves 3 de diciembre. Tasa: 30 euros por transferencia, con el concepto «TASA BOLSA SAD 2026», el DNI o NIE y el nombre.</span>"
-   ],
-   "seo": [
-    "bolsa-auxiliar-ayuda-domicilio-coria-del-rio",
-    "Bolsa de ayuda a domicilio en Coria del Río: requisitos",
-    "El Ayuntamiento de Coria del Río abre una bolsa de auxiliares de ayuda a domicilio: diez días hábiles desde el 20 de noviembre y concurso de méritos.",
-    [
-     "Servicio de Ayuda a Domicilio",
-     "bolsa de empleo",
-     "Ayuntamiento de Coria del Río",
-     "BOP de Sevilla",
-     "empleo público",
-     "dependencia"
-    ]
-   ]
-  },
-  {
-   "id": "retirada-escombros-alhambra-virgen-salud",
-   "sec": "coria",
-   "kicker": "Limpieza viaria",
-   "iso": "2026-11-19",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1459667589629240",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río retira escombros y basura del tramo entre las calles Alhambra y Virgen de la Salud",
-   "sub": "El Consistorio recuerda que la recogida de muebles y enseres en la puerta de casa es gratuita y se pide en el 955 891 091.",
-   "caption": "Restos acumulados antes de la limpieza, en una imagen difundida por el Ayuntamiento.",
-   "foto": "retirada-escombros-alhambra-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río retiró el jueves 19 de noviembre escombros y basura del tramo que une las calles Alhambra y Virgen de la Salud.",
-    "Según el Consistorio, algunas personas usan ese espacio como vertedero.",
-    "La recogida de muebles y enseres en la puerta de casa es gratuita y se solicita en el teléfono 955 891 091."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río retiró el jueves 19 de noviembre escombros y basura acumulados en el tramo que conecta las calles Alhambra y Virgen de la Salud. Así lo ha publicado el Consistorio en su perfil de Facebook, donde explica que ese enclave «suele ser usado como vertedero» por algunas personas.",
-    "El Ayuntamiento no ha detallado el volumen de residuos retirado ni cuántos trabajadores y vehículos participaron. Sí afirma que no es la primera vez que interviene en ese punto: habla de «una nueva retirada».",
-    "## Muebles, latas y asientos de coche",
-    "El alcalde, Modesto González Márquez, ha difundido en su perfil de Facebook un vídeo de la limpieza. En el mensaje que lo acompaña define el tramo como un «punto negro» de la limpieza del municipio y enumera lo que se ha encontrado: desde latas y botellas hasta asientos de vehículos y muebles.",
-    "Según el Ayuntamiento, estos vertidos perjudican la salubridad, la imagen del municipio y el medio ambiente. El Consistorio atribuye el problema a que no se deposita la basura en su sitio ni se pide la recogida de los objetos voluminosos, un servicio que el propio Ayuntamiento presta sin coste.",
-    "## Un servicio gratuito",
-    "Los vecinos que quieran deshacerse de muebles o enseres pueden llamar al teléfono municipal 955 891 091 para que se los recojan en la puerta de casa. El Consistorio acompaña sus publicaciones sobre limpieza con las etiquetas #OletuCoriadelRio y #Coriacomounapatena.",
-    "La actuación coincide con otras iniciativas municipales sobre el cuidado del espacio público, como las Patrullas Verdes, un grupo de vecinos voluntarios que el Ayuntamiento presentó el lunes 16 de noviembre y que tiene una jornada formativa el martes 24 en la Casa de Barrio.",
-    "<span class='howto'><b>Recogida de muebles y enseres.</b> Servicio municipal gratuito, en la puerta de casa. Se solicita en el teléfono 955 891 091.</span>"
-   ],
-   "seo": [
-    "retirada-escombros-calle-alhambra-virgen-salud-coria",
-    "Escombros en Coria del Río: limpieza en calle Alhambra",
-    "El Ayuntamiento de Coria del Río retira escombros y basura entre las calles Alhambra y Virgen de la Salud y recuerda la recogida gratuita de enseres.",
-    [
-     "limpieza viaria",
-     "vertidos ilegales",
-     "calle Alhambra",
-     "calle Virgen de la Salud",
-     "recogida de enseres",
-     "Modesto González Márquez"
-    ]
-   ]
-  },
-  {
-   "id": "inserta2-inscripcion-cursos-desempleados-9-diciembre",
-   "sec": "economia",
-   "kicker": "Inserta2",
-   "iso": "2026-11-19",
-   "hora": "07:57",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1458996129696386",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río abre hasta el 9 de diciembre la inscripción en los cursos de Inserta2 para personas desempleadas",
-   "sub": "Los cursos son presenciales y se financian con el Fondo Social Europeo Plus dentro del programa estatal ÉFESO",
-   "caption": "Cartel de los cursos gratuitos del proyecto Inserta2.",
-   "foto": "inserta2-cursos-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ha abierto la inscripción en los cursos presenciales del proyecto Inserta2 para personas desempleadas.",
-    "El plazo para inscribirse termina el miércoles 9 de diciembre de 2026.",
-    "Inserta2-Coria del Río se financia con el Fondo Social Europeo Plus a través del Programa de Empleo, Educación, Formación y Economía Social (ÉFESO)."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha abierto hasta el miércoles 9 de diciembre de 2026 el plazo de inscripción en los cursos presenciales para personas desempleadas del proyecto Inserta2-Coria del Río. Lo ha anunciado este miércoles, 18 de noviembre, en su perfil de Facebook.",
-    "Es la primera fecha de cierre que se conoce para la nueva tanda de formación del proyecto. El extracto de la séptima convocatoria de Inserta2, publicado en el Boletín Oficial de la Provincia (BOP) de Sevilla del lunes 16 de noviembre, fijaba el inicio de la recogida de solicitudes ese mismo día, pero no indicaba cuándo terminaba.",
-    "## Qué ofrece la última convocatoria",
-    "La publicación municipal no detalla qué cursos incluye esta inscripción. La séptima convocatoria, la última que ha aparecido en el boletín provincial, recoge cuatro itinerarios: socorrismo en instalaciones acuáticas, operaciones básicas de albañilería y dos ediciones de atención sociosanitaria a personas dependientes en instituciones sociales, la formación que habilita para trabajar como auxiliar en residencias y centros de día.",
-    "Según ese extracto, quienes ya pidieron plaza en alguno de estos itinerarios dentro de la quinta convocatoria no tienen que volver a hacerlo, porque sus solicitudes siguen siendo válidas. Las bases completas están en la <a href='https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/822544'>Base de Datos Nacional de Subvenciones (BDNS), con el código 822544</a>.",
-    "## Fondos europeos",
-    "Inserta2 se financia con el Fondo Social Europeo Plus (FSE+) del periodo 2021-2027, a través del Programa de Empleo, Educación, Formación y Economía Social (ÉFESO). Es el proyecto con el que el Ayuntamiento ofrece itinerarios de formación e inserción laboral a vecinos sin empleo, con especial atención a los colectivos más alejados del mercado de trabajo.",
-    "<span class='howto'><b>Inserta2-Coria del Río.</b> Cursos presenciales para personas desempleadas. Inscripción abierta hasta el miércoles 9 de diciembre de 2026. Bases y requisitos: BDNS 822544 y Ayuntamiento de Coria del Río.</span>"
-   ],
-   "seo": [
-    "inserta2-coria-del-rio-inscripcion-cursos-desempleados",
-    "Inserta2 Coria del Río: inscripción hasta el 9 de diciembre",
-    "El Ayuntamiento de Coria del Río abre hasta el 9 de diciembre la inscripción en los cursos presenciales de Inserta2 para personas desempleadas.",
-    [
-     "Inserta2",
-     "empleo",
-     "personas desempleadas",
-     "Fondo Social Europeo Plus",
-     "programa ÉFESO",
-     "formación"
-    ]
-   ]
-  },
-  {
-   "id": "san-jose-renueva-vestidores-capataces",
-   "sec": "hermandades",
-   "kicker": "Hermandad de San José",
-   "iso": "2026-11-19",
-   "hora": "07:57",
-   "src": "Hermandad Sacramental de San José (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021dhASdntQdeaiqNh6qmUVFacLCHDF7VPfiF2Le74Ma6ccfUwxqRuhQfJMHk2BXqhl&id=61551796482920",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad de San José de Coria renueva a sus dos vestidores y a los capataces del palio y del Señor de la Paz",
-   "sub": "Leandro González, Rafael López, Mario Álvarez y Miguel Ángel Pérez seguirán en sus cargos con la nueva Junta de Gobierno",
-   "caption": "Comunicado de la Hermandad Sacramental de San José sobre la renovación de sus cargos de confianza.",
-   "foto": "san-jose-vestidores-capataces-of.jpg",
-   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
-   "claves": [
-    "La Junta de Gobierno de la Hermandad Sacramental de San José ha renovado cuatro cargos de confianza.",
-    "Leandro González Ruiz y Rafael López Tello siguen como vestidores; Mario Álvarez Abad y Miguel Ángel Pérez Pascual, como capataces.",
-    "La renovación llega dos días después del nombramiento de Álvaro Pastor Alés como nuevo capataz del paso de la Piedad."
-   ],
-   "body": [
-    "La Junta de Gobierno de la Hermandad Sacramental de San José de Coria del Río ha renovado a las cuatro personas que ocupaban los cargos de confianza ligados al cuidado de sus titulares y a la dirección de dos de sus pasos. La hermandad lo ha comunicado este miércoles, 18 de noviembre, en su perfil de Facebook.",
-    "Los renovados son los dos vestidores de las imágenes y los capataces del paso de palio y del paso de misterio del Señor de la Paz. La decisión la ha adoptado la nueva Junta de Gobierno, presidida por el hermano mayor, José Gómez Alfaro, que tomó posesión el viernes 13 de noviembre.",
-    "## Quién sigue en cada cargo",
-    "Leandro González Ruiz continúa como vestidor de María Santísima de Gracia y Esperanza y de Nuestra Señora de los Dolores. Rafael López Tello seguirá vistiendo a Nuestro Padre Jesús de la Paz en su Presentación al Pueblo.",
-    "En los pasos, Mario Álvarez Abad, hermano de la corporación, mantiene la dirección del paso de palio de María Santísima de Gracia y Esperanza. Miguel Ángel Pérez Pascual seguirá como capataz del paso de Nuestro Padre Jesús de la Paz en su Presentación al Pueblo.",
-    "Según la hermandad, la renovación busca dar continuidad a quienes ya venían ejerciendo estas responsabilidades. La Junta de Gobierno les ha agradecido públicamente su trabajo y su disposición a seguir.",
-    "## El nuevo capataz de la Piedad",
-    "El único relevo en los martillos se produjo dos días antes. El lunes 16 de noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, en sustitución de Javier Jiménez.",
-    "La Parroquia de San José acogerá además el domingo 22 de noviembre, a las 12.00, la misa por el XXV aniversario del Santísimo Cristo de la Salud, titular de la Hermandad de la Borriquita, seguida de una convivencia en la nueva casa hermandad de San José.",
-    "<span class='howto'><b>Hermandad Sacramental de San José.</b> Misa por el XXV aniversario del Cristo de la Salud (Borriquita): domingo 22 de noviembre, 12.00, Parroquia de San José. Reserva del boletín cuaresmal 2027: hasta el 20 de diciembre en secretario@sanjosecoria.org.</span>"
-   ],
-   "seo": [
-    "hermandad-san-jose-coria-renueva-vestidores-capataces",
-    "San José de Coria renueva a sus vestidores y capataces",
-    "La Hermandad Sacramental de San José de Coria del Río renueva a sus dos vestidores y a los capataces del palio y del paso de Jesús de la Paz.",
-    [
-     "Hermandad Sacramental de San José",
-     "capataces",
-     "vestidores",
-     "Jesús de la Paz",
-     "Gracia y Esperanza",
-     "Semana Santa 2027"
-    ]
-   ],
-   "encuadre": "contain"
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
