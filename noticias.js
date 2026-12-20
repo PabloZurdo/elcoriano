@@ -1,66 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-20",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
-  {
-   "cuando": "18 dic",
-   "que": "Función solemne y besamanos de María Santísima de Gracia y Esperanza",
-   "donde": "Parroquia de San José",
-   "noticia": "san-jose-de-profundis-deja-piedad-2027",
-   "hasta": "2026-12-18"
-  },
-  {
-   "cuando": "Hasta el 18 dic",
-   "que": "Solicitudes para los cursos gratuitos de Inserta2 (atención sociosanitaria, socorrismo y albañilería)",
-   "donde": "Centro Tecnológico (tel. 954 77 92 22)",
-   "noticia": "plazos-18-diciembre-inserta2-escuela-de-valores",
-   "hasta": "2026-12-18"
-  },
-  {
-   "cuando": "Hasta el 18 dic",
-   "que": "Preinscripción en la Escuela de Valores de Navidad (niños de 3 a 15 años, gratuita)",
-   "donde": "En línea (QR del cartel municipal)",
-   "noticia": "escuela-de-valores-navidad-2026-ninos-3-15-anos",
-   "hasta": "2026-12-18"
-  },
-  {
-   "cuando": "18 dic, 20.30",
-   "que": "Misa de Navidad y Hermandad del Rocío",
-   "donde": "Capilla de la Hermandad del Rocío",
-   "noticia": "rocio-coria-misa-navidad-hermandad-18-diciembre-2026",
-   "hasta": "2026-12-18"
-  },
-  {
-   "cuando": "19 dic",
-   "que": "Sorteo de 4.500 euros en cheques regalo de «Navidad a todo Río»",
-   "donde": "Kiosco de la Música",
-   "noticia": "navidad-a-todo-rio-campana-comercio-coria-2026",
-   "hasta": "2026-12-19"
-  },
-  {
-   "cuando": "19 dic",
-   "que": "Sorteo de la campaña comercial «Navidad a todo Río», con pasacalles y espectáculos",
-   "donde": "Quiosco de la Música",
-   "noticia": "navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre",
-   "hasta": "2026-12-19"
-  },
-  {
-   "cuando": "19 dic, 18.00",
-   "que": "Fútbol: Isla Cristina FC - Coria CF (División de Honor)",
-   "donde": "Complejo Deportivo El Candel (Isla Cristina)",
-   "noticia": "coria-cf-isla-cristina-previa-19-diciembre-2026",
-   "hasta": "2026-12-19"
-  },
-  {
-   "cuando": "19 dic, 20.00",
-   "que": "Baloncesto: CB Coria - ULB La Línea (Tercera FEB)",
-   "donde": "Pabellón Municipal CB Coria",
-   "noticia": "cb-coria-ulb-la-linea-previa-19-diciembre-2026",
-   "hasta": "2026-12-19"
-  },
   {
    "cuando": "Hasta el 20 dic",
    "que": "Reserva del boletín cuaresmal de San José",
@@ -83,10 +27,10 @@ window.EP = {
    "hasta": "2026-12-20"
   },
   {
-   "cuando": "19 y 20 dic",
-   "que": "Visitas al «Real Fernando» (sábado, 16.00 a 18.00; domingo, 10.00 a 14.00)",
+   "cuando": "20 dic, 10.00 a 14.00",
+   "que": "Visitas gratuitas al «Real Fernando»",
    "donde": "Embarcadero de Coria del Río",
-   "noticia": "real-fernando-barco-vapor-coria-19-20-diciembre-2026",
+   "noticia": "real-fernando-atraca-coria-visitas-travesia-domingo-20-diciembre",
    "hasta": "2026-12-20"
   },
   {
@@ -104,10 +48,31 @@ window.EP = {
    "hasta": "2026-12-20"
   },
   {
+   "cuando": "20 dic, 10.45",
+   "que": "Presentación de los Reyes Magos",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "20 dic, 12.00",
+   "que": "Fútbol: Coria CF - Sevilla FC (Liga Nacional Juvenil)",
+   "donde": "Polideportivo Alcalde Fernando Suárez",
+   "noticia": "cantera-coria-cf-sevilla-fc-partidos-19-20-diciembre-2026",
+   "hasta": "2026-12-20"
+  },
+  {
    "cuando": "21 dic, 20.30",
    "que": "Misa de Navidad por los grupos auxiliares de la Soledad",
    "donde": "Capilla de Nuestra Señora de la Soledad",
    "noticia": "soledad-misa-navidad-grupos-auxiliares-21-diciembre-2026",
+   "hasta": "2026-12-21"
+  },
+  {
+   "cuando": "21 dic, 18.00",
+   "que": "Sorteo de 4.500 euros en cheques regalo de «Navidad a todo Río», con magia y videomapping (aplazado desde el 19 por la lluvia)",
+   "donde": "Ayuntamiento de Coria del Río",
+   "noticia": "navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre",
    "hasta": "2026-12-21"
   },
   {
@@ -118,10 +83,24 @@ window.EP = {
    "hasta": "2026-12-22"
   },
   {
+   "cuando": "22 dic, 18.00",
+   "que": "Chocolatada solidaria de la Estrella a favor del Hogar Niño Dios de Belén",
+   "donde": "Plaza de Nuestra Señora de la Estrella",
+   "noticia": "estrella-chocolatada-solidaria-hogar-nino-dios-belen-22-diciembre",
+   "hasta": "2026-12-22"
+  },
+  {
    "cuando": "23 dic, 16.30",
    "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
    "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
    "noticia": "navidad-en-tu-barrio-lucero-2026",
+   "hasta": "2026-12-23"
+  },
+  {
+   "cuando": "23 dic, 20.45",
+   "que": "Misa de Navidad de la Hermandad del Gran Poder",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "gran-poder-misa-navidad-23-diciembre-2026",
    "hasta": "2026-12-23"
   },
   {
@@ -163,7 +142,7 @@ window.EP = {
    "cuando": "27 dic",
    "que": "San Silvestre Coriana (5 km)",
    "donde": "Kiosco de la Música y Paseo Fluvial",
-   "noticia": "san-silvestre-coriana-2026",
+   "noticia": "programacion-navidad-coria-2026",
    "hasta": "2026-12-27"
   },
   {
@@ -195,6 +174,13 @@ window.EP = {
    "hasta": "2027-01-03"
   },
   {
+   "cuando": "3 ene",
+   "que": "Fútbol: Coria CF - Inter de Sevilla (División de Honor)",
+   "donde": "Estadio Guadalquivir",
+   "noticia": "coria-cf-empata-isla-cristina-2-2-jornada-17",
+   "hasta": "2027-01-03"
+  },
+  {
    "cuando": "Desde el 9 dic, 9.00 a 14.00",
    "que": "Inscripción de niños de 4 a 12 años para la Cabalgata de Reyes 2027",
    "donde": "Oficina de Turismo del Ayuntamiento",
@@ -223,6 +209,13 @@ window.EP = {
    "hasta": "2027-01-08"
   },
   {
+   "cuando": "15 ene 2027, 10.00 a 13.30",
+   "que": "Feria Provincial de FP y Empresa del Aljarafe, con alumnos del IES Rodrigo Caro",
+   "donde": "Recinto Ferial de Bormujos",
+   "noticia": "ies-rodrigo-caro-hackathon-feria-fp-aljarafe-15-enero-2027",
+   "hasta": "2027-01-15"
+  },
+  {
    "cuando": "25 ene, 21.00",
    "que": "Igualá de la cuadrilla de la Virgen del Dulce Nombre (Hermandad del Cautivo)",
    "donde": "Casa hermandad del Cautivo",
@@ -245,6 +238,603 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "real-fernando-atraca-coria-visitas-travesia-domingo-20-diciembre",
+   "sec": "rio",
+   "kicker": "Real Fernando",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1768645261353928/",
+   "title": "El «Real Fernando» atraca en Coria del Río y se puede visitar este domingo de 10.00 a 14.00",
+   "sub": "La réplica del vapor de 1817 llegó el sábado con pasajeros en cubierta y zarpa hacia Sevilla a las 14.50 del domingo",
+   "caption": "Pasajeros en la cubierta del «Real Fernando» durante su llegada a Coria del Río, el sábado 19 de diciembre de 2026.",
+   "foto": "real-fernando-llegada-coria-19-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El «Real Fernando», réplica del primer barco de vapor construido en España, atracó en Coria del Río el sábado 19 de diciembre de 2026.",
+    "Se puede visitar gratis en el embarcadero el domingo 20, de 10.00 a 14.00.",
+    "El domingo a las 14.50 sale hacia Sevilla con los pasajeros que tienen invitación."
+   ],
+   "body": [
+    "El «Real Fernando», la réplica del primer barco de vapor construido en España, atracó este sábado 19 de diciembre en el embarcadero de Coria del Río. El domingo 20 se puede visitar gratis de 10.00 a 14.00. El Ayuntamiento ha publicado en su perfil de Facebook un vídeo de la llegada y lo presenta como el primer viaje oficial del barco.",
+    "Las imágenes municipales muestran la cubierta superior llena de pasajeros durante la maniobra de atraque y el desembarco por una escalera de madera. El alcalde, Modesto González Márquez, ha compartido el vídeo en su perfil y ha recordado el horario de visitas del domingo.",
+    "## Qué queda por ver el domingo",
+    "Después de las visitas, el barco hace la travesía de Coria a Sevilla. Los pasajeros con invitación están citados a las 14.00 en el embarcadero y la salida es a las 14.50. La llegada a Sevilla está prevista hacia las 17.00, y la vuelta a Coria se hace en autobús a las 17.30. <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>Las invitaciones, gratuitas y limitadas, se repartían desde el martes 15</a> en la Oficina de Turismo.",
+    "La Aemet prevé para el domingo <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>cielo despejado y ninguna probabilidad de lluvia</a> en el municipio, con rachas de viento de hasta 30 kilómetros por hora por la mañana.",
+    "## Ruedas de palas y motor eléctrico",
+    "El barco mide 32 metros de eslora y tiene capacidad para 150 pasajeros en dos cubiertas. Conserva a los costados las ruedas de palas del original, pero navega con propulsión eléctrica. Lo ha construido la Fundación Nao Victoria en más de 30 meses de trabajos.",
+    "El vapor original se botó el 30 de mayo de 1817 en el astillero de Los Remedios, en Triana. Ese mismo verano empezó a cubrir una línea regular de pasajeros entre Sevilla, Sanlúcar de Barrameda y Cádiz.",
+    "El domingo coincide con otros actos de Navidad: <a href='#reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026'>la presentación de los Reyes Magos</a>, a las 10.45, y <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a>, de 12.00 a 14.00.",
+    "<span class='howto'><b>Visitar el «Real Fernando».</b> Domingo 20 de diciembre de 2026, de 10.00 a 14.00, embarcadero de Coria del Río. Entrada gratuita. Travesía a Sevilla: solo con invitación; encuentro a las 14.00 y salida a las 14.50.</span>"
+   ],
+   "seo": [
+    "real-fernando-coria-del-rio-visitas-domingo-20-diciembre",
+    "«Real Fernando» en Coria del Río: visitas el domingo 20",
+    "El «Real Fernando» ya está en el embarcadero de Coria del Río. Se visita gratis el domingo 20 de diciembre de 10.00 a 14.00, antes de zarpar a Sevilla.",
+    [
+     "Real Fernando",
+     "Fundación Nao Victoria",
+     "Guadalquivir",
+     "barco de vapor",
+     "embarcadero",
+     "travesía Coria-Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-gana-ulb-la-linea-86-64-jornada-12",
+   "sec": "deportes",
+   "kicker": "CB Coria",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Federación Española de Baloncesto",
+   "fuente_url": "https://beta.feb.es/tercera-feb/partido/2537467",
+   "title": "El CB Coria gana 86-64 a la ULB de La Línea con un 31-9 en el último cuarto y cierra el año con ocho victorias",
+   "sub": "J. Robles anotó 34 puntos, con seis triples, en un partido que llegó empatado a 55 a los diez minutos finales",
+   "caption": "Puntos de cada equipo por cuartos en el CB Coria - ULB La Línea, el sábado 19 de diciembre de 2026.",
+   "foto": "cb-coria-ulb-86-64-jornada-12-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos de la FEB",
+   "claves": [
+    "El CB Coria ganó 86-64 a la ULB de La Línea el sábado 19 de diciembre de 2026, en la jornada 12 de Tercera FEB.",
+    "El marcador estaba en 55-55 al empezar el último cuarto, que el equipo coriano ganó por 31-9.",
+    "Es la séptima victoria seguida del CB Coria, que suma ocho triunfos y tres derrotas."
+   ],
+   "body": [
+    "El Club Baloncesto Coria, de Coria del Río, ganó 86-64 a la Unión Linense de Baloncesto (ULB) el sábado 19 de diciembre en el Pabellón Municipal CB Coria, en la jornada 12 de Tercera FEB. El partido estaba empatado a 55 al acabar el tercer cuarto y se resolvió en el último, con un parcial de 31-9, según el acta de la Federación Española de Baloncesto (FEB).",
+    "Es la séptima victoria consecutiva del equipo y la octava de la temporada, con tres derrotas. Con ella cierra el año en el grupo D-B.",
+    "## Treinta minutos de igualdad",
+    "La ULB plantó cara hasta el minuto 30. El CB Coria ganó el primer cuarto por 18-17, perdió el segundo por 20-21 y el tercero acabó 17-17. Al descanso se llegó con 38-38. En los diez minutos finales, el equipo de La Línea de la Concepción (Cádiz) solo anotó nueve puntos.",
+    "La diferencia estuvo en el acierto. El CB Coria metió 33 de sus 68 tiros de campo, un 48,5 %, y la ULB se quedó en el 31,9 %. Los locales repartieron 23 asistencias por 9 del rival y capturaron 41 rebotes por 34.",
+    "## Los 34 puntos de Robles",
+    "J. Robles fue el máximo anotador y el jugador más valorado, con 34 puntos en 26 minutos. Acertó 13 de sus 17 tiros de campo, entre ellos seis triples de nueve intentos. El resto del equipo metió uno de 16 desde esa distancia.",
+    "J. Morales terminó con 20 puntos y 13 rebotes, y J. Torres, con 9 puntos y otros 13 rebotes. A. Tejada dio 11 asistencias. En la ULB destacó L. Furlan, con 16 puntos.",
+    "## Próxima parada, el líder",
+    "La Gymnástica Portuense, que estaba <a href='#cb-coria-ulb-la-linea-previa-19-diciembre-2026'>igualada con el CB Coria antes de la jornada</a>, ganó 89-70 al Sagrado Cáceres. El líder, el San Fernando, no jugaba: sumaba nueve triunfos y dos derrotas, uno más que el conjunto coriano.",
+    "Los dos equipos se enfrentan en San Fernando el domingo 10 de enero, cuando vuelve la liga. Antes, el club organiza del 26 al 28 de diciembre <a href='#cb-coria-torneo-navidad-mini-el-palo-malaga'>su Torneo de Navidad de minibasket</a>.",
+    "<span class='howto'><b>Resultado.</b> CB Coria 86 - ULB La Línea 64. Parciales: 18-17, 20-21, 17-17 y 31-9. Tercera FEB, grupo D-B, jornada 12. Sábado 19 de diciembre de 2026, Pabellón Municipal CB Coria. <b>Próximo partido:</b> en la pista del San Fernando, domingo 10 de enero de 2027.</span>"
+   ],
+   "seo": [
+    "cb-coria-ulb-la-linea-86-64-tercera-feb",
+    "CB Coria 86-64 ULB La Línea: séptima victoria seguida",
+    "El CB Coria gana 86-64 a la ULB de La Línea en Tercera FEB con un 31-9 en el último cuarto y 34 puntos de J. Robles. Suma siete victorias seguidas.",
+    [
+     "CB Coria",
+     "Tercera FEB",
+     "Unión Linense de Baloncesto",
+     "baloncesto",
+     "San Fernando"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-empata-isla-cristina-2-2-jornada-17",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/CORIACFOFICIAL/posts/pfbid02TU5DNCqfGJN9SJnMSpszALUf3upjU3U71s5dgFewgy2bB6yFbj3ZYWUFNEJK8jprl",
+   "title": "El Coria CF remonta dos goles en Isla Cristina, empata 2-2 y falla un penalti en el minuto 93",
+   "sub": "Arana y Terán igualaron en la segunda parte; el equipo despide el año séptimo, con los mismos puntos que el Cabecense",
+   "caption": "Gráfico del Coria CF con el resultado final del partido en Isla Cristina, el sábado 19 de diciembre de 2026.",
+   "foto": "coria-cf-isla-cristina-2-2-final-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "El Coria CF empató 2-2 en el campo del Isla Cristina el sábado 19 de diciembre de 2026, en la jornada 17 de la División de Honor Sénior.",
+    "El equipo perdía 2-0 al descanso; marcaron Arana y Terán.",
+    "El portero local paró un penalti a Julio en el minuto 93."
+   ],
+   "body": [
+    "El Coria CF, de Coria del Río, empató 2-2 en el campo del Isla Cristina el sábado 19 de diciembre, en la jornada 17 de la División de Honor Sénior. El equipo perdía por dos goles al descanso, igualó en la segunda parte y tuvo un penalti para ganar en el minuto 93, que detuvo el portero local, según la crónica que ha publicado el club en su perfil de Facebook.",
+    "Con el punto, el Coria CF termina 2026 en la séptima plaza del grupo 1, con 26 puntos en 16 partidos.",
+    "## Dos goles a balón parado",
+    "El Isla Cristina tomó ventaja en la primera mitad con dos tantos a balón parado. Tras el descanso, el conjunto que entrena Dioni Arroyo salió a por el partido. Arana marcó el primero y Terán, el segundo. El club no ha dado los minutos de los goles.",
+    "Con 2-2, un remate de Rafa Toro dio en el poste. La última ocasión llegó desde los once metros: Julio lanzó el penalti en el 93 y el guardameta lo paró. «El Coria tuvo el triunfo en su mano», resume el club.",
+    "## La clasificación en el parón",
+    "El Coria CF suma siete victorias, cinco empates y cuatro derrotas, con 26 goles a favor y 18 en contra, según la Real Federación Andaluza de Fútbol. Tiene los mismos puntos que el Cabecense, sexto, que perdió este sábado en el campo del Rayo Sanluqueño. La Unión Balompédica Lebrijana, quinta, está cuatro por encima y juega el domingo.",
+    "Por detrás, el Rayo Sanluqueño se queda a un punto. Ese equipo <a href='#coria-cf-pierde-rayo-sanluqueno-1-2'>ganó 1-2 en el Estadio Guadalquivir</a> el domingo anterior. El Isla Cristina, que <a href='#coria-cf-isla-cristina-previa-19-diciembre-2026'>llegaba con tres derrotas seguidas</a>, es decimocuarto con 16 puntos.",
+    "Fuera de casa, el Coria CF ha logrado cuatro victorias, un empate y tres derrotas en ocho encuentros. La liga vuelve el domingo 3 de enero, cuando recibe al Inter de Sevilla en el Estadio Guadalquivir.",
+    "<span class='howto'><b>Resultado.</b> Isla Cristina 2 - Coria CF 2. División de Honor Sénior, grupo 1, jornada 17. Goles del Coria CF: Arana y Terán. Once inicial: Pablo; Garrido, Jesús Marín, Rodney, Pepe, Carlos Rojas, Gonzalo, Arana, Cristian, Terán y Jorge. <b>Próximo partido:</b> Coria CF - Inter de Sevilla, domingo 3 de enero de 2027.</span>"
+   ],
+   "seo": [
+    "isla-cristina-coria-cf-2-2-division-honor",
+    "Isla Cristina 2-2 Coria CF: empate con penalti fallado",
+    "El Coria CF remonta un 2-0 en Isla Cristina con goles de Arana y Terán, pero falla un penalti en el minuto 93. Cierra el año séptimo con 26 puntos.",
+    [
+     "Coria CF",
+     "Isla Cristina",
+     "División de Honor Sénior",
+     "Andrés Terán",
+     "fútbol andaluz"
+    ]
+   ]
+  },
+  {
+   "id": "navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre",
+   "sec": "economia",
+   "kicker": "Comercio local",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1490493363213329&set=a.413911460871530",
+   "title": "La lluvia aplaza al lunes 21 el sorteo de 4.500 euros de «Navidad a todo Río», que pasa al Ayuntamiento",
+   "sub": "Los 70 cheques regalo se repartirán en dos tandas, a las 19.15 y a las 20.00, entre los pases del videomapping",
+   "caption": "Cartel municipal con la nueva fecha del sorteo de «Navidad a todo Río», el lunes 21 de diciembre de 2026.",
+   "foto": "navidad-a-todo-rio-aplazada-21-diciembre-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El sorteo de la campaña «Navidad a todo Río», previsto para este sábado 19 de diciembre, pasa al lunes 21 por la previsión de lluvia.",
+    "El acto deja el Quiosco de la Música y se traslada al Ayuntamiento de Coria del Río, desde las 18.00.",
+    "Se reparten 4.500 euros en 50 cheques de 50 euros y 20 cheques de 100, y hay que estar presente con el DNI o NIE original para recogerlos."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha aplazado al lunes 21 de diciembre el sorteo de la campaña comercial «Navidad a todo Río», que iba a celebrarse este sábado 19 en el Quiosco de la Música. La previsión de lluvia obliga a cambiar también el lugar: será en el Ayuntamiento, desde las 18.00, según ha publicado el Consistorio en su perfil de Facebook.",
+    "La Agencia Estatal de Meteorología (Aemet) daba un 100 % de probabilidad de lluvia en el municipio para el sábado. Para el lunes <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>no espera precipitaciones</a>.",
+    "## Cómo queda la tarde del lunes",
+    "La jornada empieza a las 18.00 con un espectáculo de magia. El videomapping se proyectará en la fachada del Ayuntamiento a las 19.00, a las 19.45 y a las 20.30. Los cheques se sortean en los descansos entre pases: la primera tanda, a las 19.15, y la segunda, a las 20.00.",
+    "El videomapping ya figuraba en <a href='#programacion-navidad-coria-2026'>el programa municipal de Navidad</a> para los días 21, 22 y 23 de diciembre, con esos mismos tres horarios. El cambio une así dos citas en una sola tarde.",
+    "## Setenta cheques para gastar en Coria",
+    "El Ayuntamiento reparte 4.500 euros: 50 cheques de 50 euros y 20 cheques de 100. Solo se pueden gastar en los comercios adheridos del municipio y, según <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>las bases difundidas en noviembre</a>, hay de plazo hasta el 5 de enero.",
+    "Para llevarse el premio hay que estar el lunes en el recinto con el DNI o NIE original. Quien no pueda ir puede enviar a otra persona con una foto legible de su documento.",
+    "Participan quienes hayan comprado en alguno de <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>los 48 comercios adheridos</a>, que entregan una papeleta por cada 20 euros de gasto. La campaña se anunció con compras válidas del 1 al 19 de diciembre, y el aviso del aplazamiento no menciona ninguna ampliación de ese plazo.",
+    "Es el tercer acto navideño que la lluvia mueve de fecha esta semana, después de <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>«Navidad en tu barrio» en la Blanca Paloma y la Jornada Navideña de San José</a>.",
+    "<span class='howto'><b>Sorteo de «Navidad a todo Río».</b> Lunes 21 de diciembre de 2026, Ayuntamiento de Coria del Río. Magia: 18.00. Videomapping: 19.00, 19.45 y 20.30. Sorteos: 19.15 y 20.00. Premios: 50 cheques de 50 euros y 20 de 100. Para recogerlos: estar presente con el DNI o NIE original, o enviar a alguien con una foto legible del documento.</span>"
+   ],
+   "seo": [
+    "navidad-a-todo-rio-sorteo-aplazado-21-diciembre",
+    "Navidad a todo Río: el sorteo de Coria pasa al lunes 21",
+    "Coria del Río traslada al lunes 21 de diciembre, en el Ayuntamiento, el sorteo de 4.500 euros en cheques regalo de «Navidad a todo Río» por la lluvia.",
+    [
+     "Navidad a todo Río",
+     "comercio local",
+     "cheques regalo",
+     "videomapping",
+     "lluvia",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "pp-monica-zamora-candidata-alcaldia-coria-2027",
+   "sec": "politica",
+   "kicker": "Municipales 2027",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "PP de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=30439699695631606&set=a.260473847314255",
+   "title": "El PP designa a la concejala Mónica Zamora candidata a la Alcaldía de Coria del Río para mayo de 2027",
+   "sub": "La Junta Provincial del partido la eligió el 16 de diciembre; el PP tiene hoy tres de los 21 concejales del municipio",
+   "caption": "Mónica Zamora Brazo, junto a otros asistentes a la reunión del PP de Sevilla.",
+   "foto": "pp-monica-zamora-candidata-alcaldia-2027-of.jpg",
+   "fotocredito": "Facebook del PP de Coria del Río",
+   "encuadre": "center 20%",
+   "claves": [
+    "El PP de Sevilla ha designado a Mónica Zamora Brazo candidata a la Alcaldía de Coria del Río en las elecciones municipales de mayo de 2027.",
+    "Zamora es concejala del PP en el Ayuntamiento de Coria, donde el grupo tiene tres ediles.",
+    "AxSí, el partido del alcalde, Modesto González Márquez, gobierna con mayoría absoluta."
+   ],
+   "body": [
+    "El Partido Popular ha designado a Mónica Zamora Brazo candidata a la Alcaldía de Coria del Río para las elecciones municipales de mayo de 2027. La decisión la tomó la Junta Provincial del PP de Sevilla el miércoles 16 de diciembre, según ha publicado la agrupación local del partido en su perfil de Facebook.",
+    "Zamora es concejala del PP en el Ayuntamiento de Coria. El grupo popular tiene tres ediles en este mandato: ella, María del Carmen Quintero Pérez y Andrés Parrado Parra, presidente y portavoz del partido en el municipio.",
+    "## El mensaje de la candidata",
+    "La concejala anunció su nombramiento en un texto que ha compartido el PP coriano. Dice que lo recibe «con muchísima ilusión, emoción y, sobre todo, con una enorme responsabilidad» y agradece la confianza a la dirección provincial. Añade que quiere «contar con todos, escuchar, aprender y construir un proyecto».",
+    "Zamora presenta como objetivo que Coria sea «un río de ilusión» que llegue «hasta la Alcaldía». El mensaje no adelanta medidas de programa ni nombres para la lista.",
+    "## De dónde parte el PP",
+    "AxSí gobierna Coria con mayoría absoluta: 12 de los 21 concejales, incluido el alcalde, Modesto González Márquez. El PSOE tiene cinco ediles; el PP, tres, y VOX, uno, según la composición que publica el Ayuntamiento.",
+    "En las elecciones generales del 29 de noviembre, el PP fue la segunda candidatura más votada en el municipio, con 4.674 votos y el 24,91 %, por detrás del PSOE, que obtuvo el 33,46 %, según <a href='#29n-resultados-coria'>el escrutinio provisional</a>. Las municipales son otro tipo de elección y en ellas compite además AxSí. Dos días después, la agrupación local del PP <a href='#psoe-pp-coria-agradecen-voto-29n'>fijó como «próximo objetivo» mayo de 2027</a>.",
+    "## Los otros nombres",
+    "El PSOE de Coria ya tiene candidato a la Alcaldía: su portavoz municipal y secretario general, David Díaz García. El partido ha presentado sus propuestas sobre carpintería de ribera y eficiencia energética, <a href='#psoe-coria-parlamento-europeo-bruselas-eficiencia-energetica'>llevadas este mes al Parlamento Europeo</a>, como base de su programa.",
+    "<span class='howto'><b>Elecciones municipales de 2027.</b> Se celebran en mayo en toda España. En Coria del Río se eligen 21 concejales. Reparto actual: AxSí, 12; PSOE, 5; PP, 3; VOX, 1.</span>"
+   ],
+   "seo": [
+    "monica-zamora-candidata-pp-alcaldia-coria-2027",
+    "Mónica Zamora, candidata del PP a la Alcaldía de Coria",
+    "El PP de Sevilla designa a la concejala Mónica Zamora Brazo candidata a la Alcaldía de Coria del Río para las elecciones municipales de mayo de 2027.",
+    [
+     "Mónica Zamora Brazo",
+     "PP de Coria del Río",
+     "elecciones municipales 2027",
+     "Alcaldía",
+     "AxSí",
+     "PSOE"
+    ]
+   ]
+  },
+  {
+   "id": "autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria",
+   "sec": "coria",
+   "kicker": "Transporte",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Consorcio de Transporte Metropolitano del Área de Sevilla",
+   "fuente_url": "https://ctas.es/noticias/serviciosNavidad-2026-2027",
+   "title": "El último autobús de Sevilla a Coria del Río saldrá a las 21.50 en Nochebuena y Nochevieja",
+   "sub": "La M-140 y la M-143 circulan el 25 de diciembre y el 1 y el 6 de enero con horario de festivo; la M-141 y las dos M-142, no",
+   "caption": "Últimas salidas de las líneas metropolitanas que dan servicio a Coria del Río los días 24 y 31 de diciembre de 2026.",
+   "foto": "autobuses-navidad-2026-coria-ultimas-salidas-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos del Consorcio de Transporte",
+   "claves": [
+    "Los días 24 y 31 de diciembre de 2026, los autobuses metropolitanos funcionan con horario de laborable, pero terminan antes.",
+    "El último autobús de Sevilla hacia Coria del Río es el de la línea M-140, a las 21.50.",
+    "El 25 de diciembre y el 1 y el 6 de enero solo circulan la M-140 y la M-143, con horario de festivo."
+   ],
+   "body": [
+    "El último autobús metropolitano de Sevilla a Coria del Río saldrá a las 21.50 los días 24 y 31 de diciembre de 2026, en la línea M-140. Lo ha informado el Consorcio de Transporte Metropolitano del Área de Sevilla, que adelanta el final del servicio en Nochebuena y Nochevieja. Un día laborable normal, el último sale a las 23.50.",
+    "Los dos días son jueves y las líneas funcionan con horario de laborable hasta que termina el servicio.",
+    "## Las últimas salidas, línea por línea",
+    "La M-140, que une Sevilla con La Puebla del Río y pasa por Coria, hace sus dos últimos viajes desde Sevilla a las 21.20 y a las 21.50. En sentido contrario salen de La Puebla a las 20.35 y a las 21.05. Según su horario habitual, tardan unos 12 minutos en llegar a la parada de Coria.",
+    "La M-141, también entre Sevilla y La Puebla, tiene la última salida de Sevilla a las 21.00 y la de La Puebla a las 20.00. La M-142A sale por última vez de Sevilla a las 20.40 y de Coria a las 19.35. La M-142B lo hace a las 20.10 y a las 19.05.",
+    "La M-143, que llega a Isla Mayor, tiene su último servicio a las 20.55 desde Sevilla y a las 19.40 desde Isla Mayor.",
+    "## Navidad, Año Nuevo y Reyes",
+    "El 25 de diciembre, el 1 de enero y el 6 de enero no circulan la M-141, la M-142A ni la M-142B, como cualquier festivo. Sí lo hacen la M-140 y la M-143, sin cambios en su horario de domingos y festivos.",
+    "Con ese horario, la M-140 pasa por Coria hacia Sevilla 14 veces al día, entre las 7.27 y las 22.27. Desde el Paseo de las Delicias, en Sevilla, la primera salida de la mañana es a las 8.00 y la última, a las 23.00.",
+    "El 5 de enero, día de <a href='#programacion-navidad-coria-2026'>la Cabalgata de Reyes</a>, no aparece en el aviso del Consorcio con ningún cambio general.",
+    "<span class='howto'><b>Últimos autobuses, 24 y 31 de diciembre.</b> Desde Sevilla: M-140, 21.20 y 21.50; M-141, 20.00 y 21.00; M-142A, 20.40; M-142B, 20.10; M-143, 20.55. Hacia Sevilla: M-140, 20.35 y 21.05 desde La Puebla; M-141, 19.00 y 20.00 desde La Puebla; M-142A, 19.35 y M-142B, 19.05 desde Coria; M-143, 19.40 desde Isla Mayor. <b>25 de diciembre, 1 y 6 de enero:</b> solo M-140 y M-143, horario de festivo. Información: 955 038 665 y ctas.es.</span>"
+   ],
+   "seo": [
+    "autobuses-coria-del-rio-sevilla-navidad-2026",
+    "Autobuses Coria-Sevilla en Navidad: últimas salidas",
+    "El último autobús de Sevilla a Coria del Río sale a las 21.50 el 24 y el 31 de diciembre de 2026. Consulta las líneas que circulan el 25, el 1 y el 6.",
+    [
+     "autobuses metropolitanos",
+     "M-140",
+     "M-142",
+     "M-143",
+     "Consorcio de Transporte",
+     "Nochebuena",
+     "Nochevieja"
+    ]
+   ]
+  },
+  {
+   "id": "reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026",
+   "sec": "cultura",
+   "kicker": "Reyes Magos",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1490411426554856&set=a.413911467538196",
+   "title": "Los Reyes Magos de Coria del Río se presentan este domingo a las 10.45 en Santa María de la Estrella",
+   "sub": "El Ayuntamiento adelanta 15 minutos la hora que figuraba en el programa de Navidad",
+   "caption": "Cartel de la presentación de los Reyes Magos de Coria del Río, el domingo 20 de diciembre de 2026.",
+   "foto": "reyes-magos-presentacion-20-diciembre-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La presentación de los Reyes Magos de Coria del Río es el domingo 20 de diciembre de 2026 a las 10.45 en la parroquia de Santa María de la Estrella.",
+    "El programa municipal de Navidad la anunciaba a las 11.00.",
+    "La Cabalgata es el martes 5 de enero de 2027, con salida del Ayuntamiento a las 18.00."
+   ],
+   "body": [
+    "Los Reyes Magos que encabezarán la Cabalgata de Coria del Río se presentan este domingo 20 de diciembre a las 10.45 en la parroquia de Santa María de la Estrella. El Ayuntamiento ha publicado el cartel del acto en su perfil de Facebook e invita a las familias a dar la bienvenida a Melchor, Gaspar y Baltasar.",
+    "La hora es un cuarto de hora antes que la del <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, que a finales de noviembre la fijó a las 11.00. El texto y el cartel más recientes coinciden en las 10.45.",
+    "## Las citas hasta el 5 de enero",
+    "Los niños podrán entregar sus cartas a los Reyes el lunes 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento. El Heraldo Real saldrá de ese mismo lugar el domingo 3 de enero a las 17.30. La Cabalgata será el martes 5: el cartel del programa cita las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
+    "Los niños de 4 a 12 años que quieran participar en el cortejo pueden apuntarse en la Oficina de Turismo, de 9.00 a 14.00. <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>La inscripción está abierta desde el 9 de diciembre</a>.",
+    "## Un domingo con más actos",
+    "La presentación abre un día con varias convocatorias en el municipio. <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>La cabalgata benéfica del Gran Poder</a> recoge alimentos y donativos de 12.00 a 14.00. A las 12.30 es la <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>Exaltación de la Navidad de la Soledad</a>. También abre <a href='#pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026'>la pista de patinaje del Prado de la Soledad</a>, y el <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>«Real Fernando»</a> se puede visitar en el embarcadero de 10.00 a 14.00.",
+    "La Aemet <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>no espera lluvia en Coria ese día</a>.",
+    "<span class='howto'><b>Presentación de los Reyes Magos.</b> Domingo 20 de diciembre de 2026, 10.45, parroquia de Santa María de la Estrella (Coria del Río). Entrega de cartas: lunes 28, desde las 17.00, puerta del Ayuntamiento. Heraldo Real: domingo 3 de enero, 17.30. Cabalgata: martes 5 de enero.</span>"
+   ],
+   "seo": [
+    "presentacion-reyes-magos-coria-del-rio-2026",
+    "Reyes Magos en Coria del Río: presentación el domingo 20",
+    "Los Reyes Magos de Coria del Río se presentan el domingo 20 de diciembre de 2026 a las 10.45 horas en la parroquia de Santa María de la Estrella.",
+    [
+     "Reyes Magos",
+     "Cabalgata de Reyes 2027",
+     "Santa María de la Estrella",
+     "Navidad 2026",
+     "Heraldo Real"
+    ]
+   ]
+  },
+  {
+   "id": "paco-bizcocho-libro-romualdo-cedillo-betis-pastora-soler",
+   "sec": "cultura",
+   "kicker": "Paco Bizcocho",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Modesto González Márquez, alcalde de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1888239329975062&set=pcb.1888239446641717",
+   "title": "Coria del Río homenajea a Paco Bizcocho, lateral del Betis campeón de Copa en 1977, con un libro sobre su vida",
+   "sub": "Romualdo Cedillo López firma «Paco Bizcocho. El inolvidable “2” del Betis», presentado el viernes en el Centro Cultural Pastora Soler",
+   "caption": "Ejemplares del libro de Romualdo Cedillo López sobre Paco Bizcocho, el 18 de diciembre de 2026 en Coria del Río.",
+   "foto": "paco-bizcocho-libro-presentacion-2026-of.jpg",
+   "fotocredito": "Facebook de Modesto González Márquez",
+   "claves": [
+    "El libro «Paco Bizcocho. El inolvidable “2” del Betis», de Romualdo Cedillo López, se presentó el viernes 18 de diciembre de 2026 en Coria del Río.",
+    "Francisco Bizcocho Estévez nació en Coria del Río en 1951 y jugó en el Real Betis entre 1971 y 1982.",
+    "Fue uno de los jugadores que ganaron la Copa del Rey de 1977 ante el Athletic Club."
+   ],
+   "body": [
+    "Coria del Río presentó el viernes 18 de diciembre el libro «Paco Bizcocho. El inolvidable “2” del Betis», una biografía del futbolista coriano que ganó la Copa del Rey de 1977 con el Real Betis Balompié. La ha escrito Romualdo Cedillo López. El acto fue a las 20.00 en el Centro Cultural de la Villa Pastora Soler.",
+    "El alcalde, Modesto González Márquez, asistió a la presentación y publicó después un mensaje en su perfil de Facebook. Define a Bizcocho como «un coriano ilustre» que fue «pieza clave en una época histórica» del club, y afirma que «solo debe recibir agradecimientos de su pueblo».",
+    "El cartel anunciaba la cita como «un homenaje a una leyenda del Betis» y preveía la asistencia de compañeros del equipo de 1977 y de una representación del club.",
+    "## Once temporadas de verdiblanco",
+    "Francisco Bizcocho Estévez nació en Coria del Río el 22 de enero de 1951 y jugaba de lateral derecho. Pasó por el Triana Balompié, filial bético, antes de llegar al primer equipo. Debutó en Primera División el 5 de septiembre de 1971, en el campo del Real Madrid.",
+    "Vistió la camiseta del Betis hasta 1982 y sumó 235 partidos y dos goles en Primera. En la temporada 1973-74 logró con el equipo el título de Segunda División y el ascenso.",
+    "Terminó su carrera en casa: en la campaña 1982-83 jugó con el Coria CF. En octubre de 2016, el Betis lo incorporó a su Muro de las Leyendas.",
+    "## La final de 1977",
+    "La final de Copa se jugó el 25 de junio de 1977 en el estadio Vicente Calderón de Madrid. El Betis y el Athletic Club empataron a dos, y el título se decidió en una tanda de penaltis que los béticos ganaron 8-7. Bizcocho marcó uno de los lanzamientos de su equipo. Fue la primera edición que llevó el nombre de Copa del Rey."
+   ],
+   "seo": [
+    "paco-bizcocho-libro-betis-coria-del-rio",
+    "Paco Bizcocho: un libro sobre el «2» coriano del Betis",
+    "Coria del Río presenta el libro de Romualdo Cedillo López sobre Paco Bizcocho, lateral coriano del Real Betis y campeón de la Copa del Rey de 1977.",
+    [
+     "Paco Bizcocho",
+     "Real Betis Balompié",
+     "Romualdo Cedillo López",
+     "Copa del Rey 1977",
+     "Centro Cultural Pastora Soler",
+     "libro"
+    ]
+   ]
+  },
+  {
+   "id": "cantera-coria-cf-sevilla-fc-partidos-19-20-diciembre-2026",
+   "sec": "deportes",
+   "kicker": "Cantera del Coria CF",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122110406553570402&set=a.122103090369570402",
+   "title": "El juvenil del Coria CF recibe este domingo al Sevilla FC a las 12.00 en la Liga Nacional",
+   "sub": "Es el último partido del año de un fin de semana en el que la cantera del club tenía nueve encuentros fijados",
+   "caption": "Calendario de los equipos de cantera del Coria CF hasta el domingo 20 de diciembre de 2026.",
+   "foto": "coria-cf-cantera-19-20-diciembre-cartel-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "El juvenil de Liga Nacional del Coria CF juega contra el Sevilla FC el domingo 20 de diciembre de 2026 a las 12.00.",
+    "El partido es en el polideportivo Alcalde Fernando Suárez de Coria del Río.",
+    "La cantera del club tenía fijados nueve encuentros entre el sábado 19 y el domingo 20, seis de ellos en casa."
+   ],
+   "body": [
+    "El juvenil de Liga Nacional del Coria CF, de Coria del Río, recibe al Sevilla FC el domingo 20 de diciembre a las 12.00 en el polideportivo Alcalde Fernando Suárez. Es el partido de más categoría de los nueve que la cantera del club tenía fijados para este fin de semana, según el calendario que ha publicado en su perfil de Facebook.",
+    "El equipo llega después de <a href='#coria-cf-cantera-resultados-11-13-diciembre-2026'>perder 2-0 en el campo del CDF Juanín y Diego</a>. En su anterior partido en casa, a finales de noviembre, cayó 0-1 ante el Algeciras.",
+    "## El programa del fin de semana",
+    "El domingo, antes del juvenil de Liga Nacional, juega en el mismo campo el cadete de 2.ª Andaluza ante el CD Mosquito, a las 9.30.",
+    "Para el sábado 19, el calendario situaba en el polideportivo otros cuatro partidos: el cadete de 3.ª Andaluza ante el CD Doctor Fleming, el alevín femenino ante el CD Féminas Aljarafe, el infantil de 3.ª ante la UD Loreto y el juvenil de 2.ª ante el San Roque Balompié. El club no ha publicado todavía los resultados. La Aemet <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>no prevé lluvia en Coria el domingo</a>.",
+    "## Los que salen fuera",
+    "Los tres desplazamientos estaban fijados para la tarde del sábado: el infantil de 2.ª Andaluza, en el campo del CD Dani Triana; el juvenil de 4.ª, en el del Atlético Libertad, y el cadete de 4.ª, en el de la UD Mairena. El infantil de 4.ª aparece en el cartel sin partido.",
+    "El calendario incluía además tres encuentros entre semana: el alevín de 2.ª ante el Real Betis el miércoles 16, y el alevín de 3.ª en Gerena y el benjamín en Camas, los dos el viernes 18.",
+    "El primer equipo cerró el año el sábado con <a href='#coria-cf-empata-isla-cristina-2-2-jornada-17'>un empate 2-2 en Isla Cristina</a>.",
+    "<span class='howto'><b>Partidos en el Alcalde Fernando Suárez.</b> Domingo 20 de diciembre de 2026: cadete 2.ª, Coria CF - CD Mosquito, 9.30; juvenil Liga Nacional, Coria CF - Sevilla FC, 12.00.</span>"
+   ],
+   "seo": [
+    "cantera-coria-cf-sevilla-fc-liga-nacional-juvenil",
+    "Coria CF - Sevilla FC juvenil: horarios de la cantera",
+    "El juvenil de Liga Nacional del Coria CF recibe al Sevilla FC el domingo 20 de diciembre a las 12.00 en el polideportivo Alcalde Fernando Suárez de Coria.",
+    [
+     "Coria CF",
+     "Sevilla FC",
+     "Liga Nacional Juvenil",
+     "fútbol base",
+     "polideportivo Alcalde Fernando Suárez"
+    ]
+   ]
+  },
+  {
+   "id": "estrella-chocolatada-solidaria-hogar-nino-dios-belen-22-diciembre",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1639453238219768&set=a.557459689752467",
+   "title": "La Estrella organiza el martes 22 una chocolatada en Coria del Río para un hogar de niños de Belén",
+   "sub": "Será desde las 18.00 en la plaza de Nuestra Señora de la Estrella, a favor de la obra social de la coronación de la patrona",
+   "caption": "Cartel de la chocolatada solidaria de la Hermandad de la Estrella, el martes 22 de diciembre de 2026.",
+   "foto": "estrella-chocolatada-solidaria-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Estrella celebra una chocolatada solidaria el martes 22 de diciembre de 2026 desde las 18.00.",
+    "Será en la plaza de Nuestra Señora de la Estrella, en Coria del Río.",
+    "La recaudación es para el Hogar Niño Dios de Belén, obra social de la Coronación Canónica de la patrona."
+   ],
+   "body": [
+    "La Hermandad de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, organiza el martes 22 de diciembre una chocolatada solidaria. Será a partir de las 18.00 en la plaza de Nuestra Señora de la Estrella. El dinero es para el Hogar Niño Dios de Belén, según ha publicado la corporación en su perfil de Facebook.",
+    "La ayuda a ese hogar es la obra social vinculada a la Coronación Canónica de la Virgen, que se celebró en junio de 2025. El anuncio no indica el precio del chocolate.",
+    "## Qué es el Hogar Niño Dios",
+    "El Hogar Niño Dios es una casa de acogida situada a unos 300 metros de la basílica de la Natividad, en Belén. La abrieron en 2005 las religiosas de la familia del Verbo Encarnado. Viven en ella niños, y también algunos adultos, con discapacidades físicas o intelectuales graves, muchos de familias sin recursos.",
+    "## Una de las primeras citas de la nueva junta",
+    "La chocolatada llega diez días después de que <a href='#estrella-junta-martin-cano-toma-posesion-2026'>tomara posesión la nueva Junta de Gobierno</a>, con José Manuel Martín Cano como hermano mayor. Esa junta ya ha decidido <a href='#estrella-ratifica-joaquin-gomez-vestidor-2026'>mantener a Joaquín Gómez como vestidor</a> de la patrona.",
+    "El mismo martes hay otros dos actos navideños en el municipio. «Navidad en tu barrio» lleva talleres y animación infantil a la plaza de Jesús Cautivo desde las 16.30, <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>tras el aplazamiento por la lluvia</a>. La Banda Municipal toca a las 20.00 en la parroquia de Santa María de la Estrella, junto a la plaza de la chocolatada.",
+    "Otras hermandades de Coria tienen abiertas campañas solidarias estos días. La Borriquita <a href='#borriquita-caritas-campana-ropa-ninos-hasta-3-enero'>recauda fondos con Cáritas para comprar ropa a niños</a> hasta el 3 de enero, y el Rocío hace el sábado 26 <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>su gran recogida de juguetes</a>.",
+    "<span class='howto'><b>Chocolatada solidaria de la Estrella.</b> Martes 22 de diciembre de 2026, desde las 18.00. Plaza de Nuestra Señora de la Estrella, Coria del Río. A beneficio del Hogar Niño Dios de Belén.</span>"
+   ],
+   "seo": [
+    "chocolatada-solidaria-estrella-coria-hogar-nino-dios",
+    "Chocolatada solidaria de la Estrella en Coria el día 22",
+    "La Hermandad de la Estrella de Coria del Río celebra el 22 de diciembre a las 18.00 una chocolatada a favor del Hogar Niño Dios de Belén, su obra social.",
+    [
+     "Hermandad de la Estrella",
+     "chocolatada solidaria",
+     "Hogar Niño Dios",
+     "Belén",
+     "obra social",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "rocio-coria-juego-dalmaticas-donacion-hermanos-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Rocío",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1630666672433376&set=pcb.1630667489099961",
+   "title": "El Rocío de Coria del Río presenta un juego de dalmáticas pagado y confeccionado por sus hermanos",
+   "sub": "Las prendas, de brocado en tonos marfil y champán con hilo dorado, las ha cosido un grupo de hermanas",
+   "caption": "Juego de dalmáticas de la Hermandad del Rocío de Coria del Río, en la sede de la corporación.",
+   "foto": "rocio-coria-dalmaticas-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
+   "claves": [
+    "La Hermandad del Rocío de Coria del Río presentó el 18 de diciembre de 2026 un nuevo juego de dalmáticas.",
+    "Lo ha donado un grupo de hermanos y lo ha confeccionado un grupo de hermanas de la corporación.",
+    "Es de tejido de brocado adamascado, en tonos marfil y champán, con detalles en hilo dorado."
+   ],
+   "body": [
+    "La Hermandad de Nuestra Señora del Rocío de Coria del Río ha presentado un nuevo juego de dalmáticas, donado por un grupo de hermanos y confeccionado por un grupo de hermanas de la corporación. Las mostró el viernes 18 de diciembre en su perfil de Facebook, el mismo día en que tenía convocada <a href='#rocio-coria-misa-navidad-hermandad-18-diciembre-2026'>su Misa de Navidad</a>.",
+    "Las prendas son de brocado adamascado, un tejido con el dibujo en relieve, en tonos marfil y champán. La decoración, de inspiración barroca, combina motivos florales y vegetales entrelazados con detalles en hilo dorado, según la descripción de la hermandad.",
+    "## Para qué se usan",
+    "La dalmática es la túnica abierta por los lados y de mangas anchas propia de los diáconos. En las hermandades la visten también los acólitos que acompañan a las imágenes y a los sacerdotes en procesiones y cultos. En las fotografías de la corporación se ven cuatro dalmáticas y una túnica más larga con el mismo tejido.",
+    "La hermandad presenta la donación como una muestra de «la unión, la generosidad y el compromiso de los hermanos» con su patrimonio. No ha detallado cuándo se estrenarán.",
+    "## Un mes de estrenos en las hermandades",
+    "No es la única pieza textil que una corporación coriana incorpora este diciembre. El Gran Poder dio a conocer el miércoles 16 <a href='#gran-poder-cargos-confianza-vestidores-capataces-pano-humeral-2026'>un paño humeral bordado en oro</a>, también donado por un hermano, José Librero Fernández.",
+    "El Rocío mantiene además <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>la campaña «Rocío de Esperanza»</a>, con la que compra juguetes para niños de familias con pocos recursos. La gran recogida es el sábado 26 de diciembre en la capilla. Este mes, la corporación recibió también <a href='#rocio-coria-estrella-de-los-rocieros-almensilla-2026'>la Estrella de los Rocieros</a>, que entregó después a su ahijada de Almensilla."
+   ],
+   "seo": [
+    "rocio-coria-del-rio-dalmaticas-donacion-hermanos",
+    "El Rocío de Coria presenta un juego de dalmáticas",
+    "La Hermandad del Rocío de Coria del Río presenta un juego de dalmáticas de brocado marfil y champán, donado y confeccionado por sus propios hermanos.",
+    [
+     "Hermandad del Rocío de Coria",
+     "dalmáticas",
+     "patrimonio",
+     "bordado",
+     "donación"
+    ]
+   ]
+  },
+  {
+   "id": "gran-poder-misa-navidad-23-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Misas de Navidad",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Gran Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1642221311275987&set=a.456239156540881",
+   "title": "El Gran Poder de Coria del Río celebra su Misa de Navidad el miércoles 23 a las 20.45 en su capilla",
+   "sub": "La hermandad pide a sus hermanos que acudan con la medalla; la Soledad tiene la suya dos días antes",
+   "caption": "Cartel de la Misa de Navidad de la Hermandad del Gran Poder, el miércoles 23 de diciembre de 2026.",
+   "foto": "gran-poder-misa-navidad-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Gran Poder de Coria del Río celebra su Misa de Navidad el miércoles 23 de diciembre de 2026 a las 20.45.",
+    "Es en la capilla de la hermandad, en la parroquia de Santa María de la Estrella."
+   ],
+   "body": [
+    "La Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, celebrará su Misa de Navidad el miércoles 23 de diciembre a las 20.45. Será en su capilla de la parroquia de Santa María de la Estrella, según ha publicado la corporación en su perfil de Facebook.",
+    "La convocatoria está abierta a hermanos y devotos. La Junta de Gobierno pide a los hermanos que asistan con la medalla de la hermandad, como marcan sus reglas. El anuncio no dice quién presidirá la misa.",
+    "Es la primera Navidad de la actual junta, que <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>tomó posesión el 28 de noviembre</a> y presentó esta semana <a href='#gran-poder-cargos-confianza-vestidores-capataces-pano-humeral-2026'>a sus vestidores, capataces y camareras</a>.",
+    "## Antes, la cabalgata benéfica",
+    "La hermandad tiene otra cita en la calle tres días antes. El domingo 20, de 12.00 a 14.00, sale <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>su cabalgata benéfica</a> bajo el lema «Ninguna mesa vacía en Navidad». Parte de la casa hermandad, en la avenida de Andalucía, y recoge alimentos para el convento de las Hermanas de la Cruz y donativos para la Fundación Onuva-Hogar Virgen de las Gracias. La Aemet no prevé lluvia para ese día.",
+    "## Las otras misas de las hermandades",
+    "La Soledad celebra la suya el lunes 21 a las 20.30 en su capilla, <a href='#soledad-misa-navidad-grupos-auxiliares-21-diciembre-2026'>dedicada a los grupos auxiliares</a> y presidida por el párroco de Santa María de la Estrella, Antonio Santos Moreno. El Rocío la tenía convocada para el viernes 18.",
+    "<span class='howto'><b>Misas de Navidad.</b> Soledad: lunes 21 de diciembre de 2026, 20.30, capilla de Nuestra Señora de la Soledad. Gran Poder: miércoles 23, 20.45, capilla de la hermandad en la parroquia de Santa María de la Estrella.</span>"
+   ],
+   "seo": [
+    "gran-poder-coria-misa-navidad-23-diciembre-2026",
+    "Misa de Navidad del Gran Poder de Coria: 23 de diciembre",
+    "El Gran Poder de Coria del Río celebra su Misa de Navidad el miércoles 23 de diciembre de 2026 a las 20.45, en la parroquia de Santa María de la Estrella.",
+    [
+     "Hermandad del Gran Poder",
+     "Misa de Navidad",
+     "Santa María de la Estrella",
+     "Hermandad de la Soledad"
+    ]
+   ]
+  },
+  {
+   "id": "ies-rodrigo-caro-hackathon-feria-fp-aljarafe-15-enero-2027",
+   "sec": "coria",
+   "kicker": "Formación Profesional",
+   "iso": "2026-12-20",
+   "hora": "08:02",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Bormujos",
+   "fuente_url": "https://www.bormujos.es/actualidad/noticias/BORMUJOS-ACOGERA-LA-FERIA-PROVINCIAL-DE-FP-Y-EMPRESA-DEL-ALJARAFE/",
+   "title": "Alumnos del IES Rodrigo Caro de Coria competirán en un reto de empresa en la feria de FP de Bormujos",
+   "sub": "El instituto es uno de los siete centros del «hackathon» de Andalucía Emprende, con 50 estudiantes de ciclos formativos",
+   "caption": "Cartel de la Feria Provincial de Formación Profesional y Empresa del Aljarafe, el 15 de enero de 2027 en Bormujos.",
+   "foto": "feria-fp-empresa-aljarafe-2027-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Bormujos",
+   "encuadre": "contain",
+   "claves": [
+    "El IES Rodrigo Caro de Coria del Río participará el 15 de enero de 2027 en el «hackathon» de la Feria Provincial de FP y Empresa del Aljarafe.",
+    "La feria es en el Recinto Ferial de Bormujos, de 10.00 a 13.30.",
+    "Cincuenta estudiantes de siete institutos resolverán en equipo un reto planteado por la empresa Laseron."
+   ],
+   "body": [
+    "Alumnos del IES Rodrigo Caro de Coria del Río participarán el viernes 15 de enero de 2027 en un «hackathon» de la Feria Provincial de Formación Profesional y Empresa de la comarca del Aljarafe. La feria se celebra de 10.00 a 13.30 en el Recinto Ferial de Bormujos, según ha anunciado el Ayuntamiento de ese municipio.",
+    "El «hackathon» es una competición por equipos para resolver un problema en pocas horas. Lo organiza Andalucía Emprende, la fundación de la Junta de Andalucía que apoya a emprendedores, y reúne a 50 estudiantes de ciclos formativos.",
+    "## Siete institutos y un reto real",
+    "Con el Rodrigo Caro participan el IES Juan Ciudad Duarte, de Bormujos; el Lucus Solis, de Sanlúcar la Mayor; el Alixar, de Castilleja de la Cuesta; el Antonio Brisquet y el Tartessos, de Camas, y el Heliche, de Olivares. Las especialidades van de la informática y la soldadura a la administración, la educación infantil y la jardinería.",
+    "El reto lo plantea Laseron, una empresa de limpieza industrial con láser alojada en el Centro Andaluz de Emprendimiento de Tomares. Los miembros del equipo ganador recibirán unos auriculares inalámbricos cada uno. El anuncio no detalla cuántos alumnos irán de cada centro.",
+    "## Entrevistas de trabajo simuladas",
+    "La feria tiene otras zonas abiertas a los asistentes. Los centros y las empresas mostrarán su trabajo en expositores con prácticas en vivo. Habrá talleres de búsqueda de empleo con inteligencia artificial, reanimación cardiopulmonar, marca personal y acceso al sector de la construcción.",
+    "De 11.00 a 13.00 se harán procesos de selección simulados con el Servicio Andaluz de Empleo y con las empresas Sofitec Aero, Macrosad y Clece. El profesorado y las empresas tendrán un espacio propio para acordar prácticas de los alumnos.",
+    "El IES Rodrigo Caro participó en noviembre en <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>una recogida de basura en la ribera del Guadalquivir</a> con su alumnado de primero de ESO.",
+    "<span class='howto'><b>Feria Provincial de FP y Empresa del Aljarafe.</b> Viernes 15 de enero de 2027, de 10.00 a 13.30. Recinto Ferial de Bormujos, avenida Juan Diego. El cartel incluye un código QR para que se inscriban centros y empresas.</span>"
+   ],
+   "seo": [
+    "ies-rodrigo-caro-coria-feria-fp-bormujos-2027",
+    "El IES Rodrigo Caro de Coria, en la feria de FP de 2027",
+    "Alumnos del IES Rodrigo Caro de Coria del Río participan el 15 de enero de 2027 en el «hackathon» de la feria de FP y Empresa del Aljarafe, en Bormujos.",
+    [
+     "IES Rodrigo Caro",
+     "Formación Profesional",
+     "Andalucía Emprende",
+     "Bormujos",
+     "empleo juvenil",
+     "hackathon"
+    ]
+   ]
+  },
   {
    "id": "plazos-18-diciembre-inserta2-escuela-de-valores",
    "sec": "coria",
@@ -362,7 +952,7 @@ window.EP = {
     "El conjunto malagueño viajará con su equipo U12, de jugadores menores de 12 años. El CB Coria ha publicado la foto del grupo y su lista, con 14 jugadores y tres entrenadores: Antonio García Aguilar, Alberto Gómez Montañez y Aurora Sola Millán.",
     "## Cinco equipos por anunciar",
     "El club <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>presentó el torneo a finales de noviembre</a> y el lunes 14 mostró el cartel oficial, que ya fijaba <a href='#cb-coria-infantil-invicto-gines-torneo-navidad-seis-equipos'>la participación de seis equipos</a> de categoría mini masculino. Los nombres de los demás irán saliendo en sus redes sociales. Los horarios y la pista de los partidos siguen pendientes.",
-    "El Ayuntamiento de Coria del Río colabora en la organización y figura como patrocinador. El torneo coincide el domingo 27 con <a href='#san-silvestre-coriana-2026'>la San Silvestre Coriana</a>, la carrera de cinco kilómetros por el Paseo Fluvial.",
+    "El Ayuntamiento de Coria del Río colabora en la organización y figura como patrocinador. El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros por el Paseo Fluvial.",
     "## Antes, el primer equipo",
     "El CB Coria tiene otra cita en casa este sábado 19 de diciembre a las 20.00, cuando su equipo de Tercera FEB <a href='#cb-coria-ulb-la-linea-previa-19-diciembre-2026'>recibe a la ULB de La Línea</a> en el último partido del año. El club ha pedido a los aficionados que vayan con gorro de Papá Noel o jersey navideño y anima a llevar panderetas.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12 mini masculino. Equipos: seis; confirmado, Club Baloncesto El Palo (Málaga). Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
@@ -539,14 +1129,14 @@ window.EP = {
    ],
    "body": [
     "La pista de patinaje sobre hielo de Coria del Río abrirá el domingo 20 de diciembre en el Prado de la Soledad y funcionará hasta el jueves 31. Se podrá usar de forma gratuita, según ha publicado el Ayuntamiento este jueves 17 en su perfil de Facebook, donde ha difundido también los horarios.",
-    "La apertura llega un día después de lo previsto. La <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, presentada el 30 de noviembre, situaba el estreno de la pista el sábado 19. La Aemet prevé <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>lluvia y rachas de viento de 65 kilómetros por hora</a> para ese día, aunque el Ayuntamiento no ha explicado el motivo del cambio.",
+    "La apertura llega un día después de lo previsto. La <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, presentada el 30 de noviembre, situaba el estreno de la pista el sábado 19. La Aemet preveía lluvia para ese día, aunque el Ayuntamiento no ha explicado el motivo del cambio.",
     "## Horario de la pista de hielo",
     "De lunes a viernes se podrá patinar de 16.00 a 21.00. Los sábados y domingos habrá dos turnos, de 10.00 a 14.00 y de 16.00 a 21.00. La apertura del domingo 20 sigue ese segundo horario.",
     "Hay tres días con un régimen distinto. El 24 y el 31 de diciembre, Nochebuena y Nochevieja, la pista abre de 10.00 a 16.00. El 25, día de Navidad, permanecerá cerrada. En total son 11 días de apertura.",
     "El anuncio dice que se podrá disfrutar de la pista «sin límites». No detalla la edad mínima, si los patines se prestan allí ni si hay que reservar.",
     "## Más citas en el mismo recinto",
     "El Prado de la Soledad acogerá además el «X-Mas Challenge» los días 26 y 27 de diciembre, de 16.00 a 20.00, según el programa municipal. Esa franja coincide con el turno de tarde de la pista.",
-    "El domingo 20 reúne otros actos en el municipio. Los Reyes Magos se presentan a las 11.00 en la parroquia de Santa María de la Estrella, <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> recorre las calles de 12.00 a 14.00 y la Soledad celebra a las 12.30 <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>su Exaltación de la Navidad y una zambomba</a>. Por la tarde, a las 17.30, hay Zambomba coriana en el Paseo Martínez de León.",
+    "El domingo 20 reúne otros actos en el municipio. <a href='#reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026'>Los Reyes Magos se presentan a las 10.45</a> en la parroquia de Santa María de la Estrella, <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> recorre las calles de 12.00 a 14.00 y la Soledad celebra a las 12.30 <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>su Exaltación de la Navidad y una zambomba</a>. Por la tarde, a las 17.30, hay Zambomba coriana en el Paseo Martínez de León.",
     "<span class='howto'><b>Pista de patinaje sobre hielo.</b> Prado de la Soledad, Coria del Río. Del 20 al 31 de diciembre de 2026. Gratuita. Lunes a viernes: de 16.00 a 21.00. Sábados y domingos: de 10.00 a 14.00 y de 16.00 a 21.00. Días 24 y 31: de 10.00 a 16.00. Día 25: cerrada.</span>"
    ],
    "seo": [
@@ -560,7 +1150,8 @@ window.EP = {
      "Navidad 2026",
      "Ayuntamiento de Coria del Río"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-20T08:02"
   },
   {
    "id": "cubo-rubik-coria-sor-al-albur-2-3-enero-2027",
@@ -665,33 +1256,32 @@ window.EP = {
    "elaboracion": "ia",
    "src": "AEMET",
    "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/coria-del-rio-id41034",
-   "title": "La Aemet mantiene la lluvia en Coria del Río el viernes y el sábado, con dos actos de Navidad aplazados",
-   "sub": "La probabilidad baja al 5 % el domingo, día de la cabalgata del Gran Poder y de la travesía del «Real Fernando»",
-   "caption": "Probabilidad de lluvia en Coria del Río del viernes 18 al lunes 21 de diciembre de 2026, según la Aemet.",
-   "foto": "lluvia-fin-de-semana-19-diciembre-2026-v2-gfx.jpg",
+   "title": "Coria del Río tendrá un domingo sin lluvia tras un sábado con tres actos de Navidad aplazados",
+   "sub": "La Aemet da un 0 % de probabilidad el domingo 20 y el lunes 21; el martes vuelven las nubes, con rachas de 45 kilómetros por hora",
+   "caption": "Temperaturas y probabilidad de lluvia en Coria del Río del domingo 20 al miércoles 23 de diciembre de 2026, según la Aemet.",
+   "foto": "lluvia-fin-de-semana-19-diciembre-2026-v4-gfx.jpg",
    "fotocredito": "Gráfico de El Coriano con datos de la Aemet",
    "claves": [
-    "La Aemet da un 100 % de probabilidad de lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre de 2026.",
-    "El sábado se esperan rachas de viento de hasta 65 kilómetros por hora desde el mediodía.",
-    "El Ayuntamiento y la Hermandad de San José han aplazado sus actos al aire libre del viernes y el sábado.",
-    "El domingo 20 la probabilidad de lluvia cae al 5 %, con cielo poco nuboso."
+    "La Aemet no prevé lluvia en Coria del Río el domingo 20 de diciembre de 2026, con cielo despejado y entre 8 y 19 grados.",
+    "La previsión de lluvia del viernes y el sábado obligó a cambiar de fecha el sorteo de «Navidad a todo Río», «Navidad en tu barrio» y la Jornada Navideña de San José.",
+    "Hasta el día de Navidad, la probabilidad de lluvia no pasa del 5 %."
    ],
    "body": [
-    "La Agencia Estatal de Meteorología (Aemet) prevé lluvia en Coria del Río el viernes 18 y el sábado 19 de diciembre, con una probabilidad del 100 % los dos días. La previsión ha llevado a aplazar dos actos navideños al aire libre. El domingo 20 la probabilidad baja al 5 %.",
-    "Los datos son de la predicción para el municipio que la Aemet elaboró este jueves 17 a las 21.03. Puede cambiar en las próximas actualizaciones.",
-    "## Día a día",
-    "El viernes puede haber niebla de madrugada y lluvia escasa por la mañana, con una probabilidad del 60 % entre las 6.00 y las 12.00. Sube al 100 % de 12.00 a 18.00, con rachas de viento de 50 kilómetros por hora, y baja al 75 % por la noche. Las temperaturas irán de 7 a 19 grados.",
-    "El sábado la probabilidad es del 100 % tanto por la mañana como por la tarde, entre 10 y 22 grados y con rachas de 65 kilómetros por hora desde el mediodía. El domingo habrá pocas nubes, entre 8 y 18 grados, con rachas de 45. Para el lunes 21 la Aemet no espera lluvia.",
-    "## Qué cambia y qué sigue",
-    "El Ayuntamiento ha pasado al martes 22 la tarde de «Navidad en tu barrio» que iba a celebrarse el viernes en la Blanca Paloma. La Hermandad de San José ha movido al sábado 26 la Jornada Navideña del sábado. Las nuevas fechas están en <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la noticia de los aplazamientos</a>.",
-    "Siguen convocados para el sábado, sin cambios anunciados hasta la noche de este jueves en el perfil de Facebook del Ayuntamiento, <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>el sorteo de «Navidad a todo Río»</a>, en el Quiosco de la Música, y la llegada al embarcadero <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>del «Real Fernando»</a>, que se podrá visitar de 16.00 a 18.00.",
-    "La previsión es mejor para el domingo, cuando abre <a href='#pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026'>la pista de hielo del Prado de la Soledad</a>, sale de 12.00 a 14.00 <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> y el «Real Fernando» navega hasta Sevilla, con salida a las 14.50.",
-    "<span class='howto'><b>Previsión de la Aemet para Coria del Río.</b> Viernes 18: lluvia (100 %), de 7 a 19 grados. Sábado 19: lluvia (100 %), de 10 a 22, con rachas de 65 km/h. Domingo 20: poco nuboso, lluvia al 5 %, de 8 a 18. Lunes 21: nuboso, sin lluvia, de 6 a 18. Consulta actualizada: aemet.es, municipio de Coria del Río.</span>"
+    "La Agencia Estatal de Meteorología (Aemet) prevé un domingo 20 de diciembre despejado y sin lluvia en Coria del Río, entre 8 y 19 grados. Llega después de dos días con un 100 % de probabilidad de precipitación, que obligaron a aplazar tres actos navideños al aire libre convocados para el viernes y el sábado.",
+    "Los datos son de la predicción para el municipio que la Aemet elaboró el sábado 19 a las 20.53. Puede cambiar en las próximas actualizaciones.",
+    "## Día a día hasta Navidad",
+    "El domingo habrá rachas de viento de 30 kilómetros por hora por la mañana. El lunes 21 será un día poco nuboso, entre 6 y 17 grados, también sin lluvia. El martes 22 estará muy nuboso, con una probabilidad de lluvia del 5 %, entre 8 y 19 grados y rachas de 45 kilómetros por hora.",
+    "Del miércoles 23 al viernes 25 se esperan cielos despejados. La mínima más baja será la de Nochebuena, 5 grados, y la máxima más alta la del día de Navidad, 20.",
+    "## Los tres actos que han cambiado de fecha",
+    "El Ayuntamiento ha trasladado al lunes 21 <a href='#navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre'>el sorteo de «Navidad a todo Río»</a>, que iba a ser el sábado en el Quiosco de la Música y se hará en el Ayuntamiento. La tarde de «Navidad en tu barrio» en la Blanca Paloma pasa al martes 22. La Hermandad de San José movió al sábado 26 su Jornada Navideña. Las dos últimas están en <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la noticia de los primeros aplazamientos</a>.",
+    "## Qué hay el domingo en la calle",
+    "El «Real Fernando», <a href='#real-fernando-atraca-coria-visitas-travesia-domingo-20-diciembre'>atracado en Coria desde el sábado</a>, se puede visitar de 10.00 a 14.00 y sale hacia Sevilla a las 14.50. <a href='#reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026'>Los Reyes Magos se presentan a las 10.45</a>, abre <a href='#pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026'>la pista de hielo del Prado de la Soledad</a> y <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a> sale de 12.00 a 14.00.",
+    "<span class='howto'><b>Previsión de la Aemet para Coria del Río.</b> Domingo 20: despejado, sin lluvia, de 8 a 19 grados. Lunes 21: poco nuboso, sin lluvia, de 6 a 17. Martes 22: muy nuboso, lluvia al 5 %, de 8 a 19, rachas de 45 km/h. Miércoles 23: despejado, de 7 a 19. Consulta actualizada: aemet.es, municipio de Coria del Río.</span>"
    ],
    "seo": [
     "lluvia-coria-del-rio-18-19-diciembre-aemet",
-    "Lluvia en Coria del Río el viernes y el sábado, según Aemet",
-    "La Aemet da un 100 % de probabilidad de lluvia en Coria del Río el 18 y el 19 de diciembre, con actos de Navidad en la calle; el domingo baja al 5 %.",
+    "El tiempo en Coria del Río: domingo 20 sin lluvia",
+    "La Aemet no prevé lluvia en Coria del Río el domingo 20 de diciembre, tras un sábado que obligó a aplazar tres actos de Navidad. El martes, más nubes.",
     [
      "Aemet",
      "lluvia",
@@ -701,7 +1291,7 @@ window.EP = {
      "Real Fernando"
     ]
    ],
-   "actualizada": "2026-12-17T23:05"
+   "actualizada": "2026-12-20T08:02"
   },
   {
    "id": "regantes-vega-coria-junta-general-17-diciembre-2026",
@@ -1048,7 +1638,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ha publicado la propuesta provisional de sus subvenciones deportivas de 2026, que reparte 33.107,66 euros entre once clubes y diez deportistas del municipio. La Junta de Gobierno Local la aprobó el 3 de diciembre por unanimidad de sus ocho miembros asistentes, y el acuerdo está en el tablón electrónico desde el día 10.",
-    "Los clubes se llevan 27.507,66 euros. La mayor ayuda es para la Juventud Atlética Coriana, con 6.549,27 euros. Le siguen Lonewolf, con 4.554,56; el Club Atletismo Coria, que organiza la <a href='#san-silvestre-coriana-2026'>San Silvestre Coriana del 27 de diciembre</a>, con 4.363,78; y Boxeo Coria, con 3.114,45.",
+    "Los clubes se llevan 27.507,66 euros. La mayor ayuda es para la Juventud Atlética Coriana, con 6.549,27 euros. Le siguen Lonewolf, con 4.554,56; el Club Atletismo Coria, que organiza la San Silvestre Coriana del 27 de diciembre, con 4.363,78; y Boxeo Coria, con 3.114,45.",
     "## El resto de los clubes",
     "Tecnificación Casado recibiría 2.384,80 euros; el Club Tenis Coria, 1.937,36; Taekwondo Korya, 1.340,34; Rico Sport, 1.189,55; el Club Deportivo Hispanos, 1.073,94; Coria Tenis Mesa, 696,80; y Buchón Rafeño, 302,81.",
     "Los diez deportistas que pidieron la ayuda a título individual se reparten otros 5.600 euros. Las cantidades van de 156,56 a 843,01 euros. Cuatro de ellos reciben la cifra más alta, al haber obtenido 70 puntos en la valoración.",
@@ -1875,7 +2465,7 @@ window.EP = {
     "Los más pequeños también tuvieron partido: el premini masculino se midió a Gelves y el premini femenino, al Náutico. De esos encuentros, el club no ha comunicado el resultado.",
     "## Seis equipos en el Torneo de Navidad",
     "El club ha presentado además el cartel oficial de su Primer Torneo de Navidad, <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>que anunció a finales de noviembre</a>. Participarán seis equipos de categoría U12 mini masculino los días 26, 27 y 28 de diciembre. El Ayuntamiento de Coria del Río patrocina la competición. El cartel no recoge los nombres de los equipos ni los horarios.",
-    "El torneo arranca un día antes que <a href='#san-silvestre-coriana-2026'>la San Silvestre Coriana</a>, la carrera del domingo 27 de diciembre.",
+    "El torneo arranca un día antes que la San Silvestre Coriana, la carrera del domingo 27 de diciembre.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026. Categoría: U12 mini masculino. Equipos: seis. Organiza: Club Baloncesto Coria, con el patrocinio del Ayuntamiento de Coria del Río. Horarios y rivales: por anunciar.</span>"
    ],
    "seo": [
@@ -2463,7 +3053,7 @@ window.EP = {
     "El equipo de Tercera FEB del Club Baloncesto Coria, de Coria del Río, juega este sábado 12 de diciembre a las 18.45 en Ceuta, en la undécima jornada de la liga. Su rival es el Fénix y el partido se disputa en el pabellón Campoamor, según el cartel que el club ha publicado en su perfil de Facebook.",
     "El club presenta el viaje como un partido «exigente fuera de casa» con el que quiere prolongar su buena racha. A finales de noviembre y comienzos de diciembre, el equipo <a href='#cb-coria-gana-badajoz-68-85-quinta-victoria'>ganó 68-85 en Badajoz</a> el 29 de noviembre y <a href='#cb-coria-gana-derbi-dos-hermanas-75-70-despide-navas'>75-70 al Ciudad de Dos Hermanas</a> el 2 de diciembre, en la despedida de Miguel Navas.",
     "## El N1 masculino, en Bonares",
-    "El equipo masculino de Liga Nacional N1 también juega fuera el sábado. Visita al Club Baloncesto Bonares a las 20.00 en el Nuevo Pabellón Municipal de Bonares (Huelva), según el cartel del club. A mediados de noviembre, este equipo <a href='#cb-coria-n1-masculino-gana-huelva'>ganó 91-45 al Huelva La Luz</a> y era segundo de su grupo.",
+    "El equipo masculino de Liga Nacional N1 también juega fuera el sábado. Visita al Club Baloncesto Bonares a las 20.00 en el Nuevo Pabellón Municipal de Bonares (Huelva), según el cartel del club. A mediados de noviembre, este equipo ganó 91-45 al Huelva La Luz y era segundo de su grupo.",
     "## El femenino, en casa el domingo",
     "El único partido del fin de semana en Coria del Río es el del N1 femenino. El equipo recibe al Candray el domingo 13 de diciembre a las 12.30 en el Pabellón Municipal, en la undécima jornada de su liga. El club ha pedido a su afición que acuda a la grada.",
     "La <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida de alimentos</a> que el club mantiene para el Banco de Alimentos de Sevilla, a la que se ha sumado el Ayuntamiento, sigue abierta: las donaciones se pueden entregar en el Pabellón Municipal C.B. Coria hasta el lunes 14 de diciembre.",
@@ -4708,7 +5298,7 @@ window.EP = {
     "El cartel incluye tres conciertos. El de Navidad de la parroquia de San José será el 20 de diciembre a las 19.30, y la Banda Municipal de Coria del Río tocará el 22 a las 20.00 en la parroquia de Santa María de la Estrella. El programa sitúa el concierto del Orfeón de Sevilla el 13 de diciembre a las 20.00 en el Centro Cultural de la Villa Pastora Soler; cuando se presentó, sus organizadores anunciaron <a href='#concierto-solidario-orfeon-sevilla-coria'>dos funciones, el 12 a las 20.00 y el 13 a las 19.00</a>.",
     "## Del Heraldo a la Cabalgata",
     "Los Reyes Magos se presentarán el 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella. Los niños podrán entregarles sus cartas el 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento, donde el 30 habrá campanadas infantiles a las 18.30.",
-    "El 27 de diciembre a las 12.00 sale desde el quiosco de la música la <a href='#san-silvestre-coriana-2026'>San Silvestre Coriana</a>. Ya en 2027, el Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30. La Cabalgata del 5 de enero tiene dos horas en el cartel: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
+    "El 27 de diciembre a las 12.00 sale desde el quiosco de la música la San Silvestre Coriana. Ya en 2027, el Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30. La Cabalgata del 5 de enero tiene dos horas en el cartel: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
     "<span class='howto'>Programa completo: perfil de Facebook del Ayuntamiento de Coria del Río (30 de noviembre). Primeras citas: cuentacuentos, miércoles 2 de diciembre a las 18.00 en la Biblioteca Municipal; «Navidad en tu barrio», jueves 10 de diciembre desde las 16.30 en El Lucero. El cartel no indica precios ni si hace falta inscripción.</span>"
    ],
    "seo": [
@@ -5496,7 +6086,7 @@ window.EP = {
     "El club presenta el desplazamiento en sus redes como «siguiente nivel y siguiente rival» y anima al equipo a buscar «una nueva victoria». En la octava jornada, el sábado 21, la entrada al partido en Coria fue gratuita a cambio de un alimento, dentro de la <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida solidaria que el club mantiene hasta el 14 de diciembre</a>. El viernes 27, el club compartió además una galería de fotos de ese encuentro.",
     "## El N1 masculino, en Palos de la Frontera",
     "El fin de semana del baloncesto coriano tuvo otro desplazamiento. El equipo masculino de Liga Nacional N1 visitaba este sábado 28, a las 19.00, al Baloncesto Ciudad de Palos en el pabellón Nuevo Frontón de Palos de la Frontera (Huelva), según el cartel del club. A las 23.00 el club no había publicado el resultado.",
-    "Ese equipo viene de <a href='#cb-coria-n1-masculino-gana-huelva'>ganar 91-45 al Huelva La Luz a mediados de mes</a>, cuando era segundo de su grupo.",
+    "Ese equipo viene de ganar 91-45 al Huelva La Luz a mediados de mes, cuando era segundo de su grupo.",
     "## Fútbol el mismo domingo",
     "El domingo 29, día de las <a href='#participacion-coria-generales-guia-29n'>elecciones generales</a>, también juega fuera el primer equipo del Coria CF, que se mide al <a href='#coria-cf-montalbeno-santaella-29n'>Montalbeño a las 16.30 en Santaella</a>. El Estadio Guadalquivir acoge por la mañana y por la tarde <a href='#coria-cf-cantera-partidos-28-29-noviembre'>los partidos de la cantera</a>, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
     "<span class='howto'><b>Baloncesto, domingo 29 de noviembre.</b> Tercera FEB, jornada 9: CBA - Club Baloncesto Coria, a las 12.00, pabellón Ángel Rodríguez (Badajoz). Recogida de alimentos del CB Coria: hasta el 14 de diciembre.</span>"
@@ -5990,7 +6580,7 @@ window.EP = {
     "## Un vídeo sobre el aislamiento",
     "El Ayuntamiento ha difundido por la tarde el spot que ha producido para esta campaña. El vídeo cuenta la historia de un grupo de amigas que se reúne cada viernes para desayunar y de cómo una de ellas deja de acudir poco a poco a esos encuentros por la influencia de su pareja.",
     "Con esa situación cotidiana, el Consistorio quiere llamar la atención sobre las formas de violencia que no empiezan con una agresión física, como el control, los celos, el aislamiento y la pérdida progresiva de libertad, y pide a los vecinos que acompañen, escuchen y apoyen a quien pueda estar viviendo una situación así.",
-    "La marcha era la cita central de la <a href='#25n-campana-ayuntamiento-2026'>campaña municipal «Coria del Río mira de frente a la violencia de género»</a>, presentada el 17 de noviembre, que el Centro Municipal de Información a la Mujer completa con charlas, talleres y exposiciones hasta diciembre. Entre ellas está la muestra <a href='#semillas-igualdad-exposicion-huerta-rita'>«Semillas de Igualdad»</a>, abierta en Huerta Rita.",
+    "La marcha era la cita central de la campaña municipal «Coria del Río mira de frente a la violencia de género», presentada el 17 de noviembre, que el Centro Municipal de Información a la Mujer completa con charlas, talleres y exposiciones hasta diciembre. Entre ellas está la muestra <a href='#semillas-igualdad-exposicion-huerta-rita'>«Semillas de Igualdad»</a>, abierta en Huerta Rita.",
     "Los partidos también se sumaron a la jornada en sus redes. El PSOE de Coria del Río publicó por la mañana un mensaje en el que se compromete a seguir trabajando por un municipio «más seguro, justo y con más recursos» para proteger a las víctimas.",
     "<span class='howto'><b>Ayuda y atención.</b> Teléfono 016, gratuito y disponible las 24 horas; no deja rastro en la factura. También por WhatsApp en el 600 000 016 y por correo electrónico en 016-online@igualdad.gob.es. Teléfono del Instituto Andaluz de la Mujer: 900 200 999. En una emergencia, 112. En Coria del Río atiende el Centro Municipal de Información a la Mujer.</span>"
    ],
@@ -6444,7 +7034,7 @@ window.EP = {
     "El Ayuntamiento de Coria del Río encenderá el alumbrado de Navidad el jueves 26 de noviembre, a las 19.30, en la puerta de la Casa Consistorial, después de un pasacalles que saldrá a las 18.00 del Paseo Tierno Galván, junto al Centro de Salud Blas Infante. Así lo ha detallado el Consistorio en su perfil de Facebook este martes 24, tras un primer avance la noche del lunes 23.",
     "A las 19.00, antes del encendido, el Ayuntamiento presentará la programación de Navidad, que irá del 26 de noviembre al 5 de enero y de la que por ahora no ha avanzado actividades, horarios ni lugares. En el acto se inaugurará también el <a href='#arbol-navidad-ganchillo-coria-2026'>árbol de ganchillo de cinco metros</a> que tejen vecinas del municipio. El Consistorio acompaña sus anuncios de la etiqueta #Navidadcoriana2026.",
     "## Una semana con varias citas",
-    "El encendido llega en una semana con otras convocatorias en la calle. El miércoles 25, a las 10.00, está prevista la marcha contra la violencia de género que organiza el Ayuntamiento con motivo del 25N, desde la plaza Santa Ángela de la Cruz hasta la Casa Consistorial, dentro de <a href='#25n-campana-ayuntamiento-2026'>la programación municipal por el Día Internacional para la Eliminación de la Violencia contra la Mujer</a>. El domingo 29 se celebran elecciones generales, con los colegios electorales abiertos en todo el municipio.",
+    "El encendido llega en una semana con otras convocatorias en la calle. El miércoles 25, a las 10.00, está prevista la marcha contra la violencia de género que organiza el Ayuntamiento con motivo del 25N, desde la plaza Santa Ángela de la Cruz hasta la Casa Consistorial, dentro de la programación municipal por el Día Internacional para la Eliminación de la Violencia contra la Mujer. El domingo 29 se celebran elecciones generales, con los colegios electorales abiertos en todo el municipio.",
     "La Navidad ha tenido ya presencia coriana fuera del pueblo: la cantante <a href='#pastora-soler-encendido-navidad-madrid'>Pastora Soler interpretó «Quédate conmigo» en el encendido de las luces de Madrid</a> el sábado 21 de noviembre.",
     "Según la última previsión de la Agencia Estatal de Meteorología (AEMET) para Coria del Río, el jueves 26 estará poco nuboso, con una máxima de 18 grados, una mínima de 7 y sin probabilidad de lluvia.",
     "<span class='howto'>Encendido del alumbrado navideño de Coria del Río. Cuándo: jueves 26 de noviembre. Pasacalles: 18.00, desde el Paseo Tierno Galván (junto al Centro de Salud Blas Infante). Presentación de la programación: 19.00. Encendido: 19.30. Dónde: puerta del Ayuntamiento, calle Cervantes, 69. La programación navideña se extenderá hasta el 5 de enero. Acceso libre.</span>"
@@ -6491,7 +7081,7 @@ window.EP = {
     "## Dos corianas en los paneles",
     "La muestra pone el foco también en mujeres de Coria del Río. El Ayuntamiento cita a dos: Clara Grima, profesora de Matemáticas Aplicadas de la Universidad de Sevilla, y Aída Platero, investigadora del Instituto de Biomedicina de Sevilla.",
     "Según el Consistorio, la exposición invita a mirar al pasado, cuando el trabajo de muchas mujeres quedó silenciado; a reconocer los avances del presente, y a reflexionar sobre lo que falta para que las oportunidades sean iguales y no haya desigualdades por razón de género.",
-    "La muestra abre la semana del 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer, para la que el Ayuntamiento ha preparado <a href='#25n-campana-ayuntamiento-2026'>una campaña y una marcha</a> con el Centro Municipal de Información a la Mujer. En octubre, el Consistorio aprobó por unanimidad su primer Plan de Igualdad municipal.",
+    "La muestra abre la semana del 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer, para la que el Ayuntamiento ha preparado una campaña y una marcha con el Centro Municipal de Información a la Mujer. En octubre, el Consistorio aprobó por unanimidad su primer Plan de Igualdad municipal.",
     "<span class='howto'><b>Semillas de Igualdad.</b> Exposición itinerante de ocho paneles. Pasillo del Centro de Servicios Sociales Huerta Rita, Coria del Río, desde el lunes 23 de noviembre. Horario y fecha de clausura: el Ayuntamiento no los ha detallado. <b>Marcha del 25N:</b> miércoles 25 de noviembre, 10.00, desde la Plaza Santa Ángela de la Cruz hasta el Ayuntamiento.</span>"
    ],
    "seo": [
@@ -6579,7 +7169,7 @@ window.EP = {
    ],
    "body": [
     "La Hermandad de la Soledad de Coria del Río entregó el sábado 21 de noviembre el V Jarrillo Soleaero a su hermano Fernando Rasero Pérez, en un acto celebrado en la capilla de la hermandad. Así lo ha contado la corporación en su perfil de Facebook, donde ha publicado imágenes de la entrega.",
-    "El Jarrillo Soleaero es la distinción con la que la hermandad reconoce a hermanos que, según su descripción, han hecho de su vida un ejemplo de fe y de entrega a sus titulares. Esta es su quinta edición. La concesión la acordó la Junta de Gobierno en cabildo de oficiales, como <a href='#soledad-jarrillo-soleaero-2026-fernando-rasero'>anunció la hermandad la semana pasada</a>.",
+    "El Jarrillo Soleaero es la distinción con la que la hermandad reconoce a hermanos que, según su descripción, han hecho de su vida un ejemplo de fe y de entrega a sus titulares. Esta es su quinta edición. La concesión la acordó la Junta de Gobierno en cabildo de oficiales, como anunció la hermandad la semana pasada.",
     "En su mensaje, la Soledad detalla ahora la trayectoria del distinguido: su entrega al taller de bordados de la hermandad y su labor como vestidor de Nuestra Señora de la Soledad Coronada. La corporación destaca también que ha transmitido a su familia la devoción a la Soledad.",
     "La hermandad presenta el reconocimiento como una muestra de gratitud por «tantos años de entrega y fidelidad» y traslada a Rasero su enhorabuena.",
     "## Semanas de actividad",
@@ -6622,7 +7212,7 @@ window.EP = {
    "body": [
     "El equipo infantil masculino XL del Club Baloncesto Coria, de Coria del Río, ha cerrado la primera fase de su competición con cinco victorias en cinco partidos, según ha publicado el club en su perfil de Facebook este lunes 23 de noviembre. No es el único equipo de la cantera que termina la fase sin perder.",
     "El mini femenino XL acaba también invicto, con cuatro victorias en cuatro partidos, y el club anima a sus jugadoras a «seguir trabajando». El infantil femenino, por su parte, ganó su partido del fin de semana ante Estepa y es segundo de su grupo al terminar la primera vuelta. El club no ha publicado los marcadores.",
-    "Hace una semana, la entidad ya había destacado que su infantil masculino cerraba la primera vuelta líder y sin derrotas. Entre los mayores, el N1 masculino <a href='#cb-coria-n1-masculino-gana-huelva'>ganó 91-45 al Huelva La Luz</a> el 15 de noviembre y es segundo de su grupo.",
+    "Hace una semana, la entidad ya había destacado que su infantil masculino cerraba la primera vuelta líder y sin derrotas. Entre los mayores, el N1 masculino ganó 91-45 al Huelva La Luz el 15 de noviembre y es segundo de su grupo.",
     "El sénior masculino tenía programado para este lunes 23, a las 20.30, el partido ante el Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
     "## El Coria CF, a Montalbán",
     "En fútbol, el Coria CF, que el domingo 22 <a href='#coria-cf-empata-la-palma'>empató 0-0 con La Palma CF</a> en el Estadio Guadalquivir en un duelo de la parte alta de la tabla, visitará Montalbán en la próxima jornada, según ha anunciado el club. La entidad ha publicado también en sus redes los resultados de su cantera del fin de semana del 20 al 22 de noviembre.",
@@ -6815,7 +7405,7 @@ window.EP = {
     "La eucaristía, prevista para las 12.00, la presidió el párroco de San José, José Iván Martín Pascual, que pronunció la homilía del aniversario. Como estaba anunciado, la celebración sirvió para dar gracias por los 25 años de culto a la imagen.",
     "## El himno, a cargo del Coro Chico",
     "El Coro Chico interpretó durante la celebración el himno al Cristo de la Salud. También tomó la palabra el hermano mayor Joaquín Carrabeo, que dedicó su intervención a los 25 años de la imagen en Coria.",
-    "La Hermandad Sacramental de San José, que había anunciado su colaboración en el aniversario, organizaba después de la misa una convivencia en su nueva casa hermandad, abierta a la comunidad parroquial, como se recogió en la <a href='#borriquita-xxv-aniversario-cristo-salud'>previa de la efeméride</a>.",
+    "La Hermandad Sacramental de San José, que había anunciado su colaboración en el aniversario, organizaba después de la misa una convivencia en su nueva casa hermandad, abierta a la comunidad parroquial, como se recogió en la previa de la efeméride.",
     "## Una semana de cultos en Coria",
     "El aniversario del Señor de la Salud cerró una semana con varias citas en las hermandades corianas. La Hermandad de la Estrella, patrona de Coria del Río, eligió nuevo hermano mayor a <a href='#estrella-martin-cano-hermano-mayor'>José Manuel Martín Cano</a>, y el Gran Poder celebró el viernes 20 su misa de réquiem por los hermanos difuntos.",
     "La Borriquita felicitó además ese mismo domingo a las bandas y coros que acompañan a sus titulares con motivo de Santa Cecilia, patrona de los músicos, entre ellos el Coro Chico y la Banda Municipal de Música de Coria del Río.",
@@ -7044,7 +7634,7 @@ window.EP = {
     "El cierre, organizado por el CEPER de Coria del Río, fue en la escalera del Cerro. Allí, alumnos de guitarra del Conservatorio Pedro Gámez Laserna interpretaron varias piezas dedicadas a la Generación del 27, el grupo de poetas de los años veinte en el que figuran Federico García Lorca, Rafael Alberti y Luis Cernuda, entre otros.",
     "El Ayuntamiento presenta la cita como una celebración de una de las señas de identidad del pueblo y agradece su participación a las personas, entidades y colaboradores que la hicieron posible. No ha detallado cuánta gente asistió a cada parada.",
     "## Más flamenco la próxima semana",
-    "La programación flamenca continúa el martes 24 de noviembre con la conferencia cantada <a href='#conferencia-fandangos-kiko-valle'>«Por un puñao de fandangos», de Kiko Valle</a>, en el Centro Cultural de la Villa Pastora Soler, con Antonio Moya a la guitarra y entrada libre.",
+    "La programación flamenca continúa el martes 24 de noviembre con la conferencia cantada «Por un puñao de fandangos», de Kiko Valle, en el Centro Cultural de la Villa Pastora Soler, con Antonio Moya a la guitarra y entrada libre.",
     "<span class='howto'>Próxima cita flamenca: conferencia «Por un puñao de fandangos», de Kiko Valle. Martes 24 de noviembre, 20.00, Centro Cultural de la Villa Pastora Soler. Entrada libre.</span>"
    ],
    "seo": [
@@ -7221,7 +7811,7 @@ window.EP = {
     "La Hermandad de San José ha felicitado públicamente a Martín Cano porque forma parte de su Junta de Gobierno, en la que ocupa el cargo de secretario primero. Según su publicación, del viernes 20, seguirá desempeñando esa responsabilidad en la corporación de la Parroquia de San José a la vez que asume la dirección de la hermandad de la patrona.",
     "## Una sola candidatura",
     "La elección no tuvo competencia. La Hermandad de la Estrella informó en su perfil de Facebook el miércoles 18, una vez cerrado el plazo de presentación, de que solo se había registrado una candidatura, la encabezada por Martín Cano. En ese comunicado la hermandad precisó que la lista estaba pendiente de la aprobación de la autoridad eclesiástica y convocó el cabildo para el jueves 19, de 19.00 a 21.30, en la casa hermandad.",
-    "El cabildo, que El Coriano <a href='#borriquita-xxv-aniversario-cristo-salud'>incluyó el miércoles en su agenda cofrade</a>, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó el miércoles a sus vestidores y a dos de sus capataces</a>, días después de nombrar a un nuevo capataz para el paso de la Piedad.",
+    "El cabildo, que El Coriano incluyó el miércoles en su agenda cofrade, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José <a href='#san-jose-renueva-vestidores-capataces'>renovó el miércoles a sus vestidores y a dos de sus capataces</a>, días después de nombrar a un nuevo capataz para el paso de la Piedad.",
     "La Hermandad de la Estrella no había detallado en sus redes, a primera hora del sábado 21, el resultado de la votación ni la composición completa de la nueva junta de gobierno.",
     "## Agradecimiento del nuevo hermano mayor",
     "Martín Cano ha respondido a la felicitación en la misma publicación de la Hermandad de San José. «Me siento profundamente agradecido por tantas palabras de afecto y buenos deseos», escribió el nuevo hermano mayor, que dio las gracias a la corporación y a quienes le han hecho llegar su enhorabuena."
@@ -7354,7 +7944,7 @@ window.EP = {
     "El Club Baloncesto Coria, de Coria del Río, inicia este sábado 21 de noviembre una recogida de alimentos que durará hasta el 14 de diciembre. Para arrancarla, la entrada al partido de su equipo de Tercera FEB de ese día será gratuita y el club pide a los aficionados que acudan con un alimento.",
     "El club lo ha comunicado en su perfil de Facebook, donde explica que lo recogido irá destinado a personas que lo necesitan. No ha detallado a qué entidad entregará los alimentos ni los puntos de recogida además del pabellón.",
     "## Un fin de semana con tres equipos en pista",
-    "El partido del sábado corresponde a la octava jornada de Tercera FEB, en la que el equipo coriano busca su cuarta victoria, según el club. El domingo 22 juega en casa el equipo de Primera Nacional masculino, que recibe a Labradores en un encuentro que el club presenta como de los que «marcan el camino». Ese equipo viene de <a href='#cb-coria-n1-masculino-gana-huelva'>ganar 91-45 al Huelva La Luz</a>. El equipo femenino, por su parte, juega fuera este fin de semana, en Gines.",
+    "El partido del sábado corresponde a la octava jornada de Tercera FEB, en la que el equipo coriano busca su cuarta victoria, según el club. El domingo 22 juega en casa el equipo de Primera Nacional masculino, que recibe a Labradores en un encuentro que el club presenta como de los que «marcan el camino». Ese equipo viene de ganar 91-45 al Huelva La Luz. El equipo femenino, por su parte, juega fuera este fin de semana, en Gines.",
     "El Club Baloncesto Coria también ha presentado el I Torneo de Navidad U12, que se disputará los días 26, 27 y 28 de diciembre. El club anuncia que quedan las últimas plazas y que irá dando a conocer en las próximas semanas los equipos participantes, los horarios y las actividades.",
     "## El Coria CF, ante La Palma",
     "En fútbol, el Coria CF juega su próximo partido en el Estadio Guadalquivir a las 12.00 ante La Palma CF, al que el club presenta en sus redes como un rival directo de la parte alta de la clasificación. El equipo llega tras ganar 0-2 en La Rinconada.",
@@ -7450,7 +8040,7 @@ window.EP = {
     "En su mensaje, la corporación del Barrio de la Soledad presenta la intervención como una forma de poner en valor una pieza de su historia y de asegurar su conservación para que siga al servicio del culto. La hermandad ha acompañado el anuncio con imágenes del fotógrafo Pedro Sánchez.",
     "## Una semana de actos en la Soledad",
     "La Función Principal del domingo 15, en la que se estrenó el cáliz, cerró los cultos al Cristo Yacente y la presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad. Ese mismo fin de semana, voluntarios de la corporación colaboraron en la Gran Recogida del Banco de Alimentos y su Diputación de Caridad entregó mantas y ropa de abrigo a La Brigada Nocturna.",
-    "La próxima cita es el sábado 21 de noviembre, a las 12.00, en la capilla de Nuestra Señora de la Soledad, donde la hermandad <a href='#soledad-jarrillo-soleaero-2026-fernando-rasero'>entregará el V Jarrillo Soleaero a Fernando Rasero Pérez</a>. Después del acto, la casa hermandad quedará abierta para una convivencia con los asistentes.",
+    "La próxima cita es el sábado 21 de noviembre, a las 12.00, en la capilla de Nuestra Señora de la Soledad, donde la hermandad entregará el V Jarrillo Soleaero a Fernando Rasero Pérez. Después del acto, la casa hermandad quedará abierta para una convivencia con los asistentes.",
     "<span class='howto'><b>Próximo acto.</b> Entrega del V Jarrillo Soleaero: sábado 21 de noviembre de 2026, a las 12.00, en la capilla de Nuestra Señora de la Soledad (Coria del Río).</span>"
    ],
    "seo": [
@@ -7632,7 +8222,7 @@ window.EP = {
     "Según la hermandad, la renovación busca dar continuidad a quienes ya venían ejerciendo estas responsabilidades. La Junta de Gobierno les ha agradecido públicamente su trabajo y su disposición a seguir.",
     "## El nuevo capataz de la Piedad",
     "El único relevo en los martillos se produjo dos días antes. El lunes 16 de noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, en sustitución de Javier Jiménez.",
-    "La Parroquia de San José acogerá además el domingo 22 de noviembre, a las 12.00, la misa por el <a href='#borriquita-xxv-aniversario-cristo-salud'>XXV aniversario del Santísimo Cristo de la Salud</a>, titular de la Hermandad de la Borriquita, seguida de una convivencia en la nueva casa hermandad de San José.",
+    "La Parroquia de San José acogerá además el domingo 22 de noviembre, a las 12.00, la misa por el XXV aniversario del Santísimo Cristo de la Salud, titular de la Hermandad de la Borriquita, seguida de una convivencia en la nueva casa hermandad de San José.",
     "<span class='howto'><b>Hermandad Sacramental de San José.</b> Misa por el XXV aniversario del Cristo de la Salud (Borriquita): domingo 22 de noviembre, 12.00, Parroquia de San José. Reserva del boletín cuaresmal 2027: hasta el 20 de diciembre en secretario@sanjosecoria.org.</span>"
    ],
    "seo": [
@@ -7646,416 +8236,6 @@ window.EP = {
      "Jesús de la Paz",
      "Gracia y Esperanza",
      "Semana Santa 2027"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "25n-campana-ayuntamiento-2026",
-   "sec": "coria",
-   "kicker": "25N",
-   "iso": "2026-11-18",
-   "hora": "07:59",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1457813323148000",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río presenta su campaña del 25N con un cartel que imita una prueba de la vista",
-   "sub": "La jornada central será el miércoles 25 de noviembre, con una marcha a las 10.00 desde la Plaza Santa Ángela de la Cruz hasta el Ayuntamiento.",
-   "caption": "Cartel de la campaña municipal del 25N «Coria del Río mira de frente a la violencia de género».",
-   "foto": "25n-campana-ayuntamiento-2026-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ha presentado el martes 17 de noviembre su campaña por el 25N, Día Internacional de la Eliminación de la Violencia contra la Mujer.",
-    "El cartel usa la imagen de una prueba oftalmológica para pedir a los vecinos que aprendan a identificar violencias poco visibles.",
-    "El miércoles 25 de noviembre habrá una marcha a las 10.00 desde la Plaza Santa Ángela de la Cruz hasta el Ayuntamiento, con acto institucional y un Punto Violeta.",
-    "El Centro Municipal de Información a la Mujer ha programado charlas, talleres y exposiciones entre noviembre y diciembre."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha presentado este martes, 17 de noviembre, su campaña con motivo del 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer. Lo ha hecho en su perfil de Facebook con un cartel que reproduce una prueba de la vista y con el lema «Coria del Río mira de frente a la violencia de género».",
-    "El Consistorio ha completado la campaña con una programación de actividades organizada por el Centro Municipal de Información a la Mujer (CMIM) entre noviembre y diciembre, con charlas, talleres, exposiciones y actividades educativas. La jornada central será el miércoles 25 de noviembre, con una marcha que saldrá a las 10.00 de la Plaza Santa Ángela de la Cruz y terminará en el Ayuntamiento, donde se celebrará el acto institucional y se instalará un Punto Violeta.",
-    "La idea del cartel, según explica el Consistorio, parte de una comparación: igual que hace falta graduar la vista para distinguir las letras más pequeñas de un optotipo, hace falta entrenar la mirada para detectar conductas que pasan inadvertidas por cotidianas.",
-    "## Las violencias menos visibles",
-    "El Ayuntamiento enumera en su mensaje varias de esas conductas: los micromachismos, los celos, los chantajes, el aislamiento y la desvalorización. Frente a ellas sitúa las formas de violencia que sí se ven a simple vista, como los asesinatos, las agresiones, las violaciones, los golpes y los abusos.",
-    "La campaña termina con un llamamiento a la ciudadanía: «No apartemos la mirada. Aprendamos a reconocer todas las violencias». El Consistorio afirma que la fecha sirve para renovar su compromiso con la prevención, la sensibilización, la educación y la protección de las mujeres.",
-    "La campaña llega un mes después de que el Ayuntamiento aprobara por unanimidad su primer Plan de Igualdad municipal, centrado en la igualdad de oportunidades y la no discriminación dentro de la plantilla del Consistorio.",
-    "El 25 de noviembre fue declarado Día Internacional de la Eliminación de la Violencia contra la Mujer por la Asamblea General de las Naciones Unidas en 1999.",
-    "<span class='howto'><b>Marcha del 25N.</b> Miércoles 25 de noviembre, 10.00, desde la Plaza Santa Ángela de la Cruz hasta el Ayuntamiento, con acto institucional y Punto Violeta. <b>Ayuda y atención.</b> Teléfono 016, gratuito y disponible las 24 horas; no deja rastro en la factura. También por WhatsApp en el 600 000 016 y por correo electrónico en 016-online@igualdad.gob.es. Teléfono del Instituto Andaluz de la Mujer: 900 200 999. En una emergencia, llama al 112.</span>"
-   ],
-   "seo": [
-    "25n-coria-del-rio-campana-violencia-genero-2026",
-    "25N en Coria del Río: campaña contra la violencia de género",
-    "Coria del Río presenta su campaña del 25N y convoca una marcha el 25 de noviembre a las 10.00 desde la Plaza Santa Ángela de la Cruz al Ayuntamiento.",
-    [
-     "25N",
-     "violencia de género",
-     "Ayuntamiento de Coria del Río",
-     "igualdad",
-     "micromachismos",
-     "016",
-     "Punto Violeta"
-    ]
-   ],
-   "encuadre": "contain",
-   "actualizada": "2026-11-18T23:00"
-  },
-  {
-   "id": "juzgados-coria-humedades-junta",
-   "sec": "coria",
-   "kicker": "Juzgados",
-   "iso": "2026-11-18",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1459052193024113",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río pide a la Junta que repare las humedades del edificio de los juzgados",
-   "sub": "El alcalde visitó el miércoles las instalaciones a petición de las juezas y del personal, que reclaman obras desde 2024.",
-   "caption": "El edificio de los juzgados de Coria del Río, en el vídeo difundido por el Ayuntamiento tras la visita.",
-   "foto": "juzgados-coria-humedades-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El alcalde de Coria del Río, Modesto González Márquez, visitó el miércoles 18 de noviembre el edificio de los juzgados junto a varias concejalas del gobierno municipal.",
-    "La visita se hizo a petición de las juezas y del personal, que denuncian filtraciones de agua, humedades y malos olores.",
-    "El Ayuntamiento insta a la Junta de Andalucía a acometer las obras y sitúa las reclamaciones en 2024."
-   ],
-   "body": [
-    "El alcalde de Coria del Río, Modesto González Márquez, visitó el miércoles 18 de noviembre el edificio de los juzgados de la localidad, acompañado por varias concejalas del gobierno municipal, para conocer los desperfectos que denuncian quienes trabajan en él. Según ha publicado el Ayuntamiento en su perfil de Facebook, la visita se hizo a petición de las juezas y del personal del juzgado.",
-    "Los problemas que describe el Consistorio son filtraciones de agua, humedades y malos olores, que afectan tanto a los profesionales como a los ciudadanos que acuden a las dependencias judiciales. El Ayuntamiento afirma que el edificio arrastra estas deficiencias desde hace tiempo.",
-    "## Quejas desde 2024",
-    "En el vídeo que acompaña la publicación se califica el estado de las instalaciones de «realmente lamentable» y se sitúan en 2024 las primeras reclamaciones por la entrada de humedades. Según ese mensaje, los daños se concentran en las zonas más sensibles del edificio y hacen «prácticamente imposible» trabajar con normalidad.",
-    "El Ayuntamiento pide a la Junta de Andalucía que «aborde de una vez por todas» la situación y que haga las obras necesarias. La comunidad autónoma es la administración que tiene transferidos desde 1997 los medios materiales de la Administración de Justicia en Andalucía, entre ellos el mantenimiento de los edificios judiciales.",
-    "La publicación municipal no detalla qué actuaciones concretas reclama ni si se ha remitido una petición formal a la Consejería competente. Tampoco consta, por ahora, una respuesta pública de la Junta.",
-    "El Consistorio cierra su mensaje con una reivindicación: que quienes trabajan en la justicia y quienes necesitan sus servicios dispongan de unas instalaciones adecuadas. Coria del Río es cabeza de partido judicial, por lo que sus juzgados atienden también a vecinos de otros municipios de la comarca."
-   ],
-   "seo": [
-    "juzgados-coria-del-rio-humedades-filtraciones-junta",
-    "Juzgados de Coria del Río: el Ayuntamiento pide obras",
-    "El alcalde de Coria del Río visita los juzgados a petición de las juezas por filtraciones, humedades y malos olores y pide a la Junta que haga las obras.",
-    [
-     "juzgados",
-     "Junta de Andalucía",
-     "Modesto González Márquez",
-     "Administración de Justicia",
-     "humedades",
-     "edificios públicos"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "ovac-oficina-virtual-atencion-ciudadania",
-   "sec": "coria",
-   "kicker": "Atención al vecino",
-   "iso": "2026-11-18",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1459054049690594",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río abrirá una oficina virtual para atender a los vecinos por videollamada con cita previa",
-   "sub": "El Ayuntamiento presentó la herramienta en la XIII Feria de la Innovación y Nuevas Tecnologías, en el Pabellón de la Navegación de Sevilla.",
-   "caption": "Imagen difundida por el Ayuntamiento de Coria del Río con el anuncio de la oficina virtual.",
-   "foto": "ovac-oficina-virtual-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río pondrá en marcha en los próximos días la Oficina Virtual de Atención a la Ciudadanía (OVAC).",
-    "Los vecinos podrán pedir cita y ser atendidos por un empleado municipal mediante una videollamada, sin desplazarse.",
-    "La delegada de Régimen Interior, Silvia Gracia, presentó el servicio en la XIII Feria de la Innovación y Nuevas Tecnologías de Sevilla."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río pondrá en marcha en los próximos días la Oficina Virtual de Atención a la Ciudadanía (OVAC), un servicio para que los vecinos puedan ser atendidos por un empleado municipal mediante videollamada, sin acudir a las dependencias municipales. Así lo ha anunciado el Consistorio en su perfil de Facebook.",
-    "El funcionamiento que describe el Ayuntamiento tiene tres pasos: el vecino pide cita, atiende la videollamada a la hora fijada y recibe en ella el asesoramiento o la información que necesita. La publicación no concreta qué trámites se podrán resolver por esta vía, el horario de atención ni la fecha exacta de estreno.",
-    "## Presentación en Sevilla",
-    "El Consistorio presentó la herramienta en la XIII Feria de la Innovación y Nuevas Tecnologías, celebrada en el Pabellón de la Navegación de Sevilla, un encuentro dedicado a compartir experiencias sobre la transformación digital de los servicios públicos.",
-    "La encargada de explicarla fue la delegada de Régimen Interior, Silvia Gracia. Según el Ayuntamiento, la oficina virtual combina el uso de las nuevas tecnologías con el trato personal, porque la atención la presta un trabajador municipal y no un sistema automático.",
-    "El servicio se suma a la atención presencial en las dependencias municipales. Su diferencia, según la descripción del Ayuntamiento, es que permite hablar cara a cara con un empleado sin tener que desplazarse.",
-    "<span class='howto'><b>Oficina Virtual de Atención a la Ciudadanía (OVAC).</b> Atención por videollamada con un empleado municipal, previa cita. Entrará en funcionamiento en los próximos días, según el Ayuntamiento de Coria del Río. El procedimiento de cita se anunciará en los canales municipales.</span>"
-   ],
-   "seo": [
-    "oficina-virtual-atencion-ciudadania-coria-del-rio-videollamada",
-    "Coria del Río abrirá una oficina virtual por videollamada",
-    "El Ayuntamiento de Coria del Río estrenará en días la OVAC, una oficina virtual para atender a los vecinos por videollamada con cita previa.",
-    [
-     "OVAC",
-     "atención ciudadana",
-     "administración electrónica",
-     "Silvia Gracia",
-     "Ayuntamiento de Coria del Río",
-     "Feria de la Innovación"
-    ]
-   ]
-  },
-  {
-   "id": "escuela-tamborileros-manriqueno",
-   "sec": "cultura",
-   "kicker": "Tamborileros",
-   "iso": "2026-11-18",
-   "hora": "23:00",
-   "src": "El Coriano",
-   "fuente_url": "https://www.youtube.com/watch?v=D0_ROVBZnQg&t=0s",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La escuela de tamborileros de «el Manriqueño» enseña en Coria a tocar la gaita rociera y el tamboril",
-   "sub": "La familia lleva cuatro generaciones tocando; dos hermanos dan las clases desde 2019 y animan a las mujeres a apuntarse.",
-   "caption": "Un tamboril en la sede de la escuela de tamborileros de «el Manriqueño».",
-   "foto": "escuela-tamborileros-manriqueno-tv.jpg",
-   "fotocredito": "Coriavisión",
-   "claves": [
-    "La escuela de tamborileros de Antonio Díaz «el Manriqueño» enseña en Coria del Río a tocar la gaita rociera y el tamboril.",
-    "La tradición familiar empezó con el bisabuelo; desde 2019 las clases las dan dos hermanos que recogieron el testigo de su abuelo.",
-    "La escuela proporciona los instrumentos: las gaitas, de un fabricante de Coria, y los tambores, de elaboración propia."
-   ],
-   "body": [
-    "La escuela de tamborileros de Antonio Díaz «el Manriqueño» enseña en Coria del Río a tocar la gaita rociera y el tamboril, los instrumentos que acompañan a las hermandades en las romerías, las ofrendas, la Navidad y otras fiestas del pueblo. La escuela abrió sus puertas a El Coriano para mostrar cómo se forma a los nuevos tamborileros.",
-    "La tradición pasa de una generación a otra en la misma familia. Empezó el bisabuelo, siguió el abuelo y hoy dan las clases dos hermanos. Uno de ellos explicó a El Coriano que, hacia 2019, su abuelo, ya mayor, le ofreció quedarse con la escuela. Desde entonces la llevan los dos hermanos, que suman siete años al frente de las clases.",
-    "## Tres agujeros y nueve notas",
-    "La gaita rociera, o flauta rociera, tiene tres agujeros, según detalló el profesor. Con ellos se sacan nueve notas: tres bajas, tres medias y tres altas. «Con estas notas se toca todo»: bulerías, fandangos, sevillanas o villancicos. La habilidad del tamborilero, añadió, no está solo en tocar, sino en saber cómo funcionan sus instrumentos.",
-    "El tamboril exige cuidado: con la humedad del invierno el parche se afloja y hay que tensarlo, y con el calor del camino se aprieta tanto que se puede romper. Por eso, insistió, hace falta buen oído también para comprobar que la cuerda vibra en su sitio.",
-    "Los alumnos que hablaron con El Coriano coinciden en el origen de la afición: ver de pequeños a los tamborileros en la romería de San Lucas, en el Rocío o por las calles de Coria. Uno de ellos señaló como lo más difícil el ritmo de la rumba; otro describió los ensayos como una forma de desconectar de la semana.",
-    "## Una invitación a las mujeres",
-    "Aunque ahora los alumnos son hombres, por la escuela han pasado varias mujeres, que la fueron dejando con los años. Desde la escuela lanzan un mensaje para que se apunten: «Todas las mujeres estáis invitadas a venir aquí a probar un día».",
-    "La escuela facilita los instrumentos a quien empieza. Las gaitas las compra a un fabricante de Coria y los tambores los hace el propio profesor.",
-    "<span class='howto'><b>Vídeo completo.</b> El reportaje sobre la escuela de tamborileros puede verse en el canal de YouTube de Coriavisión, en el programa Coria al Día.</span>"
-   ],
-   "seo": [
-    "escuela-tamborileros-manriqueno-coria-del-rio-gaita-rociera",
-    "Escuela de tamborileros de Coria: la gaita del Manriqueño",
-    "La escuela de tamborileros de Antonio Díaz «el Manriqueño» enseña gaita rociera y tamboril en Coria del Río y anima a las mujeres a sumarse a las clases.",
-    [
-     "tamborileros",
-     "gaita rociera",
-     "tamboril",
-     "el Manriqueño",
-     "romería de San Lucas",
-     "Rocío",
-     "tradiciones"
-    ]
-   ]
-  },
-  {
-   "id": "san-silvestre-coriana-2026",
-   "sec": "deportes",
-   "kicker": "San Silvestre Coriana",
-   "iso": "2026-11-18",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1458654586397207",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La San Silvestre Coriana se correrá el domingo 27 de diciembre con cinco kilómetros por el Paseo Fluvial",
-   "sub": "La inscripción cuesta 3 euros y habrá trofeos para los tres primeros de cada categoría y premios de 50 y 100 euros a los mejores disfraces.",
-   "caption": "Presentación de la San Silvestre Coriana 2026 en el Ayuntamiento.",
-   "foto": "san-silvestre-coriana-presentacion-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "La San Silvestre Coriana se celebrará el domingo 27 de diciembre con un recorrido de cinco kilómetros de ida y vuelta por el Paseo Fluvial.",
-    "La organiza el Club Atletismo Coria con la colaboración del Ayuntamiento de Coria del Río.",
-    "La inscripción cuesta 3 euros y se paga el día de la prueba; hay premios de 50 y 100 euros a los mejores disfraces."
-   ],
-   "body": [
-    "Coria del Río celebrará el domingo 27 de diciembre una nueva edición de la San Silvestre Coriana, una carrera de cinco kilómetros de ida y vuelta por el Paseo Fluvial para despedir el año. La organiza el Club Atletismo Coria con la colaboración del Ayuntamiento, que ha dado a conocer los detalles de la prueba en su perfil de Facebook.",
-    "El cartel anunciador se presentó el martes 17 de noviembre en el Salón de Plenos del Ayuntamiento, en un acto con el alcalde, Modesto González Márquez, y el delegado municipal de Deportes, Juan Manuel Cordero.",
-    "## Salida en el Kiosco de la Música",
-    "La salida y la recogida de dorsales serán en el Kiosco de la Música. Desde allí, los participantes recorrerán el Paseo Fluvial hasta el punto de giro y volverán por el mismo camino. La prueba admite tanto a quienes quieran correr como a quienes prefieran hacer el recorrido caminando, según el Ayuntamiento, que la plantea como una cita para participar en familia o con amigos.",
-    "La inscripción cuesta 3 euros, que se pagan el mismo día de la carrera. El dorsal se puede reservar con el código QR del cartel o hasta dos horas antes de la salida. La publicación municipal no indica la hora de inicio de la prueba.",
-    "## Trofeos y premios al disfraz",
-    "Los tres primeros clasificados de las categorías masculina y femenina recibirán un trofeo. Como en otras San Silvestres, el disfraz también tiene premio: 50 euros para el mejor disfraz individual y 100 euros para el mejor disfraz de grupo, que debe estar formado por al menos cuatro personas con una misma temática.",
-    "El Club Atletismo Coria es la entidad que forma a los corredores de la localidad y organiza la prueba junto al área municipal de Deportes.",
-    "<span class='howto'><b>San Silvestre Coriana 2026.</b> Domingo 27 de diciembre. Salida y dorsales: Kiosco de la Música. Recorrido: 5 kilómetros de ida y vuelta por el Paseo Fluvial. Inscripción: 3 euros, el día de la prueba; reserva de dorsal con el QR del cartel o hasta dos horas antes de la salida. Premios: trofeos a los tres primeros de cada categoría; 50 euros al mejor disfraz individual y 100 euros al mejor de grupo (mínimo cuatro personas).</span>"
-   ],
-   "seo": [
-    "san-silvestre-coriana-2026-coria-del-rio-27-diciembre",
-    "San Silvestre Coriana 2026: 5 km el 27 de diciembre",
-    "La San Silvestre Coriana se corre el domingo 27 de diciembre en Coria del Río: 5 km por el Paseo Fluvial, inscripción de 3 euros y premios al disfraz.",
-    [
-     "San Silvestre Coriana",
-     "Club Atletismo Coria",
-     "atletismo",
-     "carrera popular",
-     "Paseo Fluvial",
-     "Juan Manuel Cordero",
-     "Navidad"
-    ]
-   ]
-  },
-  {
-   "id": "soledad-jarrillo-soleaero-2026-fernando-rasero",
-   "sec": "hermandades",
-   "kicker": "Jarrillo Soleaero",
-   "iso": "2026-11-18",
-   "hora": "23:00",
-   "src": "Hermandad de la Soledad (Facebook)",
-   "fuente_url": "https://www.facebook.com/1568403328657029/posts/1570582705105758",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad de la Soledad de Coria entrega el sábado 21 el V Jarrillo Soleaero a Fernando Rasero Pérez",
-   "sub": "El acto será a las 12.00 en la capilla de la Virgen de la Soledad y terminará con una convivencia en la casa hermandad.",
-   "caption": "Cartel del V Jarrillo Soleaero, que la Hermandad de la Soledad entrega a Fernando Rasero Pérez.",
-   "foto": "soledad-jarrillo-soleaero-2026-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Soledad",
-   "claves": [
-    "La Junta de Gobierno de la Hermandad de la Soledad de Coria del Río ha concedido el Jarrillo Soleaero 2026 a su hermano Fernando Rasero Pérez.",
-    "Es la quinta edición de este reconocimiento, con el que la hermandad premia la trayectoria cofrade y el compromiso con la corporación.",
-    "La entrega será el sábado 21 de noviembre a las 12.00 en la capilla de Nuestra Señora de la Soledad."
-   ],
-   "body": [
-    "La Hermandad de la Soledad de Coria del Río entregará el sábado 21 de noviembre, a las 12.00, el V Jarrillo Soleaero a su hermano Fernando Rasero Pérez. El acto tendrá lugar en la capilla de Nuestra Señora de la Soledad, según ha anunciado la hermandad en su perfil de Facebook.",
-    "La concesión la acordó la Junta de Gobierno reunida en cabildo de oficiales. Con este galardón, que llega a su quinta edición, la hermandad reconoce a hermanos con una trayectoria cofrade destacada y con dedicación a la corporación. En el caso de Rasero, la hermandad destaca su esfuerzo y su compromiso continuados.",
-    "Al terminar la entrega, la casa hermandad quedará abierta para una convivencia con todos los asistentes.",
-    "## Semanas de actividad en la Soledad",
-    "El reconocimiento llega en unas semanas de actividad para la hermandad del Barrio de la Soledad. El fin de semana del 14 y 15 de noviembre, hermanos, devotos y miembros del Grupo Joven participaron como voluntarios en la Gran Recogida del Banco de Alimentos de Sevilla, y su Diputación de Caridad donó mantas y ropa de abrigo a La Brigada Nocturna para repartir entre personas sin hogar.",
-    "Este miércoles 18 de noviembre, además, la casa hermandad acogió de 17.00 a 21.00 una campaña de donación de sangre.",
-    "La hermandad no ha detallado en su anuncio la trayectoria de Fernando Rasero Pérez ni los cargos que ha ocupado en la corporación.",
-    "<span class='howto'><b>V Jarrillo Soleaero.</b> Sábado 21 de noviembre, 12.00. Capilla de Nuestra Señora de la Soledad, Coria del Río. Después, convivencia en la casa hermandad, abierta a todos los asistentes.</span>"
-   ],
-   "seo": [
-    "jarrillo-soleaero-2026-fernando-rasero-hermandad-soledad-coria",
-    "Jarrillo Soleaero 2026 para Fernando Rasero en Coria",
-    "La Hermandad de la Soledad de Coria del Río entrega el V Jarrillo Soleaero a Fernando Rasero Pérez el sábado 21 de noviembre a las 12.00 en su capilla.",
-    [
-     "Hermandad de la Soledad",
-     "Jarrillo Soleaero",
-     "Fernando Rasero Pérez",
-     "reconocimientos cofrades",
-     "Barrio de la Soledad",
-     "casa hermandad"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "conferencia-fandangos-kiko-valle",
-   "sec": "cultura",
-   "kicker": "Flamenco",
-   "iso": "2026-11-18",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1458845143044818",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Kiko Valle da el martes 24 en Coria del Río la conferencia cantada «Por un puñao de fandangos»",
-   "sub": "La cita será a las 20.00 en el Centro Cultural de la Villa Pastora Soler, con la guitarra de Antonio Moya y entrada libre.",
-   "caption": "Cartel de la conferencia cantada «Por un puñao de fandangos», de Kiko Valle.",
-   "foto": "conferencia-fandangos-kiko-valle-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Centro Cultural de la Villa Pastora Soler acoge el martes 24 de noviembre, a las 20.00, la conferencia «Por un puñao de fandangos».",
-    "La imparte Kiko Valle con el subtítulo «Conferencia ilustrada al cante por un crítico osado», con Antonio Moya a la guitarra.",
-    "La entrada es libre."
-   ],
-   "body": [
-    "El Centro Cultural de la Villa Pastora Soler de Coria del Río acogerá el martes 24 de noviembre, a las 20.00, la conferencia «Por un puñao de fandangos», a cargo de Kiko Valle. La entrada es libre, según ha anunciado el Ayuntamiento en su perfil de Facebook.",
-    "La propuesta lleva el subtítulo de «Conferencia ilustrada al cante por un crítico osado»: una charla sobre el fandango en la que la explicación se alterna con el cante. A la guitarra acompañará Antonio Moya.",
-    "## El fandango, en el centro",
-    "El Ayuntamiento presenta la velada como un acercamiento al flamenco desde una perspectiva distinta y centrada en el fandango, uno de los palos con más arraigo en la tradición local, según el Consistorio. La convocatoria se enmarca, añade, en la programación cultural que reivindica el flamenco como parte del patrimonio del municipio.",
-    "El fandango es uno de los estilos flamencos más extendidos en Andalucía occidental, con numerosas variantes locales, especialmente en la provincia de Huelva, y está presente en romerías y fiestas de toda la comarca.",
-    "<span class='howto'><b>«Por un puñao de fandangos».</b> Martes 24 de noviembre, 20.00. Centro Cultural de la Villa Pastora Soler, Coria del Río. Conferencia ilustrada al cante de Kiko Valle, con Antonio Moya a la guitarra. Entrada libre.</span>"
-   ],
-   "seo": [
-    "por-un-punao-de-fandangos-kiko-valle-coria-del-rio",
-    "Fandangos en Coria del Río: conferencia de Kiko Valle",
-    "Kiko Valle ofrece el martes 24 de noviembre en el Centro Cultural Pastora Soler de Coria del Río una conferencia cantada sobre el fandango. Entrada libre.",
-    [
-     "flamenco",
-     "fandango",
-     "Kiko Valle",
-     "Antonio Moya",
-     "Centro Cultural de la Villa Pastora Soler",
-     "conferencias"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "cb-coria-n1-masculino-gana-huelva",
-   "sec": "deportes",
-   "kicker": "Club Baloncesto Coria",
-   "iso": "2026-11-18",
-   "hora": "07:59",
-   "src": "Club Baloncesto Coria",
-   "fuente_url": "https://www.clubbaloncestocoria.es/web/resultados-partidos.aspx",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El N1 masculino del Club Baloncesto Coria gana 91-45 al Huelva La Luz y es segundo de su grupo",
-   "sub": "El sénior masculino suma dos victorias en tres días y el N1 femenino cae ante el CB Ciudad de Dos Hermanas por 30-80.",
-   "caption": "Un jugador del N1 masculino del Club Baloncesto Coria, en una imagen difundida por el club tras la sexta jornada.",
-   "foto": "cb-coria-n1-masculino-gana-huelva-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "claves": [
-    "El equipo masculino del Club Baloncesto Coria en la Liga Nacional N1 ganó 91-45 al CD Baloncesto Huelva La Luz el domingo 15 de noviembre.",
-    "Según el club, el equipo es segundo de su grupo tras la sexta jornada.",
-    "El sénior masculino ganó 97-44 al CD Colegio Claret y 56-51 en la pista de Maristas Maxi.",
-    "El N1 masculino juega el domingo 22 de noviembre a las 12.30 ante el Real Círculo de Labradores."
-   ],
-   "body": [
-    "El equipo masculino del Club Baloncesto Coria en la Liga Nacional N1 ganó el domingo 15 de noviembre por 91-45 al CD Baloncesto Huelva La Luz, según los resultados que publica el club de Coria del Río en su web. La entidad ha informado en su perfil de Facebook de que el equipo es segundo de su grupo tras disputarse la sexta jornada.",
-    "En la misma competición, el equipo femenino perdió ese domingo por 30-80 ante el CB Ciudad de Dos Hermanas.",
-    "## Dos victorias del sénior masculino",
-    "El sénior masculino cerró la semana con dos triunfos. El jueves 12 de noviembre ganó por 51-56 en la pista de Maristas Maxi y el sábado 14 se impuso por 97-44 al CD Colegio Claret. El club celebró además en sus redes una «nueva victoria» de su equipo de Tercera FEB, la tercera seguida según su mensaje, sin detallar el marcador.",
-    "La cantera también dejó resultados amplios. El junior masculino XL ganó 133-30 al Círculo Mercantil e Industrial; el cadete femenino XL, 103-15 a Transportes Hijos de González La Vega, y el cadete masculino XL, 96-37 al CB Ciudad de Dos Hermanas Blanco. El infantil masculino, como ya contó El Coriano, cerró la primera vuelta líder e invicto.",
-    "## Próximos partidos",
-    "El N1 masculino visita el domingo 22 de noviembre, a las 12.30, al Real Círculo de Labradores en el CD Mar de Plata de Sevilla. El N1 femenino juega ese mismo día, a las 17.00, en el Pabellón Municipal de Gines ante el CD Gines Baloncesto.",
-    "El sénior masculino tiene dos partidos seguidos: el domingo 22, a las 11.15, ante el Grupo Optik El Reverso CB en el pabellón del CD Bellavista, y el lunes 23, a las 20.30, recibe al Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
-    "El fin de semana deportivo en Coria lo completa el Coria CF, que tras ganar 0-2 en La Rinconada recibe a La Palma CF en el Estadio Guadalquivir, según ha anunciado el club.",
-    "<span class='howto'><b>Próximos partidos.</b> Domingo 22 de noviembre: Real Círculo de Labradores - CB Coria (N1 masculino), 12.30, CD Mar de Plata; CD Gines Baloncesto - CB Coria (N1 femenino), 17.00, Pabellón Municipal de Gines; Grupo Optik El Reverso CB - CB Coria (sénior masculino), 11.15, CD Bellavista. Lunes 23: CB Coria - CB Los Palacios (sénior masculino), 20.30, pabellón municipal de Coria.</span>"
-   ],
-   "seo": [
-    "club-baloncesto-coria-n1-masculino-huelva-la-luz",
-    "Club Baloncesto Coria: el N1 gana 91-45 y es segundo",
-    "El N1 masculino del Club Baloncesto Coria gana 91-45 al Huelva La Luz y es segundo de grupo; el sénior suma dos victorias y la cantera golea.",
-    [
-     "Club Baloncesto Coria",
-     "Liga Nacional N1",
-     "baloncesto",
-     "Huelva La Luz",
-     "Tercera FEB",
-     "deporte base"
-    ]
-   ]
-  },
-  {
-   "id": "borriquita-xxv-aniversario-cristo-salud",
-   "sec": "hermandades",
-   "kicker": "Hermandad de la Borriquita",
-   "iso": "2026-11-18",
-   "hora": "07:59",
-   "src": "Hermandad Sacramental de San José (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02J1bteCqVXWsqwmRKQW1dyRWySWei4wTmAJzwzuu4kJfLExRPjEs4LnFcPQcMoEsHl&id=61551796482920",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Borriquita celebra el domingo 22 en la Parroquia de San José los 25 años del Cristo de la Salud",
-   "sub": "La hermandad se une a la misa parroquial de las 12.00 por la festividad de Cristo Rey y después habrá una convivencia abierta en la casa hermandad de San José.",
-   "caption": "Imagen difundida por la Hermandad de San José para anunciar el aniversario del Señor de la Salud.",
-   "foto": "borriquita-xxv-aniversario-cristo-salud-of.jpg",
-   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
-   "claves": [
-    "La Hermandad de la Borriquita de Coria del Río celebra el domingo 22 de noviembre el XXV aniversario del Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén.",
-    "Se unirá a la misa parroquial de las 12.00 en la Parroquia de San José, en la festividad de Cristo Rey.",
-    "Tras la misa habrá una convivencia abierta a la comunidad parroquial en la nueva casa hermandad de San José."
-   ],
-   "body": [
-    "La Hermandad de la Borriquita de Coria del Río celebrará el domingo 22 de noviembre, festividad de Cristo Rey, el XXV aniversario de su titular, el Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén. Lo hará en la Parroquia de San José, según ha publicado la Hermandad Sacramental de San José en su perfil de Facebook.",
-    "La corporación se sumará a la misa parroquial de las 12.00, en la que se darán gracias por los 25 años de culto a la imagen y se recordará a las personas que han contribuido en este tiempo a su culto y a la vida de la hermandad.",
-    "## Convivencia en la casa hermandad",
-    "Al terminar la misa, la Hermandad Sacramental de San José organiza una convivencia en su nueva casa hermandad. Será un encuentro abierto a toda la comunidad parroquial, en el que los hermanos de San José compartirán la jornada con los de la Borriquita.",
-    "La Hermandad de San José, que estrenó Junta de Gobierno y nombró nuevo capataz para el paso de la Piedad la semana pasada, presenta su colaboración en el aniversario como una forma de estrechar los lazos entre ambas corporaciones y la parroquia.",
-    "## Agenda cofrade de la semana",
-    "El aniversario cierra una semana con otras citas en las hermandades de Coria. La Hermandad de la Estrella, patrona de Coria del Río, celebra el jueves 19 de noviembre su cabildo general de elecciones, de 19.00 a 21.30, en la casa hermandad, según el aviso publicado en su web.",
-    "Al día siguiente, el viernes 20, la Hermandad del Gran Poder celebra a las 20.45 en su capilla la misa de réquiem por sus hermanos difuntos.",
-    "<span class='howto'><b>XXV aniversario del Cristo de la Salud.</b> Domingo 22 de noviembre, a las 12.00, misa en la Parroquia de San José de Coria del Río. Después, convivencia abierta a la comunidad parroquial en la casa hermandad de San José. Cabildo de elecciones de la Estrella: jueves 19, de 19.00 a 21.30, casa hermandad.</span>"
-   ],
-   "seo": [
-    "borriquita-coria-xxv-aniversario-cristo-salud",
-    "Borriquita de Coria: 25 años del Cristo de la Salud",
-    "La Hermandad de la Borriquita de Coria del Río celebra el domingo 22 de noviembre, a las 12.00, el XXV aniversario del Cristo de la Salud en San José.",
-    [
-     "Hermandad de la Borriquita",
-     "Cristo de la Salud",
-     "Parroquia de San José",
-     "Cristo Rey",
-     "Hermandad de la Estrella",
-     "Gran Poder"
     ]
    ],
    "encuadre": "contain"
