@@ -6,20 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "21 dic, 20.30",
-   "que": "Misa de Navidad por los grupos auxiliares de la Soledad",
-   "donde": "Capilla de Nuestra Señora de la Soledad",
-   "noticia": "soledad-misa-navidad-grupos-auxiliares-21-diciembre-2026",
-   "hasta": "2026-12-21"
-  },
-  {
-   "cuando": "21 dic, 18.00",
-   "que": "Sorteo de 4.500 euros en cheques regalo de «Navidad a todo Río», con magia y videomapping (aplazado desde el 19 por la lluvia)",
-   "donde": "Ayuntamiento de Coria del Río",
-   "noticia": "navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre",
-   "hasta": "2026-12-21"
-  },
-  {
    "cuando": "22 dic, 16.30",
    "que": "«Navidad en tu barrio»: pintacaras, baile, talleres y Papá Noel (aplazado desde el 18 por la lluvia)",
    "donde": "Plaza de Jesús Cautivo (Blanca Paloma)",
@@ -390,6 +376,7 @@ window.EP = {
    "kicker": "Real Fernando",
    "iso": "2026-12-20",
    "hora": "08:02",
+   "actualizada": "2026-12-21T23:05",
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
    "src": "Ayuntamiento de Coria del Río (Facebook)",
@@ -410,6 +397,8 @@ window.EP = {
     "## Qué queda por ver el domingo",
     "Después de las visitas, el barco hace la travesía de Coria a Sevilla. Los pasajeros con invitación están citados a las 14.00 en el embarcadero y la salida es a las 14.50. La llegada a Sevilla está prevista hacia las 17.00, y la vuelta a Coria se hace en autobús a las 17.30. <a href='#real-fernando-barco-vapor-coria-19-20-diciembre-2026'>Las invitaciones, gratuitas y limitadas, se repartían desde el martes 15</a> en la Oficina de Turismo.",
     "La Aemet prevé para el domingo <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>cielo despejado y ninguna probabilidad de lluvia</a> en el municipio, con rachas de viento de hasta 30 kilómetros por hora por la mañana.",
+    "## Balance de la escala",
+    "El Ayuntamiento hizo balance de la visita el lunes 21 de diciembre en otra publicación en su perfil de Facebook. Según esa nota, quienes subieron a bordo durante la travesía la describieron como «una aventura muy bonita», y la jornada incluyó la conferencia «De Sevilla a la Mar: Viaje gráfico por la ría del Guadalquivir», sobre el papel del río como vía de comunicación con el mar.",
     "## Ruedas de palas y motor eléctrico",
     "El barco mide 32 metros de eslora y tiene capacidad para 150 pasajeros en dos cubiertas. Conserva a los costados las ruedas de palas del original, pero navega con propulsión eléctrica. Lo ha construido la Fundación Nao Victoria en más de 30 meses de trabajos.",
     "El vapor original se botó el 30 de mayo de 1817 en el astillero de Los Remedios, en Triana. Ese mismo verano empezó a cubrir una línea regular de pasajeros entre Sevilla, Sanlúcar de Barrameda y Cádiz.",
