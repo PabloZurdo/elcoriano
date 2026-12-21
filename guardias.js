@@ -6,7 +6,7 @@ window.GUARDIAS = {
   "dia": "9.30 a 22.00",
   "noche": "22.00 a 9.30"
  },
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-21",
  "dias": {
   "2026-12-04": {
    "dia": [
@@ -497,6 +497,82 @@ window.GUARDIAS = {
     {
      "dir": "Sor Angela de la Cruz, 48",
      "tel": "954770269"
+    }
+   ]
+  },
+  "2026-12-28": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Blanca Paloma, 9A",
+     "tel": "954770682"
+    }
+   ]
+  },
+  "2026-12-29": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ]
+  },
+  "2026-12-30": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    },
+    {
+     "dir": "Av. Primero de Mayo, 104",
+     "tel": "954770479"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Av. Primero de Mayo, 104",
+     "tel": "954770479"
+    }
+   ]
+  },
+  "2026-12-31": {
+   "dia": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
+    },
+    {
+     "dir": "Carretero, 178",
+     "tel": "954771143"
+    }
+   ],
+   "noche": [
+    {
+     "dir": "Avd. Andalucía, 85",
+     "tel": "954770068"
     }
    ]
   }

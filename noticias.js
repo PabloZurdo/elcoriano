@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -100,7 +100,7 @@ window.EP = {
    "cuando": "Del 20 al 31 dic",
    "que": "Pista de patinaje sobre hielo (gratuita; el 25, cerrada)",
    "donde": "Prado de la Soledad",
-   "noticia": "pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026",
+   "noticia": "pista-hielo-inaugurada-horario-semana-navidad-2026",
    "hasta": "2026-12-31"
   },
   {
@@ -136,6 +136,13 @@ window.EP = {
    "que": "Cabalgata de los Reyes Magos (salida del Ayuntamiento a las 18.00)",
    "donde": "Cruce de la barca y Ayuntamiento",
    "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "5 ene, por la tarde",
+   "que": "Besamanos de la Virgen de la Estrella, que abrirán los Reyes Magos",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon",
    "hasta": "2027-01-05"
   },
   {
@@ -190,6 +197,100 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "aljarafesa-congela-tarifas-agua-2027-coria",
+   "sec": "coria",
+   "kicker": "Recibo del agua",
+   "iso": "2026-12-21",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Diputación de Sevilla",
+   "fuente_url": "https://www.dipusevilla.es/comunicacion/noticias/Aljarafesa-congela-las-tarifas-del-agua-para-2027-y-presenta-un-plan-de-inversiones-de-158-millones-de-euros/",
+   "title": "La Mancomunidad del Aljarafe aprueba congelar en 2027 las tarifas del agua que se pagan en Coria del Río",
+   "sub": "El acuerdo, todavía inicial, llega con un fondo social de 430.000 euros y un plan de obras de 158,2 millones hasta 2031",
+   "caption": "Reunión de la Comisión Gestora de la Mancomunidad de Municipios del Aljarafe en la sede de Aljarafesa, en Tomares, el viernes 18 de diciembre de 2026.",
+   "foto": "aljarafesa-comision-gestora-tarifas-2027-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "La Mancomunidad de Municipios del Aljarafe aprobó de forma inicial el 18 de diciembre de 2026 mantener en 2027 las tarifas del agua de Aljarafesa.",
+    "Coria del Río es uno de los municipios de la Mancomunidad.",
+    "El primer bloque doméstico de abastecimiento cuesta 0,919 euros por metro cúbico, IVA aparte, hasta 16 metros cúbicos al mes por vivienda.",
+    "Aljarafesa prevé invertir 158,2 millones de euros entre 2027 y 2031, de los que 70 millones son para renovar redes."
+   ],
+   "body": [
+    "Las tarifas del agua que pagan los vecinos de Coria del Río no subirán en 2027 si sale adelante la propuesta de Aljarafesa. La Comisión Gestora de la Mancomunidad de Municipios del Aljarafe, a la que pertenece Coria, aprobó de forma inicial el viernes 18 de diciembre la ordenanza que mantiene los precios de 2026 en el abastecimiento y el saneamiento, según la Diputación de Sevilla.",
+    "Aljarafesa es la empresa pública que gestiona el agua en los 31 municipios de la Mancomunidad. La aprobación es inicial, así que la ordenanza tiene que completar su tramitación antes de quedar en vigor.",
+    "## Cuánto cuesta hoy el agua en Coria",
+    "Las tarifas domésticas de abastecimiento vigentes, autorizadas por la Junta de Andalucía en enero de 2026, tienen dos tramos. Los primeros 16 metros cúbicos al mes de cada vivienda se pagan a 0,919 euros por metro cúbico. Lo que pase de ahí cuesta 1,524 euros.",
+    "A eso se suma una cuota fija de 0,194 euros al día con el contador más pequeño, de hasta 2,5 metros cúbicos por hora. Los tres importes son sin IVA y solo corresponden al suministro. El saneamiento se cobra aparte en el mismo recibo: Aljarafesa publica en su web un precio de 0,905 euros por metro cúbico en el primer bloque y de 1,631 en el segundo.",
+    "## Fondo para quien no puede pagar",
+    "La Comisión Gestora trató también un Fondo de Acción Social de 430.000 euros para 2027. Sirve para que las familias con pocos recursos no se queden sin agua potable y se tramita con la colaboración de los servicios sociales de cada ayuntamiento.",
+    "Aljarafesa asegura en su plan de acción social que no corta el suministro doméstico a los usuarios que acrediten una situación de emergencia social. También permite aplazar y fraccionar los pagos sin intereses.",
+    "## Obras hasta 2031",
+    "El plan de inversiones para el periodo 2027-2031 suma 158,2 millones de euros. La principal obra que cita la Diputación es la renovación de las redes de abastecimiento y alcantarillado más antiguas de los 31 municipios, con 70 millones. Saldrá a licitación en el primer trimestre de 2027.",
+    "Cuando presentó ese programa de renovación, Aljarafesa calculó que cambiaría unos 200 kilómetros de tuberías de abastecimiento y 20 de colectores. La nota no detalla qué calles de Coria entran en esta primera fase. La empresa anunció reuniones con los ayuntamientos para revisar las actuaciones de cada municipio y coordinarlas con otras obras.",
+    "El recibo del agua va por separado de los impuestos y tasas municipales que recauda el OPAEF, que <a href='#opaef-calendario-tributario-2027-coria-ibi-coche'>empezará a cobrarlos en Coria el 1 de abril de 2027</a>.",
+    "<span class='howto'><b>Tarifa doméstica del agua en 2026, sin IVA.</b> Cuota fija de abastecimiento: 0,194 euros al día (contador de hasta 2,5 m³/h). Consumo: 0,919 euros por m³ hasta 16 m³ al mes; 1,524 euros a partir de ahí. Averías de Aljarafesa, 24 horas: 954 11 03 25. <b>Fuente de los precios:</b> <a href='https://www.juntadeandalucia.es/boja/2026/62/21'>BOJA número 62 de 2026</a>.</span>"
+   ],
+   "seo": [
+    "tarifas-agua-2027-coria-del-rio-aljarafesa",
+    "Agua en Coria del Río: Aljarafesa congela tarifas en 2027",
+    "La Mancomunidad del Aljarafe aprueba de forma inicial mantener en 2027 las tarifas del agua de Coria del Río y prevé 158,2 millones en obras hasta 2031.",
+    [
+     "Aljarafesa",
+     "tarifas del agua",
+     "Mancomunidad del Aljarafe",
+     "recibo del agua",
+     "Diputación de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "pista-hielo-inaugurada-horario-semana-navidad-2026",
+   "sec": "cultura",
+   "kicker": "Pista de hielo",
+   "iso": "2026-12-21",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1225488796578976/",
+   "title": "Coria del Río inaugura su pista de hielo gratuita, que esta semana abre por la tarde y el 25 cierra",
+   "sub": "El recinto del Prado de la Soledad funciona hasta el 31 de diciembre; en Nochebuena y Nochevieja el horario pasa a ser de 10.00 a 16.00",
+   "caption": "Varios niños patinan en la pista de hielo del Prado de la Soledad, en Coria del Río, el día de su inauguración, el domingo 20 de diciembre de 2026.",
+   "foto": "pista-hielo-inauguracion-20-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río inauguró el domingo 20 de diciembre de 2026 la pista de patinaje sobre hielo del Prado de la Soledad.",
+    "La pista es gratuita y está abierta hasta el 31 de diciembre.",
+    "De lunes a viernes abre de 16.00 a 21.00; el 24 y el 31, de 10.00 a 16.00, y el 25 cierra.",
+    "Los patines se entregan en una caseta junto a la pista, según las imágenes municipales."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río inauguró el domingo 20 de diciembre la pista de patinaje sobre hielo del Prado de la Soledad, que estará abierta y será gratuita hasta el jueves 31. Este lunes 21 empieza su horario de diario, de 16.00 a 21.00, según el vídeo de la apertura que el Consistorio ha publicado en su perfil de Facebook.",
+    "Las imágenes muestran a niños y adolescentes patinando al sol, con las familias alrededor de la valla. Junto a la pista hay una caseta con estanterías de patines, donde el personal los entrega, y bancos para ponérselos. El primer anuncio municipal no aclaraba si había que llevarlos de casa.",
+    "## Horario de la pista esta semana",
+    "Lunes, martes y miércoles se patina de 16.00 a 21.00. El jueves 24, Nochebuena, la pista abre de 10.00 a 16.00, y el viernes 25, día de Navidad, permanece cerrada. Esos dos cambios figuran en <a href='#pista-patinaje-hielo-prado-soledad-20-31-diciembre-2026'>el cartel que el Ayuntamiento difundió el 17 de diciembre</a>; la publicación de la inauguración solo recoge el horario general.",
+    "El sábado 26 y el domingo 27 vuelve el horario de fin de semana, con dos turnos: de 10.00 a 14.00 y de 16.00 a 21.00. Esas dos tardes el mismo recinto acoge el «X-Mas Challenge», de 16.00 a 20.00, según el programa municipal. El último día, el jueves 31, la pista cierra a las 16.00.",
+    "## Qué coincide con la pista",
+    "La tarde de este lunes se cruza con <a href='#navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre'>el sorteo de 4.500 euros de «Navidad a todo Río»</a>, que empieza a las 18.00 en el Ayuntamiento con magia y videomapping. El martes 22, desde las 16.30, <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>«Navidad en tu barrio»</a> llega a la plaza de Jesús Cautivo, en la Blanca Paloma. El miércoles 23, a la misma hora, pasa al parque Joaquín Herrera.",
+    "La Agencia Estatal de Meteorología (Aemet) no prevé lluvia en Coria hasta el sábado 26 incluido. El martes se esperan rachas de viento de hasta 50 kilómetros por hora. La máxima será de 16 grados el lunes y subirá a 22 el sábado.",
+    "<span class='howto'><b>Pista de patinaje sobre hielo.</b> Prado de la Soledad, Coria del Río. Gratuita, hasta el 31 de diciembre de 2026. Lunes a viernes: de 16.00 a 21.00. Sábados y domingos: de 10.00 a 14.00 y de 16.00 a 21.00. Días 24 y 31: de 10.00 a 16.00. Día 25: cerrada.</span>"
+   ],
+   "seo": [
+    "pista-hielo-coria-del-rio-horario-navidad-2026",
+    "Pista de hielo de Coria del Río: horario de esta semana",
+    "La pista de hielo de Coria del Río ya está abierta en el Prado de la Soledad. Es gratis hasta el 31 de diciembre: abre de 16.00 a 21.00 y cierra el 25.",
+    [
+     "pista de hielo",
+     "Prado de la Soledad",
+     "Navidad 2026",
+     "patinaje",
+     "Navidad en tu barrio"
+    ]
+   ]
+  },
+  {
    "id": "reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon",
    "sec": "cultura",
    "kicker": "Reyes Magos",
@@ -218,6 +319,7 @@ window.EP = {
     "La publicación municipal no da a conocer quiénes encarnan este año a Melchor, Gaspar y Baltasar. El cartel de Andrea Muñoz será la imagen de los actos de Reyes de las próximas semanas.",
     "## El recorrido del 5 de enero",
     "Según el <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, los Reyes Magos llegarán el martes 5 de enero de 2027 a las 17.00 por el cruce de la barca y la Cabalgata saldrá del Ayuntamiento a las 18.00. El plazo para que los niños de 4 a 12 años se inscriban para desfilar en las carrozas sigue abierto en la Oficina de Turismo, como contó El Coriano al <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>abrirse la inscripción</a>.",
+    "Esa misma tarde, los Reyes volverán a la parroquia de Santa María de la Estrella. Serán los primeros en participar en el besamanos de la Virgen de la Estrella, patrona de Coria, según ha anunciado su hermandad en su perfil de Facebook. La publicación no da la hora.",
     "Antes de esa fecha, la programación navideña de Coria mantiene esta semana el sorteo aplazado de «Navidad a todo Río», el lunes 21 a las 18.00 ante el Ayuntamiento, y las jornadas de «Navidad en tu barrio» de los días 22 y 23.",
     "<span class='howto'>Cabalgata de los Reyes Magos de Coria del Río: martes 5 de enero de 2027. Llegada de los Reyes por el cruce de la barca a las 17.00 y salida desde el Ayuntamiento a las 18.00. Inscripción de niños de 4 a 12 años para las carrozas: Oficina de Turismo, de 9.00 a 14.00.</span>"
    ],
@@ -233,7 +335,8 @@ window.EP = {
      "Navidad 2026",
      "cartel"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-21T08:12"
   },
   {
    "id": "soledad-exaltacion-navidad-daniel-araez-pronunciada-20-diciembre-2026",
@@ -339,9 +442,9 @@ window.EP = {
    "fuente_url": "https://beta.feb.es/tercera-feb/partido/2537467",
    "title": "El CB Coria gana 86-64 a la ULB de La Línea con un 31-9 en el último cuarto y cierra el año con ocho victorias",
    "sub": "J. Robles anotó 34 puntos, con seis triples, en un partido que llegó empatado a 55 a los diez minutos finales",
-   "caption": "Puntos de cada equipo por cuartos en el CB Coria - ULB La Línea, el sábado 19 de diciembre de 2026.",
-   "foto": "cb-coria-ulb-86-64-jornada-12-gfx.jpg",
-   "fotocredito": "Gráfico de El Coriano con datos de la FEB",
+   "caption": "Cartel de la Unión Linense de Baloncesto con el resultado final del partido contra el CB Coria, el sábado 19 de diciembre de 2026.",
+   "foto": "cb-coria-ulb-86-64-cartel-final-ulb-of.jpg",
+   "fotocredito": "Facebook de la Unión Linense de Baloncesto",
    "claves": [
     "El CB Coria ganó 86-64 a la ULB de La Línea el sábado 19 de diciembre de 2026, en la jornada 12 de Tercera FEB.",
     "El marcador estaba en 55-55 al empezar el último cuarto, que el equipo coriano ganó por 31-9.",
@@ -372,7 +475,8 @@ window.EP = {
      "baloncesto",
      "San Fernando"
     ]
-   ]
+   ],
+   "encuadre": "contain"
   },
   {
    "id": "coria-cf-empata-isla-cristina-2-2-jornada-17",
@@ -907,7 +1011,7 @@ window.EP = {
     "## Entrevistas de trabajo simuladas",
     "La feria tiene otras zonas abiertas a los asistentes. Los centros y las empresas mostrarán su trabajo en expositores con prácticas en vivo. Habrá talleres de búsqueda de empleo con inteligencia artificial, reanimación cardiopulmonar, marca personal y acceso al sector de la construcción.",
     "De 11.00 a 13.00 se harán procesos de selección simulados con el Servicio Andaluz de Empleo y con las empresas Sofitec Aero, Macrosad y Clece. El profesorado y las empresas tendrán un espacio propio para acordar prácticas de los alumnos.",
-    "El IES Rodrigo Caro participó en noviembre en <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>una recogida de basura en la ribera del Guadalquivir</a> con su alumnado de primero de ESO.",
+    "El IES Rodrigo Caro participó en noviembre en una recogida de basura en la ribera del Guadalquivir con su alumnado de primero de ESO.",
     "<span class='howto'><b>Feria Provincial de FP y Empresa del Aljarafe.</b> Viernes 15 de enero de 2027, de 10.00 a 13.30. Recinto Ferial de Bormujos, avenida Juan Diego. El cartel incluye un código QR para que se inscriban centros y empresas.</span>"
    ],
    "seo": [
@@ -3145,7 +3249,7 @@ window.EP = {
     "El equipo masculino de Liga Nacional N1 también juega fuera el sábado. Visita al Club Baloncesto Bonares a las 20.00 en el Nuevo Pabellón Municipal de Bonares (Huelva), según el cartel del club. A mediados de noviembre, este equipo ganó 91-45 al Huelva La Luz y era segundo de su grupo.",
     "## El femenino, en casa el domingo",
     "El único partido del fin de semana en Coria del Río es el del N1 femenino. El equipo recibe al Candray el domingo 13 de diciembre a las 12.30 en el Pabellón Municipal, en la undécima jornada de su liga. El club ha pedido a su afición que acuda a la grada.",
-    "La <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida de alimentos</a> que el club mantiene para el Banco de Alimentos de Sevilla, a la que se ha sumado el Ayuntamiento, sigue abierta: las donaciones se pueden entregar en el Pabellón Municipal C.B. Coria hasta el lunes 14 de diciembre.",
+    "La recogida de alimentos que el club mantiene para el Banco de Alimentos de Sevilla, a la que se ha sumado el Ayuntamiento, sigue abierta: las donaciones se pueden entregar en el Pabellón Municipal C.B. Coria hasta el lunes 14 de diciembre.",
     "<span class='howto'><b>Baloncesto, fin de semana del 12 y 13 de diciembre.</b> Sábado 12, 18.45: Fénix - CB Coria (Tercera FEB, jornada 11), pabellón Campoamor, Ceuta. Sábado 12, 20.00: CB Bonares - CB Coria (N1 masculino), Nuevo Pabellón Municipal de Bonares. Domingo 13, 12.30: CB Coria - Candray (N1 femenino, jornada 11), Pabellón Municipal de Coria del Río.</span>"
    ],
    "seo": [
@@ -4709,7 +4813,7 @@ window.EP = {
     "## Último partido de Miguel Navas",
     "El club ha explicado que Miguel Navas «inicia una nueva etapa» por motivos laborales y que el partido ante Dos Hermanas fue el último que disputó con su camiseta. En su mensaje, la entidad le agradece su compromiso y su esfuerzo dentro y fuera de la pista y le desea lo mejor en esta nueva aventura. Tras el encuentro, la plantilla posó con una camiseta dedicada al jugador.",
     "## El Ayuntamiento, con la recogida de alimentos",
-    "El club ha informado también de que el Ayuntamiento de Coria del Río se ha sumado a su <a href='#cb-coria-recogida-alimentos-entrada-gratis'>campaña de recogida de alimentos</a> a beneficio del Banco de Alimentos de Sevilla. Los donativos se pueden entregar en el Pabellón Municipal C.B. Coria hasta el 14 de diciembre.",
+    "El club ha informado también de que el Ayuntamiento de Coria del Río se ha sumado a su campaña de recogida de alimentos a beneficio del Banco de Alimentos de Sevilla. Los donativos se pueden entregar en el Pabellón Municipal C.B. Coria hasta el 14 de diciembre.",
     "<span class='howto'>Resultado: CB Coria 75 - Eiffage CB Ciudad de Dos Hermanas 70 (23-18, 24-16, 12-20, 16-16). Tercera FEB, miércoles 2 de diciembre. Recogida de alimentos para el Banco de Alimentos de Sevilla: Pabellón Municipal C.B. Coria, hasta el 14 de diciembre.</span>"
    ],
    "seo": [
@@ -4937,7 +5041,7 @@ window.EP = {
     "El club destaca que Chema Campos y Manu Ramos fueron elegidos mejores jugadores del partido. El CB Coria ya había anunciado el <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>desplazamiento a Badajoz</a> como una jornada para buscar «una nueva victoria».",
     "## Derbi ante Dos Hermanas",
     "La décima jornada se jugaba este miércoles 2 de diciembre a las 20.00 en el pabellón de Coria del Río, con el CB Ciudad de Dos Hermanas como rival. El club presentó el partido en sus redes como un derbi y anunció que seguiría la campaña de recogida de alimentos durante el encuentro. A la hora de publicar esta pieza, el club no había difundido el resultado.",
-    "La <a href='#cb-coria-recogida-alimentos-entrada-gratis'>campaña solidaria del CB Coria</a>, con la Fundación Banco de Alimentos de Sevilla y el Ayuntamiento, se mantiene hasta el 14 de diciembre en el pabellón municipal. El club pide a los aficionados alimentos no perecederos para familias con necesidades.",
+    "La campaña solidaria del CB Coria, con la Fundación Banco de Alimentos de Sevilla y el Ayuntamiento, se mantiene hasta el 14 de diciembre en el pabellón municipal. El club pide a los aficionados alimentos no perecederos para familias con necesidades.",
     "## El cadete XL, primero de grupo",
     "En la cantera, el equipo cadete masculino XL ganó a Utrera y, según el club, termina como primero de su grupo. El club no ha publicado el marcador de ese partido.",
     "El CB Coria prepara además su primer Torneo de Navidad de minibasket para equipos U12 masculinos, del 26 al 28 de diciembre, como ya <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>anunció el club</a>.",
@@ -5338,7 +5442,7 @@ window.EP = {
     "El cartel no detalla en qué pabellón se jugarán los partidos ni el número de plazas para equipos.",
     "## Un club con cantera en marcha",
     "El torneo se suma a la actividad de la cantera del club, que este fin de semana ha publicado nuevas victorias de su equipo infantil masculino y de su cadete femenino, que sigue sin perder. A finales de noviembre, el <a href='#cb-coria-cantera-cierre-primera-fase'>infantil masculino cerró la primera fase con cinco victorias</a>.",
-    "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>visitaba Badajoz en la novena jornada</a>. El club mantiene además hasta el 14 de diciembre <a href='#cb-coria-recogida-alimentos-entrada-gratis'>su recogida solidaria de alimentos</a>.",
+    "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>visitaba Badajoz en la novena jornada</a>. El club mantiene además hasta el 14 de diciembre su recogida solidaria de alimentos.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre. Categoría: U12 mini masculino. Inscripción de equipos: info@clubbaloncestocoria.es o teléfono 670 820 317. Patrocina: Ayuntamiento de Coria del Río.</span>"
    ],
    "seo": [
@@ -6039,7 +6143,7 @@ window.EP = {
     "Durante la jornada, los alumnos conocieron por qué se han elegido especies como el fresno y el álamo, cómo es el proceso de plantación y por qué es importante proteger el patrimonio natural, según explica el Consistorio. El Ayuntamiento confía en que los escolares trasladen lo aprendido a sus familias, sus compañeros y sus vecinos.",
     "## Las Patrullas Verdes",
     "El Ayuntamiento presentó las Patrullas Verdes a mediados de noviembre como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla <a href='#patrullas-verdes-primera-batida-lucero'>hizo su primera batida de limpieza en el barrio del Lucero</a>, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
-    "No es la primera actividad ambiental con escolares de Coria este otoño: alumnos de primero de ESO del IES Rodrigo Caro <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>recogieron basura en la ribera del Guadalquivir</a> este mes.",
+    "No es la primera actividad ambiental con escolares de Coria este otoño: alumnos de primero de ESO del IES Rodrigo Caro recogieron basura en la ribera del Guadalquivir este mes.",
     "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio.</span>"
    ],
    "seo": [
@@ -6172,7 +6276,7 @@ window.EP = {
    ],
    "body": [
     "El equipo de Tercera FEB del Club Baloncesto Coria, de Coria del Río, juega el domingo 29 de noviembre a las 12.00 en Badajoz, en la novena jornada de la liga. Su rival es el CBA y el partido se disputa en el pabellón Ángel Rodríguez, según el cartel que el club ha publicado en su perfil de Facebook.",
-    "El club presenta el desplazamiento en sus redes como «siguiente nivel y siguiente rival» y anima al equipo a buscar «una nueva victoria». En la octava jornada, el sábado 21, la entrada al partido en Coria fue gratuita a cambio de un alimento, dentro de la <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida solidaria que el club mantiene hasta el 14 de diciembre</a>. El viernes 27, el club compartió además una galería de fotos de ese encuentro.",
+    "El club presenta el desplazamiento en sus redes como «siguiente nivel y siguiente rival» y anima al equipo a buscar «una nueva victoria». En la octava jornada, el sábado 21, la entrada al partido en Coria fue gratuita a cambio de un alimento, dentro de la recogida solidaria que el club mantiene hasta el 14 de diciembre. El viernes 27, el club compartió además una galería de fotos de ese encuentro.",
     "## El N1 masculino, en Palos de la Frontera",
     "El fin de semana del baloncesto coriano tuvo otro desplazamiento. El equipo masculino de Liga Nacional N1 visitaba este sábado 28, a las 19.00, al Baloncesto Ciudad de Palos en el pabellón Nuevo Frontón de Palos de la Frontera (Huelva), según el cartel del club. A las 23.00 el club no había publicado el resultado.",
     "Ese equipo viene de ganar 91-45 al Huelva La Luz a mediados de mes, cuando era segundo de su grupo.",
@@ -6484,7 +6588,7 @@ window.EP = {
     "## Inscripción de comercios hasta el domingo",
     "Los comercios de Coria interesados deben inscribirse antes del domingo 29 de noviembre a través de un formulario en línea que el Ayuntamiento ha enlazado en su publicación. La inscripción es gratuita. El viernes 27 por la tarde, el Consistorio informó en Facebook de que más de 40 comercios se habían adherido ya y recordó que el plazo termina el domingo. Según el Consistorio, los establecimientos recuperan íntegro el importe de los cheques que canjeen y reciben gratis la cartelería, las papeletas y los folletos de la campaña, además de publicidad para su negocio.",
     "El Ayuntamiento no ha precisado en su anuncio qué partida del presupuesto municipal financia los 4.500 euros. La campaña se presentó el mismo día en que Coria <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendió su alumbrado de Navidad</a>, un acto en el que el alcalde, Modesto González, pidió a los vecinos que tengan el comercio local como primera opción en sus compras de estas fiestas.",
-    "La campaña llega pocas semanas después de que <a href='#aldi-abre-supermercado-coria-del-rio'>Aldi abriera un supermercado</a> en el municipio. El Ayuntamiento resume su objetivo con el lema de la campaña: que la Navidad «se quede en nuestro pueblo».",
+    "La campaña llega pocas semanas después de que Aldi abriera un supermercado en el municipio. El Ayuntamiento resume su objetivo con el lema de la campaña: que la Navidad «se quede en nuestro pueblo».",
     "<span class='howto'><b>«Navidad a todo Río».</b> Compras válidas: del 1 al 19 de diciembre, más de 20 euros por compra en comercios adheridos (una papeleta por compra). Sorteo: 19 de diciembre, Kiosco de la Música. Premios: cheques de 50 y 100 euros, hasta 4.500 euros en total, canjeables hasta el 5 de enero. Inscripción de comercios: gratuita, hasta el domingo 29 de noviembre, con el formulario enlazado en el Facebook del Ayuntamiento de Coria del Río.</span>"
    ],
    "seo": [
@@ -6717,7 +6821,7 @@ window.EP = {
     "El libro recupera también la memoria de familias de carpinteros como los Palma, los Díaz y los Asián, conocidos como los Hachilla, y la relación del oficio con la pesca, el transporte de mercancías, el paso de una orilla a otra, la extracción de arena y el trabajo de ladrilleros y alfareros. «La carpintería de ribera es mucho más que un oficio. Forma parte de nuestra identidad», ha señalado el alcalde, Modesto González.",
     "## Testimonios y exposición",
     "El audiovisual reúne los testimonios de José Antonio Asián García («Hachilla»), Antonio Palma Alfaro («el Hombre Aro»), Hilario Díaz Gómez, Antonio Arteaga Hurtado y Federico Calderón Leal. La exposición, con el mismo título que el libro, reúne diez paneles y 24 fotografías de antiguos paisajes, embarcaciones, escenas de trabajo y protagonistas de la vida en la ribera.",
-    "El río marca buena parte de la vida del municipio: de la barca que lo cruza a la pesca, y a actividades que lo usan como aula, como la <a href='#ies-rodrigo-caro-plogging-ribera-guadalquivir'>recogida de basura que hicieron en la ribera los alumnos del IES Rodrigo Caro</a>.",
+    "El río marca buena parte de la vida del municipio: de la barca que lo cruza a la pesca, y a actividades que lo usan como aula, como la recogida de basura que hicieron en la ribera los alumnos del IES Rodrigo Caro.",
     "<span class='howto'><b>Exposición «La carpintería de ribera y la cultura fluvial en Coria del Río».</b> Sala de Exposiciones Andrés Martínez de León. Se inauguró el miércoles 2 de diciembre, tras la presentación del libro en la Biblioteca Pública Municipal Maestro Antonio Pineda, y puede visitarse de lunes a viernes de 11.00 a 13.30 y de 17.00 a 20.00.</span>"
    ],
    "seo": [
@@ -7262,7 +7366,7 @@ window.EP = {
     "En su mensaje, la Soledad detalla ahora la trayectoria del distinguido: su entrega al taller de bordados de la hermandad y su labor como vestidor de Nuestra Señora de la Soledad Coronada. La corporación destaca también que ha transmitido a su familia la devoción a la Soledad.",
     "La hermandad presenta el reconocimiento como una muestra de gratitud por «tantos años de entrega y fidelidad» y traslada a Rasero su enhorabuena.",
     "## Semanas de actividad",
-    "La entrega cierra unas semanas de actividad para la hermandad del Barrio de la Soledad. A mediados de noviembre, su Diputación de Caridad colaboró en la Gran Recogida del Banco de Alimentos y donó mantas y ropa de abrigo a La Brigada Nocturna. La corporación ha recuperado además <a href='#soledad-restaura-caliz-plata'>un antiguo cáliz de plata</a>, que volvió a usar el 15 de noviembre en la Función Principal al Santísimo Cristo Yacente.",
+    "La entrega cierra unas semanas de actividad para la hermandad del Barrio de la Soledad. A mediados de noviembre, su Diputación de Caridad colaboró en la Gran Recogida del Banco de Alimentos y donó mantas y ropa de abrigo a La Brigada Nocturna. La corporación ha recuperado además un antiguo cáliz de plata, que volvió a usar el 15 de noviembre en la Función Principal al Santísimo Cristo Yacente.",
     "<span class='howto'><b>Hermandad de la Soledad.</b> Capilla de Nuestra Señora de la Soledad, Barrio de la Soledad, Coria del Río. La hermandad informa de sus actos en su perfil de Facebook.</span>"
    ],
    "seo": [
@@ -7769,7 +7873,7 @@ window.EP = {
     "El del primer equipo no es el único encuentro del día en el estadio coriano. A las 14.15, el Infantil B del Coria CF juega en Tercera Andaluza ante el tercer clasificado de su grupo. Según el club, el equipo encadena tres jornadas seguidas sin perder.",
     "A las 17.30 se disputa en Coria un partido de Segunda Andaluza Sénior en el que no participa ningún equipo local: el Puebla CF-Villanueva. El club de La Puebla del Río juega esta jornada en el Estadio Guadalquivir porque el césped de su campo, el Estadio San Sebastián, está en resiembra, explica el Coria CF.",
     "Cierra el día, a las 19.30, el Juvenil B del Coria CF, que recibe al CD Colegio Claret en Segunda Andaluza Juvenil. El equipo que entrena Mario Sales suma ocho puntos, por seis de su rival, al que el club considera un competidor directo.",
-    "El fin de semana deportivo en Coria incluye también baloncesto: el Club Baloncesto Coria abrió gratis el partido de Tercera FEB de este sábado dentro de su <a href='#cb-coria-recogida-alimentos-entrada-gratis'>campaña de recogida de alimentos</a>.",
+    "El fin de semana deportivo en Coria incluye también baloncesto: el Club Baloncesto Coria abrió gratis el partido de Tercera FEB de este sábado dentro de su campaña de recogida de alimentos.",
     "<span class='howto'>Domingo 22 de noviembre, Estadio Guadalquivir. 12.00: Coria CF-La Palma CF (División de Honor Sénior). 14.15: Coria CF Infantil B (Tercera Andaluza Infantil). 17.30: Puebla CF-Villanueva (Segunda Andaluza Sénior). 19.30: Coria CF Juvenil B-CD Colegio Claret (Segunda Andaluza Juvenil).</span>"
    ],
    "seo": [
@@ -7856,7 +7960,7 @@ window.EP = {
     "## Artistas invitados",
     "Junto al coro actuarán varios músicos invitados: Emilio Bautista al piano, Luis Salto al contrabajo, Antonio Alcántara a la batería y Marta del Pozo como voz, con Elena Gauna en la dirección. El cartel anuncia además una participación especial de Ehapo Santander como voz.",
     "La entrada general cuesta 15 euros y se compra en la plataforma Entradium. El club no ha detallado si habrá venta en taquilla el día del concierto.",
-    "El concierto se suma a otra iniciativa solidaria del Club Baloncesto Coria en estas semanas: la <a href='#cb-coria-recogida-alimentos-entrada-gratis'>recogida de alimentos</a> que la entidad mantiene abierta hasta el 14 de diciembre. En su mensaje, el club vincula ambas acciones con los valores del deporte fuera de la cancha.",
+    "El concierto se suma a otra iniciativa solidaria del Club Baloncesto Coria en estas semanas: la recogida de alimentos que la entidad mantiene abierta hasta el 14 de diciembre. En su mensaje, el club vincula ambas acciones con los valores del deporte fuera de la cancha.",
     "<span class='howto'>Concierto solidario del Orfeón de Sevilla. Sábado 12 de diciembre, 20.00, y domingo 13 de diciembre, 19.00. Centro Cultural de la Villa Pastora Soler, Coria del Río. Entrada general: 15 euros en entradium.com. A beneficio de la Asociación Española Contra el Cáncer.</span>"
    ],
    "seo": [
@@ -7916,232 +8020,6 @@ window.EP = {
      "Hermandad de San José",
      "cabildo de elecciones",
      "patrona de Coria"
-    ]
-   ]
-  },
-  {
-   "id": "aldi-abre-supermercado-coria-del-rio",
-   "sec": "economia",
-   "kicker": "Nuevo supermercado",
-   "iso": "2026-11-20",
-   "hora": "08:01",
-   "src": "El Coriano",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Aldi abre este viernes en Coria del Río un supermercado de más de 1.000 metros cuadrados con 15 trabajadores",
-   "sub": "Ocho de los empleados son vecinos del municipio; la tienda está en la continuación de la calle Córdoba y tiene 78 plazas de aparcamiento.",
-   "caption": "Principales cifras del nuevo supermercado de Aldi en Coria del Río.",
-   "foto": "aldi-coria-del-rio-apertura-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "claves": [
-    "Aldi abre el viernes 20 de noviembre de 2026 su primer supermercado en Coria del Río, en la continuación de la calle Córdoba, sin número.",
-    "La tienda tiene más de 1.000 metros cuadrados de sala de ventas y 78 plazas de aparcamiento.",
-    "La plantilla es de 15 personas, ocho de ellas vecinas de Coria.",
-    "Abre de lunes a sábado, de 9.00 a 21.30."
-   ],
-   "body": [
-    "La cadena de supermercados Aldi abre este viernes 20 de noviembre su primera tienda en Coria del Río. El establecimiento está en la continuación de la calle Córdoba, sin número, tiene una sala de ventas de más de 1.000 metros cuadrados y un aparcamiento de 78 plazas, y empieza a funcionar con una plantilla de 15 trabajadores.",
-    "De esos 15 empleados, ocho son vecinos de Coria, según los datos que ha difundido la empresa con motivo de la apertura. El horario será de lunes a sábado, de 9.00 a 21.30.",
-    "## Ofertas de apertura",
-    "La compañía anuncia promociones y descuentos en una selección de productos durante las primeras semanas, con más de 100 ofertas especiales repartidas a lo largo de los tres primeros meses.",
-    "Según la propia cadena, nueve de cada diez productos que vende son de marca propia y ocho de cada diez proceden de proveedores nacionales. La empresa atribuye a ese modelo un ahorro para las familias de más de 2.400 euros al año en la cesta de la compra, una cifra que es su estimación comercial.",
-    "## La cadena en la provincia",
-    "Con la tienda de Coria, Aldi suma cerca de 30 supermercados en la provincia de Sevilla, donde trabajan más de 600 personas, según la compañía. En Andalucía supera los 115 establecimientos y los 1.700 empleados, contando sus oficinas centrales y la plataforma logística que tiene en Dos Hermanas. Andalucía es la comunidad autónoma con más tiendas de la marca en España, a la que llegó en 2002.",
-    "La apertura se produce en una semana de noticias de empleo en el municipio. El Ayuntamiento mantiene abierta hasta el 9 de diciembre la inscripción en los cursos de Inserta2 para personas desempleadas y ha publicado en el Boletín Oficial de la Provincia las bases de una bolsa de empleo de auxiliares de ayuda a domicilio.",
-    "<span class='howto'><b>Nuevo Aldi de Coria del Río.</b> Continuación de la calle Córdoba, s/n. Abre desde el viernes 20 de noviembre de 2026, de lunes a sábado, de 9.00 a 21.30. Aparcamiento de 78 plazas.</span>"
-   ],
-   "seo": [
-    "aldi-abre-supermercado-coria-del-rio-calle-cordoba",
-    "Aldi abre supermercado en Coria del Río con 15 empleos",
-    "Aldi abre el 20 de noviembre en la calle Córdoba de Coria del Río una tienda de más de 1.000 metros cuadrados, con 15 trabajadores y 78 plazas de parking.",
-    [
-     "Aldi",
-     "supermercado",
-     "empleo",
-     "comercio",
-     "calle Córdoba",
-     "aperturas"
-    ]
-   ]
-  },
-  {
-   "id": "vencejos-cajas-nido-apadrinamiento-coria",
-   "sec": "coria",
-   "kicker": "Biodiversidad urbana",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1460506472878685",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río abre hasta el 4 de diciembre el apadrinamiento de cajas nido para vencejos",
-   "sub": "Los vecinos y comercios interesados deben pedirlo por correo electrónico; se dará una caja por vivienda o local, por orden de llegada.",
-   "caption": "Cartel de la campaña de apadrinamiento de cajas nido de vencejos.",
-   "foto": "vencejos-cajas-nido-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ofrece a vecinos y comercios apadrinar cajas nido de vencejos.",
-    "Las solicitudes se envían a medioambiente@coriadelrio.es hasta el 4 de diciembre de 2026.",
-    "Se adjudica una caja por vivienda o local, por orden de llegada, y se coloca en un lugar visible desde la calle.",
-    "La campaña forma parte del Plan de Biodiversidad Urbana municipal."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha abierto una campaña para que vecinos y comercios apadrinen cajas nido de vencejos en sus viviendas y locales. Las solicitudes se pueden enviar hasta el 4 de diciembre de 2026, según ha publicado el Ayuntamiento en su perfil de Facebook.",
-    "La iniciativa forma parte del Plan de Biodiversidad Urbana del Ayuntamiento, que según la publicación municipal reúne acciones para proteger y fomentar la fauna autóctona en el casco urbano. El Ayuntamiento justifica la campaña en el papel de los vencejos como aves insectívoras: sostiene que cada una puede consumir más de mil insectos al día, mosquitos incluidos.",
-    "## Cómo pedir una caja",
-    "Para participar hay que escribir a la dirección medioambiente@coriadelrio.es con el asunto «Campaña de apadrinamiento de cajas nido de vencejos». En el mensaje se deben indicar el nombre completo, la dirección de la vivienda o del local y un teléfono de contacto.",
-    "Los vencejos son aves migratorias que pasan en la península la primavera y el verano, y crían en huecos de edificios y tejados. Las cajas nido les ofrecen un lugar para anidar en el casco urbano.",
-    "Los vencejos son aves migratorias que pasan en la península la primavera y el verano, y anidan en huecos de edificios. Las cajas nido les ofrecen un lugar para criar en zonas urbanas.",
-    "La campaña se suma a otras iniciativas ambientales municipales de las últimas semanas, como las Patrullas Verdes formadas por vecinos.",
-    "<span class='howto'>Plazo: hasta el 4 de diciembre de 2026. Solicitud: correo a medioambiente@coriadelrio.es con el asunto «Campaña de apadrinamiento de cajas nido de vencejos», indicando nombre completo, dirección y teléfono. Una caja por vivienda o local, por orden de llegada.</span>"
-   ],
-   "seo": [
-    "vencejos-cajas-nido-apadrinamiento-coria-del-rio",
-    "Cajas nido de vencejos en Coria del Río: cómo pedirlas",
-    "El Ayuntamiento de Coria del Río abre hasta el 4 de diciembre el apadrinamiento de cajas nido de vencejos: una por vivienda o local, por orden de llegada.",
-    [
-     "vencejos",
-     "cajas nido",
-     "biodiversidad urbana",
-     "medio ambiente",
-     "Ayuntamiento de Coria del Río",
-     "mosquitos"
-    ]
-   ],
-   "iso": "2026-11-20",
-   "hora": "22:58",
-   "encuadre": "contain"
-  },
-  {
-   "id": "cb-coria-recogida-alimentos-entrada-gratis",
-   "sec": "deportes",
-   "kicker": "Club Baloncesto Coria",
-   "src": "Club Baloncesto Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/1805624228234571/posts/1811789644284696",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Club Baloncesto Coria recoge alimentos y abre gratis el partido de Tercera FEB del sábado",
-   "sub": "La campaña dura hasta el 14 de diciembre; el domingo el Primera Nacional recibe a Labradores y el Coria CF se mide a La Palma en el Guadalquivir.",
-   "caption": "Cartel de la campaña de recogida de alimentos del Club Baloncesto Coria.",
-   "foto": "cb-coria-recogida-alimentos-cartel-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "claves": [
-    "El Club Baloncesto Coria recoge alimentos del 21 de noviembre al 14 de diciembre.",
-    "La entrada al partido de Tercera FEB del sábado 21 de noviembre es gratuita y se invita a llevar un alimento.",
-    "El club organiza el I Torneo de Navidad U12 los días 26, 27 y 28 de diciembre.",
-    "El Coria CF recibe a La Palma CF a las 12.00 en el Estadio Guadalquivir en su próximo partido."
-   ],
-   "body": [
-    "El Club Baloncesto Coria, de Coria del Río, inicia este sábado 21 de noviembre una recogida de alimentos que durará hasta el 14 de diciembre. Para arrancarla, la entrada al partido de su equipo de Tercera FEB de ese día será gratuita y el club pide a los aficionados que acudan con un alimento.",
-    "El club lo ha comunicado en su perfil de Facebook, donde explica que lo recogido irá destinado a personas que lo necesitan. No ha detallado a qué entidad entregará los alimentos ni los puntos de recogida además del pabellón.",
-    "## Un fin de semana con tres equipos en pista",
-    "El partido del sábado corresponde a la octava jornada de Tercera FEB, en la que el equipo coriano busca su cuarta victoria, según el club. El domingo 22 juega en casa el equipo de Primera Nacional masculino, que recibe a Labradores en un encuentro que el club presenta como de los que «marcan el camino». Ese equipo viene de ganar 91-45 al Huelva La Luz. El equipo femenino, por su parte, juega fuera este fin de semana, en Gines.",
-    "El Club Baloncesto Coria también ha presentado el I Torneo de Navidad U12, que se disputará los días 26, 27 y 28 de diciembre. El club anuncia que quedan las últimas plazas y que irá dando a conocer en las próximas semanas los equipos participantes, los horarios y las actividades.",
-    "## El Coria CF, ante La Palma",
-    "En fútbol, el Coria CF juega su próximo partido en el Estadio Guadalquivir a las 12.00 ante La Palma CF, al que el club presenta en sus redes como un rival directo de la parte alta de la clasificación. El equipo llega tras ganar 0-2 en La Rinconada.",
-    "<span class='howto'>Recogida de alimentos del Club Baloncesto Coria: del 21 de noviembre al 14 de diciembre. Partido de Tercera FEB del sábado 21: entrada gratuita, con alimento solidario. I Torneo de Navidad U12: 26, 27 y 28 de diciembre, inscripción a través del club. Coria CF-La Palma CF: 12.00, Estadio Guadalquivir.</span>"
-   ],
-   "seo": [
-    "club-baloncesto-coria-recogida-alimentos-tercera-feb",
-    "CB Coria: recogida de alimentos y entrada gratis el sábado",
-    "El Club Baloncesto Coria recoge alimentos hasta el 14 de diciembre y abre gratis el partido de Tercera FEB del sábado. El Coria CF recibe a La Palma CF.",
-    [
-     "Club Baloncesto Coria",
-     "Tercera FEB",
-     "recogida de alimentos",
-     "Coria CF",
-     "La Palma CF",
-     "Torneo de Navidad U12"
-    ]
-   ],
-   "iso": "2026-11-20",
-   "hora": "22:58",
-   "encuadre": "contain"
-  },
-  {
-   "id": "ies-rodrigo-caro-plogging-ribera-guadalquivir",
-   "sec": "rio",
-   "kicker": "Ribera del Guadalquivir",
-   "src": "El Coriano",
-   "fuente_url": "https://www.youtube.com/watch?v=qQFze6mws-s&t=0s",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Alumnos de primero de ESO del IES Rodrigo Caro recogen basura en la ribera del Guadalquivir en Coria",
-   "sub": "La actividad, organizada por los departamentos de Educación Física y Plástica, combina caminata, reciclaje y material para clase.",
-   "caption": "Alumnos del IES Rodrigo Caro, durante la jornada de recogida de basura en la ribera del Guadalquivir.",
-   "foto": "ies-rodrigo-caro-plogging-tv.jpg",
-   "fotocredito": "Coriavisión",
-   "claves": [
-    "Alumnos de primero de ESO del IES Rodrigo Caro recogieron residuos en la ribera del Guadalquivir el viernes 20 de noviembre.",
-    "La actividad, llamada plogging, une caminata o carrera con la recogida de basura y la organizan los departamentos de Educación Física y Plástica.",
-    "Los alumnos separaron los residuos en bolsas amarilla, azul y negra con pinzas proporcionadas por el Ayuntamiento.",
-    "El alcalde, Modesto González, y cuatro delegados municipales participaron en la jornada."
-   ],
-   "body": [
-    "Los alumnos de primero de ESO del IES Rodrigo Caro de Coria del Río salieron el viernes 20 de noviembre a recoger basura en la ribera del Guadalquivir. La jornada, organizada por los departamentos de Educación Física y Plástica del instituto, sigue el formato del plogging: caminar o correr mientras se retiran residuos del entorno.",
-    "Uno de los docentes que la han preparado explicó a El Coriano que el plogging es una actividad física en la que se camina o se corre y, a la vez, se recogen residuos del entorno. El centro eligió a los alumnos de primero porque son los más jóvenes del instituto: «Queremos concienciarlos desde su entrada en el instituto», señaló. Añadió que la basura tirada en el suelo es un problema que no se limita a Coria.",
-    "## Tres bolsas y unas pinzas",
-    "Los estudiantes separaron lo que encontraban en tres bolsas, amarilla, azul y negra, según el tipo de residuo. Para llegar a los plásticos enganchados en los matorrales usaron pinzas que ha proporcionado el Ayuntamiento de Coria del Río, lo que también evita mancharse las manos. Entre los restos aparecieron envases, plásticos y hasta un trozo de corcho.",
-    "La actividad tiene una segunda parte en el aula. Además de basura, los alumnos recogieron hojas secas que el departamento de Plástica prensará para usarlas como soporte en sus trabajos de otoño.",
-    "Los propios alumnos reconocieron que el problema empieza dentro del instituto, donde también se recoge mucha basura del suelo pese a que hay papeleras. «Las papeleras no están de decoración, están para tirar las cosas», resumió uno de ellos, que pidió al resto de compañeros del Rodrigo Caro que colaboren porque los residuos acaban en las pistas donde se dan las clases de Educación Física.",
-    "## Presencia municipal",
-    "El Ayuntamiento ha difundido la jornada en su perfil de Facebook. Según su publicación, en ella participaron el alcalde, Modesto González, y los delegados María José Cantón, Silvia Gracia, Juan Manuel Cordero y Teresa Estévez, que recogieron con los jóvenes «decenas de bolsas de basura» de la ribera. El Ayuntamiento atribuye la suciedad del río a la basura que se arroja en ese espacio y defiende la concienciación como herramienta contra el incivismo.",
-    "La actividad coincide con otras actuaciones municipales contra los vertidos, como la retirada de escombros entre las calles Alhambra y Virgen de la Salud de esta misma semana y la creación de las Patrullas Verdes de vecinos.",
-    "<span class='howto'>El reportaje completo de la jornada se puede ver en el canal de YouTube de Coriavisión. Para deshacerse de muebles y enseres sin dejarlos en la calle, el Ayuntamiento ofrece recogida gratuita a domicilio en el 955 891 091.</span>"
-   ],
-   "seo": [
-    "ies-rodrigo-caro-plogging-ribera-guadalquivir-coria",
-    "Plogging del IES Rodrigo Caro en la ribera de Coria",
-    "Alumnos de primero de ESO del IES Rodrigo Caro recogen basura en la ribera del Guadalquivir en Coria del Río con una actividad de plogging y reciclaje.",
-    [
-     "IES Rodrigo Caro",
-     "plogging",
-     "Guadalquivir",
-     "reciclaje",
-     "educación ambiental",
-     "incivismo"
-    ]
-   ],
-   "iso": "2026-11-20",
-   "hora": "22:58"
-  },
-  {
-   "id": "soledad-restaura-caliz-plata",
-   "sec": "hermandades",
-   "kicker": "Patrimonio cofrade",
-   "iso": "2026-11-20",
-   "hora": "08:01",
-   "src": "Hermandad de la Soledad (Facebook)",
-   "fuente_url": "https://www.facebook.com/1568403328657029/posts/1571965474967481",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad de la Soledad de Coria recupera un antiguo cáliz de plata y lo vuelve a usar en la misa",
-   "sub": "La pieza, una donación de hace años, no servía para la liturgia por su deterioro y se estrenó restaurada en la función al Cristo Yacente.",
-   "caption": "El cáliz de plata recuperado por la Hermandad de la Soledad, en una imagen difundida por la hermandad.",
-   "foto": "soledad-caliz-plata-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Soledad",
-   "claves": [
-    "La Hermandad de la Soledad de Coria del Río ha restaurado un antiguo cáliz de plata de ley destinado al culto.",
-    "La pieza se estrenó el domingo 15 de noviembre en la Función Principal de los cultos al Santísimo Cristo Yacente.",
-    "El cáliz llegó a la hermandad como donación hace varios años y su deterioro impedía usarlo en la liturgia."
-   ],
-   "body": [
-    "La Hermandad de la Soledad de Coria del Río ha recuperado un antiguo cáliz de plata de ley, que vuelve a utilizarse en la misa tras su restauración. La corporación lo estrenó el domingo 15 de noviembre, durante la Función Principal de los cultos en honor al Santísimo Cristo Yacente, según ha publicado en su perfil de Facebook.",
-    "El cáliz llegó a la hermandad como una donación hace varios años, pero su estado de deterioro impedía usarlo en las celebraciones litúrgicas. Tras el proceso de restauración, la pieza recupera su función en el altar. La hermandad no ha detallado en su publicación quién se ha encargado del trabajo ni cuánto ha costado.",
-    "En su mensaje, la corporación del Barrio de la Soledad presenta la intervención como una forma de poner en valor una pieza de su historia y de asegurar su conservación para que siga al servicio del culto. La hermandad ha acompañado el anuncio con imágenes del fotógrafo Pedro Sánchez.",
-    "## Una semana de actos en la Soledad",
-    "La Función Principal del domingo 15, en la que se estrenó el cáliz, cerró los cultos al Cristo Yacente y la presidió Antonio Santos Moreno, párroco de Santa María de la Estrella y director espiritual de la hermandad. Ese mismo fin de semana, voluntarios de la corporación colaboraron en la Gran Recogida del Banco de Alimentos y su Diputación de Caridad entregó mantas y ropa de abrigo a La Brigada Nocturna.",
-    "La próxima cita es el sábado 21 de noviembre, a las 12.00, en la capilla de Nuestra Señora de la Soledad, donde la hermandad entregará el V Jarrillo Soleaero a Fernando Rasero Pérez. Después del acto, la casa hermandad quedará abierta para una convivencia con los asistentes.",
-    "<span class='howto'><b>Próximo acto.</b> Entrega del V Jarrillo Soleaero: sábado 21 de noviembre de 2026, a las 12.00, en la capilla de Nuestra Señora de la Soledad (Coria del Río).</span>"
-   ],
-   "seo": [
-    "soledad-coria-restaura-caliz-plata-cristo-yacente",
-    "La Soledad de Coria restaura un antiguo cáliz de plata",
-    "La Hermandad de la Soledad de Coria del Río estrenó el 15 de noviembre, en la función al Cristo Yacente, un antiguo cáliz de plata restaurado.",
-    [
-     "Hermandad de la Soledad",
-     "Cristo Yacente",
-     "patrimonio cofrade",
-     "cáliz",
-     "Barrio de la Soledad"
     ]
    ]
   },
