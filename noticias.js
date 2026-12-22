@@ -6,20 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "22 dic, 16.30",
-   "que": "«Navidad en tu barrio»: pintacaras, baile, talleres y Papá Noel (aplazado desde el 18 por la lluvia)",
-   "donde": "Plaza de Jesús Cautivo (Blanca Paloma)",
-   "noticia": "lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026",
-   "hasta": "2026-12-22"
-  },
-  {
-   "cuando": "22 dic, 18.00",
-   "que": "Chocolatada solidaria de la Estrella a favor del Hogar Niño Dios de Belén",
-   "donde": "Plaza de Nuestra Señora de la Estrella",
-   "noticia": "estrella-chocolatada-solidaria-hogar-nino-dios-belen-22-diciembre",
-   "hasta": "2026-12-22"
-  },
-  {
    "cuando": "23 dic, 16.30",
    "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
    "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
@@ -179,9 +165,64 @@ window.EP = {
    "donde": "Por confirmar",
    "noticia": "san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027",
    "hasta": "2027-03-06"
+  },
+  {
+   "cuando": "Del 4 ene al 31 mar 2027",
+   "que": "Solicitudes de la tarjeta del Programa FSE+ de Asistencia Material Básica para familias con menores (con cita previa: 637 710 145 y 637 716 354)",
+   "donde": "Centro de Servicios Sociales (calle Huerta Rita, 1)",
+   "noticia": "ayuda-fse-asistencia-material-basica-familias-menores-coria-2027",
+   "hasta": "2027-03-31"
   }
  ],
  "noticias": [
+  {
+   "id": "ayuda-fse-asistencia-material-basica-familias-menores-coria-2027",
+   "sec": "coria",
+   "kicker": "Servicios Sociales",
+   "iso": "2026-12-22",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytocoriario/posts/pfbid01BHTrigtA7fC9zXBEytLvMcbnWFtR7Gepda59eEQBpN6tmpzu5Z3v2GbTxtjp5v2l",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "hora": "23:01",
+   "title": "Coria del Río abre el 4 de enero el plazo de la tarjeta para alimentos del programa FSE+ para familias con menores",
+   "sub": "Las solicitudes se presentan hasta el 31 de marzo en el Centro de Servicios Sociales de Huerta Rita, siempre con cita previa.",
+   "caption": "Cartel municipal del Programa FSE+ de Asistencia Material Básica de Andalucía, con requisitos, plazo y lugar de solicitud.",
+   "foto": "fse-asistencia-material-basica-2027-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "El plazo para pedir la ayuda va del 4 de enero al 31 de marzo de 2027.",
+    "Pueden solicitarla las familias empadronadas en Coria del Río con al menos un menor de 18 años a cargo e ingresos inferiores al 40 % de la renta mediana nacional.",
+    "La ayuda se entrega en una tarjeta electrónica para comprar alimentos y productos básicos.",
+    "Hay que pedir cita en el 637 710 145 o el 637 716 354."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río abrirá el lunes 4 de enero de 2027 el plazo para solicitar el Programa FSE+ de Asistencia Material Básica de Andalucía, una ayuda para familias vulnerables con menores a cargo que se entrega en una tarjeta electrónica para comprar alimentos y productos de primera necesidad. El plazo se cierra el 31 de marzo.",
+    "Así lo ha anunciado el Ayuntamiento en su perfil de Facebook el martes 22 de diciembre. Las solicitudes se tramitan en el Centro de Servicios Sociales, en la calle Huerta Rita, número 1, y solo con cita previa, que se pide en los teléfonos 637 710 145 y 637 716 354.",
+    "## Quién puede pedir la ayuda",
+    "La familia tiene que cumplir tres requisitos a la vez. Debe estar empadronada en Coria del Río y tener al menos un menor de 18 años a su cargo. Además, los ingresos de la unidad familiar tienen que ser inferiores al 40 % de la renta mediana nacional. El aviso municipal no traduce ese umbral a euros ni indica qué cantidad se carga en la tarjeta.",
+    "En la cita hay que presentar una fotocopia del DNI, NIE o pasaporte de todos los miembros de la unidad familiar y el Libro de Familia o un certificado de nacimiento del Registro Civil. Para acreditar los ingresos sirve la declaración de la renta de 2025, el certificado de imputaciones de ese año u otro documento equivalente. Si hay divorcio, también se aporta la sentencia o el convenio regulador.",
+    "Se completan dos anexos: el 3, una declaración responsable de ingresos de los mayores de 16 años que viven en el hogar, y el 4, el consentimiento para el tratamiento de los datos personales.",
+    "## Un programa europeo gestionado por la Junta",
+    "El Programa FSE+ de Asistencia Material Básica, conocido como Programa Básico, lo aprobó la Comisión Europea el 9 de diciembre de 2022 para sustituir al antiguo fondo de ayuda a las personas más desfavorecidas. El Fondo Social Europeo Plus pone el 90 % de su coste. En Andalucía, la Dirección General de Protección Social y Barriadas de Actuación Preferente fijó en una resolución del 24 de junio de 2026 cómo se valora a las familias, cómo se las deriva y cómo acceden al programa.",
+    "El cartel municipal lleva los logotipos del Ministerio de Trabajo y Economía Social, de la Unión Europea y de la Consejería de Inclusión Social, Juventud, Familias e Igualdad de la Junta de Andalucía. Estas fiestas siguen abiertas otras campañas para familias, como la <a href='#borriquita-caritas-campana-ropa-ninos-hasta-3-enero'>recogida de ropa infantil de la Borriquita y Cáritas</a>.",
+    "<span class='howto'>Plazo: del 4 de enero al 31 de marzo de 2027. Dónde: Centro de Servicios Sociales, calle Huerta Rita, 1. Cita previa: 637 710 145 y 637 716 354. Requisitos: empadronamiento en Coria del Río, al menos un menor de 18 años a cargo e ingresos por debajo del 40 % de la renta mediana nacional.</span>"
+   ],
+   "seo": [
+    "ayuda-fse-familias-menores-coria-del-rio-2027",
+    "Ayuda FSE+ para familias con menores en Coria del Río",
+    "Coria del Río abre del 4 de enero al 31 de marzo de 2027 el plazo del programa FSE+ que da una tarjeta para alimentos a familias vulnerables con menores.",
+    [
+     "Programa FSE+",
+     "Asistencia Material Básica",
+     "Servicios Sociales",
+     "ayudas familias",
+     "Huerta Rita",
+     "Junta de Andalucía"
+    ]
+   ]
+  },
   {
    "id": "policia-local-primer-nombramiento-funcionario-carrera-diez-plazas-bop",
    "sec": "coria",
