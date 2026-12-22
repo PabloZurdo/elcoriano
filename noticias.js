@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -182,6 +182,185 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "policia-local-primer-nombramiento-funcionario-carrera-diez-plazas-bop",
+   "sec": "coria",
+   "kicker": "Policía Local",
+   "iso": "2026-12-22",
+   "hora": "08:05",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-22_12_2026-48d6a444-fd3b-11f1-af27-0050569ff69d-1797897739490.pdf",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río nombra al primer policía local de carrera de la oposición a diez plazas abierta en 2023",
+   "sub": "El Boletín Oficial de la Provincia publica el nombramiento de Alejandro José Sánchez Alonso, con una nota final de 8,25",
+   "caption": "Imagen de recurso de Coria del Río.",
+   "foto": "generica-coria.jpg",
+   "fotocredito": "Archivo El Coriano",
+   "claves": [
+    "El Ayuntamiento de Coria del Río ha nombrado funcionario de carrera a Alejandro José Sánchez Alonso en una de las diez plazas de Policía Local.",
+    "El nombramiento se publica en el Boletín Oficial de la Provincia de Sevilla del martes 22 de diciembre de 2026.",
+    "Es el primero de los diez aspirantes propuestos el 15 de diciembre que pasa a ser policía de carrera."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha nombrado funcionario de carrera a Alejandro José Sánchez Alonso en una de las diez plazas de Policía Local de la oposición convocada en 2023. El nombramiento se publica este martes 22 de diciembre de 2026 en el Boletín Oficial de la Provincia de Sevilla (BOP).",
+    "La decisión está en la resolución 4378/2026, del 18 de diciembre, de la Delegación de Recursos Humanos, Régimen Interior y Limpieza, que dirige la teniente de alcalde Silvia Gracia Galán. Según el anuncio, el nuevo agente obtuvo una calificación final de 8,25 puntos.",
+    "## Una plaza de diez",
+    "La plaza es de categoría Policía, subgrupo C1, dentro de la escala de Administración Especial. Las diez plazas de la oposición corresponden a las ofertas de empleo público de 2020, 2021 y 2023 y se cubren por turno libre.",
+    "El 15 de diciembre, el tribunal <a href='#policia-local-diez-plazas-fase-oposicion-curso-ingreso'>propuso a diez aspirantes para el curso de ingreso</a>, después de que once personas aprobaran la fase de oposición con notas de 5,60 a 8,35. Los propuestos tenían veinte días hábiles para entregar su documentación, y el curso de ingreso era el paso previsto antes de su nombramiento.",
+    "El anuncio del BOP no explica por qué este aspirante pasa ya a funcionario de carrera mientras el resto sigue en el proceso, ni si estaba exento del curso. Tampoco da fecha para los otros nueve nombramientos.",
+    "## Casi tres años de proceso",
+    "Las bases de la oposición salieron en el BOP el 30 de diciembre de 2023 y el plazo para presentarse se abrió en febrero de 2024. El nuevo agente se incorpora en plenas fiestas, cuando la Policía Local vigila, entre otras cosas, el <a href='#bando-pirotecnia-navidad-coria-2026'>bando municipal sobre petardos</a>.",
+    "<span class='howto'><b>Nombramiento en la Policía Local de Coria del Río.</b> Resolución 4378/2026, de 18 de diciembre. Publicado en el BOP de Sevilla n.º 245, de 22 de diciembre de 2026. Plaza: Policía, subgrupo C1, turno libre. Expediente de la oposición: 2023/SEL_01/000852.</span>"
+   ],
+   "seo": [
+    "policia-local-coria-del-rio-nombramiento-funcionario-carrera",
+    "Policía Local de Coria: primer nombramiento de carrera",
+    "Coria del Río nombra funcionario de carrera al primer agente de la oposición a diez plazas de Policía Local abierta en 2023, según el BOP de este martes.",
+    [
+     "Policía Local",
+     "Oposiciones",
+     "Empleo público",
+     "Ayuntamiento de Coria del Río",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-cantera-resultados-18-20-diciembre-2026-super-cash-martin",
+   "sec": "deportes",
+   "kicker": "Cantera Coria CF",
+   "iso": "2026-12-22",
+   "hora": "08:05",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122111692407570402&set=a.122103090369570402",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El juvenil del Coria CF cae 1-3 ante el Sevilla FC y los cadetes estrenan patrocinador sin perder",
+   "sub": "La cantera gana tres de sus once partidos del fin de semana; Super Cash Martín pagará las camisetas de los tres equipos cadetes",
+   "caption": "Uno de los equipos cadetes del Coria CF con las camisetas de su nuevo patrocinador.",
+   "foto": "coria-cf-cadete-super-cash-martin-2026-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "claves": [
+    "El juvenil de Liga Nacional del Coria CF perdió 1-3 ante el Sevilla FC el domingo 20 de diciembre.",
+    "La cantera ganó 3 de los 11 partidos con resultado del fin de semana, empató 1 y perdió 7.",
+    "Super Cash Martín patrocinará las camisetas de los tres equipos cadetes del club."
+   ],
+   "body": [
+    "El juvenil de Liga Nacional del Coria CF, de Coria del Río, perdió 1-3 ante el Sevilla FC el domingo 20 de diciembre en el polideportivo Alcalde Fernando Suárez. Venía de <a href='#coria-cf-cantera-resultados-11-13-diciembre-2026'>perder 2-0 en el campo del CDF Juanín y Diego</a>, y en su anterior partido en casa, a finales de noviembre, había caído 0-1 ante el Algeciras.",
+    "El club publicó los resultados del fin de semana del 18 al 20 de diciembre en su perfil de Facebook. De los 11 partidos con marcador, la cantera ganó 3, empató 1 y perdió 7. Marcó 21 goles y encajó 23.",
+    "## Los cadetes, invictos",
+    "Los tres equipos cadetes fueron los únicos que no perdieron. El de 2.ª Andaluza ganó 1-0 en casa al CD Mosquito, el de 3.ª empató 0-0 con el CD Doctor Fleming y el de 4.ª ganó 2-7 en el campo de la UD Mairena, el resultado más amplio del fin de semana. El otro triunfo fue del infantil de 2.ª Andaluza, 1-3 en el campo del CD Dani Triana.",
+    "Esos tres equipos cadetes jugarán con un nuevo patrocinador. El club anunció el lunes 21 en su perfil de Facebook un acuerdo con Super Cash Martín, que pagará sus camisetas. Lo firmaron el presidente del Coria CF, Tomás Alfaro, y el gerente de la empresa, José Manuel Martín. El club no ha detallado la duración ni el importe del acuerdo.",
+    "## Siete derrotas",
+    "Perdieron los tres juveniles: el de 2.ª Andaluza, 1-2 ante el San Roque Balompié, y el de 4.ª, 2-1 en el campo del Atlético Libertad. Cayeron también el infantil de 3.ª (0-3 ante la UD Loreto), el alevín de 3.ª (4-3 en Gerena), el benjamín (2-1 en Camas) y el alevín femenino, 3-4 ante el CD Féminas Aljarafe. El infantil de 4.ª no tenía partido.",
+    "El cuadro del club atribuye al alevín de 2.ª Andaluza un 2-4 en el campo del Atlético Algabeño, el mismo resultado que había publicado la semana anterior. El calendario del club situaba a ese equipo ante el Real Betis el miércoles 16, por lo que El Coriano no cuenta ese marcador hasta que el club lo aclare.",
+    "El primer equipo cerró el año con <a href='#coria-cf-empata-isla-cristina-2-2-jornada-17'>un empate 2-2 en Isla Cristina</a>, en la jornada 17 de División de Honor.",
+    "<span class='howto'><b>Cantera del Coria CF, 18 al 20 de diciembre de 2026.</b> Victorias: cadete 2.ª (1-0), cadete 4.ª (2-7), infantil 2.ª (1-3). Empate: cadete 3.ª (0-0). Derrotas: juvenil Liga Nacional (1-3), juvenil 2.ª (1-2), juvenil 4.ª (2-1), infantil 3.ª (0-3), alevín 3.ª (4-3), benjamín (2-1) y alevín femenino (3-4).</span>"
+   ],
+   "seo": [
+    "coria-cf-cantera-sevilla-fc-super-cash-martin",
+    "Coria CF: el juvenil cae 1-3 ante el Sevilla FC",
+    "El juvenil del Coria CF pierde 1-3 ante el Sevilla FC; los tres cadetes de Coria del Río no pierden y estrenan el patrocinio de Super Cash Martín.",
+    [
+     "Coria CF",
+     "Cantera",
+     "Sevilla FC",
+     "Super Cash Martín",
+     "Liga Nacional Juvenil",
+     "fútbol base"
+    ]
+   ]
+  },
+  {
+   "id": "zambomba-coria-en-belen-paseo-martinez-de-leon-20-diciembre-2026",
+   "sec": "cultura",
+   "kicker": "Navidad en Coria",
+   "iso": "2026-12-22",
+   "hora": "08:05",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=NQd24TAf_S0&t=200",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Zambomba Coria en Belén pone voz a la tarde navideña del domingo en el Paseo Martínez de León",
+   "sub": "El grupo actuó en la cita municipal del 20 de diciembre, con varias voces, guitarras, percusión y un repertorio de villancicos populares",
+   "caption": "Tres cantantes y dos guitarristas de la Zambomba Coria en Belén durante su actuación del domingo 20 de diciembre en Coria del Río.",
+   "foto": "zambomba-coria-en-belen-paseo-martinez-de-leon-2026-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "La Zambomba Coria en Belén actuó el domingo 20 de diciembre en la zambomba navideña del Ayuntamiento de Coria del Río.",
+    "La cita estaba convocada a las 17.30 en el Paseo Martínez de León, con la Zambomba Coria en Belén y la Zambomba de la Ribera.",
+    "El repertorio mezcló villancicos populares andaluces con letras que nombran a Coria."
+   ],
+   "body": [
+    "La Zambomba Coria en Belén actuó el domingo 20 de diciembre en Coria del Río dentro de la zambomba navideña que organizó el Ayuntamiento. La cita estaba convocada a las 17.30 en el Paseo Martínez de León y figuraba en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a> presentada a finales de noviembre.",
+    "El Ayuntamiento anunció en su perfil de Facebook la actuación de dos grupos: la Zambomba Coria en Belén y la Zambomba de la Ribera. Las imágenes grabadas para El Coriano, de algo más de seis minutos, recogen la actuación de la primera.",
+    "## Tres voces, guitarras y baile",
+    "El grupo salió con varias voces, femeninas y masculinas, acompañadas por dos guitarras españolas y percusión. Hubo también baile ante el escenario durante varios temas, ya de noche y con el escenario iluminado con luces rojas.",
+    "El repertorio fue el de una zambomba andaluza: villancicos populares como «Ya llegó la Navidad» o «Vámonos cantando», con estribillos que el público coreaba. Una de las letras sitúa la Nochebuena en la propia Coria y habla de adornar su plaza con cintas de seda.",
+    "La zambomba fue una de las citas de un domingo con mucha actividad en el municipio. Por la mañana, Daniel Aráez Córdoba pronunció en la capilla de la Soledad <a href='#soledad-exaltacion-navidad-daniel-araez-pronunciada-20-diciembre-2026'>la XXVIII Exaltación de la Navidad de esa hermandad</a>, que tenía prevista después su propia zambomba en la plazoleta. Por la tarde, a las 19.30, el Coro Santa María ofreció en la parroquia de San José <a href='#coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026'>su XXVI Concierto de Navidad</a>.",
+    "## Próxima zambomba, el sábado 26",
+    "El calendario de zambombas sigue la semana que viene. La Hermandad de Jesús Cautivo celebra el sábado 26 de diciembre <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>su XII Zambombá con la visita del Cartero Real</a>, desde las 12.00, en la calle Guadiamar, con coros de campanilleros, ambigú y chocolatada.",
+    "<span class='howto'><b>Próxima zambomba en Coria del Río.</b> XII Zambombá del Cautivo: sábado 26 de diciembre de 2026, desde las 12.00, calle Guadiamar (Blanca Paloma). Cartero Real: de 15.00 a 18.00 en la capilla de Jesús Cautivo.</span>"
+   ],
+   "seo": [
+    "zambomba-coria-en-belen-paseo-martinez-de-leon-2026",
+    "Zambomba Coria en Belén: así sonó la Navidad en Coria",
+    "La Zambomba Coria en Belén actuó el domingo 20 de diciembre en la zambomba municipal del Paseo Martínez de León, en Coria del Río, con villancicos.",
+    [
+     "Zambomba Coria en Belén",
+     "Zambomba de la Ribera",
+     "Navidad 2026",
+     "Paseo Martínez de León",
+     "villancicos"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-torneo-navidad-mini-puerto-real-segundo-equipo",
+   "sec": "deportes",
+   "kicker": "Torneo de Navidad",
+   "iso": "2026-12-22",
+   "hora": "08:05",
+   "src": "CB Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1852343720229288&set=pcb.1852343766895950",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Puerto Real, de Cádiz, segundo equipo confirmado en el Torneo de Navidad mini del CB Coria",
+   "sub": "El torneo U12 se juega del 26 al 28 de diciembre con seis equipos; el maxi femenino del club coriano se va de vacaciones líder",
+   "caption": "Cartel del CB Coria con el equipo U12 del Club Baloncesto Puerto Real, participante en su Torneo de Navidad.",
+   "foto": "cb-coria-torneo-navidad-mini-puerto-real-cartel-of.jpg",
+   "fotocredito": "Facebook del CB Coria",
+   "encuadre": "contain",
+   "claves": [
+    "El Club Baloncesto Puerto Real, de Cádiz, jugará con su equipo U12 el Primer Torneo de Navidad Mini del CB Coria.",
+    "El torneo reúne a seis equipos en Coria del Río los días 26, 27 y 28 de diciembre.",
+    "El Club Baloncesto El Palo, de Málaga, fue el primer participante confirmado."
+   ],
+   "body": [
+    "El Club Baloncesto Puerto Real, de la provincia de Cádiz, es el segundo equipo confirmado en el Primer Torneo de Navidad Mini del Club Baloncesto Coria, que se juega en Coria del Río los días 26, 27 y 28 de diciembre de 2026. El club coriano lo anunció en su perfil de Facebook.",
+    "El conjunto gaditano, que en el anuncio figura también como CJB Penya Talent, traerá a su equipo U12, de menores de 12 años. Es uno de los seis participantes del torneo, todos de categoría mini masculino.",
+    "## Cuatro equipos por anunciar",
+    "El primero en confirmar fue <a href='#cb-coria-torneo-navidad-mini-el-palo-malaga'>el Club Baloncesto El Palo, de Málaga</a>, el jueves 17 de diciembre. Quedan por conocer los otros cuatro equipos, los horarios y la pista de los partidos. El Ayuntamiento de Coria del Río colabora en la organización y figura en el cartel como patrocinador.",
+    "El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros por el Paseo Fluvial.",
+    "## El maxi femenino, líder",
+    "El club ha cerrado además la última jornada del año para sus equipos de base y veteranos. El maxi femenino ganó a Utrera y pasa las vacaciones en el primer puesto de su liga, según el CB Coria. El mini femenino XL también ganó, mientras que el preinfantil masculino perdió su partido. El club no ha publicado los marcadores.",
+    "El primer equipo, de Tercera FEB, se despidió del año en casa con <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>un 86-64 ante la ULB de La Línea</a>, con un parcial de 31-9 en el último cuarto.",
+    "<span class='howto'><b>Primer Torneo de Navidad Mini del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12 mini masculino. Equipos: seis; confirmados, CB El Palo (Málaga) y CB Puerto Real (Cádiz). Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
+   ],
+   "seo": [
+    "cb-coria-torneo-navidad-mini-puerto-real",
+    "Torneo de Navidad del CB Coria: llega el Puerto Real",
+    "El Club Baloncesto Puerto Real, de Cádiz, segundo equipo confirmado en el Torneo de Navidad mini del CB Coria, del 26 al 28 de diciembre en Coria del Río.",
+    [
+     "CB Coria",
+     "Torneo de Navidad",
+     "CB Puerto Real",
+     "minibasket",
+     "baloncesto base"
+    ]
+   ]
+  },
   {
    "id": "aljarafesa-congela-tarifas-agua-2027-coria",
    "sec": "coria",
@@ -2825,7 +3004,7 @@ window.EP = {
    ],
    "body": [
     "La nueva Junta de Gobierno de la Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, tomó posesión el sábado 12 de diciembre en la parroquia de Santa María de la Estrella. La encabeza José Manuel Martín Cano, que juró el cargo de hermano mayor junto al resto de sus miembros.",
-    "La hermandad retransmitió el acto en directo en su perfil de Facebook, en un vídeo de casi una hora grabado ante el altar mayor del templo, donde recibe culto la Virgen de la Estrella. Martín Cano fue <a href='#estrella-martin-cano-hermano-mayor'>elegido hermano mayor en noviembre</a>, y la corporación había <a href='#estrella-toma-posesion-junta-12-diciembre'>anunciado a comienzos de mes</a> la fecha del juramento.",
+    "La hermandad retransmitió el acto en directo en su perfil de Facebook, en un vídeo de casi una hora grabado ante el altar mayor del templo, donde recibe culto la Virgen de la Estrella. Martín Cano fue elegido hermano mayor en noviembre, y la corporación había <a href='#estrella-toma-posesion-junta-12-diciembre'>anunciado a comienzos de mes</a> la fecha del juramento.",
     "## Despedida a la junta saliente",
     "El mismo sábado, la hermandad publicó en sus redes un mensaje de agradecimiento a la Junta de Gobierno que deja el cargo. Según ese texto, la encabezaron Joaquín Cano González, ya fallecido, y Estrella Romero Granado.",
     "La corporación atribuye a esa junta «años de entrega» y señala como el hito principal de su mandato la Coronación Canónica de la Virgen de la Estrella, que según la hermandad «unió para siempre el sentir de todo un pueblo». El mensaje sostiene que la junta saliente deja una hermandad «más viva, más fuerte y más grande».",
@@ -5072,7 +5251,7 @@ window.EP = {
    ],
    "body": [
     "La nueva Junta de Gobierno de la Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, tomará posesión y jurará sus cargos el sábado 12 de diciembre a las 20.00 en el altar mayor de la parroquia de Santa María de la Estrella. La encabeza José Manuel Martín Cano como hermano mayor.",
-    "La hermandad lo ha anunciado en su perfil de Facebook. Martín Cano fue <a href='#estrella-martin-cano-hermano-mayor'>elegido hermano mayor</a> en el cabildo de elecciones celebrado en noviembre, y la toma de posesión es el último paso del relevo en el gobierno de la corporación.",
+    "La hermandad lo ha anunciado en su perfil de Facebook. Martín Cano fue elegido hermano mayor en el cabildo de elecciones celebrado en noviembre, y la toma de posesión es el último paso del relevo en el gobierno de la corporación.",
     "## El acto",
     "En la toma de posesión, los miembros de la nueva junta juran sus cargos ante el titular de la hermandad, en este caso en el altar mayor del templo parroquial, donde recibe culto la Virgen de la Estrella. La hermandad no ha difundido todavía la composición completa de la junta.",
     "La Estrella es la patrona de Coria del Río. Su sede es la parroquia de Santa María de la Estrella, de la que es párroco Antonio Santos Moreno.",
@@ -5477,7 +5656,7 @@ window.EP = {
     "«Navidad en tu barrio» lleva actividades a tres zonas, siempre desde las 16.30: El Lucero, en la zona del mercadillo, el 10 de diciembre; la plaza del Cautivo, el 18; y el parque Joaquín Herrera, en la Barriada Guadalquivir, el 23.",
     "El Paseo Martínez de León acogerá «El árbol de la esperanza» del 11 al 13 de diciembre y la Zambomba coriana el domingo 20 a las 17.30. El IX Belén Viviente abrirá el sábado 12 desde las 11.30 en la Ermita de San Juan Bautista.",
     "## Conciertos en las parroquias",
-    "El cartel incluye tres conciertos. El de Navidad de la parroquia de San José será el 20 de diciembre a las 19.30, y la Banda Municipal de Coria del Río tocará el 22 a las 20.00 en la parroquia de Santa María de la Estrella. El programa sitúa el concierto del Orfeón de Sevilla el 13 de diciembre a las 20.00 en el Centro Cultural de la Villa Pastora Soler; cuando se presentó, sus organizadores anunciaron <a href='#concierto-solidario-orfeon-sevilla-coria'>dos funciones, el 12 a las 20.00 y el 13 a las 19.00</a>.",
+    "El cartel incluye tres conciertos. El de Navidad de la parroquia de San José será el 20 de diciembre a las 19.30, y la Banda Municipal de Coria del Río tocará el 22 a las 20.00 en la parroquia de Santa María de la Estrella. El programa sitúa el concierto del Orfeón de Sevilla el 13 de diciembre a las 20.00 en el Centro Cultural de la Villa Pastora Soler; cuando se presentó, sus organizadores anunciaron dos funciones, el 12 a las 20.00 y el 13 a las 19.00.",
     "## Del Heraldo a la Cabalgata",
     "Los Reyes Magos se presentarán el 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella. Los niños podrán entregarles sus cartas el 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento, donde el 30 habrá campanadas infantiles a las 18.30.",
     "El 27 de diciembre a las 12.00 sale desde el quiosco de la música la San Silvestre Coriana. Ya en 2027, el Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30. La Cabalgata del 5 de enero tiene dos horas en el cartel: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
@@ -7589,7 +7768,7 @@ window.EP = {
     "El Coro Chico interpretó durante la celebración el himno al Cristo de la Salud. También tomó la palabra el hermano mayor Joaquín Carrabeo, que dedicó su intervención a los 25 años de la imagen en Coria.",
     "La Hermandad Sacramental de San José, que había anunciado su colaboración en el aniversario, organizaba después de la misa una convivencia en su nueva casa hermandad, abierta a la comunidad parroquial, como se recogió en la previa de la efeméride.",
     "## Una semana de cultos en Coria",
-    "El aniversario del Señor de la Salud cerró una semana con varias citas en las hermandades corianas. La Hermandad de la Estrella, patrona de Coria del Río, eligió nuevo hermano mayor a <a href='#estrella-martin-cano-hermano-mayor'>José Manuel Martín Cano</a>, y el Gran Poder celebró el viernes 20 su misa de réquiem por los hermanos difuntos.",
+    "El aniversario del Señor de la Salud cerró una semana con varias citas en las hermandades corianas. La Hermandad de la Estrella, patrona de Coria del Río, eligió nuevo hermano mayor a José Manuel Martín Cano, y el Gran Poder celebró el viernes 20 su misa de réquiem por los hermanos difuntos.",
     "La Borriquita felicitó además ese mismo domingo a las bandas y coros que acompañan a sus titulares con motivo de Santa Cecilia, patrona de los músicos, entre ellos el Coro Chico y la Banda Municipal de Música de Coria del Río.",
     "<span class='howto'><b>Dónde verlo.</b> La homilía del párroco, las palabras del hermano mayor y el himno interpretado por el Coro Chico pueden verse completos en el perfil de Facebook de Coriavisión.</span>"
    ],
@@ -7632,7 +7811,7 @@ window.EP = {
     "El Coria CF empató 0-0 con La Palma CF el domingo 22 de noviembre en el Estadio Guadalquivir de Coria del Río, en la duodécima jornada de la División de Honor Sénior. El club ha dado el resultado en su perfil de Facebook, donde describe el encuentro como muy igualado entre dos equipos que aspiran a subir de categoría.",
     "Según el Coria CF, los dos conjuntos tuvieron ocasiones para desempatar, pero los porteros evitaron el gol en ambas áreas. Por parte coriana, las oportunidades más claras fueron de Andrés Terán y Angelma, señala el club.",
     "## Tres puntos de distancia",
-    "El partido enfrentaba a dos equipos de la zona alta. El Coria llegaba con 18 puntos y La Palma, con 21, de modo que una victoria local habría igualado a los dos en la clasificación, como se adelantó en la <a href='#coria-cf-la-palma-domingo-guadalquivir'>previa de la jornada</a>. Con el empate, el conjunto ribereño suma 19 puntos y el visitante, 22: la distancia entre ambos sigue siendo de tres puntos.",
+    "El partido enfrentaba a dos equipos de la zona alta. El Coria llegaba con 18 puntos y La Palma, con 21, de modo que una victoria local habría igualado a los dos en la clasificación, como se adelantó en la previa de la jornada. Con el empate, el conjunto ribereño suma 19 puntos y el visitante, 22: la distancia entre ambos sigue siendo de tres puntos.",
     "El Coria venía de ganar 0-2 en La Rinconada el domingo 15 de noviembre. Tras el empate, el club insiste en que el objetivo es seguir peleando por los puestos altos de la tabla.",
     "## Próxima jornada en Montalbán",
     "El equipo jugará la próxima jornada fuera de casa, en Montalbán. El club no ha detallado todavía el día ni la hora del encuentro.",
@@ -7721,7 +7900,7 @@ window.EP = {
     "Según el programa difundido por el Ayuntamiento de Madrid, el humorista Carlos Latre condujo la ceremonia, en la que también participaron el Coro Talía y jóvenes cantantes de Crescendo: Creamos Ópera, un programa de la Fundación Amigos del Teatro Real. El momento del encendido correspondió a cinco niños de Ceuta, con los que la capital quiso mostrar su apoyo a la ciudad autónoma.",
     "La celebración incluyó una exhibición de 500 drones, la primera de ese tipo en el centro de Madrid según el Ayuntamiento, y un castillo de fuegos artificiales. El alumbrado suma más de 14 millones de bombillas led en más de 250 puntos de los 21 distritos y estará encendido hasta el 6 de enero de 2027.",
     "## Una vecina con nombre propio en Coria",
-    "Pastora Soler da nombre al Centro Cultural de la Villa de Coria, el principal escenario municipal, donde el 12 y el 13 de diciembre se celebrarán los <a href='#concierto-solidario-orfeon-sevilla-coria'>conciertos solidarios del Orfeón de Sevilla</a>. Su actuación en Madrid coincide con una semana de flamenco en el pueblo, que celebró el viernes su <a href='#noche-blanca-flamenco-coria-2026'>Noche Blanca del Flamenco</a>.",
+    "Pastora Soler da nombre al Centro Cultural de la Villa de Coria, el principal escenario municipal, donde el 12 y el 13 de diciembre se celebrarán los conciertos solidarios del Orfeón de Sevilla. Su actuación en Madrid coincide con una semana de flamenco en el pueblo, que celebró el viernes su Noche Blanca del Flamenco.",
     "<span class='howto'>La actuación completa de Pastora Soler en Cibeles se puede ver en el canal de YouTube de Coriavisión. Las luces de Navidad de Madrid se encienden cada día a las 18.00 hasta el 6 de enero de 2027.</span>"
    ],
    "seo": [
@@ -7769,7 +7948,7 @@ window.EP = {
     "La Diputación reparte en total 19.515.830,40 euros entre 44 ayuntamientos. De las solicitudes restantes, siete fueron excluidas por no cumplir los requisitos y ocho se quedaron sin ayuda por falta de crédito, entre ellas las de los municipios vecinos de Gelves y Camas. La Puebla del Río obtiene 237.048,68 euros para un área de pernocta de autocaravanas.",
     "## Pago por adelantado",
     "En septiembre, el Pleno provincial cambió las bases para sustituir el pago fraccionado previsto al principio por un anticipo del 100 % de la subvención. Las transferencias a los ayuntamientos se harán efectivas tras la publicación de la concesión definitiva. La Diputación justifica el cambio en la necesidad de garantizar la suficiencia financiera de los municipios desde el inicio de los proyectos y de impulsar la ejecución inmediata de las inversiones.",
-    "El anuncio del BOP identifica la actuación como un proyecto básico, pero no detalla qué instalaciones se construirán en la dehesa ni el calendario de las obras. El turismo es una de las líneas que el Ayuntamiento vincula a su agenda cultural, como recordó al firmar el <a href='#convenio-subvencion-asociacion-hasekura-2026'>convenio anual con la Asociación Hasekura</a>.",
+    "El anuncio del BOP identifica la actuación como un proyecto básico, pero no detalla qué instalaciones se construirán en la dehesa ni el calendario de las obras. El turismo es una de las líneas que el Ayuntamiento vincula a su agenda cultural, como recordó al firmar el convenio anual con la Asociación Hasekura.",
     "<span class='howto'><b>Más Sevilla Turístico 2026.</b> Subvención para Coria del Río: 500.000 euros. Proyecto: infraestructuras de turismo activo en la dehesa La Atalaya. Publicado en el BOP de Sevilla número 225, del 20 de noviembre de 2026 (código BOP-SE-2026-225006). Contra el acuerdo cabe recurso de reposición en un mes o contencioso-administrativo en dos meses.</span>"
    ],
    "seo": [
@@ -7783,232 +7962,6 @@ window.EP = {
      "dehesa La Atalaya",
      "subvenciones",
      "BOP de Sevilla"
-    ]
-   ]
-  },
-  {
-   "id": "noche-blanca-flamenco-coria-2026",
-   "sec": "cultura",
-   "kicker": "Noche Blanca del Flamenco",
-   "iso": "2026-11-21",
-   "hora": "22:59",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1461700716092594",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Noche Blanca del Flamenco recorre Coria del Río del Kiosco de la Música a la escalera del Cerro",
-   "sub": "Una pasarela de complementos con alumnas del CEPER, el cante de Antonio Sánchez «El Cipri» y la guitarra del Conservatorio Pedro Gámez Laserna marcaron la cita del viernes 20.",
-   "caption": "Participantes en la pasarela de complementos flamencos de la Noche Blanca del Flamenco, bajo la carpa de Protección Civil.",
-   "foto": "noche-blanca-flamenco-coria-2026-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "La Noche Blanca del Flamenco se celebró el viernes 20 de noviembre de 2026 en varios espacios de Coria del Río.",
-    "Arrancó en el Kiosco de la Música con una pasarela de complementos flamencos de Complementos Berila protagonizada por alumnas del CEPER Ribera del Guadalquivir.",
-    "Antonio Sánchez «El Cipri» cantó en la puerta del Ayuntamiento por bulerías, soleares y fandangos.",
-    "La jornada terminó en la escalera del Cerro con alumnos de guitarra del Conservatorio Pedro Gámez Laserna."
-   ],
-   "body": [
-    "Coria del Río celebró el viernes 20 de noviembre la Noche Blanca del Flamenco, un recorrido por varios espacios del municipio con moda flamenca, cante y guitarra que empezó en el Kiosco de la Música y terminó en la escalera del Cerro. Así lo ha contado el Ayuntamiento en su perfil de Facebook.",
-    "## Pasarela en el Kiosco de la Música",
-    "La primera parada fue una pasarela de complementos flamencos montada en el Kiosco de la Música con la colaboración de la firma Complementos Berila. Desfilaron por la alfombra roja alumnas del CEPER Ribera del Guadalquivir, el centro de educación permanente de Coria. Protección Civil instaló una carpa para que las participantes pudieran resguardarse del sol y prepararse antes de salir, según la publicación municipal.",
-    "## Cante en la puerta del Ayuntamiento",
-    "El recorrido siguió en la puerta del Ayuntamiento, donde actuó el cantaor Antonio Sánchez, «El Cipri». Su repertorio pasó por bulerías, soleares y fandangos, de acuerdo con el Consistorio, que destaca la respuesta del público.",
-    "El cierre, organizado por el CEPER de Coria del Río, fue en la escalera del Cerro. Allí, alumnos de guitarra del Conservatorio Pedro Gámez Laserna interpretaron varias piezas dedicadas a la Generación del 27, el grupo de poetas de los años veinte en el que figuran Federico García Lorca, Rafael Alberti y Luis Cernuda, entre otros.",
-    "El Ayuntamiento presenta la cita como una celebración de una de las señas de identidad del pueblo y agradece su participación a las personas, entidades y colaboradores que la hicieron posible. No ha detallado cuánta gente asistió a cada parada.",
-    "## Más flamenco la próxima semana",
-    "La programación flamenca continúa el martes 24 de noviembre con la conferencia cantada «Por un puñao de fandangos», de Kiko Valle, en el Centro Cultural de la Villa Pastora Soler, con Antonio Moya a la guitarra y entrada libre.",
-    "<span class='howto'>Próxima cita flamenca: conferencia «Por un puñao de fandangos», de Kiko Valle. Martes 24 de noviembre, 20.00, Centro Cultural de la Villa Pastora Soler. Entrada libre.</span>"
-   ],
-   "seo": [
-    "noche-blanca-flamenco-coria-del-rio-2026",
-    "Noche Blanca del Flamenco en Coria del Río: pasarela y cante",
-    "Coria del Río celebró la Noche Blanca del Flamenco con pasarela de complementos, cante de El Cipri y guitarra en la escalera del Cerro el 20 de noviembre.",
-    [
-     "Noche Blanca del Flamenco",
-     "flamenco",
-     "CEPER Ribera del Guadalquivir",
-     "El Cipri",
-     "Conservatorio Pedro Gámez Laserna",
-     "Kiosco de la Música"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-la-palma-domingo-guadalquivir",
-   "sec": "deportes",
-   "kicker": "Coria CF",
-   "iso": "2026-11-21",
-   "hora": "22:59",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2076378070230873",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF recibe a La Palma, segunda, en un domingo con cuatro partidos en el Estadio Guadalquivir",
-   "sub": "El Puebla CF jugará también en Coria su partido de liga porque su estadio de San Sebastián está en resiembra.",
-   "caption": "Cartel del Coria CF para el partido ante La Palma CF del domingo 22 de noviembre.",
-   "foto": "coria-cf-la-palma-cartel-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "encuadre": "contain",
-   "claves": [
-    "El Coria CF recibe a La Palma CF el domingo 22 de noviembre a las 12.00 en el Estadio Guadalquivir, en la jornada 12 de División de Honor Sénior.",
-    "El Coria suma 18 puntos y La Palma, 21.",
-    "El Estadio Guadalquivir acoge ese día otros tres partidos, entre ellos el Puebla CF-Villanueva, por la resiembra del estadio de La Puebla del Río."
-   ],
-   "body": [
-    "El Coria CF recibe el domingo 22 de noviembre, a las 12.00, a La Palma CF en el Estadio Guadalquivir de Coria del Río, en la duodécima jornada de la División de Honor Sénior. El club, que ha anunciado la jornada en su perfil de Facebook, presenta el partido como relevante en la pelea por la cabeza de la liga.",
-    "El partido terminó con <a href='#coria-cf-empata-la-palma'>empate a cero</a>: el Coria suma 19 puntos y La Palma, 22.",
-    "El conjunto ribereño llega con 18 puntos y el visitante, con 21. Una victoria coriana dejaría a los dos equipos empatados en la clasificación. El Coria viene de ganar 0-2 en La Rinconada el domingo 15 de noviembre, con goles de Carlos Rojas y Segua.",
-    "## Cuatro partidos en el Guadalquivir",
-    "El del primer equipo no es el único encuentro del día en el estadio coriano. A las 14.15, el Infantil B del Coria CF juega en Tercera Andaluza ante el tercer clasificado de su grupo. Según el club, el equipo encadena tres jornadas seguidas sin perder.",
-    "A las 17.30 se disputa en Coria un partido de Segunda Andaluza Sénior en el que no participa ningún equipo local: el Puebla CF-Villanueva. El club de La Puebla del Río juega esta jornada en el Estadio Guadalquivir porque el césped de su campo, el Estadio San Sebastián, está en resiembra, explica el Coria CF.",
-    "Cierra el día, a las 19.30, el Juvenil B del Coria CF, que recibe al CD Colegio Claret en Segunda Andaluza Juvenil. El equipo que entrena Mario Sales suma ocho puntos, por seis de su rival, al que el club considera un competidor directo.",
-    "El fin de semana deportivo en Coria incluye también baloncesto: el Club Baloncesto Coria abrió gratis el partido de Tercera FEB de este sábado dentro de su campaña de recogida de alimentos.",
-    "<span class='howto'>Domingo 22 de noviembre, Estadio Guadalquivir. 12.00: Coria CF-La Palma CF (División de Honor Sénior). 14.15: Coria CF Infantil B (Tercera Andaluza Infantil). 17.30: Puebla CF-Villanueva (Segunda Andaluza Sénior). 19.30: Coria CF Juvenil B-CD Colegio Claret (Segunda Andaluza Juvenil).</span>"
-   ],
-   "seo": [
-    "coria-cf-la-palma-estadio-guadalquivir-jornada-12",
-    "Coria CF-La Palma: duelo por arriba en el Guadalquivir",
-    "El Coria CF, con 18 puntos, recibe a La Palma CF, con 21, el domingo 22 a las 12.00. El Puebla CF también juega en el Guadalquivir por la resiembra.",
-    [
-     "Coria CF",
-     "La Palma CF",
-     "Estadio Guadalquivir",
-     "División de Honor Sénior",
-     "Puebla CF",
-     "fútbol base"
-    ]
-   ],
-   "actualizada": "2026-11-22T22:58"
-  },
-  {
-   "id": "convenio-subvencion-asociacion-hasekura-2026",
-   "sec": "cultura",
-   "kicker": "Coria y Japón",
-   "iso": "2026-11-21",
-   "hora": "22:59",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1461635659432433",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río firma con la Asociación Hasekura su convenio anual de subvención",
-   "sub": "El alcalde, Modesto González, y el delegado de Cultura y Turismo, Victoriano Cancelo, rubricaron el acuerdo con la entidad que difunde la cultura japonesa.",
-   "caption": "Firma del convenio de subvención entre el Ayuntamiento de Coria del Río y la Asociación Hasekura.",
-   "foto": "convenio-hasekura-2026-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río y la Asociación Hasekura han firmado el convenio de subvención anual de la entidad.",
-    "Firmaron por el Ayuntamiento el alcalde, Modesto González, y el delegado de Cultura y Turismo, Victoriano Cancelo.",
-    "La Asociación Hasekura se dedica a difundir en Coria la cultura japonesa, vinculada a la escala de la embajada de Hasekura Tsunenaga en 1614."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha firmado con la Asociación Hasekura el convenio de subvención anual que financia parte de la actividad de esta entidad, dedicada a difundir la cultura japonesa en el municipio. Lo ha anunciado el Consistorio en su perfil de Facebook este sábado 21 de noviembre.",
-    "Por parte municipal firmaron el alcalde, Modesto González, y el delegado de Cultura y Turismo, Victoriano Cancelo. El Ayuntamiento no ha detallado el importe de la subvención ni las actividades concretas que cubre el convenio.",
-    "## Cultura y turismo",
-    "Según el Consistorio, el acuerdo responde a su interés por difundir la cultura japonesa, que considera parte de la historia y la identidad de Coria, y sirve además para reforzar la agenda cultural local y el turismo internacional, porque atrae cada año a visitantes de otros países.",
-    "El vínculo de Coria con Japón se remonta a 1614, cuando la embajada de Hasekura Tsunenaga hizo escala en el municipio. Parte de la comitiva se quedó a vivir en Coria y el apellido Japón es hoy frecuente entre sus vecinos.",
-    "La firma llega pocas semanas después de que el municipio celebrara la decimonovena Semana de la Cultura Japonesa y días después de la visita de una delegación de la ciudad japonesa de Minamishimabara, encabezada por su alcalde, Aikawa Taketoshi, a la que también recibieron Modesto González y Victoriano Cancelo."
-   ],
-   "seo": [
-    "convenio-subvencion-asociacion-hasekura-coria-2026",
-    "Coria firma su convenio anual con la Asociación Hasekura",
-    "El alcalde Modesto González y el delegado Victoriano Cancelo firman la subvención anual a la Asociación Hasekura, que difunde la cultura japonesa en Coria.",
-    [
-     "Asociación Hasekura",
-     "Coria y Japón",
-     "Hasekura Tsunenaga",
-     "Victoriano Cancelo",
-     "Modesto González",
-     "subvenciones"
-    ]
-   ]
-  },
-  {
-   "id": "concierto-solidario-orfeon-sevilla-coria",
-   "sec": "cultura",
-   "kicker": "Concierto solidario",
-   "iso": "2026-11-21",
-   "hora": "22:59",
-   "src": "Club Baloncesto Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/1805624228234571/posts/1812984827498511",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Orfeón de Sevilla dará dos conciertos en Coria del Río el 12 y 13 de diciembre a beneficio de la AECC",
-   "sub": "Los organiza el Club Baloncesto Coria en el Centro Cultural de la Villa Pastora Soler, con entradas a 15 euros.",
-   "caption": "Cartel del concierto solidario del Orfeón de Sevilla en el Centro Cultural de la Villa Pastora Soler.",
-   "foto": "concierto-solidario-orfeon-sevilla-coria-cartel-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "encuadre": "contain",
-   "claves": [
-    "El Orfeón de Sevilla actuará en el Centro Cultural de la Villa Pastora Soler de Coria del Río el sábado 12 de diciembre a las 20.00 y el domingo 13 a las 19.00.",
-    "Lo organiza el Club Baloncesto Coria, con la colaboración del Ayuntamiento, a beneficio de la Asociación Española Contra el Cáncer.",
-    "La entrada general cuesta 15 euros y se vende en entradium.com."
-   ],
-   "body": [
-    "El Orfeón de Sevilla ofrecerá dos conciertos solidarios en el Centro Cultural de la Villa Pastora Soler de Coria del Río, el sábado 12 de diciembre a las 20.00 y el domingo 13 a las 19.00. La recaudación será para la Asociación Española Contra el Cáncer (AECC), según ha anunciado el Club Baloncesto Coria, que organiza la cita, en su perfil de Facebook.",
-    "El club ha trasladado la convocatoria a sus socios y les anima a participar. En el cartel figuran como colaboradores el Ayuntamiento de Coria del Río y el propio Orfeón de Sevilla.",
-    "## Artistas invitados",
-    "Junto al coro actuarán varios músicos invitados: Emilio Bautista al piano, Luis Salto al contrabajo, Antonio Alcántara a la batería y Marta del Pozo como voz, con Elena Gauna en la dirección. El cartel anuncia además una participación especial de Ehapo Santander como voz.",
-    "La entrada general cuesta 15 euros y se compra en la plataforma Entradium. El club no ha detallado si habrá venta en taquilla el día del concierto.",
-    "El concierto se suma a otra iniciativa solidaria del Club Baloncesto Coria en estas semanas: la recogida de alimentos que la entidad mantiene abierta hasta el 14 de diciembre. En su mensaje, el club vincula ambas acciones con los valores del deporte fuera de la cancha.",
-    "<span class='howto'>Concierto solidario del Orfeón de Sevilla. Sábado 12 de diciembre, 20.00, y domingo 13 de diciembre, 19.00. Centro Cultural de la Villa Pastora Soler, Coria del Río. Entrada general: 15 euros en entradium.com. A beneficio de la Asociación Española Contra el Cáncer.</span>"
-   ],
-   "seo": [
-    "concierto-solidario-orfeon-sevilla-coria-aecc",
-    "Orfeón de Sevilla: concierto solidario en Coria del Río",
-    "El Orfeón de Sevilla actúa el 12 y 13 de diciembre en el Centro Cultural Pastora Soler de Coria a beneficio de la AECC. Entradas a 15 euros en Entradium.",
-    [
-     "Orfeón de Sevilla",
-     "Club Baloncesto Coria",
-     "AECC",
-     "Centro Cultural de la Villa Pastora Soler",
-     "concierto solidario",
-     "Navidad"
-    ]
-   ]
-  },
-  {
-   "id": "estrella-martin-cano-hermano-mayor",
-   "sec": "hermandades",
-   "kicker": "Hermandad de la Estrella",
-   "iso": "2026-11-21",
-   "hora": "07:58",
-   "src": "Hermandad Sacramental de San José (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ArPQxvkXRkikRfGxW4wJTtFtRjogE8H3ewZmSWkwg1vfeXKfG7X44pxqinzwFT9hl&id=61551796482920",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "José Manuel Martín Cano, elegido hermano mayor de la Hermandad de la Estrella, patrona de Coria del Río",
-   "sub": "Encabezaba la única candidatura presentada al cabildo del jueves 19 y seguirá como secretario primero de la Hermandad de San José.",
-   "caption": "José Manuel Martín Cano, nuevo hermano mayor, en una imagen difundida por la hermandad.",
-   "foto": "estrella-martin-cano-hermano-mayor-of.jpg",
-   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
-   "encuadre": "center 22%",
-   "claves": [
-    "José Manuel Martín Cano ha sido elegido hermano mayor de la Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río.",
-    "El cabildo general de elecciones se celebró el jueves 19 de noviembre, de 19.00 a 21.30, en la casa hermandad.",
-    "Su candidatura fue la única presentada, según comunicó la Hermandad de la Estrella el día 18.",
-    "Martín Cano es secretario primero de la Hermandad Sacramental de San José y mantendrá ese cargo."
-   ],
-   "body": [
-    "José Manuel Martín Cano ha sido elegido hermano mayor de la Hermandad Sacramental de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, en el cabildo general de elecciones que la corporación celebró el jueves 19 de noviembre en su casa hermandad. Así lo ha comunicado la Hermandad Sacramental de San José en su perfil de Facebook.",
-    "La Hermandad de San José ha felicitado públicamente a Martín Cano porque forma parte de su Junta de Gobierno, en la que ocupa el cargo de secretario primero. Según su publicación, del viernes 20, seguirá desempeñando esa responsabilidad en la corporación de la Parroquia de San José a la vez que asume la dirección de la hermandad de la patrona.",
-    "## Una sola candidatura",
-    "La elección no tuvo competencia. La Hermandad de la Estrella informó en su perfil de Facebook el miércoles 18, una vez cerrado el plazo de presentación, de que solo se había registrado una candidatura, la encabezada por Martín Cano. En ese comunicado la hermandad precisó que la lista estaba pendiente de la aprobación de la autoridad eclesiástica y convocó el cabildo para el jueves 19, de 19.00 a 21.30, en la casa hermandad.",
-    "El cabildo, que El Coriano incluyó el miércoles en su agenda cofrade, coincidió con una semana de movimientos en las juntas y los cargos de las hermandades de Coria. La propia Hermandad de San José renovó el miércoles a sus vestidores y a dos de sus capataces, días después de nombrar a un nuevo capataz para el paso de la Piedad.",
-    "La Hermandad de la Estrella no había detallado en sus redes, a primera hora del sábado 21, el resultado de la votación ni la composición completa de la nueva junta de gobierno.",
-    "## Agradecimiento del nuevo hermano mayor",
-    "Martín Cano ha respondido a la felicitación en la misma publicación de la Hermandad de San José. «Me siento profundamente agradecido por tantas palabras de afecto y buenos deseos», escribió el nuevo hermano mayor, que dio las gracias a la corporación y a quienes le han hecho llegar su enhorabuena."
-   ],
-   "seo": [
-    "jose-manuel-martin-cano-hermano-mayor-estrella-coria",
-    "Martín Cano, hermano mayor de la Estrella de Coria del Río",
-    "La Hermandad de la Estrella, patrona de Coria del Río, elige hermano mayor a José Manuel Martín Cano, cabeza de la única candidatura del cabildo del 19.",
-    [
-     "Hermandad de la Estrella",
-     "José Manuel Martín Cano",
-     "hermano mayor",
-     "Hermandad de San José",
-     "cabildo de elecciones",
-     "patrona de Coria"
     ]
    ]
   },
