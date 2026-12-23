@@ -6,6 +6,27 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "2 ene, 17.00",
+   "que": "Procesión del Niño Jesús de la Hermandad de la Soledad (inscripción abierta de 2 a 16 años)",
+   "donde": "Capilla de la Soledad; entrada prevista a las 21.00",
+   "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
+   "hasta": "2027-01-02"
+  },
+  {
+   "cuando": "27 dic, 20.00",
+   "que": "Función a San Juan Evangelista de la Hermandad de la Borriquita",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "29 dic",
+   "que": "Encuentro de jóvenes de la Hermandad del Rocío (sin hora publicada)",
+   "donde": "Las Parroquiales",
+   "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
+   "hasta": "2026-12-29"
+  },
+  {
    "cuando": "23 dic, 16.30",
    "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
    "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
@@ -189,6 +210,195 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
+   "sec": "hermandades",
+   "kicker": "Niño Jesús",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Soledad (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1609983201165708&set=a.547616227402416",
+   "title": "La Soledad de Coria del Río inscribe a niños de 2 a 16 años para la procesión del Niño Jesús del 2 de enero",
+   "sub": "El cortejo sale a las 17.00 y tiene prevista la entrada a las 21.00; hay un listado en la capilla y también se admite la inscripción por correo",
+   "caption": "Paso del Niño Jesús de la Hermandad de la Soledad de Coria del Río, en una procesión anterior.",
+   "foto": "soledad-procesion-nino-jesus-2027-inscripcion-of.jpg",
+   "fotocredito": "Juanjo Vela Fotografía / Facebook de la Hermandad de la Soledad",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Soledad de Coria del Río ha abierto la inscripción para acompañar al Niño Jesús en su procesión del sábado 2 de enero de 2027.",
+    "Pueden participar niños y jóvenes de entre 2 y 16 años.",
+    "La procesión empieza a las 17.00 y la entrada está prevista a las 21.00.",
+    "La inscripción se hace en la capilla, por los perfiles oficiales de la hermandad o por correo electrónico."
+   ],
+   "body": [
+    "La Hermandad de la Soledad de Coria del Río ha abierto la inscripción para los niños y jóvenes que quieran participar en la procesión del Niño Jesús, que saldrá el sábado 2 de enero de 2027 a las 17.00. Los participantes deben tener entre 2 y 16 años, según ha recordado la corporación este miércoles 23 de diciembre en su perfil de Facebook.",
+    "La hermandad tiene un listado en su capilla para apuntarse. Quien no pueda acercarse puede hacerlo a través de los perfiles oficiales de la corporación o por correo electrónico, en las direcciones del grupo joven y de comunicación. Las normas y el resto de la información se entregan al hacer la inscripción.",
+    "El anuncio no indica hasta qué día se admiten participantes.",
+    "## Cuatro horas de recorrido",
+    "La salida está fijada a las 17.00 y la entrada, prevista a las 21.00. El Niño Jesús recorre las calles de Coria cada 2 de enero, en la víspera de la festividad del Dulce Nombre de Jesús. La cuadrilla que lo lleva empezó a prepararse el 29 de noviembre, con <a href='#soledad-nino-jesus-iguala-costaleros-2027'>la igualá y el primer ensayo de los costaleros</a> en la plaza de Nuestra Señora de la Soledad.",
+    "La cita llega tres días antes de la Cabalgata de los Reyes Magos, que cierra el 5 de enero <a href='#programacion-navidad-coria-2026'>el programa municipal de Navidad</a>.",
+    "## Otras citas de las hermandades hasta fin de año",
+    "Antes de la procesión hay varias convocatorias para los jóvenes de las hermandades. El domingo 27 de diciembre se celebra San Juan Evangelista, patrón de la juventud cofrade. La Hermandad de San José <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>le dedica una misa a las 12.00</a> en su parroquia, y la Borriquita celebra una función a las 20.00 en el altar mayor de Santa María de la Estrella, con predicación del párroco, Antonio Santos Moreno.",
+    "La Hermandad del Rocío ha convocado además a sus jóvenes el martes 29 de diciembre en Las Parroquiales para formar parte de un nuevo proyecto de juventud. La corporación no ha publicado la hora.",
+    "<span class='howto'><b>Procesión del Niño Jesús de la Soledad.</b> Sábado 2 de enero de 2027. Inicio: 17.00. Entrada prevista: 21.00. Participantes: de 2 a 16 años. Inscripción: listado en la capilla de la hermandad, perfiles oficiales o correo electrónico (grupojovensoledadcoria@hotmail.com y comunicaciosoledadcoria@gmail.com).</span>"
+   ],
+   "seo": [
+    "procesion-nino-jesus-soledad-coria-2-enero-2027",
+    "Procesión del Niño Jesús en Coria del Río: inscripción",
+    "La Soledad de Coria del Río inscribe a niños de 2 a 16 años para la procesión del Niño Jesús, que sale el sábado 2 de enero de 2027 a las 17.00.",
+    [
+     "Hermandad de la Soledad",
+     "Niño Jesús",
+     "procesión 2 de enero",
+     "Navidad 2026",
+     "Hermandad de la Borriquita",
+     "Hermandad del Rocío"
+    ]
+   ]
+  },
+  {
+   "id": "loteria-nino-2027-numeros-hermandades-coria-san-jose-soledad",
+   "sec": "hermandades",
+   "kicker": "Lotería del Niño",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122287374926059882&set=a.122107473038059882",
+   "title": "Cuatro hermandades de Coria del Río venden lotería del Niño: estos son los números que juega cada una",
+   "sub": "San José pone a la venta el 42.947 y el 96.725, y la Soledad, el 44.324 y el 38.182; se suman al Gran Poder y al Cautivo",
+   "caption": "Cartel de la Hermandad Sacramental de San José con sus participaciones para la Lotería del Niño de 2027.",
+   "foto": "san-jose-loteria-nino-2027-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "encuadre": "contain",
+   "claves": [
+    "San José juega el 42.947 y el 96.725 en la Lotería del Niño, en participaciones de 2,50 euros, y ofrece otra de 12 euros con diez números.",
+    "La Soledad juega el 44.324 y el 38.182; el Gran Poder, el 88.193, y el Cautivo, el 73.418.",
+    "El 44.439 de la Soledad ha cobrado 10 euros por participación en el sorteo de Navidad del 22 de diciembre."
+   ],
+   "body": [
+    "Al menos cuatro hermandades de Coria del Río venden participaciones para el sorteo de la Lotería del Niño, que se celebra el miércoles 6 de enero de 2027. Las últimas en anunciar sus números en Facebook, este miércoles 23 de diciembre, han sido la Sacramental de San José y la Soledad. El Gran Poder y el Cautivo ya habían publicado los suyos.",
+    "## San José: dos números y una participación de diez",
+    "La Hermandad Sacramental de San José juega el 42.947, dedicado a Nuestra Señora de los Dolores, y el 96.725, al Santísimo Cristo de la Misericordia. Cada participación cuesta 2,50 euros: 2 euros jugados y 50 céntimos de donativo, según el cartel.",
+    "También ofrece una participación especial con la imagen del Niño Jesús que lleva diez números. Cuesta 12 euros, con un euro jugado a cada número y 2 euros de donativo. Las tres se compran en los puntos de venta habituales de la hermandad y a los miembros de la Junta de Gobierno.",
+    "## La Soledad cobra premio en Navidad",
+    "La Hermandad de la Soledad lleva para el Niño el 44.324, del Santísimo Cristo Resucitado, y el 38.182, de Nuestra Señora de la Soledad.",
+    "La corporación ha informado además de que su número para el sorteo del 22 de diciembre, el 44.439 del Santísimo Cristo Yacente, ha sido premiado con 10 euros por participación. El dinero se cobra en dos administraciones de Coria: «El Canario», en la calle Cervantes, y Santa Ángela de la Cruz, en la avenida de Andalucía, 83. El premio se puede canjear por participaciones del Niño.",
+    "Es el segundo premio de ese importe que comunica una hermandad coriana esta semana, después del <a href='#cautivo-loteria-navidad-20788-premio-participaciones'>20.788 de la Hermandad del Cautivo</a>.",
+    "## Los números ya conocidos",
+    "El Cautivo juega el 73.418, con participaciones de 2,50 euros. Se pueden comprar en la casa hermandad, en comercios colaboradores, en «El Canario» y en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del sábado 26 de diciembre</a>. El Gran Poder vende <a href='#gran-poder-loteria-nino-2027-numero-88193'>participaciones del 88.193</a> a través de su Junta de Gobierno y de comercios y bares.",
+    "<span class='howto'><b>Lotería del Niño de las hermandades de Coria.</b> San José: 42.947 y 96.725 (2,50 euros) y participación de diez números (12 euros). Soledad: 44.324 y 38.182. Cautivo: 73.418 (2,50 euros). Gran Poder: 88.193. Sorteo: miércoles 6 de enero de 2027. Juego solo para mayores de 18 años.</span>"
+   ],
+   "seo": [
+    "loteria-nino-2027-hermandades-coria-numeros",
+    "Lotería del Niño 2027: números de hermandades de Coria",
+    "San José, la Soledad, el Cautivo y el Gran Poder de Coria del Río venden lotería del Niño para el 6 de enero de 2027: números, precios y puntos de venta.",
+    [
+     "Lotería del Niño 2027",
+     "Hermandad de San José",
+     "Hermandad de la Soledad",
+     "Hermandad de Jesús Cautivo",
+     "Hermandad del Gran Poder",
+     "participaciones de lotería"
+    ]
+   ]
+  },
+  {
+   "id": "gran-poder-balance-cabalgata-benefica-navidad-2026",
+   "sec": "hermandades",
+   "kicker": "Cabalgata benéfica",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Gran Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1646514747513310&set=pcb.1646514947513290",
+   "title": "El Gran Poder de Coria del Río entrega los alimentos de su cabalgata a las Hermanas de la Cruz",
+   "sub": "La hermandad habla de récord de alimentos y de donativos en la edición del domingo 20; el dinero es para la Fundación Onuva",
+   "caption": "Miembros de la Hermandad del Gran Poder, junto a las cajas de alimentos recogidas en la cabalgata benéfica.",
+   "foto": "gran-poder-cabalgata-benefica-2026-entrega-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder",
+   "claves": [
+    "Los alimentos recogidos en la cabalgata benéfica del 20 de diciembre han ido al convento de las Hermanas de la Cruz.",
+    "Los donativos en metálico son para la Fundación Onuva-Hogar Virgen de las Gracias.",
+    "La hermandad asegura que ha batido su récord en alimentos y en dinero, sin publicar las cantidades."
+   ],
+   "body": [
+    "La Hermandad del Gran Poder de Coria del Río ha destinado al convento de las Hermanas de la Cruz los alimentos que recogió el domingo 20 de diciembre en su Cabalgata Benéfica de Navidad. Los donativos en metálico son para la Fundación Onuva-Hogar Virgen de las Gracias, según ha publicado la corporación en su perfil de Facebook.",
+    "La hermandad asegura que esta edición ha sido de récord, tanto en alimentos como en dinero. No ha publicado los kilos ni el importe recaudado.",
+    "## Dos horas por el centro",
+    "La comitiva <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>tenía previsto recorrer una docena de calles</a> entre las 12.00 y las 14.00, con salida y llegada en la casa hermandad, en la avenida de Andalucía. El lema era «Ninguna mesa vacía en Navidad». Las fotos difundidas por la corporación muestran a participantes con gorros de Papá Noel, músicos a pie, un tractor y un vehículo de Protección Civil.",
+    "La organización fue de la Diputación de Caridad, el área de la hermandad que se ocupa de la ayuda social. La corporación ha dado las gracias a los músicos, a los voluntarios, a Protección Civil, a su Grupo Joven y al Ayuntamiento, además de a los vecinos que entregaron alimentos.",
+    "## La casa hermandad no atiende al público hasta el 7 de enero",
+    "El Gran Poder ha avisado también de que la Secretaría cierra al público durante la Navidad. La oficina, en la avenida de Andalucía, 120, recuperará su horario habitual el jueves 7 de enero de 2027. Hasta entonces, las gestiones urgentes y las consultas se hacen por los canales oficiales de la hermandad.",
+    "La corporación tenía convocada para este miércoles 23 de diciembre, a las 20.45, <a href='#gran-poder-misa-navidad-23-diciembre-2026'>su Misa de Navidad</a>. Sigue vendiendo además <a href='#gran-poder-loteria-nino-2027-numero-88193'>participaciones del 88.193 para la Lotería del Niño</a>, que se sortea el 6 de enero.",
+    "## Otra campaña solidaria abierta",
+    "Los vecinos que quieran colaborar todavía pueden hacerlo con otra hermandad. La Borriquita y Cáritas <a href='#borriquita-caritas-campana-ropa-ninos-hasta-3-enero'>recogen aportaciones hasta el 3 de enero</a> para comprar ropa y zapatillas a niños que lo necesitan.",
+    "<span class='howto'><b>Secretaría del Gran Poder.</b> Cerrada al público en Navidad. Reapertura: jueves 7 de enero de 2027. Dirección: avenida de Andalucía, 120, Coria del Río.</span>"
+   ],
+   "seo": [
+    "cabalgata-benefica-gran-poder-coria-balance-2026",
+    "Balance de la cabalgata benéfica del Gran Poder de Coria",
+    "El Gran Poder de Coria del Río lleva los alimentos de su cabalgata del 20 de diciembre a las Hermanas de la Cruz y el dinero, a la Fundación Onuva.",
+    [
+     "Hermandad del Gran Poder",
+     "cabalgata benéfica",
+     "Hermanas de la Cruz",
+     "Fundación Onuva",
+     "Navidad 2026",
+     "caridad"
+    ]
+   ]
+  },
+  {
+   "id": "navidad-en-tu-barrio-parque-joaquin-herrera-ultima-jornada-2026",
+   "sec": "cultura",
+   "kicker": "Navidad en tu barrio",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1759614219060486/",
+   "title": "«Navidad en tu barrio» se despide en la Barriada Guadalquivir de Coria del Río tras pasar por tres zonas",
+   "sub": "El parque Joaquín Herrera acogió este miércoles la última tarde de juegos y talleres; la pista de hielo sigue abierta hasta el 31",
+   "caption": "Ambiente en la última jornada de «Navidad en tu barrio», el 23 de diciembre de 2026 en Coria del Río.",
+   "foto": "navidad-en-tu-barrio-joaquin-herrera-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "«Navidad en tu barrio» terminó el miércoles 23 de diciembre en el parque Joaquín Herrera, en la Barriada Guadalquivir de Coria del Río.",
+    "La actividad municipal pasó antes por El Lucero, el día 10, y por la Blanca Paloma, el 22.",
+    "La pista de patinaje sobre hielo del Prado de la Soledad sigue abierta hasta el 31 de diciembre, salvo el 25."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río cerró este miércoles 23 de diciembre el ciclo «Navidad en tu barrio» con una tarde de juegos y talleres infantiles en el parque Joaquín Herrera, en la Barriada Guadalquivir. Era la tercera y última parada de esta actividad, según ha publicado el Consistorio en su perfil de Facebook.",
+    "La convocatoria empezaba a las 16.30 y anunciaba a Papá Noel, una nevada artificial, hinchables, juegos, talleres y música. El vídeo difundido por el Ayuntamiento muestra una casa navideña hinchable, globos con el escudo municipal, animadores vestidos de elfos y un buzón rojo para las cartas.",
+    "## Tres tardes en tres barrios",
+    "El ciclo lleva la programación infantil fuera del centro del municipio. <a href='#navidad-en-tu-barrio-lucero-2026'>Empezó el 10 de diciembre en El Lucero</a>, en la zona del mercadillo. La segunda cita, en la Blanca Paloma, estaba prevista para el viernes 18, pero <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la lluvia obligó a pasarla al martes 22</a>. Por ese cambio, las dos últimas tardes se celebraron en días seguidos.",
+    "El Ayuntamiento no ha informado de cuántas personas han participado.",
+    "## Qué queda del programa de Navidad",
+    "La <a href='#programacion-navidad-coria-2026'>programación municipal</a> continúa hasta el 5 de enero. La <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de patinaje sobre hielo</a> del Prado de la Soledad es gratuita y abre hasta el jueves 31 de diciembre, aunque el día 25 estará cerrada.",
+    "El domingo 27 se corre la San Silvestre Coriana, de cinco kilómetros, entre el Kiosco de la Música y el Paseo Fluvial. El programa termina el martes 5 de enero con la Cabalgata de los Reyes Magos, que empieza a las 17.00 en el cruce de la barca y sale del Ayuntamiento a las 18.00.",
+    "Las hermandades añaden sus propias actividades para niños. El sábado 26, <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>el Cartero Real recorre el barrio de San José</a> desde las 12.00, y el mismo día hay otra visita en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del Cautivo</a>, en la calle Guadiamar.",
+    "<span class='howto'><b>Próximas citas de Navidad en Coria.</b> Sábado 26 de diciembre, 12.00: Cartero Real en San José y Zambombá del Cautivo. Domingo 27: San Silvestre Coriana. Hasta el 31 de diciembre: pista de hielo en el Prado de la Soledad (cerrada el 25). Martes 5 de enero, 17.00: Cabalgata de los Reyes Magos.</span>"
+   ],
+   "seo": [
+    "navidad-en-tu-barrio-barriada-guadalquivir-coria",
+    "Navidad en tu barrio acaba en la Barriada Guadalquivir",
+    "Coria del Río cierra «Navidad en tu barrio» el 23 de diciembre en el parque Joaquín Herrera, tras pasar por El Lucero y la Blanca Paloma. Qué queda.",
+    [
+     "Navidad en tu barrio",
+     "Barriada Guadalquivir",
+     "parque Joaquín Herrera",
+     "Navidad 2026",
+     "pista de hielo",
+     "Cabalgata de Reyes"
+    ]
+   ]
+  },
   {
    "id": "san-jose-cartero-real-beduinos-26-diciembre-2026",
    "sec": "hermandades",
