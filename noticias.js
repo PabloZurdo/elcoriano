@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -172,9 +172,116 @@ window.EP = {
    "donde": "Centro de Servicios Sociales (calle Huerta Rita, 1)",
    "noticia": "ayuda-fse-asistencia-material-basica-familias-menores-coria-2027",
    "hasta": "2027-03-31"
+  },
+  {
+   "cuando": "26 dic, 12.00",
+   "que": "Cartero Real con cortejo de beduinos por el barrio de San José",
+   "donde": "Recorrido por el barrio hasta la plaza de San José",
+   "noticia": "san-jose-cartero-real-beduinos-26-diciembre-2026",
+   "hasta": "2026-12-26"
+  },
+  {
+   "cuando": "27 dic, 12.00",
+   "que": "Misa de San Juan Evangelista de la juventud de la Hermandad de San José",
+   "donde": "Parroquia de San José",
+   "noticia": "san-jose-cartero-real-beduinos-26-diciembre-2026",
+   "hasta": "2026-12-27"
   }
  ],
  "noticias": [
+  {
+   "id": "san-jose-cartero-real-beduinos-26-diciembre-2026",
+   "sec": "hermandades",
+   "kicker": "Cartero Real",
+   "iso": "2026-12-23",
+   "hora": "08:04",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122287186094059882&set=a.122107473038059882",
+   "title": "El Cartero Real recorrerá el barrio de San José de Coria del Río el sábado 26 con un cortejo de beduinos",
+   "sub": "Sale a las 12.00 y termina en la plaza de San José, donde ese mismo día la hermandad celebra su XIV Jornada Navideña",
+   "caption": "Cartel del Grupo Joven de la Hermandad de San José con el recorrido del Cartero Real del 26 de diciembre.",
+   "foto": "san-jose-cartero-real-beduinos-26-diciembre-2026-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "encuadre": "contain",
+   "claves": [
+    "El Cartero Real de los Reyes Magos recorre el barrio de San José de Coria del Río el sábado 26 de diciembre desde las 12.00.",
+    "Lo organiza el Grupo Joven de la Hermandad Sacramental de San José y termina en la plaza de San José, donde los niños entregan sus cartas.",
+    "El domingo 27, a las 12.00, la hermandad celebra en la parroquia de San José una misa por San Juan Evangelista dedicada a sus jóvenes."
+   ],
+   "body": [
+    "El Cartero Real de los Reyes Magos recorrerá el barrio de San José de Coria del Río el sábado 26 de diciembre, a partir de las 12.00, acompañado por un cortejo de beduinos. La visita la organiza el Grupo Joven de la Hermandad Sacramental de San José, que la ha anunciado en su perfil de Facebook.",
+    "El recorrido termina en la plaza de San José. Allí los niños podrán entregar sus cartas y contar sus deseos a los Reyes Magos, según la hermandad.",
+    "## El recorrido",
+    "El cartel publicado por la corporación fija este itinerario: calle Pepe Hillo, calle Montes Paquiro, plaza Pedro Romero, avenida Palomares, calle Santa Ángela de la Cruz, calle de la Amistad, calle del Lagar, calle del Mirador, de nuevo Santa Ángela de la Cruz, calle San Francisco, calle San Pedro, calle Carne, calle Nuestra Señora del Carmen y calle José Gómez Gallito, hasta la plaza de San José. La hermandad no ha dado una hora de llegada a la plaza.",
+    "## Un sábado con dos convocatorias en la plaza",
+    "La llegada del cortejo coincide con <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la XIV Jornada Navideña de la hermandad</a>, que la lluvia hizo trasladar del sábado 19 al 26. Empieza a las 12.30 en la misma plaza de San José, con churros y chocolate, paella y ambigú. Actúan el Coro de Campanilleros «San Sebastián», de La Puebla del Río, y la Escuela de Tamborileros Antonio Díaz «El Manriqueño», según el último anuncio de la corporación. También habrá animación infantil.",
+    "Ese mismo sábado hay otro Cartero Real en el municipio. La Hermandad de Jesús Cautivo lo recibe en su capilla de la calle Guadiamar, de 15.00 a 18.00, dentro de <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>su XII Zambombá navideña</a>, que empieza a las 12.00.",
+    "## Misa por San Juan Evangelista",
+    "Al día siguiente, el domingo 27 de diciembre, la Hermandad de San José celebra la festividad de San Juan Evangelista, al que la corporación presenta como patrón de la juventud cofrade. La Diputación de Juventud ha organizado una misa a las 12.00 en la parroquia de San José. Después habrá una convivencia en la casa de hermandad.",
+    "<span class='howto'><b>Cartero Real de San José.</b> Sábado 26 de diciembre, desde las 12.00. Final: plaza de San José, donde se recogen las cartas. Organiza: Grupo Joven de la Hermandad Sacramental de San José. <b>Jornada Navideña:</b> mismo día, desde las 12.30, en la plaza. <b>Misa de San Juan Evangelista:</b> domingo 27, a las 12.00, en la parroquia de San José.</span>"
+   ],
+   "seo": [
+    "cartero-real-san-jose-coria-26-diciembre-2026",
+    "Cartero Real en San José de Coria del Río: sábado 26",
+    "El Cartero Real recorre el barrio de San José de Coria del Río el sábado 26 de diciembre desde las 12.00 y recoge las cartas en la plaza de San José.",
+    [
+     "Hermandad Sacramental de San José",
+     "Cartero Real",
+     "Reyes Magos",
+     "Navidad 2026",
+     "Jornada Navideña",
+     "San Juan Evangelista"
+    ]
+   ]
+  },
+  {
+   "id": "cautivo-loteria-navidad-20788-premio-participaciones",
+   "sec": "hermandades",
+   "kicker": "Lotería de Navidad",
+   "iso": "2026-12-23",
+   "hora": "08:04",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de Jesús Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1644241417738868&set=a.463377092491979",
+   "title": "La participación de Navidad del Cautivo de Coria del Río, el 20.788, cobra 10 euros",
+   "sub": "El premio equivale a 100 euros por décimo y se paga en la administración «El Canario», en la calle Cervantes",
+   "caption": "Participación de la Hermandad de Jesús Cautivo para el sorteo de Navidad del 22 de diciembre de 2026, con el número 20.788.",
+   "foto": "cautivo-loteria-navidad-20788-participacion-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de Jesús Cautivo",
+   "encuadre": "contain",
+   "claves": [
+    "El número 20.788 de la Hermandad de Jesús Cautivo de Coria del Río ha obtenido premio en el sorteo de Navidad del 22 de diciembre.",
+    "Cada participación de 2 euros cobra 10 euros, lo que equivale a 100 euros por décimo, según la hermandad.",
+    "Las participaciones premiadas se cobran en la Administración de Loterías número 1, «El Canario», en la calle Cervantes, 91."
+   ],
+   "body": [
+    "El número 20.788, que la Hermandad de Nuestro Padre Jesús Cautivo de Coria del Río ha vendido en participaciones para el Sorteo Extraordinario de Navidad, ha obtenido premio en el sorteo celebrado el martes 22 de diciembre. Cada participación cobra 10 euros, lo que equivale a 100 euros por décimo, según ha publicado la hermandad en su perfil de Facebook.",
+    "La participación costaba 2,50 euros: 2 euros jugados al número y 50 céntimos de donativo para la hermandad, según figura en el propio boleto. La corporación no ha detallado qué premio del sorteo corresponde al número ni cuántas participaciones vendió.",
+    "## Dónde cobrar",
+    "La hermandad indica que las participaciones premiadas se cobran en la Administración de Loterías número 1 de Coria del Río, conocida como «El Canario», en la calle Cervantes, 91. Para cobrar hay que presentar la participación original.",
+    "El boleto avisa de que los premios caducan a los tres meses del sorteo. El plazo termina, por tanto, en torno al 22 de marzo de 2027. Con 10 euros por participación no hay retención fiscal: la Ley del Impuesto sobre la Renta deja exentos los primeros 40.000 euros de cada décimo.",
+    "## Lotería del Niño",
+    "La corporación ya tiene participaciones del número 73.418 para el sorteo de la Lotería del Niño, que se celebra el miércoles 6 de enero de 2027. La hermandad ofrece canjear por ellas los premios del 20.788.",
+    "No es la única hermandad de Coria que juega ese sorteo. El Gran Poder vende <a href='#gran-poder-loteria-nino-2027-numero-88193'>participaciones del 88.193 para el Niño</a> a través de su Junta de Gobierno y de comercios y bares del municipio.",
+    "La Hermandad del Cautivo celebra además el sábado 26 de diciembre, desde las 12.00, <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>su XII Zambombá navideña con la visita del Cartero Real</a>, en la calle Guadiamar, ante la capilla de Jesús Cautivo.",
+    "<span class='howto'><b>Cobro del 20.788 del Cautivo.</b> Premio: 10 euros por participación de 2 euros (100 euros por décimo). Dónde: Administración de Loterías n.º 1 «El Canario», calle Cervantes, 91, Coria del Río. Caducidad: tres meses desde el 22 de diciembre de 2026. Lotería del Niño de la hermandad: número 73.418, sorteo el 6 de enero de 2027. Juego solo para mayores de 18 años.</span>"
+   ],
+   "seo": [
+    "loteria-navidad-cautivo-coria-20788-premio",
+    "Lotería de Navidad del Cautivo de Coria: el 20.788 cobra",
+    "El 20.788 de la Hermandad de Jesús Cautivo de Coria del Río cobra 10 euros por participación en la Lotería de Navidad 2026. Se paga en «El Canario».",
+    [
+     "Hermandad de Jesús Cautivo",
+     "Lotería de Navidad 2026",
+     "número 20.788",
+     "Lotería del Niño 2027",
+     "administración El Canario"
+    ]
+   ]
+  },
   {
    "id": "ayuda-fse-asistencia-material-basica-familias-menores-coria-2027",
    "sec": "coria",
@@ -2459,7 +2566,7 @@ window.EP = {
     "La publicación no dice a cuántos niños se quiere llegar ni cuándo se entregarán las prendas.",
     "## Otras recogidas de estas fiestas",
     "La campaña coincide con otras iniciativas solidarias de las hermandades corianas. La del Rocío termina el miércoles 16 de diciembre su <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>cuestación por las calles para comprar juguetes</a> y hará una gran recogida el día 26. El Gran Poder saldrá el domingo 20 con una <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>cabalgata benéfica para reunir alimentos</a>.",
-    "La Borriquita ha dedicado los últimos meses a celebrar el aniversario de uno de sus titulares. El 22 de noviembre conmemoró <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>los 25 años de la llegada del Cristo de la Salud</a> a Coria.",
+    "La Borriquita ha dedicado los últimos meses a celebrar el aniversario de uno de sus titulares. El 22 de noviembre conmemoró los 25 años de la llegada del Cristo de la Salud a Coria.",
     "<span class='howto'><b>Cómo colaborar.</b> Campaña «No todos los regalos son juguetes», hasta el 3 de enero de 2027. Sudadera, 15 euros; pantalón, 15 euros; zapatillas deportivas, 25 euros. Se admite el pago de una parte. Contacto: Hermandad de la Borriquita, teléfono 693 71 43 36.</span>"
    ],
    "seo": [
@@ -3410,7 +3517,7 @@ window.EP = {
     "El primer día, el viernes 11, el rezo del rosario y el ejercicio de triduo empezaron a las 18.30 y la misa, a las 19.00. La hermandad no ha publicado un horario distinto para el sábado y el domingo. Predica el sacerdote José Iván Martín Pascual, párroco de San José y hermano de la corporación, que estará también en la función solemne del viernes 18.",
     "## Un altar con la peana de la Borriquita",
     "La hermandad ha difundido una imagen del altar de cultos montado por su priostía. La Virgen aparece en alto, con manto verde y saya granate, rodeada de candelería y de flores blancas. En su mensaje, la corporación agradece a la Hermandad de la Borriquita la cesión de la peana, que estará en la parroquia mientras duren los cultos.",
-    "Las dos hermandades comparten la parroquia de San José. En noviembre, la Borriquita <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>celebró allí los 25 años del Cristo de la Salud</a> en una misa que presidió el mismo sacerdote.",
+    "Las dos hermandades comparten la parroquia de San José. En noviembre, la Borriquita celebró allí los 25 años del Cristo de la Salud en una misa que presidió el mismo sacerdote.",
     "## Diciembre en San José",
     "El triduo abre un mes cargado para la hermandad del barrio. El viernes 11, a las 21.00, citó en su casa hermandad de la calle Pepe Hillo a la cuadrilla de costaleros de la Piedad para la igualá de cara al Sábado Santo de 2027, que tendrá un acompañamiento musical nuevo: la corporación anunció la salida de De Profundis y después <a href='#san-jose-banda-puebla-del-rio-piedad-sabado-santo-2027'>el acuerdo con la Banda de Música de La Puebla del Río</a>.",
     "El viernes 18, festividad de la Expectación del Parto de la Virgen, la hermandad celebrará la función solemne y el besamanos a María Santísima de Gracia y Esperanza. El sábado 19, desde las 12.30, organiza su XIV Jornada Navideña en la plaza de San José.",
@@ -4366,7 +4473,7 @@ window.EP = {
     "Según la convocatoria, la charla propone «parar, mirar hacia atrás» y volver a lo esencial, a lo que une a los hermanos. La idea es pensar juntos cómo quieren que sea la hermandad dentro de 25 años y qué tienen que hacer hoy para llegar a ese punto.",
     "La hermandad no ha dicho quién dirigirá el encuentro. La publicación lleva las etiquetas #Juventud y #SaludyVictoria, esta última en referencia a sus titulares, el Santísimo Cristo de la Salud y María Santísima de la Victoria.",
     "## Después del aniversario del Cristo de la Salud",
-    "La convocatoria llega pocas semanas después de que la Borriquita <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>celebrara el 22 de noviembre los 25 años</a> de la llegada a Coria del Cristo de la Salud en su Sagrada Entrada en Jerusalén, con una misa en la Parroquia de San José. La charla mira ahora a los próximos 25 años.",
+    "La convocatoria llega pocas semanas después de que la Borriquita celebrara el 22 de noviembre los 25 años de la llegada a Coria del Cristo de la Salud en su Sagrada Entrada en Jerusalén, con una misa en la Parroquia de San José. La charla mira ahora a los próximos 25 años.",
     "A finales de noviembre la hermandad celebró además el <a href='#borriquita-besamanos-virgen-victoria-2026'>besamanos de María Santísima de la Victoria</a> en Santa María de la Estrella, el sábado 28 y el domingo 29, primer domingo de Adviento.",
     "El cartel de la charla reproduce en blanco y negro una fotografía del paso del Cristo de la Salud, rodeado de público, ante la fachada encalada de un templo con espadaña.",
     "<span class='howto'><b>Charla «¿Y ahora qué?».</b> Miércoles 9 de diciembre, a las 20.30. Salones parroquiales. Organiza la Hermandad de la Borriquita de Coria del Río. Contacto: secretaria@borriquitadecoria.es y 693 71 43 36.</span>"
@@ -5521,7 +5628,7 @@ window.EP = {
     "El club explica que el cambio se debe a que el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre, dos fechas seguidas en la misma semana del puente de la Constitución. El Coria CF ha pedido el apoyo de la afición con un mensaje en sus redes: «¡Vamos juntos por los tres puntos!».",
     "## Tras la derrota en Santaella",
     "El equipo de Coria llega a esta cita después de <a href='#coria-cf-pierde-montalbeno-santaella'>perder 2-1 ante el CD Montalbeño</a> el domingo 29 de noviembre en Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. Rojas adelantó al Coria CF en el minuto 31 con un disparo desde cerca del centro del campo, pero un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al conjunto cordobés.",
-    "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras <a href='#coria-cf-empata-la-palma'>empatar 0-0 con La Palma</a> en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que marcó 20 goles la pasada temporada en División de Honor.",
+    "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras empatar 0-0 con La Palma en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que marcó 20 goles la pasada temporada en División de Honor.",
     "El Almodóvar del Río es un equipo de la provincia de Córdoba. El Coria CF no ha detallado en su anuncio la posición del rival en la clasificación ni si el partido tendrá precio especial de entrada.",
     "<span class='howto'><b>Coria CF - Almodóvar del Río.</b> División de Honor Sénior. Sábado 5 de diciembre, 17.30, Estadio Guadalquivir (Coria del Río). El partido se adelanta del domingo al sábado por acuerdo entre los dos clubes.</span>"
    ],
@@ -6309,7 +6416,7 @@ window.EP = {
     "El Coria CF se adelantó en el minuto 31 con un gol de Rojas, que marcó con un disparo lanzado desde casi el centro del campo. Cuando terminaba la primera parte, el árbitro señaló un penalti a favor del Montalbeño y el equipo local lo transformó para empatar 1-1 antes del descanso.",
     "La segunda mitad empezó con una ocasión clara de Arana, cuyo disparo no encontró portería. El partido se mantuvo igualado hasta la recta final, cuando el conjunto cordobés aprovechó una jugada a la contra para marcar el 2-1 en el minuto 83. El club resumió la derrota con un mensaje a la afición: «Toca seguir trabajando para volver a sumar de tres en tres».",
     "## Una semana de cambios en la plantilla",
-    "Con la derrota, el Coria CF se queda con los 19 puntos que tenía tras <a href='#coria-cf-empata-la-palma'>empatar 0-0 con La Palma</a> el domingo 22 en el Estadio Guadalquivir. El equipo llegaba a Santaella después de una semana de movimientos en la plantilla: el club anunció las salidas de Soufiane y Recio y <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que llega desde el San Roque de Lepe. La crónica del club no detalla la alineación ni si el delantero debutó.",
+    "Con la derrota, el Coria CF se queda con los 19 puntos que tenía tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. El equipo llegaba a Santaella después de una semana de movimientos en la plantilla: el club anunció las salidas de Soufiane y Recio y <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que llega desde el San Roque de Lepe. La crónica del club no detalla la alineación ni si el delantero debutó.",
     "<span class='howto'><b>Resultado.</b> CD Montalbeño 2 - Coria CF 1. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, campo municipal Virgen del Valle, Santaella (Córdoba). Goles: Rojas (0-1, minuto 31), penalti del Montalbeño al final de la primera parte (1-1) y gol local en el minuto 83 (2-1).</span>"
    ],
    "seo": [
@@ -6660,7 +6767,7 @@ window.EP = {
     "## Salida de Recio",
     "Unas horas antes, el mismo viernes, el Coria CF comunicó en Facebook que Recio se desvincula del club para buscar nuevos retos personales. La entidad le agradeció sus servicios y le deseó suerte, sin dar más detalles sobre su destino. Es la segunda baja que anuncia el club esta semana, después de la de Soufiane, de la que informó el miércoles 25.",
     "## Partido en Santaella",
-    "El equipo ribereño suma 19 puntos tras <a href='#coria-cf-empata-la-palma'>empatar 0-0 con La Palma</a> el domingo 22 en el Estadio Guadalquivir. Su próximo encuentro, de la jornada 13, será el domingo 29 de noviembre a las 16.30 ante el Montalbeño, en el campo municipal Virgen del Valle de Santaella, como <a href='#coria-cf-montalbeno-santaella-29n'>anunció el club esta semana</a>. Ese mismo domingo se celebran las elecciones generales.",
+    "El equipo ribereño suma 19 puntos tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. Su próximo encuentro, de la jornada 13, será el domingo 29 de noviembre a las 16.30 ante el Montalbeño, en el campo municipal Virgen del Valle de Santaella, como <a href='#coria-cf-montalbeno-santaella-29n'>anunció el club esta semana</a>. Ese mismo domingo se celebran las elecciones generales.",
     "## El CB Coria, de viaje",
     "En baloncesto, el Club Baloncesto Coria también jugará fuera este fin de semana, según ha publicado en su perfil de Facebook. Su equipo de Tercera FEB viajará a Badajoz el domingo 29, y el equipo masculino de Primera Nacional se desplazará a Huelva en la misma jornada. El club no ha detallado rivales ni horarios en esas publicaciones.",
     "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba). La cantera del club juega también este fin de semana: <a href='#coria-cf-cantera-partidos-28-29-noviembre'>horarios de los equipos de base</a>.</span>"
@@ -6838,7 +6945,7 @@ window.EP = {
    ],
    "body": [
     "La Hermandad de la Borriquita de Coria del Río celebra el sábado 28 y el domingo 29 de noviembre el solemne besamanos de María Santísima de la Victoria, su titular mariana, en la parroquia de Santa María de la Estrella, según ha anunciado en su perfil de Facebook. El culto coincide con el primer domingo de Adviento.",
-    "La hermandad, cuyo nombre completo es Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén, María Santísima de la Victoria, San Pedro Apóstol y San Juan Evangelista, cierra con este besamanos un mes de celebraciones: el domingo 22 <a href='#borriquita-celebra-xxv-aniversario-cristo-salud'>celebró los 25 años del Cristo de la Salud</a> con una misa en la que se estrenó un himno.",
+    "La hermandad, cuyo nombre completo es Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén, María Santísima de la Victoria, San Pedro Apóstol y San Juan Evangelista, cierra con este besamanos un mes de celebraciones: el domingo 22 celebró los 25 años del Cristo de la Salud con una misa en la que se estrenó un himno.",
     "## Dos horarios publicados",
     "La hermandad ha difundido el horario del besamanos de dos formas que no coinciden. Según el cartel, la Virgen podrá visitarse el sábado de 18.00 a 20.00 y el domingo de 11.00 a 13.00 y de 18.00 a 20.00, y los cultos se cerrarán con una salve solemne el lunes 30 de noviembre a las 20.00.",
     "El texto de la publicación que acompaña al cartel da, en cambio, un horario más amplio: el sábado de 18.00 a 21.00 y el domingo de 10.00 a 13.00 y de 18.00 a 21.00. En esa versión la salve solemne se reza el domingo, al terminar el besamanos. Quien quiera asistir a la salve puede confirmar el día con la hermandad.",
@@ -7390,7 +7497,7 @@ window.EP = {
     "Hasta ahora el club solo había avanzado que el equipo visitaría Montalbán en esta jornada, sin día ni hora. El cartel publicado este martes concreta la cita y sitúa el partido en Santaella, localidad vecina de Montalbán de Córdoba. El club no explica en su publicación el motivo de jugar en ese campo.",
     "El club ha anunciado además este miércoles 25 en Facebook que Soufiane deja de pertenecer al Coria CF. La entidad le agradece sus servicios y le desea suerte en sus próximos retos, sin detallar el motivo de la salida ni su destino.",
     "## Tras el empate con La Palma",
-    "El equipo ribereño llega al partido con 19 puntos, después de <a href='#coria-cf-empata-la-palma'>empatar 0-0 con La Palma CF</a> el domingo 22 en el Estadio Guadalquivir, en un duelo de la zona alta de la tabla. Antes había ganado 0-2 en La Rinconada. La jornada coincide con el día de las elecciones generales, que se celebran ese mismo domingo.",
+    "El equipo ribereño llega al partido con 19 puntos, después de empatar 0-0 con La Palma CF el domingo 22 en el Estadio Guadalquivir, en un duelo de la zona alta de la tabla. Antes había ganado 0-2 en La Rinconada. La jornada coincide con el día de las elecciones generales, que se celebran ese mismo domingo.",
     "El Coria CF ha publicado también esta semana los resultados de su cantera del fin de semana del 20 al 22 de noviembre y ha enviado ánimos a un jugador de su equipo juvenil que se lesionó en el último partido.",
     "## La cantera del CB Coria, sin freno",
     "En baloncesto, el Club Baloncesto Coria ha celebrado en Facebook una nueva victoria de uno de sus equipos en el pabellón municipal, la cuarta de la temporada para ese conjunto, aunque no ha detallado rival ni marcador. El club ha destacado además los partidos de sus equipos premini masculino y babys durante el fin de semana. La semana pasada, su infantil masculino XL <a href='#cb-coria-cantera-cierre-primera-fase'>cerró la primera fase con cinco victorias en cinco partidos</a>.",
@@ -7437,7 +7544,7 @@ window.EP = {
     "A las 19.00, antes del encendido, el Ayuntamiento presentará la programación de Navidad, que irá del 26 de noviembre al 5 de enero y de la que por ahora no ha avanzado actividades, horarios ni lugares. En el acto se inaugurará también el <a href='#arbol-navidad-ganchillo-coria-2026'>árbol de ganchillo de cinco metros</a> que tejen vecinas del municipio. El Consistorio acompaña sus anuncios de la etiqueta #Navidadcoriana2026.",
     "## Una semana con varias citas",
     "El encendido llega en una semana con otras convocatorias en la calle. El miércoles 25, a las 10.00, está prevista la marcha contra la violencia de género que organiza el Ayuntamiento con motivo del 25N, desde la plaza Santa Ángela de la Cruz hasta la Casa Consistorial, dentro de la programación municipal por el Día Internacional para la Eliminación de la Violencia contra la Mujer. El domingo 29 se celebran elecciones generales, con los colegios electorales abiertos en todo el municipio.",
-    "La Navidad ha tenido ya presencia coriana fuera del pueblo: la cantante <a href='#pastora-soler-encendido-navidad-madrid'>Pastora Soler interpretó «Quédate conmigo» en el encendido de las luces de Madrid</a> el sábado 21 de noviembre.",
+    "La Navidad ha tenido ya presencia coriana fuera del pueblo: la cantante Pastora Soler interpretó «Quédate conmigo» en el encendido de las luces de Madrid el sábado 21 de noviembre.",
     "Según la última previsión de la Agencia Estatal de Meteorología (AEMET) para Coria del Río, el jueves 26 estará poco nuboso, con una máxima de 18 grados, una mínima de 7 y sin probabilidad de lluvia.",
     "<span class='howto'>Encendido del alumbrado navideño de Coria del Río. Cuándo: jueves 26 de noviembre. Pasacalles: 18.00, desde el Paseo Tierno Galván (junto al Centro de Salud Blas Infante). Presentación de la programación: 19.00. Encendido: 19.30. Dónde: puerta del Ayuntamiento, calle Cervantes, 69. La programación navideña se extenderá hasta el 5 de enero. Acceso libre.</span>"
    ],
@@ -7529,7 +7636,7 @@ window.EP = {
     "## La versión del Ayuntamiento",
     "El Ayuntamiento anunció el 9 de octubre el inicio de los trabajos con una <a href='https://www.ayto-coriadelrio.es/es/actualidad/noticias/Comienzan-las-obras-de-renovacion-integral-del-Paseo-Maritimo-de-Coria-del-Rio/' target='_blank' rel='noopener'>nota</a> en la que habla de una «inversión municipal de un millón de euros», la mayor actuación en el paseo desde su creación, hace más de 30 años. Según esa nota, la obra afecta a más de 7.000 metros cuadrados y tiene un plazo de ejecución de seis meses.",
     "El Consistorio explicó entonces que el paseo pertenece al Dominio Público Marítimo-Terrestre y que, tras años de reclamaciones ante el Ministerio competente, obtuvo autorización para ejecutar la obra directamente y asumió su financiación. «No podemos dejar que nuestro paseo se siga deteriorando», dijo el alcalde al anunciar el proyecto.",
-    "Ninguna de las dos partes ha publicado el documento que acredite el origen de los fondos. La Diputación sí ha concedido este mes a Coria, dentro de otra línea del mismo plan, Más Sevilla Turístico, <a href='#mas-sevilla-turistico-coria-dehesa-atalaya'>500.000 euros para infraestructuras de turismo activo en la dehesa La Atalaya</a>, según el Boletín Oficial de la Provincia.",
+    "Ninguna de las dos partes ha publicado el documento que acredite el origen de los fondos. La Diputación sí ha concedido este mes a Coria, dentro de otra línea del mismo plan, Más Sevilla Turístico, 500.000 euros para infraestructuras de turismo activo en la dehesa La Atalaya, según el Boletín Oficial de la Provincia.",
     "## Tres tramos",
     "Las obras se dividen en tres tramos: del restaurante Esturión al cruce de la calle Batán con la avenida de Andalucía; de la calle Batán al embarcadero, y del embarcadero a la desembocadura del arroyo Riopudio. Incluyen nueva solería, una barandilla de acero inoxidable en lugar de la balaustrada, bancos nuevos, mejoras en la evacuación de las aguas pluviales y arquetas para el alumbrado de la Feria.",
     "<span class='howto'><b>Obra del Paseo Marítimo.</b> Inicio: 9 de octubre de 2026, según el Ayuntamiento. Plazo de ejecución previsto: seis meses. Superficie: más de 7.000 metros cuadrados. Importe anunciado: un millón de euros.</span>"
@@ -7617,7 +7724,7 @@ window.EP = {
     "Hace una semana, la entidad ya había destacado que su infantil masculino cerraba la primera vuelta líder y sin derrotas. Entre los mayores, el N1 masculino ganó 91-45 al Huelva La Luz el 15 de noviembre y es segundo de su grupo.",
     "El sénior masculino tenía programado para este lunes 23, a las 20.30, el partido ante el Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
     "## El Coria CF, a Montalbán",
-    "En fútbol, el Coria CF, que el domingo 22 <a href='#coria-cf-empata-la-palma'>empató 0-0 con La Palma CF</a> en el Estadio Guadalquivir en un duelo de la parte alta de la tabla, visitará Montalbán en la próxima jornada, según ha anunciado el club. La entidad ha publicado también en sus redes los resultados de su cantera del fin de semana del 20 al 22 de noviembre.",
+    "En fútbol, el Coria CF, que el domingo 22 empató 0-0 con La Palma CF en el Estadio Guadalquivir en un duelo de la parte alta de la tabla, visitará Montalbán en la próxima jornada, según ha anunciado el club. La entidad ha publicado también en sus redes los resultados de su cantera del fin de semana del 20 al 22 de noviembre.",
     "<span class='howto'><b>Próximo partido del Coria CF.</b> Visita a Montalbán en la próxima jornada de la División de Honor Sénior. El club no ha anunciado todavía el día ni la hora.</span>"
    ],
    "seo": [
@@ -7779,230 +7886,6 @@ window.EP = {
      "sociedades limitadas",
      "emprendimiento",
      "Camas"
-    ]
-   ]
-  },
-  {
-   "id": "borriquita-celebra-xxv-aniversario-cristo-salud",
-   "sec": "hermandades",
-   "kicker": "Cristo de la Salud",
-   "iso": "2026-11-22",
-   "hora": "22:58",
-   "src": "El Coriano",
-   "fuente_url": "https://www.facebook.com/reel/1431772895788646/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Borriquita celebra en San José los 25 años del Cristo de la Salud con misa e himno del Coro Chico",
-   "sub": "El párroco José Iván Martín Pascual presidió la eucaristía de Cristo Rey, en la que también intervino el hermano mayor Joaquín Carrabeo.",
-   "caption": "El párroco de San José, José Iván Martín Pascual, en el altar durante la misa por el XXV aniversario del Cristo de la Salud.",
-   "foto": "borriquita-xxv-misa-tv.jpg",
-   "fotocredito": "Coriavisión",
-   "claves": [
-    "La Hermandad de la Borriquita celebró el domingo 22 de noviembre, festividad de Cristo Rey, el XXV aniversario del Santísimo Cristo de la Salud en la Parroquia de San José.",
-    "La misa la presidió el párroco de San José, José Iván Martín Pascual, y el Coro Chico interpretó el himno al Cristo de la Salud.",
-    "En el acto intervino también el hermano mayor Joaquín Carrabeo."
-   ],
-   "body": [
-    "La Hermandad de la Borriquita de Coria del Río celebró el domingo 22 de noviembre, festividad de Cristo Rey, el XXV aniversario de la llegada a Coria de su titular, el Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén, con una misa en la Parroquia de San José a la que se sumó la comunidad parroquial.",
-    "La eucaristía, prevista para las 12.00, la presidió el párroco de San José, José Iván Martín Pascual, que pronunció la homilía del aniversario. Como estaba anunciado, la celebración sirvió para dar gracias por los 25 años de culto a la imagen.",
-    "## El himno, a cargo del Coro Chico",
-    "El Coro Chico interpretó durante la celebración el himno al Cristo de la Salud. También tomó la palabra el hermano mayor Joaquín Carrabeo, que dedicó su intervención a los 25 años de la imagen en Coria.",
-    "La Hermandad Sacramental de San José, que había anunciado su colaboración en el aniversario, organizaba después de la misa una convivencia en su nueva casa hermandad, abierta a la comunidad parroquial, como se recogió en la previa de la efeméride.",
-    "## Una semana de cultos en Coria",
-    "El aniversario del Señor de la Salud cerró una semana con varias citas en las hermandades corianas. La Hermandad de la Estrella, patrona de Coria del Río, eligió nuevo hermano mayor a José Manuel Martín Cano, y el Gran Poder celebró el viernes 20 su misa de réquiem por los hermanos difuntos.",
-    "La Borriquita felicitó además ese mismo domingo a las bandas y coros que acompañan a sus titulares con motivo de Santa Cecilia, patrona de los músicos, entre ellos el Coro Chico y la Banda Municipal de Música de Coria del Río.",
-    "<span class='howto'><b>Dónde verlo.</b> La homilía del párroco, las palabras del hermano mayor y el himno interpretado por el Coro Chico pueden verse completos en el perfil de Facebook de Coriavisión.</span>"
-   ],
-   "seo": [
-    "borriquita-xxv-aniversario-cristo-de-la-salud-coria",
-    "Borriquita: 25 años del Cristo de la Salud en Coria",
-    "La Borriquita celebró en la Parroquia de San José de Coria del Río el XXV aniversario del Cristo de la Salud con misa e himno del Coro Chico.",
-    [
-     "Hermandad de la Borriquita",
-     "Cristo de la Salud",
-     "Parroquia de San José",
-     "Coro Chico",
-     "Cristo Rey",
-     "hermandades de Coria"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-empata-la-palma",
-   "sec": "deportes",
-   "kicker": "Coria CF",
-   "iso": "2026-11-22",
-   "hora": "22:58",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2077596196775727",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF empata 0-0 con La Palma en el Estadio Guadalquivir y sigue a tres puntos de su rival",
-   "sub": "Los porteros evitaron el gol en un partido igualado; Andrés Terán y Angelma tuvieron las ocasiones más claras del equipo coriano.",
-   "caption": "Cartel del Coria CF con el resultado final del partido ante La Palma CF.",
-   "foto": "coria-cf-la-palma-empate-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "encuadre": "contain",
-   "claves": [
-    "El Coria CF y La Palma CF empataron 0-0 el domingo 22 de noviembre en el Estadio Guadalquivir, en la jornada 12 de División de Honor Sénior.",
-    "Con el empate, el Coria pasa de 18 a 19 puntos y La Palma, de 21 a 22.",
-    "El próximo partido del Coria CF es a domicilio, en Montalbán."
-   ],
-   "body": [
-    "El Coria CF empató 0-0 con La Palma CF el domingo 22 de noviembre en el Estadio Guadalquivir de Coria del Río, en la duodécima jornada de la División de Honor Sénior. El club ha dado el resultado en su perfil de Facebook, donde describe el encuentro como muy igualado entre dos equipos que aspiran a subir de categoría.",
-    "Según el Coria CF, los dos conjuntos tuvieron ocasiones para desempatar, pero los porteros evitaron el gol en ambas áreas. Por parte coriana, las oportunidades más claras fueron de Andrés Terán y Angelma, señala el club.",
-    "## Tres puntos de distancia",
-    "El partido enfrentaba a dos equipos de la zona alta. El Coria llegaba con 18 puntos y La Palma, con 21, de modo que una victoria local habría igualado a los dos en la clasificación, como se adelantó en la previa de la jornada. Con el empate, el conjunto ribereño suma 19 puntos y el visitante, 22: la distancia entre ambos sigue siendo de tres puntos.",
-    "El Coria venía de ganar 0-2 en La Rinconada el domingo 15 de noviembre. Tras el empate, el club insiste en que el objetivo es seguir peleando por los puestos altos de la tabla.",
-    "## Próxima jornada en Montalbán",
-    "El equipo jugará la próxima jornada fuera de casa, en Montalbán. El club no ha detallado todavía el día ni la hora del encuentro.",
-    "<span class='howto'><b>Resultado.</b> Coria CF 0 - La Palma CF 0 (División de Honor Sénior, jornada 12). Domingo 22 de noviembre, Estadio Guadalquivir. Próximo partido: en Montalbán.</span>"
-   ],
-   "seo": [
-    "coria-cf-empate-la-palma-division-honor-jornada-12",
-    "Coria CF 0-0 La Palma en el Estadio Guadalquivir",
-    "El Coria CF empató 0-0 con La Palma CF en Coria del Río en la jornada 12 de División de Honor Sénior y se queda con 19 puntos, a tres del equipo onubense.",
-    [
-     "Coria CF",
-     "La Palma CF",
-     "Estadio Guadalquivir",
-     "División de Honor Sénior",
-     "Andrés Terán",
-     "fútbol"
-    ]
-   ]
-  },
-  {
-   "id": "ayuntamiento-actuaciones-avispas-coria",
-   "sec": "coria",
-   "kicker": "Control de plagas",
-   "iso": "2026-11-22",
-   "hora": "22:58",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1462666745995991",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento de Coria del Río actúa en varios puntos del municipio por el aumento de avispas",
-   "sub": "Los trabajos los hace una empresa de control de plagas a partir de los avisos de los vecinos en la aplicación Línea Verde y en Medio Ambiente.",
-   "caption": "Un operario trata el arbolado de una zona verde de Coria del Río durante las actuaciones contra las avispas.",
-   "foto": "avispas-control-plagas-coria-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ha hecho en las últimas semanas actuaciones contra las avispas en distintos puntos del municipio.",
-    "Los trabajos los realiza una empresa especializada en control de plagas.",
-    "Las actuaciones responden a avisos de vecinos recibidos por la aplicación Línea Verde y por la Delegación de Medio Ambiente."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha llevado a cabo en las últimas semanas actuaciones en distintos puntos del municipio ante el aumento de la presencia de avispas. Así lo ha publicado el Consistorio en su perfil de Facebook el domingo 22 de noviembre.",
-    "Los trabajos los realiza una empresa especializada en control de plagas. Según el Ayuntamiento, han servido para atender las solicitudes y los avisos que los vecinos han trasladado a través de la aplicación Línea Verde y de la Delegación de Medio Ambiente.",
-    "## Avisos de los vecinos",
-    "Las imágenes difundidas por el Consistorio muestran a un operario con equipo de protección tratando el arbolado de una zona verde.",
-    "El Ayuntamiento no ha detallado en qué calles o zonas se ha actuado ni cuántos avisos ha recibido. Sí asegura que seguirá atendiendo las necesidades de los vecinos.",
-    "Las actuaciones se suman a otros trabajos municipales de mantenimiento del espacio público de las últimas semanas, como la retirada de escombros entre las calles Alhambra y Virgen de la Salud.",
-    "<span class='howto'><b>Cómo avisar.</b> Los vecinos que detecten avisperos o una presencia anómala de avispas pueden comunicarlo al Ayuntamiento de Coria del Río a través de la aplicación Línea Verde o de la Delegación de Medio Ambiente. Teléfono del Ayuntamiento: 954 77 00 50.</span>"
-   ],
-   "seo": [
-    "avispas-coria-del-rio-control-plagas-linea-verde",
-    "Avispas en Coria del Río: actuaciones del Ayuntamiento",
-    "El Ayuntamiento de Coria del Río ha tratado varios puntos del municipio por el aumento de avispas, con una empresa de plagas y tras avisos vecinales.",
-    [
-     "avispas",
-     "control de plagas",
-     "Línea Verde",
-     "Medio Ambiente",
-     "Ayuntamiento de Coria del Río"
-    ]
-   ]
-  },
-  {
-   "id": "pastora-soler-encendido-navidad-madrid",
-   "sec": "cultura",
-   "kicker": "Pastora Soler",
-   "iso": "2026-11-22",
-   "hora": "08:00",
-   "src": "El Coriano",
-   "fuente_url": "https://www.youtube.com/watch?v=JQQc1UHtl1o&t=0s",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La coriana Pastora Soler canta «Quédate conmigo» en el encendido de las luces de Navidad de Madrid",
-   "sub": "La artista actuó el sábado 21 de noviembre en la plaza de Cibeles, en la ceremonia que da paso al alumbrado navideño de la capital.",
-   "caption": "Pastora Soler, durante su actuación en el encendido de las luces de Navidad en la plaza de Cibeles de Madrid.",
-   "foto": "pastora-soler-encendido-navidad-madrid-tv.jpg",
-   "fotocredito": "Coriavisión",
-   "claves": [
-    "Pastora Soler, natural de Coria del Río, cantó «Quédate conmigo» el sábado 21 de noviembre en el encendido de las luces de Navidad de Madrid.",
-    "La ceremonia se celebró a las 19.00 en la plaza de Cibeles y la presentó el humorista Carlos Latre.",
-    "Con «Quédate conmigo» la artista representó a España en el Festival de Eurovisión de 2012."
-   ],
-   "body": [
-    "La cantante coriana Pastora Soler interpretó «Quédate conmigo» el sábado 21 de noviembre en la ceremonia de encendido de las luces de Navidad de Madrid, celebrada a las 19.00 en la plaza de Cibeles. La artista de Coria del Río fue la principal voz invitada de un acto que abre el alumbrado navideño de la capital.",
-    "En la grabación de la actuación se ve a Pastora Soler, con un vestido rojo, cantar primero en solitario y después acompañada por un coro vestido de blanco. «Quédate conmigo» es la canción con la que representó a España en el Festival de Eurovisión de 2012, celebrado en Bakú.",
-    "## Un acto con drones y fuegos artificiales",
-    "Según el programa difundido por el Ayuntamiento de Madrid, el humorista Carlos Latre condujo la ceremonia, en la que también participaron el Coro Talía y jóvenes cantantes de Crescendo: Creamos Ópera, un programa de la Fundación Amigos del Teatro Real. El momento del encendido correspondió a cinco niños de Ceuta, con los que la capital quiso mostrar su apoyo a la ciudad autónoma.",
-    "La celebración incluyó una exhibición de 500 drones, la primera de ese tipo en el centro de Madrid según el Ayuntamiento, y un castillo de fuegos artificiales. El alumbrado suma más de 14 millones de bombillas led en más de 250 puntos de los 21 distritos y estará encendido hasta el 6 de enero de 2027.",
-    "## Una vecina con nombre propio en Coria",
-    "Pastora Soler da nombre al Centro Cultural de la Villa de Coria, el principal escenario municipal, donde el 12 y el 13 de diciembre se celebrarán los conciertos solidarios del Orfeón de Sevilla. Su actuación en Madrid coincide con una semana de flamenco en el pueblo, que celebró el viernes su Noche Blanca del Flamenco.",
-    "<span class='howto'>La actuación completa de Pastora Soler en Cibeles se puede ver en el canal de YouTube de Coriavisión. Las luces de Navidad de Madrid se encienden cada día a las 18.00 hasta el 6 de enero de 2027.</span>"
-   ],
-   "seo": [
-    "pastora-soler-quedate-conmigo-encendido-luces-navidad-madrid",
-    "Pastora Soler canta en el encendido de Navidad de Madrid",
-    "La coriana Pastora Soler cantó «Quédate conmigo» el 21 de noviembre en Cibeles, en el encendido de las luces de Navidad de Madrid, con Carlos Latre.",
-    [
-     "Pastora Soler",
-     "Quédate conmigo",
-     "luces de Navidad",
-     "Madrid",
-     "Cibeles",
-     "Eurovisión"
-    ]
-   ]
-  },
-  {
-   "id": "mas-sevilla-turistico-coria-dehesa-atalaya",
-   "sec": "coria",
-   "kicker": "Turismo activo",
-   "iso": "2026-11-22",
-   "hora": "08:00",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Concesion-definitiva-de-subvenciones-en-regimen-de-concurrencia-competitiva-a-municipios-salvo-la-capital-y-los-Ayuntamientos-beneficiarios-de-la-convocatoria-2025-para-el-programa-MAS-Sevilla-Tu/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Diputación concede 500.000 euros a Coria del Río para infraestructuras de turismo activo en la dehesa La Atalaya",
-   "sub": "Es la cantidad máxima del programa Más Sevilla Turístico 2026, que reparte 19,5 millones entre 44 ayuntamientos y adelanta el pago completo.",
-   "caption": "Principales cifras de la subvención del programa Más Sevilla Turístico 2026 para Coria del Río.",
-   "foto": "mas-sevilla-turistico-atalaya-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "La Diputación de Sevilla ha concedido de forma definitiva 500.000 euros al Ayuntamiento de Coria del Río dentro del programa Más Sevilla Turístico 2026.",
-    "El dinero es para el proyecto básico de construcción de infraestructuras de turismo activo en la dehesa La Atalaya.",
-    "El programa reparte 19.515.830,40 euros entre 44 ayuntamientos de los 59 que lo pidieron.",
-    "La Diputación pagará por adelantado el 100 % de cada subvención tras publicarse la concesión."
-   ],
-   "body": [
-    "La Diputación de Sevilla ha concedido de forma definitiva 500.000 euros al Ayuntamiento de Coria del Río para el proyecto básico de construcción de infraestructuras de turismo activo en la dehesa La Atalaya. La ayuda forma parte del programa Más Sevilla Turístico 2026 y el acuerdo se ha publicado en el Boletín Oficial de la Provincia (BOP) del viernes 20 de noviembre.",
-    "La concesión la aprobó el Pleno de la Diputación en su sesión ordinaria del 5 de noviembre. Coria recibe la cantidad máxima que permitían las bases, que fijaban un tope de 500.000 euros por entidad local y cubren el 100 % del presupuesto solicitado para cada actuación.",
-    "## Qué financia el programa",
-    "Más Sevilla Turístico 2026 subvenciona inversiones municipales que impulsen el turismo en tres líneas: alojamientos turísticos (hoteles, albergues, apartamentos, campings o casas rurales), áreas de pernocta para autocaravanas e infraestructuras de turismo activo que puedan atraer visitantes. El proyecto de Coria está incluido en esta última línea, la tercera.",
-    "La convocatoria estaba abierta a todos los ayuntamientos y entidades locales autónomas de la provincia salvo la capital y los municipios que ya obtuvieron ayuda en la edición de 2025. El plazo de solicitud corrió del 15 de junio al 3 de julio y se presentaron 59 peticiones de otros tantos ayuntamientos.",
-    "La Diputación reparte en total 19.515.830,40 euros entre 44 ayuntamientos. De las solicitudes restantes, siete fueron excluidas por no cumplir los requisitos y ocho se quedaron sin ayuda por falta de crédito, entre ellas las de los municipios vecinos de Gelves y Camas. La Puebla del Río obtiene 237.048,68 euros para un área de pernocta de autocaravanas.",
-    "## Pago por adelantado",
-    "En septiembre, el Pleno provincial cambió las bases para sustituir el pago fraccionado previsto al principio por un anticipo del 100 % de la subvención. Las transferencias a los ayuntamientos se harán efectivas tras la publicación de la concesión definitiva. La Diputación justifica el cambio en la necesidad de garantizar la suficiencia financiera de los municipios desde el inicio de los proyectos y de impulsar la ejecución inmediata de las inversiones.",
-    "El anuncio del BOP identifica la actuación como un proyecto básico, pero no detalla qué instalaciones se construirán en la dehesa ni el calendario de las obras. El turismo es una de las líneas que el Ayuntamiento vincula a su agenda cultural, como recordó al firmar el convenio anual con la Asociación Hasekura.",
-    "<span class='howto'><b>Más Sevilla Turístico 2026.</b> Subvención para Coria del Río: 500.000 euros. Proyecto: infraestructuras de turismo activo en la dehesa La Atalaya. Publicado en el BOP de Sevilla número 225, del 20 de noviembre de 2026 (código BOP-SE-2026-225006). Contra el acuerdo cabe recurso de reposición en un mes o contencioso-administrativo en dos meses.</span>"
-   ],
-   "seo": [
-    "diputacion-500000-euros-coria-del-rio-turismo-activo-dehesa-atalaya",
-    "Coria del Río recibe 500.000 euros para turismo activo",
-    "La Diputación de Sevilla concede 500.000 euros a Coria del Río para infraestructuras de turismo activo en la dehesa La Atalaya, con pago anticipado.",
-    [
-     "Diputación de Sevilla",
-     "Más Sevilla Turístico",
-     "turismo activo",
-     "dehesa La Atalaya",
-     "subvenciones",
-     "BOP de Sevilla"
     ]
    ]
   },
