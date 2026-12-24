@@ -1,10 +1,24 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
+  {
+   "cuando": "Del 28 dic al 19 ene",
+   "que": "Solicitudes para los cursos de la 8.ª convocatoria de Inserta2",
+   "donde": "Información: Centro Tecnológico (954 77 92 22 y 660 74 17 66)",
+   "noticia": "inserta2-octava-convocatoria-cursos-28-diciembre-19-enero-2027",
+   "hasta": "2027-01-19"
+  },
+  {
+   "cuando": "3 ene, 10.00",
+   "que": "Misa con motivo del besamanos solemne de la Virgen de la Estrella",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "estrella-secretaria-enero-2027-loteria-nino-47323",
+   "hasta": "2027-01-03"
+  },
   {
    "cuando": "2 ene, 17.00",
    "que": "Procesión del Niño Jesús de la Hermandad de la Soledad (inscripción abierta de 2 a 16 años)",
@@ -25,20 +39,6 @@ window.EP = {
    "donde": "Las Parroquiales",
    "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
    "hasta": "2026-12-29"
-  },
-  {
-   "cuando": "23 dic, 16.30",
-   "que": "«Navidad en tu barrio»: talleres y juegos infantiles",
-   "donde": "Parque Joaquín Herrera (Barriada Guadalquivir)",
-   "noticia": "navidad-en-tu-barrio-lucero-2026",
-   "hasta": "2026-12-23"
-  },
-  {
-   "cuando": "23 dic, 20.45",
-   "que": "Misa de Navidad de la Hermandad del Gran Poder",
-   "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "gran-poder-misa-navidad-23-diciembre-2026",
-   "hasta": "2026-12-23"
   },
   {
    "cuando": "Hasta el 24 dic",
@@ -140,9 +140,9 @@ window.EP = {
   },
   {
    "cuando": "6 ene 2027",
-   "que": "Sorteo de la Lotería del Niño; el Gran Poder juega el 88.193",
-   "donde": "Participaciones en comercios y bares de Coria",
-   "noticia": "gran-poder-loteria-nino-2027-numero-88193",
+   "que": "Sorteo de la Lotería del Niño; venden participaciones cinco hermandades de Coria",
+   "donde": "Puntos de venta de cada hermandad",
+   "noticia": "loteria-nino-2027-numeros-hermandades-coria-san-jose-soledad",
    "hasta": "2027-01-06"
   },
   {
@@ -211,6 +211,245 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "se-40-expropiaciones-enlace-a-8058-coria-informacion-publica",
+   "sec": "coria",
+   "kicker": "SE-40",
+   "iso": "2026-12-24",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1798070487711-final-3ff78572.pdf",
+   "title": "El enlace de la SE-40 con la A-8058 añade cuatro fincas de Coria del Río a la lista de expropiaciones",
+   "sub": "Transportes abre un plazo de 30 días hábiles para corregir datos u oponerse; los cambios afectan también a Palomares y a Sevilla",
+   "caption": "Recreación virtual del puente atirantado de la SE-40 sobre el Guadalquivir, en el tramo entre Dos Hermanas y Coria del Río.",
+   "foto": "se-40-puente-atirantado-recreacion-of.jpg",
+   "fotocredito": "Ministerio de Transportes y Movilidad Sostenible",
+   "claves": [
+    "El Ministerio de Transportes ha aprobado provisionalmente nuevas expropiaciones para el enlace entre la SE-40 y la carretera A-8058.",
+    "La lista incorpora 13 fincas: ocho en Palomares del Río, cuatro en Coria del Río y una en Sevilla.",
+    "En Coria se expropian por completo 1.387 metros cuadrados de tres parcelas rústicas del polígono 13.",
+    "El plazo de alegaciones es de 30 días hábiles."
+   ],
+   "body": [
+    "El Ministerio de Transportes ha añadido cuatro fincas de Coria del Río a la lista de expropiaciones para construir el enlace entre la autovía SE-40 y la carretera A-8058. El Boletín Oficial de la Provincia (BOP) de Sevilla lo publica este jueves, 24 de diciembre de 2026, y abre un plazo de 30 días hábiles para presentar alegaciones.",
+    "La Dirección General de Carreteras aprobó de forma provisional el 9 de diciembre el documento que recoge estos cambios. Pertenece al proyecto del tramo entre el enlace del Copero y Palomares y Coria del Río. El anuncio lo firma la Demarcación de Carreteras del Estado en Andalucía Occidental.",
+    "## Qué fincas de Coria se ven afectadas",
+    "La nueva lista suma 13 fincas en los tres municipios: ocho están en Palomares del Río, cuatro en Coria del Río y una en Sevilla. Tres de las corianas son parcelas rústicas del polígono 13, con los números 1, 2 y 3. Se expropian 733, 558 y 96 metros cuadrados, es decir, 1.387 en total.",
+    "La cuarta es un terreno municipal de dominio público, dentro de un plan parcial. En él se ocupan 10 metros cuadrados y se fija una servidumbre sobre otros 10.",
+    "El documento incluye una segunda relación con ocho fincas que ya estaban en el proyecto y cuya afección cambia. Todas se encuentran en Palomares.",
+    "En la primera información pública del proyecto, que el Boletín Oficial del Estado (BOE) publicó en abril de 2025, Coria tenía cinco fincas afectadas, casi siempre por ocupaciones temporales mientras durasen las obras.",
+    "## Quién puede alegar",
+    "El plazo empieza el primer día hábil después de la última de las publicaciones obligatorias: el BOE, el BOP y un periódico de la provincia. Cualquier persona puede escribir para corregir errores de la lista. También puede oponerse a la ocupación por razones de fondo o de forma. Las alegaciones se limitan a estas fincas y no reabren el resto del proyecto.",
+    "Cuando el Ministerio apruebe el documento de forma definitiva, los terrenos quedarán declarados de utilidad pública y se podrán ocupar por el procedimiento de urgencia.",
+    "## El tramo que une Dos Hermanas y Coria",
+    "El enlace con la A-8058, <a href='#baden-a-8058-rotonda-mercadona-canal-desague'>la carretera que pasa junto a la rotonda del Mercadona</a>, es el final del tramo de la SE-40 que viene de Dos Hermanas. Mide 5,07 kilómetros y tiene un presupuesto de 688,1 millones de euros con IVA, según el Ministerio. El trazado se aprobó definitivamente el 28 de octubre de 2025.",
+    "La carretera cruzará el Guadalquivir por un puente atirantado sin pilares en el cauce, con 70,8 metros de altura libre sobre el agua. Transportes ha dividido la obra en tres fases. La primera, de Dos Hermanas al Copero, salió a licitación hace un año por 45,1 millones. La que llega a Palomares y Coria es la segunda, y la tercera es un corredor verde.",
+    "<span class='howto'><b>Expropiaciones de la SE-40: cómo consultarlas.</b> Demarcación de Carreteras del Estado (avenida Padre García Tejero, 4, Sevilla), ayuntamientos de Coria del Río, Palomares del Río y Sevilla, y apartado de participación pública de transportes.gob.es. Plazo: 30 días hábiles desde el primer día hábil posterior a la última publicación (BOE, BOP o prensa). Alegaciones: por escrito.</span>"
+   ],
+   "seo": [
+    "se-40-expropiaciones-coria-del-rio-a-8058",
+    "SE-40: nuevas expropiaciones en Coria del Río",
+    "Transportes suma cuatro fincas de Coria del Río a las expropiaciones del enlace de la SE-40 con la A-8058 y da 30 días hábiles para presentar alegaciones.",
+    [
+     "SE-40",
+     "A-8058",
+     "expropiaciones",
+     "Ministerio de Transportes",
+     "Palomares del Río",
+     "puente sobre el Guadalquivir"
+    ]
+   ]
+  },
+  {
+   "id": "nochebuena-navidad-2026-coria-farmacias-autobuses-pista-hielo",
+   "sec": "coria",
+   "kicker": "Nochebuena y Navidad",
+   "iso": "2026-12-24",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "El Coriano",
+   "title": "Farmacias, autobuses y pista de hielo: qué funciona en Coria del Río en Nochebuena y Navidad",
+   "sub": "La farmacia de Zurbarán, 12 abre toda la noche del 24 y la de Carretero, 1, la del 25; el último autobús desde Sevilla sale hoy a las 21.50",
+   "caption": "Servicios abiertos en Coria del Río el 24 y el 25 de diciembre de 2026.",
+   "foto": "nochebuena-navidad-2026-servicios-coria-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano",
+   "claves": [
+    "La farmacia de la calle Zurbarán, 12 está de guardia la noche del 24 de diciembre de 2026, y la de Carretero, 1, la del 25.",
+    "El último autobús de Sevilla a Coria del Río sale a las 21.50 en Nochebuena.",
+    "La pista de hielo del Prado de la Soledad abre el 24 de 10.00 a 16.00 y cierra el 25."
+   ],
+   "body": [
+    "Coria del Río tendrá una farmacia de guardia cada noche y autobuses a Sevilla con horario reducido en la Nochebuena y la Navidad de 2026. El jueves 24 de diciembre, el último autobús sale de Sevilla a las 21.50. El viernes 25 solo circulan las líneas M-140 y M-143, y la pista de hielo cierra.",
+    "## Farmacias de guardia",
+    "El 24 de diciembre están de guardia durante el día las farmacias de la calle Zurbarán, 12 y de Carretero, 178. Por la noche queda la de Zurbarán.",
+    "El día 25 hay tres farmacias de guardia en horario diurno: avenida de Andalucía, 85; Carretero, 1, y Carretero, 178. La nocturna es la de Carretero, 1.",
+    "## Autobuses con Sevilla",
+    "Las líneas metropolitanas funcionan hoy como un jueves laborable, pero <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>terminan antes, según el Consorcio de Transporte</a>. La M-140 hace sus dos últimos viajes desde Sevilla a las 21.20 y a las 21.50. Hacia la capital, los últimos salen de La Puebla del Río a las 20.35 y a las 21.05, y tardan unos 12 minutos en llegar a Coria.",
+    "El día 25, la M-140 y la M-143 mantienen su horario de festivo. La M-140 pasa por Coria hacia Sevilla 14 veces, entre las 7.27 y las 22.27. Desde Sevilla sale entre las 8.00 y las 23.00.",
+    "## Pista de hielo y tiempo",
+    "<a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de patinaje del Prado de la Soledad</a>, gratuita, abre este jueves de 10.00 a 16.00. El viernes cierra y el sábado vuelve al horario de fin de semana, de 10.00 a 14.00 y de 16.00 a 21.00.",
+    "La Agencia Estatal de Meteorología (Aemet) prevé cielo despejado y ninguna probabilidad de lluvia los dos días en Coria. Las temperaturas irán de 6 a 18 grados el 24 y de 7 a 20 el 25.",
+    "## Lo que viene el sábado 26",
+    "Los actos navideños se reanudan el sábado. El Cautivo celebra desde las 12.00 <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>su Zambombá con Cartero Real</a> en la calle Guadiamar. A la misma hora sale <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>el Cartero Real de San José</a>, que termina en la plaza de la hermandad. El Rocío hace ese día su recogida de juguetes.",
+    "Dos plazos acaban entre hoy y mañana. El 24 termina el de alegaciones al <a href='#subvenciones-deporte-coria-2026-clubes-deportistas'>reparto provisional de las subvenciones deportivas</a>. El 25 se cierra la inscripción en <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>el torneo de cubo de Rubik</a> de enero.",
+    "<span class='howto'><b>Teléfonos.</b> Farmacias: Zurbarán, 12, 954 770 170; Carretero, 178, 954 771 143; Carretero, 1, 954 770 069; avenida de Andalucía, 85, 954 770 068. Consorcio de Transporte Metropolitano: 955 038 665. Emergencias: 112.</span>"
+   ],
+   "seo": [
+    "nochebuena-navidad-coria-del-rio-farmacias-autobuses",
+    "Coria del Río en Nochebuena: farmacias y autobuses",
+    "Farmacias de guardia, últimos autobuses con Sevilla, pista de hielo y tiempo previsto en Coria del Río para el 24 y el 25 de diciembre de 2026.",
+    [
+     "Nochebuena",
+     "Navidad 2026",
+     "farmacias de guardia",
+     "M-140",
+     "autobuses metropolitanos",
+     "pista de hielo"
+    ]
+   ]
+  },
+  {
+   "id": "inserta2-octava-convocatoria-cursos-28-diciembre-19-enero-2027",
+   "sec": "economia",
+   "kicker": "Inserta2",
+   "iso": "2026-12-24",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1798070430353-final-551a1a3.pdf",
+   "title": "Coria del Río abre el 28 de diciembre la inscripción en seis cursos de Inserta2 para personas sin empleo",
+   "sub": "Hay teleasistencia, catering, docencia y competencias básicas; el curso de socorrismo se vuelve a ofertar y el plazo acaba el 19 de enero",
+   "caption": "Cursos de la octava convocatoria de Inserta2-Coria del Río y plazo de solicitudes.",
+   "foto": "inserta2-octava-convocatoria-cursos-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos del BOP de Sevilla",
+   "claves": [
+    "La octava convocatoria de Inserta2-Coria del Río admite solicitudes del 28 de diciembre de 2026 al 19 de enero de 2027.",
+    "Los cursos son teleasistencia, catering, docencia, dos ediciones de competencias clave de nivel 2 y socorrismo acuático.",
+    "Las solicitudes de socorrismo presentadas en la quinta convocatoria siguen siendo válidas."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río abrirá el lunes 28 de diciembre de 2026 la inscripción en la octava convocatoria de Inserta2, su programa de cursos para personas que buscan empleo. El plazo termina el martes 19 de enero de 2027. El Boletín Oficial de la Provincia (BOP) de Sevilla publica el anuncio este jueves, 24 de diciembre.",
+    "La convocatoria incluye seis itinerarios de inserción laboral. El alcalde, Modesto González Márquez, la firmó el lunes 21.",
+    "## Los cursos que se ofrecen",
+    "El primero es gestión de llamadas de teleasistencia, que llega a su cuarta edición. Prepara para atender el servicio telefónico que usan personas mayores o dependientes. También hay un curso de servicio de catering y la segunda edición de la habilitación para dar clase en los grados A, B y C de la formación profesional.",
+    "Se convocan además dos ediciones, la tercera y la cuarta, de competencias clave de nivel 2 sin idiomas. Es una formación básica que sirve a quienes no tienen el título de la ESO para acceder después a certificados de profesionalidad de nivel 2.",
+    "Esos cinco cursos se dirigen a los «colectivos más alejados» del mercado laboral, según el anuncio. El sexto es socorrismo en instalaciones acuáticas, para personas desempleadas.",
+    "## Socorrismo, otra vez en la lista",
+    "El curso de socorrismo ya se había ofrecido antes. Quien lo solicitó en la quinta convocatoria no tiene que volver a hacerlo: su petición sigue siendo válida y se suma a las nuevas. También figuraba en la séptima, cuyo plazo <a href='#inserta2-septima-convocatoria-plazo-ampliado-18-diciembre'>se amplió hasta el 18 de diciembre</a> porque había menos solicitudes que plazas.",
+    "El extracto del BOP no recoge el número de plazas, las horas ni las fechas de comienzo de los cursos. Remite al texto completo de la convocatoria, que está en la Base de Datos Nacional de Subvenciones.",
+    "Inserta2 se financia con el Fondo Social Europeo Plus del periodo 2021-2027, a través del Programa de Empleo, Educación, Formación y Economía Social (ÉFESO).",
+    "<span class='howto'><b>Inserta2-Coria del Río, 8.ª convocatoria.</b> Solicitudes: del 28 de diciembre de 2026 al 19 de enero de 2027. Cursos: teleasistencia (4.ª edición), competencias clave de nivel 2 sin idiomas (3.ª y 4.ª), docencia en FP (2.ª), catering y socorrismo acuático. Información: Centro Tecnológico, 954 77 92 22 y 660 74 17 66, formacioncoriadelrio@gmail.com. Convocatoria completa: infosubvenciones.es, código 822544.</span>"
+   ],
+   "seo": [
+    "inserta2-coria-del-rio-octava-convocatoria-cursos",
+    "Inserta2 Coria del Río: seis cursos hasta el 19 de enero",
+    "Coria del Río abre del 28 de diciembre al 19 de enero la inscripción en los cursos de Inserta2: teleasistencia, catering, docencia, socorrismo y más.",
+    [
+     "Inserta2",
+     "cursos de formación",
+     "empleo",
+     "teleasistencia",
+     "socorrismo",
+     "catering",
+     "Fondo Social Europeo Plus"
+    ]
+   ]
+  },
+  {
+   "id": "estrella-secretaria-enero-2027-loteria-nino-47323",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-24",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1644848144346944&set=a.557459689752467",
+   "title": "La Estrella de Coria del Río abrirá su secretaría de lunes a viernes en enero y vende el 47.323 para el Niño",
+   "sub": "La hermandad de la patrona ya ha celebrado su chocolatada solidaria y prepara el besamanos de la Virgen para los primeros días de 2027",
+   "caption": "Puesto de la chocolatada solidaria de la Hermandad de la Estrella, el martes 22 de diciembre de 2026, en Coria del Río.",
+   "foto": "estrella-chocolatada-solidaria-22-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "claves": [
+    "La secretaría y la mayordomía de la Hermandad de la Estrella abren en enero de 2027 de lunes a viernes, de 18.00 a 20.30.",
+    "La Estrella juega el 47.323 en la Lotería del Niño, en participaciones de 2,50 euros.",
+    "El domingo 3 de enero hay una misa a las 10.00 en la parroquia con motivo del besamanos de la Virgen."
+   ],
+   "body": [
+    "La Hermandad de Nuestra Señora de la Estrella Coronada, patrona de Coria del Río, abrirá su secretaría y su mayordomía de lunes a viernes durante todo enero de 2027. La corporación, que ha anunciado el horario en su perfil de Facebook, vende además participaciones del número 47.323 para la Lotería del Niño.",
+    "## Horario de la secretaría",
+    "La hermandad atenderá en su casa de hermandad de 18.00 a 20.30. No abrirá los sábados ni los domingos, ni los días 1 y 6 de enero, que son festivos. La presenta como una apertura extraordinaria. Llega un mes después del relevo en la corporación: <a href='#estrella-junta-martin-cano-toma-posesion-2026'>la Junta de Gobierno de José Manuel Martín Cano</a> tomó posesión en diciembre.",
+    "## El 47.323 para el sorteo del Niño",
+    "Cada participación cuesta 2,50 euros, de los que 2 se juegan y 50 céntimos son donativo. Se compran en los puntos de venta habituales y a los miembros de la Junta de Gobierno. El sorteo es el miércoles 6 de enero. Con la Estrella son cinco <a href='#loteria-nino-2027-numeros-hermandades-coria-san-jose-soledad'>las hermandades corianas que han anunciado número</a>.",
+    "## Misa y besamanos",
+    "El domingo 3 de enero, la parroquia de Santa María de la Estrella acoge a las 10.00 una misa con motivo del besamanos solemne de la Virgen. La hermandad había anunciado antes que <a href='#reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon'>los Reyes Magos serán los primeros en participar en el besamanos</a>, en la tarde del martes 5. No ha publicado todavía el horario completo.",
+    "El martes 22 de diciembre, la corporación celebró en la plaza de Nuestra Señora de la Estrella <a href='#estrella-chocolatada-solidaria-hogar-nino-dios-belen-22-diciembre'>una chocolatada a favor del Hogar Niño Dios de Belén</a>, una casa que acoge a niños con discapacidad.",
+    "<span class='howto'><b>Hermandad de la Estrella, enero de 2027.</b> Secretaría y mayordomía: de lunes a viernes, de 18.00 a 20.30, en la casa de hermandad; cerrada los sábados, los domingos y los días 1 y 6. Misa por el besamanos: domingo 3, a las 10.00, parroquia de Santa María de la Estrella. Lotería del Niño: 47.323, participación de 2,50 euros. Juego solo para mayores de 18 años.</span>"
+   ],
+   "seo": [
+    "hermandad-estrella-coria-secretaria-enero-loteria-nino",
+    "Hermandad de la Estrella de Coria: secretaría y lotería",
+    "La Hermandad de la Estrella de Coria del Río abre su secretaría de lunes a viernes en enero de 2027 y vende el 47.323 para la Lotería del Niño.",
+    [
+     "Hermandad de la Estrella",
+     "Lotería del Niño 2027",
+     "besamanos",
+     "Santa María de la Estrella",
+     "chocolatada solidaria",
+     "Hogar Niño Dios"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto",
+   "sec": "deportes",
+   "kicker": "Torneo de Navidad",
+   "iso": "2026-12-24",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "CB Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1855058946624432&set=pcb.1855059033291090",
+   "title": "Academia 675 y Granada Baloncesto se suman al Torneo de Navidad mini del CB Coria, que empieza el sábado",
+   "sub": "Ya son cuatro los equipos confirmados de los seis que jugarán del 26 al 28 de diciembre; faltan dos por anunciar",
+   "caption": "Cartel del CB Coria con uno de los equipos que se incorporan a su Torneo de Navidad mini.",
+   "foto": "cb-coria-torneo-navidad-mini-academia-675-cartel-of.jpg",
+   "fotocredito": "Facebook del CB Coria",
+   "encuadre": "contain",
+   "claves": [
+    "Academia 675 y Granada Baloncesto jugarán el Primer Torneo de Navidad Mini del Club Baloncesto Coria.",
+    "El torneo es para equipos U12 y se celebra los días 26, 27 y 28 de diciembre de 2026 en Coria del Río.",
+    "El Palo, de Málaga, y Puerto Real, de Cádiz, ya estaban confirmados."
+   ],
+   "body": [
+    "Academia 675 y Granada Baloncesto jugarán el Primer Torneo de Navidad Mini del Club Baloncesto Coria, que se celebra en Coria del Río del sábado 26 al lunes 28 de diciembre de 2026. El club coriano anunció a los dos equipos el miércoles 23 en su perfil de Facebook.",
+    "Con ellos son cuatro los participantes confirmados de un torneo de seis, para jugadores menores de 12 años (U12). Los dos primeros fueron <a href='#cb-coria-torneo-navidad-mini-el-palo-malaga'>El Palo, de Málaga</a>, y <a href='#cb-coria-torneo-navidad-mini-puerto-real-segundo-equipo'>Puerto Real, de Cádiz</a>.",
+    "## Los dos nuevos equipos",
+    "Academia 675 participa con el equipo que denomina «Academia 675 Negro». Lo entrenan José Sánchez Senderos y Bernardo Rodríguez. Al frente del conjunto granadino, que el anuncio presenta con las siglas G+B, están Carmen Servillera y Claudia Cañadas.",
+    "El CB Coria tiene que dar a conocer todavía los otros dos equipos, los horarios y la pista de los partidos.",
+    "## Un fin de semana con más deporte",
+    "El torneo lo organiza el club con el Ayuntamiento de Coria del Río. La segunda jornada coincide con la San Silvestre Coriana, la carrera de cinco kilómetros que se corre el domingo 27 por el Paseo Fluvial, dentro de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
+    "El primer equipo del club, que compite en Tercera FEB, está de vacaciones tras cerrar el año con <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>una victoria por 86-64 ante la ULB de La Línea</a>.",
+    "<span class='howto'><b>Primer Torneo de Navidad Mini del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12. Equipos confirmados: CB El Palo (Málaga), CB Puerto Real (Cádiz), Academia 675 y Granada Baloncesto. Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
+   ],
+   "seo": [
+    "cb-coria-torneo-navidad-mini-academia-675-granada",
+    "Torneo de Navidad del CB Coria: cuatro equipos",
+    "Academia 675 y Granada Baloncesto se unen a El Palo y Puerto Real en el Torneo de Navidad mini del CB Coria, del 26 al 28 de diciembre de 2026.",
+    [
+     "CB Coria",
+     "Torneo de Navidad",
+     "Academia 675",
+     "Granada Baloncesto",
+     "minibasket",
+     "baloncesto base"
+    ]
+   ]
+  },
+  {
    "id": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
    "sec": "hermandades",
    "kicker": "Niño Jesús",
@@ -268,19 +507,19 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Hermandad Sacramental de San José (Facebook)",
    "fuente_url": "https://www.facebook.com/photo/?fbid=122287374926059882&set=a.122107473038059882",
-   "title": "Cuatro hermandades de Coria del Río venden lotería del Niño: estos son los números que juega cada una",
-   "sub": "San José pone a la venta el 42.947 y el 96.725, y la Soledad, el 44.324 y el 38.182; se suman al Gran Poder y al Cautivo",
+   "title": "Cinco hermandades de Coria del Río venden lotería del Niño: estos son los números que juega cada una",
+   "sub": "San José pone a la venta el 42.947 y el 96.725, y la Soledad, el 44.324 y el 38.182; se suman al Gran Poder, al Cautivo y a la Estrella",
    "caption": "Cartel de la Hermandad Sacramental de San José con sus participaciones para la Lotería del Niño de 2027.",
    "foto": "san-jose-loteria-nino-2027-cartel-of.jpg",
    "fotocredito": "Facebook de la Hermandad Sacramental de San José",
    "encuadre": "contain",
    "claves": [
     "San José juega el 42.947 y el 96.725 en la Lotería del Niño, en participaciones de 2,50 euros, y ofrece otra de 12 euros con diez números.",
-    "La Soledad juega el 44.324 y el 38.182; el Gran Poder, el 88.193, y el Cautivo, el 73.418.",
+    "La Soledad juega el 44.324 y el 38.182; el Gran Poder, el 88.193; el Cautivo, el 73.418, y la Estrella, el 47.323.",
     "El 44.439 de la Soledad ha cobrado 10 euros por participación en el sorteo de Navidad del 22 de diciembre."
    ],
    "body": [
-    "Al menos cuatro hermandades de Coria del Río venden participaciones para el sorteo de la Lotería del Niño, que se celebra el miércoles 6 de enero de 2027. Las últimas en anunciar sus números en Facebook, este miércoles 23 de diciembre, han sido la Sacramental de San José y la Soledad. El Gran Poder y el Cautivo ya habían publicado los suyos.",
+    "Al menos cinco hermandades de Coria del Río venden participaciones para el sorteo de la Lotería del Niño, que se celebra el miércoles 6 de enero de 2027. La Sacramental de San José, la Soledad y la Estrella anunciaron los suyos en Facebook el miércoles 23 de diciembre. El Gran Poder y el Cautivo ya los habían publicado.",
     "## San José: dos números y una participación de diez",
     "La Hermandad Sacramental de San José juega el 42.947, dedicado a Nuestra Señora de los Dolores, y el 96.725, al Santísimo Cristo de la Misericordia. Cada participación cuesta 2,50 euros: 2 euros jugados y 50 céntimos de donativo, según el cartel.",
     "También ofrece una participación especial con la imagen del Niño Jesús que lleva diez números. Cuesta 12 euros, con un euro jugado a cada número y 2 euros de donativo. Las tres se compran en los puntos de venta habituales de la hermandad y a los miembros de la Junta de Gobierno.",
@@ -289,22 +528,24 @@ window.EP = {
     "La corporación ha informado además de que su número para el sorteo del 22 de diciembre, el 44.439 del Santísimo Cristo Yacente, ha sido premiado con 10 euros por participación. El dinero se cobra en dos administraciones de Coria: «El Canario», en la calle Cervantes, y Santa Ángela de la Cruz, en la avenida de Andalucía, 83. El premio se puede canjear por participaciones del Niño.",
     "Es el segundo premio de ese importe que comunica una hermandad coriana esta semana, después del <a href='#cautivo-loteria-navidad-20788-premio-participaciones'>20.788 de la Hermandad del Cautivo</a>.",
     "## Los números ya conocidos",
-    "El Cautivo juega el 73.418, con participaciones de 2,50 euros. Se pueden comprar en la casa hermandad, en comercios colaboradores, en «El Canario» y en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del sábado 26 de diciembre</a>. El Gran Poder vende <a href='#gran-poder-loteria-nino-2027-numero-88193'>participaciones del 88.193</a> a través de su Junta de Gobierno y de comercios y bares.",
-    "<span class='howto'><b>Lotería del Niño de las hermandades de Coria.</b> San José: 42.947 y 96.725 (2,50 euros) y participación de diez números (12 euros). Soledad: 44.324 y 38.182. Cautivo: 73.418 (2,50 euros). Gran Poder: 88.193. Sorteo: miércoles 6 de enero de 2027. Juego solo para mayores de 18 años.</span>"
+    "El Cautivo juega el 73.418, con participaciones de 2,50 euros. Se pueden comprar en la casa hermandad, en comercios colaboradores, en «El Canario» y en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del sábado 26 de diciembre</a>. El Gran Poder vende <a href='#gran-poder-loteria-nino-2027-numero-88193'>participaciones del 88.193</a> a través de su Junta de Gobierno y de comercios y bares. La Hermandad de la Estrella juega <a href='#estrella-secretaria-enero-2027-loteria-nino-47323'>el 47.323</a>, también a 2,50 euros, con 50 céntimos de donativo.",
+    "<span class='howto'><b>Lotería del Niño de las hermandades de Coria.</b> San José: 42.947 y 96.725 (2,50 euros) y participación de diez números (12 euros). Soledad: 44.324 y 38.182. Cautivo: 73.418 (2,50 euros). Gran Poder: 88.193. Estrella: 47.323 (2,50 euros). Sorteo: miércoles 6 de enero de 2027. Juego solo para mayores de 18 años.</span>"
    ],
    "seo": [
     "loteria-nino-2027-hermandades-coria-numeros",
     "Lotería del Niño 2027: números de hermandades de Coria",
-    "San José, la Soledad, el Cautivo y el Gran Poder de Coria del Río venden lotería del Niño para el 6 de enero de 2027: números, precios y puntos de venta.",
+    "San José, la Soledad, el Cautivo, el Gran Poder y la Estrella de Coria del Río venden lotería del Niño para el 6 de enero: números, precios y dónde.",
     [
      "Lotería del Niño 2027",
      "Hermandad de San José",
      "Hermandad de la Soledad",
      "Hermandad de Jesús Cautivo",
      "Hermandad del Gran Poder",
+     "Hermandad de la Estrella",
      "participaciones de lotería"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-24T08:20"
   },
   {
    "id": "gran-poder-balance-cabalgata-benefica-navidad-2026",
@@ -2460,7 +2701,7 @@ window.EP = {
     "La Virgen de la Estrella fue coronada canónicamente en junio de 2025, durante el mandato de la junta anterior.",
     "## Otras hermandades con vestidor confirmado",
     "La Estrella no es la única corporación coriana que ha decidido este otoño quién viste a sus imágenes. La Hermandad de San José renovó en noviembre a sus dos vestidores, Leandro González Ruiz y Rafael López Tello, también con una junta recién llegada.",
-    "En la Soledad, el vestidor de la Virgen, Fernando Rasero, <a href='#soledad-entrega-jarrillo-soleaero-fernando-rasero'>recibió en noviembre el V Jarrillo Soleaero</a>, el reconocimiento que entrega la hermandad, por esa labor y por su trabajo en el taller de bordados.",
+    "En la Soledad, el vestidor de la Virgen, Fernando Rasero, recibió en noviembre el V Jarrillo Soleaero, el reconocimiento que entrega la hermandad, por esa labor y por su trabajo en el taller de bordados.",
     "<span class='howto'><b>Hermandad de la Estrella.</b> Sede: parroquia de Santa María de la Estrella, Coria del Río. Hermano mayor: José Manuel Martín Cano, desde el 12 de diciembre de 2026. Vestidor de la Virgen: Joaquín Gómez, ratificado el 14 de diciembre.</span>"
    ],
    "seo": [
@@ -3177,7 +3418,7 @@ window.EP = {
    ],
    "body": [
     "El equipo infantil masculino del Club Baloncesto Coria, de Coria del Río, ha ganado a Gines y sigue invicto en la primera fase de su competición. El club lo ha publicado el lunes 14 de diciembre en su perfil de Facebook, junto al balance de otros equipos de su cantera. No ha difundido los marcadores.",
-    "El equipo mantiene así la línea de noviembre, cuando <a href='#cb-coria-cantera-cierre-primera-fase'>sumaba cinco victorias en cinco partidos</a>. El club describe el último encuentro como «un partidazo» y habla de una victoria importante.",
+    "El equipo mantiene así la línea de noviembre, cuando sumaba cinco victorias en cinco partidos. El club describe el último encuentro como «un partidazo» y habla de una victoria importante.",
     "## Triunfos en el último segundo y partidos dobles",
     "El infantil femenino L también ganó a Gines, en un partido que, según el club, «no se decidió hasta el último segundo». El equipo maxi femenino, el de las veteranas, suma otra victoria en su competición.",
     "Dos equipos jugaron dos veces en la semana. El preinfantil masculino perdió el sábado ante el Náutico y ganó el domingo a Gines. El mini femenino XL cayó «por la mínima» ante Dos Hermanas el jueves y venció el viernes al Betis Academy Beaterio.",
@@ -4082,7 +4323,7 @@ window.EP = {
    "body": [
     "La carretera A-8058 cuenta con un badén a la altura de la parada de autobús situada junto a la rotonda del Mercadona, en Coria del Río. El Ayuntamiento lo anunció el jueves 10 de diciembre en su perfil de Facebook y explicó que había reclamado la medida durante años a la Consejería de Fomento de la Junta de Andalucía.",
     "Según el Ayuntamiento, cruzar la vía en ese punto era especialmente peligroso por la intensidad del tráfico y la velocidad de los vehículos. El paso elevado busca proteger a los peatones que van a la parada de autobús o salen de ella. Las fotos municipales muestran ya a vecinos cruzando por el nuevo paso de cebra.",
-    "La A-8058 fue en 2025 la carretera interurbana del término con más siniestros: sumó 10 accidentes con víctimas, según los datos de la Dirección General de Tráfico que El Coriano analizó en <a href='#accidentes-trafico-coria-2025-dgt'>el balance de accidentes del municipio</a>.",
+    "La A-8058 fue en 2025 la carretera interurbana del término con más siniestros: sumó 10 accidentes con víctimas, según los datos de la Dirección General de Tráfico que El Coriano analizó en el balance de accidentes del municipio.",
     "## Limpieza del canal de desagüe",
     "En la misma zona, la Junta de Andalucía trabaja estos días en la limpieza y el acondicionamiento del canal de desagüe que discurre a ambos lados de la carretera que conecta con la rotonda del Mercadona. El Ayuntamiento había pedido la actuación ante la temporada de lluvias, para recuperar la capacidad de evacuar el agua y evitar problemas por la acumulación de tierra y maleza.",
     "El alcalde, Modesto González, visitó los trabajos en la mañana del jueves con otros miembros del Gobierno municipal. Según el Ayuntamiento, el margen derecho, en dirección a La Puebla del Río, ya está limpio. Ese día, una pala mecánica y dos operarios trabajaban en el otro margen, que estaba totalmente cegado por tierra y vegetación.",
@@ -5148,7 +5389,7 @@ window.EP = {
     "En materia oncológica, los socialistas reclaman una solución a los fallos del cribado de cáncer de mama, una investigación independiente sobre ellos y el seguimiento de las mujeres afectadas. Piden también una unidad oncológica comarcal en Coria del Río y más pruebas de diagnóstico precoz de cualquier tipo de cáncer.",
     "La moción incluye reducir las listas de espera en pruebas diagnósticas y consultas de especialistas con un plan público y con plazos, y priorizar la inversión en la red sanitaria pública frente a las derivaciones a la sanidad privada. El último punto pide al Ayuntamiento que cree una mesa de seguimiento en materia sanitaria.",
     "Los centros de salud y sus plantillas dependen de la Junta de Andalucía, a través del Servicio Andaluz de Salud (SAS). Andalucía por Sí gobierna el Ayuntamiento con mayoría absoluta. El Ayuntamiento no ha publicado por ahora el resultado de la votación ni el resto de acuerdos del pleno de diciembre.",
-    "En noviembre, los socialistas ya sostuvieron que <a href='#psoe-paseo-maritimo-financiacion-mas-sevilla'>la reforma del Paseo Marítimo se paga con el Plan Más Sevilla</a> de la Diputación.",
+    "En noviembre, los socialistas ya sostuvieron que la reforma del Paseo Marítimo se paga con el Plan Más Sevilla de la Diputación.",
     "<span class='howto'>Qué pide la moción · Recuperar el antiguo ambulatorio Virgen de la Estrella I para uso sanitario. Reformar el centro de salud Virgen de la Estrella II. Plantillas completas en Virgen de la Estrella II y Blas Infante. Unidad oncológica comarcal en Coria. Menos listas de espera. Mesa municipal de seguimiento sanitario. La presentó el grupo municipal del PSOE en el pleno ordinario del 3 de diciembre de 2026.</span>"
    ],
    "seo": [
@@ -5967,7 +6208,7 @@ window.EP = {
     "La inscripción está abierta. Los equipos que quieran participar deben apuntarse a través del correo electrónico del club o de su teléfono, según el cartel. El club anuncia que en los próximos días irá dando a conocer en sus redes sociales los equipos que se han apuntado, y presenta la cita como una jornada para que jugadores y jugadoras jóvenes disfruten del baloncesto y del compañerismo.",
     "El cartel no detalla en qué pabellón se jugarán los partidos ni el número de plazas para equipos.",
     "## Un club con cantera en marcha",
-    "El torneo se suma a la actividad de la cantera del club, que este fin de semana ha publicado nuevas victorias de su equipo infantil masculino y de su cadete femenino, que sigue sin perder. A finales de noviembre, el <a href='#cb-coria-cantera-cierre-primera-fase'>infantil masculino cerró la primera fase con cinco victorias</a>.",
+    "El torneo se suma a la actividad de la cantera del club, que este fin de semana ha publicado nuevas victorias de su equipo infantil masculino y de su cadete femenino, que sigue sin perder. A finales de noviembre, el infantil masculino cerró la primera fase con cinco victorias.",
     "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>visitaba Badajoz en la novena jornada</a>. El club mantiene además hasta el 14 de diciembre su recogida solidaria de alimentos.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre. Categoría: U12 mini masculino. Inscripción de equipos: info@clubbaloncestocoria.es o teléfono 670 820 317. Patrocina: Ayuntamiento de Coria del Río.</span>"
    ],
@@ -6247,7 +6488,7 @@ window.EP = {
     "## Frente a julio de 2023",
     "El orden de las tres primeras fuerzas es el mismo que en las generales del 23 de julio de 2023, cuando el PSOE obtuvo en Coria 6.192 votos (41,62 %); el PP, 3.921 (26,35 %), y VOX, 2.352 (15,81 %). La cuarta fuerza fue entonces SUMAR, con 1.928 votos (12,96 %), una candidatura que no figura en la papeleta de la provincia de Sevilla en estas elecciones. ADELANTE ANDALUCÍA no se presentó en Coria en 2023.",
     "Con más votantes que hace tres años, los tres primeros partidos suben en número de votos, pero no todos en porcentaje. El PSOE gana 87 votos y pierde 8,16 puntos; el PP gana 753 votos y pierde 1,44 puntos, y VOX gana 1.250 votos y 3,38 puntos. La distancia entre PSOE y PP pasa de 2.271 votos y 15,27 puntos en 2023 a 1.605 votos y 8,55 puntos.",
-    "El PSOE ya había sido la lista más votada en Coria en las cuatro generales anteriores, como recogió El Coriano en <a href='#coria-generales-secciones-2016-2023'>su repaso de los resultados de 2016 a 2023</a>.",
+    "El PSOE ya había sido la lista más votada en Coria en las cuatro generales anteriores, como recogió El Coriano en su repaso de los resultados de 2016 a 2023.",
     "## Participación y municipios vecinos",
     "Han votado 18.998 de los 24.795 electores del censo, el 76,62 %. En julio de 2023 votaron 15.156, el 63,4 %, por lo que la participación sube 13,22 puntos. La evolución de la jornada está en <a href='#29n-participacion-coria'>la información sobre la participación</a>.",
     "En los municipios vecinos el PSOE también es la candidatura más votada, con el escrutinio completo. En Camas obtiene el 31,06 % (40,37 % en 2023) y en San Juan de Aznalfarache, el 34,24 % (40,73 % en 2023). En los dos, el PP es segundo y VOX, tercero.",
@@ -7245,7 +7486,7 @@ window.EP = {
    ],
    "body": [
     "Coria del Río votó en las generales de julio de 2023 casi siete puntos menos que el conjunto de la provincia de Sevilla: participó el 63,4 % de su censo, frente al 70,2 % provincial. Es la mayor distancia de las cuatro generales celebradas desde 2016, según los datos del Ministerio del Interior.",
-    "El Coriano ha comparado la participación de Coria con la de la provincia y la de sus secciones censales a tres días de las elecciones del domingo 29 de noviembre. El reparto del voto por partidos en esas mismas secciones está en <a href='#coria-generales-secciones-2016-2023'>el análisis publicado el 23 de noviembre</a>.",
+    "El Coriano ha comparado la participación de Coria con la de la provincia y la de sus secciones censales a tres días de las elecciones del domingo 29 de noviembre. El reparto del voto por partidos en esas mismas secciones está en el análisis publicado el 23 de noviembre.",
     "## Una brecha que se ensancha",
     "En junio de 2016 votó en Coria el 64,2 % del censo, 5,2 puntos menos que en la provincia (69,4 %). En abril de 2019 la diferencia fue de 4,9 puntos (70,3 % frente a 75,2 %) y en noviembre de ese año, de 5,0 (65,6 % frente a 70,6 %). En 2023 llegó a 6,8 puntos.",
     "Entre los municipios de comparación, Camas registró en 2023 una participación del 66,5 % y San Juan de Aznalfarache, del 63,3 %, prácticamente igual que Coria. De los 23.905 electores residentes en Coria, 8.749 no votaron.",
@@ -7299,7 +7540,7 @@ window.EP = {
     "## Un vídeo sobre el aislamiento",
     "El Ayuntamiento ha difundido por la tarde el spot que ha producido para esta campaña. El vídeo cuenta la historia de un grupo de amigas que se reúne cada viernes para desayunar y de cómo una de ellas deja de acudir poco a poco a esos encuentros por la influencia de su pareja.",
     "Con esa situación cotidiana, el Consistorio quiere llamar la atención sobre las formas de violencia que no empiezan con una agresión física, como el control, los celos, el aislamiento y la pérdida progresiva de libertad, y pide a los vecinos que acompañen, escuchen y apoyen a quien pueda estar viviendo una situación así.",
-    "La marcha era la cita central de la campaña municipal «Coria del Río mira de frente a la violencia de género», presentada el 17 de noviembre, que el Centro Municipal de Información a la Mujer completa con charlas, talleres y exposiciones hasta diciembre. Entre ellas está la muestra <a href='#semillas-igualdad-exposicion-huerta-rita'>«Semillas de Igualdad»</a>, abierta en Huerta Rita.",
+    "La marcha era la cita central de la campaña municipal «Coria del Río mira de frente a la violencia de género», presentada el 17 de noviembre, que el Centro Municipal de Información a la Mujer completa con charlas, talleres y exposiciones hasta diciembre. Entre ellas está la muestra «Semillas de Igualdad», abierta en Huerta Rita.",
     "Los partidos también se sumaron a la jornada en sus redes. El PSOE de Coria del Río publicó por la mañana un mensaje en el que se compromete a seguir trabajando por un municipio «más seguro, justo y con más recursos» para proteger a las víctimas.",
     "<span class='howto'><b>Ayuda y atención.</b> Teléfono 016, gratuito y disponible las 24 horas; no deja rastro en la factura. También por WhatsApp en el 600 000 016 y por correo electrónico en 016-online@igualdad.gob.es. Teléfono del Instituto Andaluz de la Mujer: 900 200 999. En una emergencia, 112. En Coria del Río atiende el Centro Municipal de Información a la Mujer.</span>"
    ],
@@ -7391,7 +7632,7 @@ window.EP = {
     "La cita prepara la procesión que el Niño Jesús hace cada 2 de enero por las calles del pueblo, en la víspera de la festividad del Dulce Nombre de Jesús. La próxima será el sábado 2 de enero de 2027, según el cartel difundido por la corporación. La hermandad recuerda a los asistentes que deben ir con calzado de salida.",
     "La igualá coincide con el domingo de las elecciones generales, una jornada en la que los colegios electorales estarán abiertos de 9.00 a 20.00.",
     "## Una semana de cuadrillas y aniversarios",
-    "La Soledad se suma así al calendario de convocatorias de costaleros que han abierto otras corporaciones del municipio este mes. El Cautivo ya ha fijado para el 25 de enero la <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>igualá de la Virgen del Dulce Nombre</a>, y la Hermandad Sacramental de San José ha anunciado el calendario de sus dos cuadrillas, mientras el Gran Poder <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>toma posesión de su nueva Junta de Gobierno</a> el sábado 28. La propia Soledad entregó el pasado fin de semana el <a href='#soledad-entrega-jarrillo-soleaero-fernando-rasero'>V Jarrillo Soleaero a Fernando Rasero</a>.",
+    "La Soledad se suma así al calendario de convocatorias de costaleros que han abierto otras corporaciones del municipio este mes. El Cautivo ya ha fijado para el 25 de enero la <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>igualá de la Virgen del Dulce Nombre</a>, y la Hermandad Sacramental de San José ha anunciado el calendario de sus dos cuadrillas, mientras el Gran Poder <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>toma posesión de su nueva Junta de Gobierno</a> el sábado 28. La propia Soledad entregó el pasado fin de semana el V Jarrillo Soleaero a Fernando Rasero.",
     "La Hermandad de la Borriquita, por su parte, ha recordado en Facebook que el martes 24 de noviembre se cumplieron trece años desde que firmó su hermanamiento con la Hermandad del Rocío de Coria del Río, sellado en 2013 con una misa de acción de gracias. La corporación afirma que los lazos entre ambas siguen hoy «aún más estrechos».",
     "<span class='howto'><b>Igualá de costaleros del Niño Jesús.</b> Domingo 29 de noviembre, 10.30. Plaza de Nuestra Señora de la Soledad, Coria del Río. Convocados la cuadrilla y los nuevos aspirantes; hay que acudir con calzado de salida. Procesión del Niño Jesús: sábado 2 de enero de 2027.</span>"
    ],
@@ -7619,7 +7860,7 @@ window.EP = {
     "El dirigente local afirmó que el PP fue el partido más votado en Coria en las dos últimas elecciones autonómicas y se marcó como objetivo serlo también, por primera vez, en unas generales en el municipio y en la provincia.",
     "## El PSOE, en el mismo mercadillo",
     "El PSOE de Coria del Río también ha estado en el mercadillo este martes, según ha publicado en su perfil de Facebook. Los socialistas aseguran que han recorrido el pueblo para dar a conocer su programa y que en las elecciones del domingo se juegan «seguir revalorizando las pensiones», conquistar derechos sociales y afrontar retos como la vivienda. El partido se presenta como garante de una educación pública, universal y gratuita y critica las propuestas de la «ultraderecha y sus socios».",
-    "Los resultados de las últimas convocatorias en Coria, sección a sección, pueden consultarse en el <a href='#coria-generales-secciones-2016-2023'>análisis de las generales de 2016 a 2023</a> que publicó este periódico.",
+    "Los resultados de las últimas convocatorias en Coria, sección a sección, pueden consultarse en el análisis de las generales de 2016 a 2023 que publicó este periódico.",
     "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre. Los colegios electorales abren de 9.00 a 20.00. Para votar hay que llevar DNI, pasaporte o permiso de conducir originales y en vigor. Las declaraciones del PP pueden verse completas en el canal de YouTube de Coriavisión.</span>"
    ],
    "seo": [
@@ -7710,7 +7951,7 @@ window.EP = {
     "El equipo ribereño llega al partido con 19 puntos, después de empatar 0-0 con La Palma CF el domingo 22 en el Estadio Guadalquivir, en un duelo de la zona alta de la tabla. Antes había ganado 0-2 en La Rinconada. La jornada coincide con el día de las elecciones generales, que se celebran ese mismo domingo.",
     "El Coria CF ha publicado también esta semana los resultados de su cantera del fin de semana del 20 al 22 de noviembre y ha enviado ánimos a un jugador de su equipo juvenil que se lesionó en el último partido.",
     "## La cantera del CB Coria, sin freno",
-    "En baloncesto, el Club Baloncesto Coria ha celebrado en Facebook una nueva victoria de uno de sus equipos en el pabellón municipal, la cuarta de la temporada para ese conjunto, aunque no ha detallado rival ni marcador. El club ha destacado además los partidos de sus equipos premini masculino y babys durante el fin de semana. La semana pasada, su infantil masculino XL <a href='#cb-coria-cantera-cierre-primera-fase'>cerró la primera fase con cinco victorias en cinco partidos</a>.",
+    "En baloncesto, el Club Baloncesto Coria ha celebrado en Facebook una nueva victoria de uno de sus equipos en el pabellón municipal, la cuarta de la temporada para ese conjunto, aunque no ha detallado rival ni marcador. El club ha destacado además los partidos de sus equipos premini masculino y babys durante el fin de semana. La semana pasada, su infantil masculino XL cerró la primera fase con cinco victorias en cinco partidos.",
     "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba).</span>"
    ],
    "seo": [
@@ -7771,333 +8012,6 @@ window.EP = {
     ]
    ],
    "actualizada": "2026-11-24T23:01"
-  },
-  {
-   "id": "semillas-igualdad-exposicion-huerta-rita",
-   "sec": "cultura",
-   "kicker": "Semillas de Igualdad",
-   "iso": "2026-11-23",
-   "hora": "23:03",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1463861445876521",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La exposición «Semillas de Igualdad» llega a Coria del Río con ocho paneles sobre mujeres que abrieron camino",
-   "sub": "La muestra itinerante de UGT, con la Diputación y el Ayuntamiento, puede verse en el Centro de Servicios Sociales Huerta Rita e incluye a las corianas Clara Grima y Aída Platero.",
-   "caption": "Visitantes en la exposición itinerante «Semillas de Igualdad».",
-   "foto": "semillas-igualdad-exposicion-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río inauguró el lunes 23 de noviembre la exposición itinerante «Semillas de Igualdad».",
-    "La muestra tiene ocho paneles y está en el pasillo del Centro de Servicios Sociales Huerta Rita.",
-    "La promueve UGT, con la colaboración de la Diputación de Sevilla y del Ayuntamiento.",
-    "Entre las mujeres que recoge están las corianas Clara Grima y Aída Platero."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río inauguró el lunes 23 de noviembre la exposición itinerante «Semillas de Igualdad», una muestra de ocho paneles sobre mujeres que han contribuido a transformar la sociedad. Puede visitarse desde ese día en el pasillo del Centro de Servicios Sociales Huerta Rita, según ha publicado el Consistorio en su perfil de Facebook.",
-    "La iniciativa la promueve el sindicato UGT, con la colaboración de la Diputación de Sevilla y del propio Ayuntamiento. Según el Consistorio, el objetivo es visibilizar el papel de mujeres que, en ámbitos distintos, abrieron camino y derribaron barreras.",
-    "Al acto inaugural asistieron el alcalde, Modesto González, y las delegadas municipales Almudena Bizcocho y María José Cantón. Por parte de UGT acudieron Puri Gil, secretaria de Igualdad, Mujer y Diversidad, y Juan Bautista, en representación de la Secretaría General provincial del sindicato.",
-    "## Dos corianas en los paneles",
-    "La muestra pone el foco también en mujeres de Coria del Río. El Ayuntamiento cita a dos: Clara Grima, profesora de Matemáticas Aplicadas de la Universidad de Sevilla, y Aída Platero, investigadora del Instituto de Biomedicina de Sevilla.",
-    "Según el Consistorio, la exposición invita a mirar al pasado, cuando el trabajo de muchas mujeres quedó silenciado; a reconocer los avances del presente, y a reflexionar sobre lo que falta para que las oportunidades sean iguales y no haya desigualdades por razón de género.",
-    "La muestra abre la semana del 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer, para la que el Ayuntamiento ha preparado una campaña y una marcha con el Centro Municipal de Información a la Mujer. En octubre, el Consistorio aprobó por unanimidad su primer Plan de Igualdad municipal.",
-    "<span class='howto'><b>Semillas de Igualdad.</b> Exposición itinerante de ocho paneles. Pasillo del Centro de Servicios Sociales Huerta Rita, Coria del Río, desde el lunes 23 de noviembre. Horario y fecha de clausura: el Ayuntamiento no los ha detallado. <b>Marcha del 25N:</b> miércoles 25 de noviembre, 10.00, desde la Plaza Santa Ángela de la Cruz hasta el Ayuntamiento.</span>"
-   ],
-   "seo": [
-    "semillas-igualdad-exposicion-coria-del-rio-huerta-rita",
-    "«Semillas de Igualdad», exposición en Coria del Río",
-    "La muestra itinerante «Semillas de Igualdad», de UGT, abre en Coria del Río con ocho paneles en Huerta Rita y las corianas Clara Grima y Aída Platero.",
-    [
-     "Semillas de Igualdad",
-     "UGT",
-     "Diputación de Sevilla",
-     "Clara Grima",
-     "Aída Platero",
-     "25N",
-     "Huerta Rita"
-    ]
-   ]
-  },
-  {
-   "id": "psoe-paseo-maritimo-financiacion-mas-sevilla",
-   "sec": "politica",
-   "kicker": "Paseo Marítimo",
-   "iso": "2026-11-23",
-   "hora": "23:03",
-   "src": "PSOE de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/reel/4474672919449180/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El PSOE de Coria sostiene que la reforma del Paseo Marítimo se paga con el Plan Más Sevilla de la Diputación",
-   "sub": "El Ayuntamiento presentó en octubre la obra como una inversión municipal de un millón de euros, la mayor en el paseo desde su creación hace más de 30 años.",
-   "caption": "Fotograma del vídeo del PSOE de Coria del Río sobre la financiación del paseo marítimo.",
-   "foto": "psoe-paseo-maritimo-video-of.jpg",
-   "fotocredito": "Facebook del PSOE de Coria del Río",
-   "claves": [
-    "El PSOE de Coria del Río afirma que la reforma del Paseo Marítimo se financia con el Plan Más Sevilla de la Diputación de Sevilla.",
-    "El Ayuntamiento anunció el 9 de octubre la obra como una inversión municipal de un millón de euros.",
-    "Las obras renuevan más de 7.000 metros cuadrados en tres tramos, con un plazo previsto de seis meses."
-   ],
-   "body": [
-    "El PSOE de Coria del Río sostiene que la renovación del Paseo Marítimo se financia con el Plan Más Sevilla de la Diputación de Sevilla y no con dinero municipal, como defiende el Ayuntamiento. Lo afirma su portavoz, David Díaz, en un vídeo que el partido publicó el lunes 23 de noviembre en su perfil de Facebook.",
-    "«El Ayuntamiento está diciendo que este dinero sale de las arcas municipales y no es así», asegura Díaz en la grabación. «Esto viene de una financiación de la Diputación de Sevilla a través del plan Más Sevilla», añade.",
-    "En el mismo vídeo, el portavoz socialista recuerda que el paseo lo impulsaron gobiernos socialistas y sostiene que en la última década se ha deteriorado «sin que haya recibido nunca la gestión y la atención necesaria». El partido acompaña la grabación con un mensaje en el que acusa al alcalde, Modesto González (Andalucía por Sí), de intentar «ponerse medallas» con la obra.",
-    "Díaz afirma que su partido defenderá las inversiones que mejoren el municipio, pero reclama que los vecinos sepan de dónde sale el dinero de cada actuación.",
-    "## La versión del Ayuntamiento",
-    "El Ayuntamiento anunció el 9 de octubre el inicio de los trabajos con una <a href='https://www.ayto-coriadelrio.es/es/actualidad/noticias/Comienzan-las-obras-de-renovacion-integral-del-Paseo-Maritimo-de-Coria-del-Rio/' target='_blank' rel='noopener'>nota</a> en la que habla de una «inversión municipal de un millón de euros», la mayor actuación en el paseo desde su creación, hace más de 30 años. Según esa nota, la obra afecta a más de 7.000 metros cuadrados y tiene un plazo de ejecución de seis meses.",
-    "El Consistorio explicó entonces que el paseo pertenece al Dominio Público Marítimo-Terrestre y que, tras años de reclamaciones ante el Ministerio competente, obtuvo autorización para ejecutar la obra directamente y asumió su financiación. «No podemos dejar que nuestro paseo se siga deteriorando», dijo el alcalde al anunciar el proyecto.",
-    "Ninguna de las dos partes ha publicado el documento que acredite el origen de los fondos. La Diputación sí ha concedido este mes a Coria, dentro de otra línea del mismo plan, Más Sevilla Turístico, 500.000 euros para infraestructuras de turismo activo en la dehesa La Atalaya, según el Boletín Oficial de la Provincia.",
-    "## Tres tramos",
-    "Las obras se dividen en tres tramos: del restaurante Esturión al cruce de la calle Batán con la avenida de Andalucía; de la calle Batán al embarcadero, y del embarcadero a la desembocadura del arroyo Riopudio. Incluyen nueva solería, una barandilla de acero inoxidable en lugar de la balaustrada, bancos nuevos, mejoras en la evacuación de las aguas pluviales y arquetas para el alumbrado de la Feria.",
-    "<span class='howto'><b>Obra del Paseo Marítimo.</b> Inicio: 9 de octubre de 2026, según el Ayuntamiento. Plazo de ejecución previsto: seis meses. Superficie: más de 7.000 metros cuadrados. Importe anunciado: un millón de euros.</span>"
-   ],
-   "seo": [
-    "psoe-paseo-maritimo-coria-plan-mas-sevilla-financiacion",
-    "Paseo Marítimo de Coria: el PSOE señala al Plan Más Sevilla",
-    "El PSOE de Coria del Río afirma que el Plan Más Sevilla paga la obra del Paseo Marítimo; el Ayuntamiento la presentó como inversión municipal de un millón.",
-    [
-     "Paseo Marítimo",
-     "PSOE",
-     "David Díaz",
-     "Plan Más Sevilla",
-     "Diputación de Sevilla",
-     "Modesto González",
-     "Andalucía por Sí"
-    ]
-   ]
-  },
-  {
-   "id": "soledad-entrega-jarrillo-soleaero-fernando-rasero",
-   "sec": "hermandades",
-   "kicker": "Jarrillo Soleaero",
-   "iso": "2026-11-23",
-   "hora": "23:03",
-   "src": "Hermandad de la Soledad (Facebook)",
-   "fuente_url": "https://www.facebook.com/1568403328657029/posts/1576234994540529",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Soledad de Coria entrega el V Jarrillo Soleaero a Fernando Rasero, vestidor de la Virgen",
-   "sub": "La hermandad reconoce su trabajo en el taller de bordados y su labor como vestidor de Nuestra Señora de la Soledad Coronada.",
-   "caption": "Entrega del V Jarrillo Soleaero en la capilla de la Hermandad de la Soledad.",
-   "foto": "soledad-jarrillo-soleaero-entrega-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Soledad",
-   "claves": [
-    "La Hermandad de la Soledad de Coria del Río entregó el sábado 21 de noviembre el V Jarrillo Soleaero a Fernando Rasero Pérez.",
-    "La hermandad destaca su entrega al taller de bordados y su labor como vestidor de la Virgen de la Soledad.",
-    "El acto se celebró en la capilla de la hermandad."
-   ],
-   "body": [
-    "La Hermandad de la Soledad de Coria del Río entregó el sábado 21 de noviembre el V Jarrillo Soleaero a su hermano Fernando Rasero Pérez, en un acto celebrado en la capilla de la hermandad. Así lo ha contado la corporación en su perfil de Facebook, donde ha publicado imágenes de la entrega.",
-    "El Jarrillo Soleaero es la distinción con la que la hermandad reconoce a hermanos que, según su descripción, han hecho de su vida un ejemplo de fe y de entrega a sus titulares. Esta es su quinta edición. La concesión la acordó la Junta de Gobierno en cabildo de oficiales, como anunció la hermandad la semana pasada.",
-    "En su mensaje, la Soledad detalla ahora la trayectoria del distinguido: su entrega al taller de bordados de la hermandad y su labor como vestidor de Nuestra Señora de la Soledad Coronada. La corporación destaca también que ha transmitido a su familia la devoción a la Soledad.",
-    "La hermandad presenta el reconocimiento como una muestra de gratitud por «tantos años de entrega y fidelidad» y traslada a Rasero su enhorabuena.",
-    "## Semanas de actividad",
-    "La entrega cierra unas semanas de actividad para la hermandad del Barrio de la Soledad. A mediados de noviembre, su Diputación de Caridad colaboró en la Gran Recogida del Banco de Alimentos y donó mantas y ropa de abrigo a La Brigada Nocturna. La corporación ha recuperado además un antiguo cáliz de plata, que volvió a usar el 15 de noviembre en la Función Principal al Santísimo Cristo Yacente.",
-    "<span class='howto'><b>Hermandad de la Soledad.</b> Capilla de Nuestra Señora de la Soledad, Barrio de la Soledad, Coria del Río. La hermandad informa de sus actos en su perfil de Facebook.</span>"
-   ],
-   "seo": [
-    "jarrillo-soleaero-fernando-rasero-hermandad-soledad-coria",
-    "V Jarrillo Soleaero para Fernando Rasero en Coria",
-    "La Hermandad de la Soledad de Coria del Río entregó el sábado el V Jarrillo Soleaero a Fernando Rasero Pérez por su labor en bordados y como vestidor.",
-    [
-     "Hermandad de la Soledad",
-     "Jarrillo Soleaero",
-     "Fernando Rasero Pérez",
-     "Virgen de la Soledad",
-     "bordados"
-    ]
-   ]
-  },
-  {
-   "id": "cb-coria-cantera-cierre-primera-fase",
-   "sec": "deportes",
-   "kicker": "Baloncesto base",
-   "iso": "2026-11-23",
-   "hora": "23:03",
-   "src": "Club Baloncesto Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/1805624228234571/posts/1815208330609494",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El infantil masculino del CB Coria cierra la primera fase con cinco victorias en cinco partidos",
-   "sub": "El mini femenino XL también termina invicto, con cuatro de cuatro, y el infantil femenino gana a Estepa y es segundo de su grupo.",
-   "caption": "Jugadores del equipo infantil del Club Baloncesto Coria.",
-   "foto": "cb-coria-infantil-equipo-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "claves": [
-    "El infantil masculino XL del Club Baloncesto Coria cierra la primera fase con cinco victorias en cinco partidos.",
-    "El mini femenino XL termina también invicto, con cuatro victorias.",
-    "El infantil femenino ganó a Estepa y es segundo de su grupo."
-   ],
-   "body": [
-    "El equipo infantil masculino XL del Club Baloncesto Coria, de Coria del Río, ha cerrado la primera fase de su competición con cinco victorias en cinco partidos, según ha publicado el club en su perfil de Facebook este lunes 23 de noviembre. No es el único equipo de la cantera que termina la fase sin perder.",
-    "El mini femenino XL acaba también invicto, con cuatro victorias en cuatro partidos, y el club anima a sus jugadoras a «seguir trabajando». El infantil femenino, por su parte, ganó su partido del fin de semana ante Estepa y es segundo de su grupo al terminar la primera vuelta. El club no ha publicado los marcadores.",
-    "Hace una semana, la entidad ya había destacado que su infantil masculino cerraba la primera vuelta líder y sin derrotas. Entre los mayores, el N1 masculino ganó 91-45 al Huelva La Luz el 15 de noviembre y es segundo de su grupo.",
-    "El sénior masculino tenía programado para este lunes 23, a las 20.30, el partido ante el Club Baloncesto Los Palacios en el pabellón municipal de Coria.",
-    "## El Coria CF, a Montalbán",
-    "En fútbol, el Coria CF, que el domingo 22 empató 0-0 con La Palma CF en el Estadio Guadalquivir en un duelo de la parte alta de la tabla, visitará Montalbán en la próxima jornada, según ha anunciado el club. La entidad ha publicado también en sus redes los resultados de su cantera del fin de semana del 20 al 22 de noviembre.",
-    "<span class='howto'><b>Próximo partido del Coria CF.</b> Visita a Montalbán en la próxima jornada de la División de Honor Sénior. El club no ha anunciado todavía el día ni la hora.</span>"
-   ],
-   "seo": [
-    "cb-coria-cantera-infantil-mini-invictos-primera-fase",
-    "CB Coria: infantil y mini, invictos en la primera fase",
-    "El infantil masculino XL del Club Baloncesto Coria cierra la primera fase con 5 de 5 y el mini femenino XL acaba invicto; el Coria CF visitará Montalbán.",
-    [
-     "Club Baloncesto Coria",
-     "baloncesto base",
-     "infantil masculino",
-     "mini femenino",
-     "Coria CF",
-     "Montalbán"
-    ]
-   ]
-  },
-  {
-   "id": "coria-generales-secciones-2016-2023",
-   "sec": "politica",
-   "kicker": "Elecciones generales",
-   "iso": "2026-11-23",
-   "hora": "07:40",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El PSOE ganó en Coria del Río las cuatro últimas generales y el PP fue primero en cinco secciones en 2023",
-   "sub": "La participación cayó al 63,4 % en 2023, la más baja de las cuatro citas, según los resultados por mesa del Ministerio del Interior",
-   "caption": "Voto válido del PSOE, el PP y Vox en Coria del Río en las generales de 2016, abril de 2019, noviembre de 2019 y 2023. El PSOE fue primero en las cuatro.",
-   "foto": "coria-generales-secciones-2016-2023-gfx3.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "El PSOE fue el partido más votado en Coria del Río en las generales de 2016, abril de 2019, noviembre de 2019 y 2023, siempre por encima del 39 % del voto válido.",
-    "En 2023 el PP fue primero en cinco de las 18 secciones censales de Coria; en las dos elecciones de 2019 no ganó ninguna.",
-    "La participación en Coria fue del 63,4 % en 2023, frente al 70,3 % de abril de 2019.",
-    "Los datos salen de los resultados por mesa del Ministerio del Interior y no incluyen el voto de los residentes en el extranjero."
-   ],
-   "body": [
-    "El PSOE fue el partido más votado en Coria del Río en las cuatro elecciones generales celebradas entre 2016 y 2023, siempre con más del 39 % del voto válido. En julio de 2023 el PP fue primero en cinco de las 18 secciones censales del municipio, según los resultados por mesa del Ministerio del Interior analizados por El Coriano.",
-    "El análisis llega a seis días de las generales del domingo 29 de noviembre. Una sección censal agrupa a los electores de unas calles concretas, que votan en una o varias mesas. Coria tuvo 18 secciones en las cuatro elecciones.",
-    "## El voto en el conjunto de Coria",
-    "En 2016 el PSOE logró el 40,8 % en Coria, por delante del PP (22,0 %), la candidatura de Podemos e IU (20,2 %) y Ciudadanos (13,5 %). En abril de 2019 subió al 42,3 %, con Ciudadanos (15,2 %) como segunda fuerza. En noviembre de 2019 obtuvo el 39,9 % y Vox quedó segundo con el 19,2 %.",
-    "En 2023 el PSOE sumó el 41,6 %. El PP subió al 26,4 %, desde el 12,3 % de noviembre de 2019. Vox logró el 15,8 % y Sumar, el 13,0 %. Ciudadanos no se presentó.",
-    "Andalucía por Sí (AxSí), el partido del alcalde, Modesto González Márquez, solo concurrió a las generales en las dos elecciones de 2019. En abril obtuvo en Coria 242 votos, el 1,5 % del voto válido, y en noviembre, 453 votos, el 3,0 %. En las dos fue la sexta candidatura más votada del municipio. No se presentó en 2016 ni en 2023.",
-    "## El mapa por secciones",
-    "El PSOE ganó en 15 secciones en 2016, en las 18 en abril de 2019, en 17 en noviembre de 2019 y en 13 en 2023. El PP fue primero en dos secciones en 2016 y en cinco en 2023. Ciudadanos ganó una en 2016 y Vox, una en noviembre de 2019.",
-    "Las cinco secciones donde ganó el PP en 2023 lo hicieron por márgenes estrechos. Su mejor resultado, el 39,4 %, fue en la sección de la avenida de Andalucía y las calles Batán y Jesús y María, donde el PSOE obtuvo el 35,5 %. También fue primero en la de la Barriada de Fátima (38,0 %) y en la de las calles Canalejas, Caura y Colón (38,4 %).",
-    "El mejor dato del PSOE en 2023, el 53,6 %, se dio en la sección de las calles Antonio Gutiérrez, Francisco Gutiérrez y Martinete. Vox alcanzó su máximo, el 22,0 %, en la de la Gran Avenida y las calles Esclusa e Isleta.",
-    "## Menos participación",
-    "En 2023 votaron 15.156 de los 23.905 electores residentes en Coria, el 63,4 %. Fue la participación más baja de las cuatro generales: el 64,2 % en 2016, el 70,3 % en abril de 2019 y el 65,6 % en noviembre de 2019. Por secciones, osciló entre el 71,9 % de la de la avenida de Andalucía y el 56,1 % de la de la calle Antonio Gutiérrez.",
-    "<span class='howto'>Datos: resultados por mesa de las generales de junio de 2016, abril de 2019, noviembre de 2019 y julio de 2023 (Ministerio del Interior, Infoelectoral). Las calles de cada sección salen del callejero del censo electoral del INE de julio de 2023. Porcentajes sobre voto válido; participación sobre el censo de residentes en España, sin el voto desde el extranjero. Los límites de algunas secciones cambian entre elecciones. Los colegios abren el domingo 29 de noviembre de 9.00 a 20.00.</span>"
-   ],
-   "seo": [
-    "voto-secciones-coria-del-rio-generales",
-    "Voto por secciones en Coria del Río: generales 2016-2023",
-    "El PSOE ganó en Coria del Río las generales de 2016 a 2023 y el PP fue primero en cinco de sus 18 secciones censales en 2023, según Interior.",
-    [
-     "elecciones generales",
-     "secciones censales",
-     "participación electoral",
-     "PSOE",
-     "PP",
-     "Vox",
-     "Ministerio del Interior"
-    ]
-   ]
-  },
-  {
-   "id": "accidentes-trafico-coria-2025-dgt",
-   "sec": "sucesos",
-   "kicker": "Seguridad vial",
-   "iso": "2026-11-23",
-   "hora": "07:40",
-   "src": "DGT",
-   "fuente_url": "https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Ficheros-de-microdatos-de-accidentes-con-victimas-2025/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río registra 49 accidentes con víctimas en 2025, el máximo desde 2016, por los siniestros urbanos",
-   "sub": "La DGT anota 31 accidentes en las calles de Coria, cuando hasta 2023 contaba entre cero y cuatro al año; en carretera hubo 18",
-   "caption": "Accidentes de tráfico con víctimas en Coria del Río entre 2016 y 2025, separados por vías urbanas e interurbanas, según la DGT.",
-   "foto": "accidentes-trafico-coria-2025-dgt-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "Coria del Río registró 49 accidentes de tráfico con víctimas en 2025, frente a 33 en 2024 y 22 en 2016.",
-    "31 de los 49 accidentes de 2025 fueron en vías urbanas; entre 2016 y 2023 la DGT anotaba entre cero y cuatro al año en el casco urbano.",
-    "Los accidentes de 2025 dejaron 65 víctimas, ninguna mortal, y tres heridos hospitalizados.",
-    "La A-8058 fue la carretera con más accidentes con víctimas en el término de Coria en 2025, con 10."
-   ],
-   "body": [
-    "Coria del Río registró 49 accidentes de tráfico con víctimas en 2025, la cifra más alta desde 2016, según los microdatos de la Dirección General de Tráfico (DGT) publicados en octubre de 2026. Fueron 33 en 2024. La subida se concentra en las calles del municipio: 31 de los 49 accidentes ocurrieron en vías urbanas.",
-    "Entre 2016 y 2023, la estadística de la DGT anotaba en Coria entre cero y cuatro accidentes urbanos con víctimas al año. En 2024 recogió 19 y en 2025, 31. Los accidentes urbanos llegan a la estadística a través de los partes que la Policía Local envía a la DGT, y con estos datos no se puede saber si antes de 2024 hubo menos siniestros en las calles o si se comunicaron menos.",
-    "## En carretera, cifras estables",
-    "En las vías interurbanas del término hubo 18 accidentes con víctimas en 2025, cuatro más que en 2024. La serie se ha movido entre siete (2022) y 21 (2016) en la última década. La A-8058 sumó 10 accidentes en 2025, la SE-3206, cinco, y la A-8051, tres.",
-    "Los 49 accidentes de 2025 dejaron 65 víctimas: ningún fallecido, tres heridos que necesitaron hospitalización y 62 heridos leves. En 2024 hubo 42 víctimas y un fallecido, en un atropello en una vía urbana en enero. Entre 2016 y 2025, la estadística recoge tres muertes por accidentes de tráfico en el término de Coria.",
-    "## Atropellos, el tipo más frecuente",
-    "El tipo de accidente más repetido en Coria en 2025 fue el atropello a personas, con 11 casos, seguido de las colisiones fronto-laterales (10) y laterales (siete).",
-    "En los municipios vecinos, Camas pasó de 69 accidentes con víctimas en 2024 a 94 en 2025, y San Juan de Aznalfarache, de 19 a 28. En el conjunto de la provincia de Sevilla la subida fue del 4,2 %, hasta 4.946 accidentes.",
-    "La estadística solo incluye los accidentes con al menos un herido o fallecido, no los que causan solo daños materiales. Los fallecidos se cuentan hasta 30 días después del accidente. Cada siniestro se asigna al municipio donde ocurre, no al domicilio de los implicados.",
-    "<span class='howto'>Datos: microdatos de accidentes con víctimas de la DGT, años 2016 a 2025 (el de 2025 se publicó el 20 de octubre de 2026). Accidente urbano o interurbano según la vía. La DGT publica cada otoño los datos del año anterior: los de 2026 saldrán previsiblemente en el otoño de 2027.</span>"
-   ],
-   "seo": [
-    "accidentes-trafico-coria-del-rio-2025-dgt",
-    "Accidentes de tráfico en Coria del Río: 49 en 2025",
-    "Coria del Río registró 49 accidentes de tráfico con víctimas en 2025, el máximo desde 2016, con 31 en vías urbanas, según los microdatos de la DGT.",
-    [
-     "accidentes de tráfico",
-     "DGT",
-     "seguridad vial",
-     "A-8058",
-     "atropellos",
-     "Policía Local de Coria del Río"
-    ]
-   ]
-  },
-  {
-   "id": "sociedades-creadas-coria-2026-borme",
-   "sec": "economia",
-   "kicker": "Empresas",
-   "iso": "2026-11-23",
-   "hora": "07:40",
-   "src": "BORME",
-   "fuente_url": "https://www.boe.es/diario_borme/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río suma 62 sociedades nuevas en 2026, un 37,8 % más que el año pasado",
-   "sub": "El BORME publicó hasta el 20 de noviembre 17 constituciones más que en el mismo periodo de 2025; la provincia de Sevilla crece un 10,8 %",
-   "caption": "Sociedades mercantiles constituidas por cada 10.000 habitantes en Coria del Río, Camas, San Juan de Aznalfarache y la provincia de Sevilla en 2026.",
-   "foto": "sociedades-creadas-coria-2026-borme-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "El BORME publicó entre el 1 de enero y el 20 de noviembre de 2026 la constitución de 62 sociedades con domicilio en Coria del Río, frente a 45 en el mismo periodo de 2025.",
-    "Coria registra 19,8 sociedades nuevas por cada 10.000 habitantes, por debajo de la media de la provincia de Sevilla, de 23,6.",
-    "En la provincia se constituyeron 4.669 sociedades, un 10,8 % más que en 2025.",
-    "48 de las 62 sociedades de Coria se crearon con 3.000 euros de capital o menos."
-   ],
-   "body": [
-    "El Boletín Oficial del Registro Mercantil (BORME) publicó entre el 1 de enero y el 20 de noviembre de 2026 la constitución de 62 sociedades con domicilio social en Coria del Río, un 37,8 % más que las 45 del mismo periodo de 2025, según el recuento de El Coriano.",
-    "El crecimiento de Coria supera al de la provincia de Sevilla, donde se constituyeron 4.669 sociedades, un 10,8 % más que las 4.215 del año anterior. Coria es el municipio número 14 de la provincia por número de sociedades nuevas.",
-    "## Por debajo de la media en relación con la población",
-    "Pese a la subida, Coria sigue por debajo de la media provincial si se tiene en cuenta su población. Con el padrón del INE a 1 de enero de 2025, suma 19,8 sociedades nuevas por cada 10.000 habitantes, frente a 23,6 en el conjunto de la provincia.",
-    "Entre los municipios vecinos, Camas pasó de 56 a 75 sociedades nuevas y alcanza 25,8 por cada 10.000 habitantes. San Juan de Aznalfarache bajó de 28 a 26, con 11,1 por cada 10.000.",
-    "## Empresas pequeñas",
-    "La mayoría de las sociedades de Coria nace con poco capital. De las 62, 48 declararon 3.000 euros o menos. Solo dos superaron los 60.000 euros, y la mayor se constituyó con 141.000. Desde la Ley 18/2022, de creación y crecimiento de empresas, una sociedad limitada puede constituirse con un euro, pero ninguna de las de Coria declaró menos de 3.000.",
-    "La construcción y la actividad inmobiliaria aparecen en el objeto social de 15 de las nuevas sociedades, y la hostelería, en ocho. Muchas empresas declaran varias actividades a la vez, por lo que estas cifras no suman el total.",
-    "El recuento no mide toda la actividad emprendedora: no incluye a los trabajadores autónomos, que no se inscriben en el Registro Mercantil, ni descuenta las sociedades que se disuelven. El domicilio social es el que figura en la escritura de constitución y no siempre coincide con el lugar donde la empresa trabaja.",
-    "<span class='howto'>Datos: anuncios de constitución publicados en la sección primera del BORME (Registro Mercantil de Sevilla) del 1 de enero al 20 de noviembre de 2025 y de 2026, contados por el municipio del domicilio social. Población: padrón continuo del INE a 1 de enero de 2025. El Coriano actualizará el recuento con el año completo en enero.</span>"
-   ],
-   "seo": [
-    "sociedades-creadas-coria-del-rio-2026",
-    "Sociedades creadas en Coria del Río en 2026: 62",
-    "El BORME publicó hasta el 20 de noviembre 62 sociedades nuevas con domicilio en Coria del Río, un 37,8 % más que en 2025; la provincia creció un 10,8 %.",
-    [
-     "creación de empresas",
-     "BORME",
-     "Registro Mercantil de Sevilla",
-     "sociedades limitadas",
-     "emprendimiento",
-     "Camas"
-    ]
-   ]
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
