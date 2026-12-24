@@ -310,7 +310,8 @@ window.EP = {
      "Formación Profesional"
     ]
    ],
-   "hora": "23:18"
+   "hora": "23:18",
+   "encuadre": "contain"
   },
   {
    "id": "se-40-expropiaciones-enlace-a-8058-coria-informacion-publica",
@@ -410,7 +411,8 @@ window.EP = {
      "autobuses metropolitanos",
      "pista de hielo"
     ]
-   ]
+   ],
+   "encuadre": "contain"
   },
   {
    "id": "inserta2-octava-convocatoria-cursos-28-diciembre-19-enero-2027",
@@ -458,7 +460,8 @@ window.EP = {
      "catering",
      "Fondo Social Europeo Plus"
     ]
-   ]
+   ],
+   "encuadre": "contain"
   },
   {
    "id": "estrella-secretaria-enero-2027-loteria-nino-47323",
