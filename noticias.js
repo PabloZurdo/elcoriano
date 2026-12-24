@@ -6,6 +6,13 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "Del 25 dic al 25 ene",
+   "que": "Solicitudes de la Beca 6000 y la Beca Adriano para Bachillerato, FP y otras enseñanzas",
+   "donde": "Secretaría Virtual de la Consejería de Educación",
+   "noticia": "beca-6000-adriano-2026-2027-plazo-25-enero-coria",
+   "hasta": "2027-01-25"
+  },
+  {
    "cuando": "Del 28 dic al 19 ene",
    "que": "Solicitudes para los cursos de la 8.ª convocatoria de Inserta2",
    "donde": "Información: Centro Tecnológico (954 77 92 22 y 660 74 17 66)",
@@ -86,7 +93,7 @@ window.EP = {
    "cuando": "26 a 28 dic",
    "que": "Primer Torneo de Navidad de minibasket del CB Coria (U12 masculino)",
    "donde": "Coria del Río",
-   "noticia": "cb-coria-torneo-navidad-mini-el-palo-malaga",
+   "noticia": "cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto",
    "hasta": "2026-12-28"
   },
   {
@@ -210,6 +217,101 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "coria-1928-foto-aerea-mittelholzer-turismo-navidad",
+   "sec": "rio",
+   "kicker": "Memoria del río",
+   "iso": "2026-12-24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Turismo Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1618221897018950&set=a.454625646711920",
+   "title": "Una foto aérea de 1928 muestra cómo era Coria del Río y su ribera hace casi un siglo",
+   "sub": "Turismo felicita la Navidad con una imagen del aviador suizo Walter Mittelholzer que se conserva en Zúrich",
+   "caption": "Coria del Río y el Guadalquivir desde el aire, en mayo de 1928.",
+   "foto": "coria-1928-mittelholzer-guadalquivir.jpg",
+   "fotocredito": "Walter Mittelholzer / ETH-Bibliothek Zürich, dominio público",
+   "claves": [
+    "La Delegación de Turismo de Coria del Río ha difundido una fotografía aérea del municipio tomada en mayo de 1928.",
+    "La hizo el aviador suizo Walter Mittelholzer desde unos 400 metros de altura.",
+    "El negativo se conserva en la biblioteca de la Escuela Politécnica Federal de Zúrich, que guarda otra vista de Coria del mismo vuelo."
+   ],
+   "body": [
+    "La Delegación de Turismo del Ayuntamiento de Coria del Río ha felicitado la Navidad este jueves, 24 de diciembre de 2026, con una fotografía aérea del pueblo y del Guadalquivir tomada en mayo de 1928. La imagen es del aviador suizo Walter Mittelholzer y se conserva en Zúrich, en la biblioteca de la Escuela Politécnica Federal (ETH).",
+    "Turismo la ha publicado en su perfil de Facebook para recordar «a quienes hicieron del río su lugar de trabajo y de encuentro». El alcalde, Modesto González, ha compartido la felicitación en el suyo.",
+    "## Qué se ve en la imagen",
+    "La foto está hecha desde unos 400 metros de altura, según la ficha del archivo. En primer término quedan las casas bajas y las calles que bajan hacia el río. Entre el caserío y el agua hay terrenos sin edificar y una hilera de árboles que sigue la orilla.",
+    "Por el Guadalquivir navega un barco de carga, y junto a la ribera hay varias embarcaciones pequeñas. En la otra margen se ven parcelas de cultivo y unas pocas construcciones.",
+    "El archivo guarda una segunda vista de Coria del mismo viaje, tomada desde otro ángulo y con el barco más cerca. Las dos se pueden consultar y descargar gratis, porque están en dominio público.",
+    "## Un piloto con cámara",
+    "Mittelholzer sobrevoló España del 7 al 12 de mayo de 1928. De ese recorrido se conservan 157 imágenes, entre ellas varias de Sevilla, del aeródromo de Tablada y de las islas del Guadalquivir. La de Coria apareció en 1930 en su libro «Mittelmeerflug» («Vuelo por el Mediterráneo»).",
+    "Nacido en San Galo en 1894, fue uno de los fundadores de la aviación comercial suiza y llegó a dirigir Swissair. Se hizo famoso en 1927, cuando terminó un vuelo de norte a sur de África en hidroavión. Murió en 1937 en un accidente de escalada en Austria.",
+    "Quien quiera seguir con la historia de la ribera puede visitar <a href='#carpinteria-ribera-exposicion-visitas-colegios-vicente-neria'>la exposición sobre la carpintería de ribera</a>, con fotografías antiguas de paisajes, barcos y escenas de trabajo. Acompaña al <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>libro que el Ayuntamiento presentó el 2 de diciembre</a>.",
+    "<span class='howto'><b>Dónde ver las fotos de 1928.</b> Archivo de imágenes de la ETH-Bibliothek de Zúrich y Wikimedia Commons, con las referencias LBS_MH02-05-0014 y LBS_MH02-05-0014-A. Se encuentran buscando «Coria del Rio Mittelholzer».</span>"
+   ],
+   "seo": [
+    "foto-aerea-coria-del-rio-1928-mittelholzer",
+    "Coria del Río en 1928: la foto aérea de Mittelholzer",
+    "Turismo de Coria del Río difunde una foto aérea de mayo de 1928, obra del aviador suizo Walter Mittelholzer, con el pueblo y el Guadalquivir.",
+    [
+     "Walter Mittelholzer",
+     "Coria del Río 1928",
+     "Guadalquivir",
+     "fotografía aérea",
+     "ETH-Bibliothek",
+     "Turismo Coria del Río"
+    ]
+   ],
+   "hora": "23:18"
+  },
+  {
+   "id": "beca-6000-adriano-2026-2027-plazo-25-enero-coria",
+   "sec": "economia",
+   "kicker": "Becas",
+   "iso": "2026-12-24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOJA",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/247/4",
+   "title": "La Junta abre el plazo de la Beca 6000 y la Beca Adriano, que pueden pedir los estudiantes de Coria del Río",
+   "sub": "Las solicitudes se presentan del 25 de diciembre al 25 de enero; las ayudas son de 6.000 y de 1.700 euros por curso",
+   "caption": "Requisitos principales y plazo de la Beca 6000 y la Beca Adriano para el curso 2026/2027.",
+   "foto": "beca-6000-adriano-2026-2027-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos del BOJA",
+   "claves": [
+    "La Beca 6000 y la Beca Adriano del curso 2026/2027 se solicitan del 25 de diciembre de 2026 al 25 de enero de 2027.",
+    "La Beca 6000 es para alumnos de Bachillerato y FP de grado medio de familias con rentas bajas.",
+    "La Beca Adriano, de 1.700 euros, es para quienes cumplen la renta de la beca general pero no llegan a sus requisitos académicos."
+   ],
+   "body": [
+    "Los estudiantes de Coria del Río pueden pedir desde este viernes, 25 de diciembre de 2026, la Beca 6000 y la Beca Adriano de la Junta de Andalucía para el curso 2026/2027. Las dos convocatorias salieron el jueves 24 en el Boletín Oficial de la Junta de Andalucía (BOJA). El plazo es de un mes y termina el lunes 25 de enero de 2027.",
+    "Son ayudas para alumnos de cualquier municipio andaluz que cursen estudios presenciales después de la ESO. No entran la universidad ni la educación de personas adultas.",
+    "## Beca 6000: Bachillerato y grado medio",
+    "La Beca 6000 da hasta 6.000 euros por curso a alumnos de Bachillerato o de ciclos de grado medio de FP. La renta familiar de 2025 no puede pasar de 5.571,50 euros en hogares de tres miembros ni de 7.306,50 en los de cuatro. Toda la familia tiene que estar empadronada en Andalucía.",
+    "Hay que haber participado en la convocatoria de la beca general del Ministerio, y lo que se cobre de ella se descuenta de los 6.000 euros. El alumno no puede trabajar ni estar inscrito como demandante de empleo.",
+    "El dinero llega en un solo pago, al terminar el curso, y solo si se aprueban todas las asignaturas en la evaluación final ordinaria. Se pierde si en un mes se falta al 15 % de las clases sin justificar. La Junta reserva 24 millones de euros.",
+    "## Beca Adriano: para quien se quedó sin la general",
+    "La Beca Adriano son 1.700 euros. Está pensada para alumnos que cumplen los requisitos económicos de la beca general, pero no los de nota o asignaturas aprobadas. El límite de renta es más alto: 17.685 euros para tres miembros y 22.107 para cuatro.",
+    "Cubre Bachillerato, segundo de grado medio, grado superior y enseñanzas artísticas y deportivas. En la práctica, la convocatoria deja fuera a los alumnos de primer curso. En los estudios por asignaturas, la pueden pedir quienes el año pasado aprobaron todas menos dos. El presupuesto es de 750.000 euros para toda Andalucía.",
+    "La Junta tiene tres meses para resolver cada solicitud. En las dos becas se comprueba también el patrimonio de la familia.",
+    "Para personas sin empleo, el Ayuntamiento abre el lunes 28 <a href='#inserta2-octava-convocatoria-cursos-28-diciembre-19-enero-2027'>la inscripción en seis cursos de Inserta2</a>.",
+    "<span class='howto'><b>Cómo pedirlas.</b> Plazo: del 25 de diciembre de 2026 al 25 de enero de 2027. Dónde: Secretaría Virtual de los centros educativos (juntadeandalucia.es/educacion/secretariavirtual). Hay que rellenar el formulario, firmarlo y enviarlo; los menores de 18 años necesitan la firma de su tutor legal. Conviene guardar el resguardo, que acredita la presentación. Convocatorias: BOJA n.º 247, de 24 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "beca-6000-beca-adriano-2026-2027-plazo-coria",
+    "Beca 6000 y Beca Adriano 2026/2027: plazo y requisitos",
+    "La Beca 6000 y la Beca Adriano se piden del 25 de diciembre al 25 de enero de 2027: cuantías, renta máxima y requisitos para alumnos de Coria.",
+    [
+     "Beca 6000",
+     "Beca Adriano",
+     "Junta de Andalucía",
+     "BOJA",
+     "Bachillerato",
+     "Formación Profesional"
+    ]
+   ],
+   "hora": "23:18"
+  },
   {
    "id": "se-40-expropiaciones-enlace-a-8058-coria-informacion-publica",
    "sec": "coria",
@@ -412,42 +514,43 @@ window.EP = {
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
    "src": "CB Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/photo/?fbid=1855058946624432&set=pcb.1855059033291090",
-   "title": "Academia 675 y Granada Baloncesto se suman al Torneo de Navidad mini del CB Coria, que empieza el sábado",
-   "sub": "Ya son cuatro los equipos confirmados de los seis que jugarán del 26 al 28 de diciembre; faltan dos por anunciar",
-   "caption": "Cartel del CB Coria con uno de los equipos que se incorporan a su Torneo de Navidad mini.",
-   "foto": "cb-coria-torneo-navidad-mini-academia-675-cartel-of.jpg",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1855898393207154&set=pcb.1855898499873810",
+   "title": "El CB Alcalá completa los seis equipos del Torneo de Navidad mini del CB Coria, que empieza el sábado",
+   "sub": "El anfitrión jugará del 26 al 28 de diciembre con El Palo, Puerto Real, Academia 675, Granada Baloncesto y el club alcalareño",
+   "caption": "El equipo U12 del CB Coria, anfitrión del Primer Torneo de Navidad Mini, con sus entrenadores.",
+   "foto": "cb-coria-u12-torneo-navidad-2026-of.jpg",
    "fotocredito": "Facebook del CB Coria",
-   "encuadre": "contain",
    "claves": [
-    "Academia 675 y Granada Baloncesto jugarán el Primer Torneo de Navidad Mini del Club Baloncesto Coria.",
+    "El CB Alcalá es el último equipo confirmado en el Primer Torneo de Navidad Mini del Club Baloncesto Coria.",
     "El torneo es para equipos U12 y se celebra los días 26, 27 y 28 de diciembre de 2026 en Coria del Río.",
-    "El Palo, de Málaga, y Puerto Real, de Cádiz, ya estaban confirmados."
+    "Juegan también CB Coria, El Palo, Puerto Real, Academia 675 y Granada Baloncesto."
    ],
    "body": [
-    "Academia 675 y Granada Baloncesto jugarán el Primer Torneo de Navidad Mini del Club Baloncesto Coria, que se celebra en Coria del Río del sábado 26 al lunes 28 de diciembre de 2026. El club coriano anunció a los dos equipos el miércoles 23 en su perfil de Facebook.",
-    "Con ellos son cuatro los participantes confirmados de un torneo de seis, para jugadores menores de 12 años (U12). Los dos primeros fueron <a href='#cb-coria-torneo-navidad-mini-el-palo-malaga'>El Palo, de Málaga</a>, y <a href='#cb-coria-torneo-navidad-mini-puerto-real-segundo-equipo'>Puerto Real, de Cádiz</a>.",
-    "## Los dos nuevos equipos",
-    "Academia 675 participa con el equipo que denomina «Academia 675 Negro». Lo entrenan José Sánchez Senderos y Bernardo Rodríguez. Al frente del conjunto granadino, que el anuncio presenta con las siglas G+B, están Carmen Servillera y Claudia Cañadas.",
-    "El CB Coria tiene que dar a conocer todavía los otros dos equipos, los horarios y la pista de los partidos.",
+    "El Club Baloncesto Alcalá completa la lista de seis equipos del Primer Torneo de Navidad Mini del Club Baloncesto Coria, que se celebra en Coria del Río del sábado 26 al lunes 28 de diciembre de 2026. El club coriano lo ha anunciado este jueves, 24 de diciembre, en su perfil de Facebook.",
+    "El sexto participante es el propio CB Coria. Los otros cuatro ya se conocían: <a href='#cb-coria-torneo-navidad-mini-el-palo-malaga'>El Palo, de Málaga</a>; <a href='#cb-coria-torneo-navidad-mini-puerto-real-segundo-equipo'>Puerto Real, de Cádiz</a>, y Academia 675 y Granada Baloncesto, que el club presentó el miércoles 23. El torneo es para jugadores menores de 12 años (U12).",
+    "## Los últimos en llegar",
+    "Al CB Coria lo dirigen Francisco Blanco y Elena Risco, con una plantilla de trece jugadores. El CB Alcalá viene con José Carlos Arriaza Riego y Antonio J. del Castillo González como entrenadores y once jugadores en la lista.",
+    "Academia 675 participa con el equipo que denomina «Academia 675 Negro», que entrenan José Sánchez Senderos y Bernardo Rodríguez. Al frente del conjunto granadino, que el anuncio presenta con las siglas G+B, están Carmen Servillera y Claudia Cañadas. El CB Coria no ha publicado todavía los horarios ni la pista de los partidos.",
     "## Un fin de semana con más deporte",
     "El torneo lo organiza el club con el Ayuntamiento de Coria del Río. La segunda jornada coincide con la San Silvestre Coriana, la carrera de cinco kilómetros que se corre el domingo 27 por el Paseo Fluvial, dentro de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
     "El primer equipo del club, que compite en Tercera FEB, está de vacaciones tras cerrar el año con <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>una victoria por 86-64 ante la ULB de La Línea</a>.",
-    "<span class='howto'><b>Primer Torneo de Navidad Mini del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12. Equipos confirmados: CB El Palo (Málaga), CB Puerto Real (Cádiz), Academia 675 y Granada Baloncesto. Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
+    "<span class='howto'><b>Primer Torneo de Navidad Mini del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12. Equipos: CB Coria, CB Alcalá, CB El Palo (Málaga), CB Puerto Real (Cádiz), Academia 675 y Granada Baloncesto. Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
    ],
    "seo": [
     "cb-coria-torneo-navidad-mini-academia-675-granada",
-    "Torneo de Navidad del CB Coria: cuatro equipos",
-    "Academia 675 y Granada Baloncesto se unen a El Palo y Puerto Real en el Torneo de Navidad mini del CB Coria, del 26 al 28 de diciembre de 2026.",
+    "Torneo de Navidad del CB Coria: los seis equipos",
+    "El CB Alcalá completa los seis equipos del Torneo de Navidad mini del CB Coria, que se juega en Coria del Río del 26 al 28 de diciembre de 2026.",
     [
      "CB Coria",
      "Torneo de Navidad",
      "Academia 675",
      "Granada Baloncesto",
      "minibasket",
-     "baloncesto base"
+     "baloncesto base",
+     "CB Alcalá"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-24T23:18"
   },
   {
    "id": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
