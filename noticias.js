@@ -106,7 +106,7 @@ window.EP = {
   {
    "cuando": "27 dic, 12.00",
    "que": "San Silvestre Coriana (5 km, 3 euros)",
-   "donde": "Kiosco de la Música y Paseo Fluvial",
+   "donde": "Salida del Kiosco de la Música",
    "noticia": "san-silvestre-coriana-27-diciembre-2026-horario-inscripcion",
    "hasta": "2026-12-27"
   },
@@ -295,26 +295,29 @@ window.EP = {
    "src": "Club Atletismo Coria (Facebook)",
    "fuente_url": "https://www.facebook.com/photo/?fbid=1036208236176528&set=a.106555829141778",
    "title": "La San Silvestre Coriana sale el domingo a las 12.00 y el dorsal se puede reservar hasta las 10.00",
-   "sub": "Son cinco kilómetros por el Paseo Fluvial, con inscripción de 3 euros y premios de 50 y 100 euros a los mejores disfraces",
+   "sub": "Son cinco kilómetros por el Paseo Marítimo y las calles del pueblo, con inscripción de 3 euros y premios de 50 y 100 euros a los mejores disfraces",
    "caption": "Cartel de la San Silvestre Coriana del domingo 27 de diciembre de 2026.",
    "foto": "san-silvestre-coriana-2026-cartel-of.jpg",
    "fotocredito": "Facebook del Club Atletismo Coria",
    "encuadre": "contain",
    "claves": [
     "La San Silvestre Coriana se corre el domingo 27 de diciembre de 2026 a las 12.00, con salida en el Kiosco de la Música de Coria del Río.",
-    "El recorrido es de cinco kilómetros, de ida y vuelta por el Paseo Fluvial, y se puede hacer corriendo o andando.",
+    "El recorrido es de cinco kilómetros por el Paseo Marítimo y varias calles del municipio, y se puede hacer corriendo o andando.",
     "La inscripción cuesta 3 euros, que se pagan el mismo día."
    ],
    "body": [
-    "La San Silvestre Coriana se corre este domingo, 27 de diciembre de 2026, a las 12.00 en Coria del Río. Son cinco kilómetros de ida y vuelta por el Paseo Fluvial, con salida en el Kiosco de la Música. La organiza el Club Atletismo Coria, que lo ha recordado esta semana en su perfil de Facebook, con el Ayuntamiento.",
-    "La prueba está abierta a todo el mundo y se puede hacer corriendo o andando. La inscripción cuesta 3 euros y se paga el mismo día. El dorsal se puede reservar por internet con el código QR del cartel y hasta dos horas antes de la salida, es decir, hasta las 10.00. Se recoge en el Kiosco.",
+    "La San Silvestre Coriana se corre este domingo, 27 de diciembre de 2026, a las 12.00 en Coria del Río. Son cinco kilómetros por la ribera y las calles del pueblo, con salida en el Kiosco de la Música. La organiza el Club Atletismo Coria, que lo ha recordado esta semana en su perfil de Facebook, con el Ayuntamiento.",
+    "La prueba está abierta a todo el mundo y se puede hacer corriendo o andando. La inscripción cuesta 3 euros y se paga el mismo día. El dorsal se puede reservar por internet, con el código QR del cartel, o hasta dos horas antes de la salida, es decir, hasta las 10.00. Se recoge en el Kiosco.",
+    "## Por dónde pasa la carrera",
+    "El club publicó el recorrido el 12 de diciembre en su perfil de Instagram. Desde el Kiosco cruza el parque Carlos de Mesa y el descampado del campo de fútbol, y sigue por las calles Caridad, Artesanos, Albañal, Colibrí y Pisuerga hasta la piscina climatizada. Vuelve por Pisuerga, la avenida Blas Infante, Tejares y Caridad, pasa por detrás del campo de fútbol y entra de nuevo en el parque. El tramo final va por La Alianza y la calle Magdalena.",
+    "El cartel de la prueba, anterior a esa publicación, hablaba de cinco kilómetros de ida y vuelta por el Paseo Fluvial.",
     "## Premios para los disfraces",
     "Habrá trofeo para los tres primeros de la categoría masculina y las tres primeras de la femenina. El concurso de disfraces reparte 50 euros al mejor disfraz individual y 100 al mejor de grupo. Para optar al segundo hacen falta al menos cuatro personas con la misma temática.",
     "La Agencia Estatal de Meteorología (Aemet) no espera lluvia el domingo en Coria. La previsión de este viernes da nubes altas, 4 grados de mínima y 19 de máxima.",
     "## Un club con carreras cada semana",
     "El Club Atletismo Coria llega a su prueba tras varias salidas en diciembre. El sábado 19 llevó a cinco corredores a la carrera popular de Palomares del Río, y una de ellas, Carmen, fue primera de su categoría y tercera de la clasificación general, según el club. El domingo 20 participó en la media maratón Sevilla-Los Palacios.",
     "La carrera coincide con la segunda jornada del <a href='#cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto'>torneo de Navidad de minibasket del CB Coria</a>. Ese domingo abre también la <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de hielo del Prado de la Soledad</a>, de 10.00 a 14.00 y de 16.00 a 21.00.",
-    "<span class='howto'><b>San Silvestre Coriana.</b> Domingo 27 de diciembre de 2026, 12.00. Salida y recogida de dorsales: Kiosco de la Música, en el Paseo Marítimo. Distancia: 5 kilómetros. Inscripción: 3 euros, que se pagan ese día. Reserva de dorsal: con el código QR del cartel, hasta las 10.00.</span>"
+    "<span class='howto'><b>San Silvestre Coriana.</b> Domingo 27 de diciembre de 2026, 12.00. Salida y recogida de dorsales: Kiosco de la Música, en el Paseo Marítimo. Distancia: 5 kilómetros. Inscripción: 3 euros, que se pagan ese día. Reserva de dorsal: por internet, con el código QR del cartel, o hasta las 10.00.</span>"
    ],
    "seo": [
     "san-silvestre-coriana-2026-horario-inscripcion",
@@ -329,7 +332,8 @@ window.EP = {
      "Navidad 2026"
     ]
    ],
-   "hora": "08:20"
+   "hora": "08:20",
+   "actualizada": "2026-12-25T08:22"
   },
   {
    "id": "navidad-a-todo-rio-balance-1500-participaciones-30000-euros",
@@ -745,7 +749,7 @@ window.EP = {
     "Al CB Coria lo dirigen Francisco Blanco y Elena Risco, con una plantilla de trece jugadores. El CB Alcalá viene con José Carlos Arriaza Riego y Antonio J. del Castillo González como entrenadores y once jugadores en la lista.",
     "Academia 675 participa con el equipo que denomina «Academia 675 Negro», que entrenan José Sánchez Senderos y Bernardo Rodríguez. Al frente del conjunto granadino, que el anuncio presenta con las siglas G+B, están Carmen Servillera y Claudia Cañadas. El CB Coria no ha publicado todavía los horarios ni la pista de los partidos.",
     "## Un fin de semana con más deporte",
-    "El torneo lo organiza el club con el Ayuntamiento de Coria del Río. La segunda jornada coincide con la San Silvestre Coriana, la carrera de cinco kilómetros que se corre el domingo 27 por el Paseo Fluvial, dentro de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
+    "El torneo lo organiza el club con el Ayuntamiento de Coria del Río. La segunda jornada coincide con la San Silvestre Coriana, la carrera de cinco kilómetros que se corre el domingo 27, dentro de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
     "El primer equipo del club, que compite en Tercera FEB, está de vacaciones tras cerrar el año con <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>una victoria por 86-64 ante la ULB de La Línea</a>.",
     "<span class='howto'><b>Primer Torneo de Navidad Mini del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12. Equipos: CB Coria, CB Alcalá, CB El Palo (Málaga), CB Puerto Real (Cádiz), Academia 675 y Granada Baloncesto. Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
    ],
@@ -938,7 +942,7 @@ window.EP = {
     "En un balance publicado el jueves 24 de diciembre, el Ayuntamiento habla de «miles de niños y niñas» en las tres tardes, sin precisar la cifra. Explica que eligió zonas alejadas del centro y que las actividades municipales vuelven el sábado 26 de diciembre.",
     "## Qué queda del programa de Navidad",
     "La <a href='#programacion-navidad-coria-2026'>programación municipal</a> continúa hasta el 5 de enero. La <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de patinaje sobre hielo</a> del Prado de la Soledad es gratuita y abre hasta el jueves 31 de diciembre, aunque el día 25 estará cerrada.",
-    "El domingo 27, a las 12.00, se corre <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, de cinco kilómetros, entre el Kiosco de la Música y el Paseo Fluvial. El programa termina el martes 5 de enero con la Cabalgata de los Reyes Magos, que empieza a las 17.00 en el cruce de la barca y sale del Ayuntamiento a las 18.00.",
+    "El domingo 27, a las 12.00, se corre <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, de cinco kilómetros, con salida en el Kiosco de la Música. El programa termina el martes 5 de enero con la Cabalgata de los Reyes Magos, que empieza a las 17.00 en el cruce de la barca y sale del Ayuntamiento a las 18.00.",
     "Las hermandades añaden sus propias actividades para niños. El sábado 26, <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>el Cartero Real recorre el barrio de San José</a> desde las 12.00, y el mismo día hay otra visita en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del Cautivo</a>, en la calle Guadiamar.",
     "<span class='howto'><b>Próximas citas de Navidad en Coria.</b> Sábado 26 de diciembre, 12.00: Cartero Real en San José y Zambombá del Cautivo. Domingo 27: San Silvestre Coriana. Hasta el 31 de diciembre: pista de hielo en el Prado de la Soledad (cerrada el 25). Martes 5 de enero, 17.00: Cabalgata de los Reyes Magos.</span>"
    ],
@@ -1258,7 +1262,7 @@ window.EP = {
     "El conjunto gaditano, que en el anuncio figura también como CJB Penya Talent, traerá a su equipo U12, de menores de 12 años. Es uno de los seis participantes del torneo, todos de categoría mini masculino.",
     "## Cuatro equipos por anunciar",
     "El primero en confirmar fue <a href='#cb-coria-torneo-navidad-mini-el-palo-malaga'>el Club Baloncesto El Palo, de Málaga</a>, el jueves 17 de diciembre. Quedan por conocer los otros cuatro equipos, los horarios y la pista de los partidos. El Ayuntamiento de Coria del Río colabora en la organización y figura en el cartel como patrocinador.",
-    "El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros por el Paseo Fluvial.",
+    "El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros del Club Atletismo Coria.",
     "## El maxi femenino, líder",
     "El club ha cerrado además la última jornada del año para sus equipos de base y veteranos. El maxi femenino ganó a Utrera y pasa las vacaciones en el primer puesto de su liga, según el CB Coria. El mini femenino XL también ganó, mientras que el preinfantil masculino perdió su partido. El club no ha publicado los marcadores.",
     "El primer equipo, de Tercera FEB, se despidió del año en casa con <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>un 86-64 ante la ULB de La Línea</a>, con un parcial de 31-9 en el último cuarto.",
@@ -2229,7 +2233,7 @@ window.EP = {
     "El conjunto malagueño viajará con su equipo U12, de jugadores menores de 12 años. El CB Coria ha publicado la foto del grupo y su lista, con 14 jugadores y tres entrenadores: Antonio García Aguilar, Alberto Gómez Montañez y Aurora Sola Millán.",
     "## Cinco equipos por anunciar",
     "El club <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>presentó el torneo a finales de noviembre</a> y el lunes 14 mostró el cartel oficial, que ya fijaba <a href='#cb-coria-infantil-invicto-gines-torneo-navidad-seis-equipos'>la participación de seis equipos</a> de categoría mini masculino. Los nombres de los demás irán saliendo en sus redes sociales. Los horarios y la pista de los partidos siguen pendientes.",
-    "El Ayuntamiento de Coria del Río colabora en la organización y figura como patrocinador. El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros por el Paseo Fluvial.",
+    "El Ayuntamiento de Coria del Río colabora en la organización y figura como patrocinador. El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros del Club Atletismo Coria.",
     "## Antes, el primer equipo",
     "El CB Coria tiene otra cita en casa este sábado 19 de diciembre a las 20.00, cuando su equipo de Tercera FEB <a href='#cb-coria-ulb-la-linea-previa-19-diciembre-2026'>recibe a la ULB de La Línea</a> en el último partido del año. El club ha pedido a los aficionados que vayan con gorro de Papá Noel o jersey navideño y anima a llevar panderetas.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12 mini masculino. Equipos: seis; confirmado, Club Baloncesto El Palo (Málaga). Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
