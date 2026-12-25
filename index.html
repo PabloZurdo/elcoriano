@@ -722,11 +722,11 @@ main.front > .ad-mega, .after-article { margin-inline: calc(-1 * max(16px, env(s
 <div class="rail rail-r" id="rail-r" role="complementary" aria-label="Publicidad"></div>
 <div class="ad-sticky" id="ad-sticky" role="complementary" aria-label="Publicidad"></div>
 
-<script src="noticias.js?v=202612251920"></script>
-<script src="publi/anuncios.js?v=202612251920"></script>
-<script src="publi/animacion.js?v=202612251920"></script>
-<script src="tiempo.js?v=202612251920"></script>
-<script src="guardias.js?v=202612251920"></script>
+<script src="noticias.js?v=202612252209"></script>
+<script src="publi/anuncios.js?v=202612252209"></script>
+<script src="publi/animacion.js?v=202612252209"></script>
+<script src="tiempo.js?v=202612252209"></script>
+<script src="guardias.js?v=202612252209"></script>
 <script>
 // Previa de la Mesa: si esta página se abre dentro de la Mesa, enseña las noticias que le pasa la Mesa.
 try{var P=window.parent&&window.parent!==window&&window.parent.EP_PREVIEW;if(P)window.EP=JSON.parse(JSON.stringify(P));}catch(e){}
@@ -744,12 +744,12 @@ const A = EP.noticias;
 const HOY = EP.meta.actualizado;
 const AGENDA = EP.agenda.filter(x => x.hasta >= HOY);
 const byId = Object.fromEntries(A.map(a => [a.id, a]));
-const SITE = "https://www.elcoriano.es";
+const SITE = "https://elcoriano.es";
 const MESES = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 A.forEach(a => { const [y, m, d] = a.iso.split("-").map(Number); a.date = `${d} ${MESES[m - 1]} ${y}`; });
 const ORDER = A.map((a, i) => [a, i]).sort((x, y) => y[0].iso.localeCompare(x[0].iso) || x[1] - y[1]).map(x => x[0]);
 const secName = id => SECTIONS.find(s => s[0] === id)[1];
-const seoOf = a => { const [slug, title, desc, tags] = a.seo; return { slug, title, desc, tags, url: `${SITE}/${a.sec}/${slug}` }; };
+const seoOf = a => { const [slug, title, desc, tags] = a.seo; return { slug, title, desc, tags, url: `${SITE}/n/${a.id}` }; };
 const HOME_SEO = { title: "El Coriano | Noticias de Coria del Río", desc: "Diario digital de Coria del Río: actualidad local, el Guadalquivir, hermandades, política municipal, empleo, cultura, deportes y agenda.", url: SITE + "/" };
 
 // Cumplimiento del artículo 50 del Reglamento europeo de IA. elaboracion: "ia" (por defecto), "ia_revisada" o "redaccion".
