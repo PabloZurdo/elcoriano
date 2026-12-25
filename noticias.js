@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -263,6 +263,56 @@ window.EP = {
     ]
    ],
    "hora": "23:18"
+  },
+  {
+   "id": "alumnos-infantil-primaria-coria-del-rio-2021-2025-junta",
+   "sec": "coria",
+   "kicker": "Colegios",
+   "iso": "2026-12-25",
+   "hora": "04:26",
+   "src": "El Coriano",
+   "fuente_url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/alumnado-matriculado-por-centro-educativo-no-universitario-en-andalucia",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Los colegios de Coria del Río pierden 311 alumnos en tres cursos y Bachillerato crece un 35,5 %",
+   "sub": "El Andrés Martínez de León y el Maestro Manuel Gómez concentran dos tercios de la bajada en Infantil y Primaria",
+   "caption": "Gráfico con la variación de alumnos de segundo ciclo de Infantil y de Primaria en cada colegio de Coria del Río entre los cursos 2021/2022 y 2024/2025, según la Junta de Andalucía.",
+   "foto": "alumnos-infantil-primaria-coria-del-rio-2021-2025-junta-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Los colegios de Coria del Río tenían 2.605 alumnos de segundo ciclo de Infantil y de Primaria en el curso 2024/2025, 311 menos que en 2021/2022, según los datos de la Junta de Andalucía.",
+    "La bajada es del 10,7 %, frente al 8,2 % de la provincia de Sevilla, el 7,4 % de Camas y el 4,7 % de San Juan de Aznalfarache.",
+    "Los seis colegios públicos pierden alumnos y el concertado Asunción de Nuestra Señora gana 23.",
+    "El Bachillerato ordinario pasa de 265 a 359 alumnos, un 35,5 % más."
+   ],
+   "body": [
+    "Los colegios de Coria del Río tenían 2.605 alumnos de segundo ciclo de Infantil y de Primaria en el curso 2024/2025, 311 menos que en 2021/2022, según los datos por centro de la Junta de Andalucía que ha analizado El Coriano. La bajada es del 10,7 % en tres cursos, mayor que la de la provincia de Sevilla, que fue del 8,2 %.",
+    "El curso 2024/2025 es el último con cifras definitivas centro a centro. La Consejería de Educación ya ha publicado un avance de 2025/2026, pero solo por provincias.",
+    "El descenso es más fuerte entre los más pequeños. El segundo ciclo de Infantil, de tres a seis años, pasa de 851 a 733 alumnos, un 13,9 % menos. Primaria baja de 2.065 a 1.872, un 9,3 %. En Camas, las dos etapas juntas pierden un 7,4 % y en San Juan de Aznalfarache, un 4,7 %.",
+    "## Colegio a colegio",
+    "Los seis colegios públicos de Coria tenían menos alumnos en 2024/2025 que tres cursos antes. El Andrés Martínez de León pierde 115, de 457 a 342, un 25,2 %. Su alumnado de Infantil se ha reducido a la mitad, de 144 a 71 niños. El Maestro Manuel Gómez baja en 95, de 464 a 369. Entre los dos suman 210 alumnos menos.",
+    "El Josefa Navarro Zamora, el más grande, pasa de 576 a 522, y el Vicente Neria Serrano, de 371 a 318. Los que mejor aguantan son el Cerro de San Juan, con 409 alumnos y 13 menos, y el Hipólito Lobato, con 433 y cuatro menos. El concertado Asunción de Nuestra Señora es el único que crece: gana 23 y llega a 212.",
+    "## Los institutos, estables",
+    "La caída no se nota todavía en la ESO, que solo se imparte en los tres institutos públicos. Había 1.564 alumnos en 2024/2025, ocho más que en 2021/2022. El Rodrigo Caro tenía 614; el Caura, 543, y el San José, 407. En la provincia, la ESO bajó un 3,8 %.",
+    "El Bachillerato ordinario crece curso tras curso: de 265 alumnos en 2021/2022 a 279, 336 y 359. Son un 35,5 % más, cuando en la provincia el aumento es del 6,3 %. Camas tiene una subida parecida, del 37,1 %. Los estudiantes de esta etapa pueden pedir hasta el 25 de enero de 2027 <a href='#beca-6000-adriano-2026-2027-plazo-25-enero-coria'>la Beca 6000 y la Beca Adriano</a>.",
+    "En las escuelas infantiles de cero a tres años había 416 niños en 2024/2025, frente a los 465 de tres cursos antes, un 10,5 % menos.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Junta de Andalucía, <a href='https://www.juntadeandalucia.es/datosabiertos/portal/dataset/alumnado-matriculado-por-centro-educativo-no-universitario-en-andalucia'>alumnado matriculado por centro educativo no universitario</a>, cursos 2021/2022 a 2024/2025 (datos definitivos). <b>Método:</b> se suman los alumnos de los centros situados en el municipio, vivan o no en él, sean públicos, concertados o privados. El Bachillerato no incluye el semipresencial. La educación especial en aula específica no está en las cifras de Infantil y Primaria.</span>"
+   ],
+   "seo": [
+    "alumnos-colegios-coria-del-rio-2025-infantil-primaria",
+    "Colegios de Coria del Río: 311 alumnos menos en tres cursos",
+    "Los colegios de Coria del Río tenían 2.605 alumnos de Infantil y Primaria en 2024/2025, un 10,7 % menos que en 2021/2022. Los datos de cada centro.",
+    [
+     "alumnado",
+     "CEIP Andrés Martínez de León",
+     "CEIP Maestro Manuel Gómez",
+     "Educación Primaria",
+     "Educación Infantil",
+     "Bachillerato",
+     "Junta de Andalucía"
+    ]
+   ]
   },
   {
    "id": "beca-6000-adriano-2026-2027-plazo-25-enero-coria",
