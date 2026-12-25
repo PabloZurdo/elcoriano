@@ -699,7 +699,7 @@ main.front > .ad-mega, .after-article { margin-inline: calc(-1 * max(16px, env(s
 <script id="tema-dia">/* Tema: de día (sol sobre el horizonte en la localidad) siempre claro; de noche sigue el modo del móvil. Si el lector eligió tema con el botón, manda su elección. Añadido el 14/12/2026 a petición de Pablo. No quitar al rediseñar. */(function(){var K="ec-theme",LAT=37.288,LON=-6.054,r=document.documentElement,R=Math.PI/180;function dia(){var n=Date.now()/864e5-10957.5,g=(357.528+.9856003*n)*R,l=(280.46+.9856474*n+1.915*Math.sin(g)+.02*Math.sin(2*g))*R,e=(23.439-4e-7*n)*R,ra=Math.atan2(Math.cos(e)*Math.sin(l),Math.cos(l)),de=Math.asin(Math.sin(e)*Math.sin(l)),h=((18.697374558+24.06570982441908*n)*15+LON)*R-ra,la=LAT*R;return Math.sin(la)*Math.sin(de)+Math.cos(la)*Math.cos(de)*Math.cos(h)>Math.sin(-.833*R)}function ap(){var s=null;try{s=localStorage.getItem(K)}catch(x){}if(s)return;var a=r.dataset.theme;if(dia())r.dataset.theme="light";else if(a==="light")delete r.dataset.theme;if(a!==r.dataset.theme){var b=document.getElementById("theme");if(b)b.textContent=(r.dataset.theme==="light"||!matchMedia("(prefers-color-scheme: dark)").matches)?"Tema oscuro":"Tema claro"}}ap();document.addEventListener("visibilitychange",function(){if(!document.hidden)ap()});setInterval(ap,3e5)})();</script>
 </head>
 <body>
-<div class="notice"><div class="wrap"><b>Fase de pruebas.</b> Noticias reales de Coria del Río de los últimos 30 días. Fotos de ejemplo de otros medios: no publicar sin permiso.</div></div>
+<div class="notice"><div class="wrap"><b>Fase de pruebas.</b> Noticias reales de Coria del Río de los últimos 30 días.</div></div>
 
 <header class="masthead"><div class="wrap">
   <span class="today" id="today"></span>
@@ -722,11 +722,11 @@ main.front > .ad-mega, .after-article { margin-inline: calc(-1 * max(16px, env(s
 <div class="rail rail-r" id="rail-r" role="complementary" aria-label="Publicidad"></div>
 <div class="ad-sticky" id="ad-sticky" role="complementary" aria-label="Publicidad"></div>
 
-<script src="noticias.js?v=202612252209"></script>
-<script src="publi/anuncios.js?v=202612252209"></script>
-<script src="publi/animacion.js?v=202612252209"></script>
-<script src="tiempo.js?v=202612252209"></script>
-<script src="guardias.js?v=202612252209"></script>
+<script src="noticias.js?v=202612252234"></script>
+<script src="publi/anuncios.js?v=202612252234"></script>
+<script src="publi/animacion.js?v=202612252234"></script>
+<script src="tiempo.js?v=202612252234"></script>
+<script src="guardias.js?v=202612252234"></script>
 <script>
 // Previa de la Mesa: si esta página se abre dentro de la Mesa, enseña las noticias que le pasa la Mesa.
 try{var P=window.parent&&window.parent!==window&&window.parent.EP_PREVIEW;if(P)window.EP=JSON.parse(JSON.stringify(P));}catch(e){}
