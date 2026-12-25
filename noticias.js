@@ -9,21 +9,21 @@ window.EP = {
    "cuando": "26 y 27 dic, 16.00 a 20.00",
    "que": "X-Mas Challenge",
    "donde": "Prado de la Soledad",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
    "hasta": "2026-12-27"
   },
   {
    "cuando": "28 dic, 17.00",
    "que": "Entrega de cartas a los Reyes Magos",
    "donde": "Puerta del Ayuntamiento",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
    "hasta": "2026-12-28"
   },
   {
-   "cuando": "30 dic, 18.30",
+   "cuando": "30 dic, 19.00",
    "que": "Campanadas infantiles",
    "donde": "Puerta del Ayuntamiento",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
    "hasta": "2026-12-30"
   },
   {
@@ -238,6 +238,54 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
+   "sec": "cultura",
+   "kicker": "Navidad en familia",
+   "iso": "2026-12-25",
+   "hora": "23:18",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1498444612418204&set=a.413911467538196",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río retrasa a las 19.00 las campanadas infantiles del 30 de diciembre en el Ayuntamiento",
+   "sub": "El fin de semana hay torneo de juegos en el Prado de la Soledad y el lunes 28 los niños entregan sus cartas a los Reyes Magos en el Ayuntamiento",
+   "caption": "Cartel de las campanadas infantiles del 30 de diciembre de 2026 en la puerta del Ayuntamiento de Coria del Río.",
+   "foto": "campanadas-infantiles-30-diciembre-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "Las campanadas infantiles de Coria del Río son el miércoles 30 de diciembre de 2026 a las 19.00, en la puerta del Ayuntamiento.",
+    "El programa general de Navidad, de finales de noviembre, las anunciaba a las 18.30.",
+    "El «X-Mas Challenge» ocupa el Prado de la Soledad el sábado 26 y el domingo 27, de 16.00 a 20.00.",
+    "La entrega de cartas a los Reyes Magos es el lunes 28 a las 17.00 en la puerta del Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río celebrará las campanadas infantiles el miércoles 30 de diciembre de 2026, a las 19.00, en la puerta de la Casa Consistorial. Es media hora más tarde de lo que figuraba en el programa de Navidad. La nueva hora aparece en el cartel que el Ayuntamiento ha publicado este viernes 25 en su perfil de Facebook.",
+    "La fiesta adelanta un día el cambio de año para los niños. El cartel anuncia música, cotillón, regalos y sorpresas, y pide que cada uno lleve sus doce uvas «o lo que prefieras». <a href='#programacion-navidad-coria-2026'>El programa general, difundido el 30 de noviembre</a>, situaba el acto a las 18.30.",
+    "## Torneo de juegos el fin de semana",
+    "Antes, el sábado 26 y el domingo 27, el Prado de la Soledad acoge el «X-Mas Challenge», un torneo de juegos con premios por participación. Es de 16.00 a 20.00 los dos días. El cartel anuncia también la presencia de un paje real y de personajes Disney. No indica edades ni si hace falta inscribirse.",
+    "En el mismo recinto está <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a>, que cerró el día de Navidad. Este fin de semana abre de 10.00 a 14.00 y de 16.00 a 21.00, así que el turno de tarde coincide con el torneo.",
+    "El domingo 27 es además el día de <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, la carrera de cinco kilómetros que sale a las 12.00 del Kiosco de la Música.",
+    "## Las cartas a los Reyes Magos, el lunes",
+    "Los niños podrán entregar sus cartas a los Reyes Magos el lunes 28 de diciembre, a las 17.00, también en la puerta del Ayuntamiento. Quien quiera adelantarse tiene dos citas de hermandades el sábado 26. <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>El Cartero Real de San José</a> recorre el barrio desde las 12.00 y <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>el del Cautivo</a> recoge cartas de 15.00 a 18.00 en la calle Guadiamar.",
+    "La Agencia Estatal de Meteorología (Aemet) no esperaba lluvia en Coria para el sábado ni el domingo, según su predicción de la mañana de este viernes. Daba un 25 % de probabilidad el lunes 28 y un 35 % el miércoles 30.",
+    "<span class='howto'><b>Navidad en familia en Coria del Río.</b> «X-Mas Challenge»: sábado 26 y domingo 27 de diciembre, de 16.00 a 20.00, Prado de la Soledad. Cartas a los Reyes Magos: lunes 28, 17.00, puerta del Ayuntamiento. Campanadas infantiles: miércoles 30, 19.00, puerta del Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "campanadas-infantiles-coria-del-rio-2026",
+    "Campanadas infantiles en Coria del Río: 30 dic, 19.00",
+    "Las campanadas infantiles de Coria del Río son el 30 de diciembre a las 19.00 en el Ayuntamiento. El 26 y 27, torneo de juegos; el 28, cartas a los Reyes.",
+    [
+     "campanadas infantiles",
+     "X-Mas Challenge",
+     "Reyes Magos",
+     "Prado de la Soledad",
+     "Navidad 2026",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
   {
    "id": "banda-municipal-ana-de-caro-sonido-navidad-caritas-2026",
    "sec": "cultura",
@@ -6617,7 +6665,7 @@ window.EP = {
     "## Conciertos en las parroquias",
     "El cartel incluye tres conciertos. El de Navidad de la parroquia de San José será el 20 de diciembre a las 19.30, y la Banda Municipal de Coria del Río tocará el 22 a las 20.00 en la parroquia de Santa María de la Estrella. El programa sitúa el concierto del Orfeón de Sevilla el 13 de diciembre a las 20.00 en el Centro Cultural de la Villa Pastora Soler; cuando se presentó, sus organizadores anunciaron dos funciones, el 12 a las 20.00 y el 13 a las 19.00.",
     "## Del Heraldo a la Cabalgata",
-    "Los Reyes Magos se presentarán el 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella. Los niños podrán entregarles sus cartas el 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento, donde el 30 habrá campanadas infantiles a las 18.30.",
+    "Los Reyes Magos se presentarán el 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella. Los niños podrán entregarles sus cartas el 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento, donde el 30 habrá <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>campanadas infantiles a las 19.00</a>. El programa las situaba a las 18.30, pero el Ayuntamiento publicó el 25 de diciembre un cartel con la nueva hora.",
     "El 27 de diciembre a las 12.00 sale desde el quiosco de la música la San Silvestre Coriana. Ya en 2027, el Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30. La Cabalgata del 5 de enero tiene dos horas en el cartel: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
     "<span class='howto'>Programa completo: perfil de Facebook del Ayuntamiento de Coria del Río (30 de noviembre). Primeras citas: cuentacuentos, miércoles 2 de diciembre a las 18.00 en la Biblioteca Municipal; «Navidad en tu barrio», jueves 10 de diciembre desde las 16.30 en El Lucero. El cartel no indica precios ni si hace falta inscripción.</span>"
    ],
@@ -6633,7 +6681,8 @@ window.EP = {
      "Belén Viviente",
      "Ayuntamiento de Coria del Río"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-25T23:18"
   },
   {
    "id": "rocio-coria-apertura-capilla-diciembre-2026",
