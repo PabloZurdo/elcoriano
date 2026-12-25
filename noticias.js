@@ -51,7 +51,7 @@ window.EP = {
    "cuando": "3 ene, 10.00",
    "que": "Misa con motivo del besamanos solemne de la Virgen de la Estrella",
    "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "estrella-secretaria-enero-2027-loteria-nino-47323",
+   "noticia": "estrella-misa-canal-sur-directo-3-enero-2027",
    "hasta": "2027-01-03"
   },
   {
@@ -334,6 +334,45 @@ window.EP = {
    ],
    "hora": "08:20",
    "actualizada": "2026-12-25T08:22"
+  },
+  {
+   "id": "estrella-misa-canal-sur-directo-3-enero-2027",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-25",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02K2NsUrSqVXAMtJWQqmqynxLpm1V9TtBGprq9fT5cUVaH9jkrkr5KUWRo78kqwbUGl&id=100064653221271",
+   "title": "Canal Sur emitirá en directo la misa del 3 de enero desde la parroquia de la Estrella de Coria del Río",
+   "sub": "La hermandad de la patrona invita a los vecinos a asistir a la celebración, que empieza a las 10.00 y se hace con motivo del besamanos",
+   "caption": "Puesto de la chocolatada solidaria de la Hermandad de la Estrella, el 22 de diciembre de 2026.",
+   "foto": "estrella-chocolatada-solidaria-22-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "claves": [
+    "Canal Sur Televisión emite en directo el domingo 3 de enero de 2027, a las 10.00, la misa de la parroquia de Santa María de la Estrella.",
+    "La celebración coincide con el besamanos solemne de la Virgen de la Estrella, patrona de Coria del Río."
+   ],
+   "body": [
+    "Canal Sur Televisión emitirá en directo la misa del domingo 3 de enero de 2027 desde la parroquia de Santa María de la Estrella, en Coria del Río. La celebración empieza a las 10.00 y se hace con motivo del besamanos solemne de la patrona, según ha publicado la Hermandad de la Estrella en su perfil de Facebook.",
+    "La corporación anima a los vecinos a asistir a la misa en la parroquia. Quien no pueda acudir podrá seguirla en la televisión autonómica.",
+    "La hermandad había anunciado antes que <a href='#reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon'>los Reyes Magos serán los primeros en participar en el besamanos</a>, en la tarde del martes 5 de enero. No ha publicado todavía el horario completo.",
+    "La emisión llega en el primer mes de <a href='#estrella-junta-martin-cano-toma-posesion-2026'>la nueva Junta de Gobierno</a>, con José Manuel Martín Cano como hermano mayor. La hermandad abrirá además <a href='#estrella-secretaria-enero-2027-loteria-nino-47323'>su secretaría de lunes a viernes durante todo enero</a>, de 18.00 a 20.30.",
+    "<span class='howto'><b>Misa televisada desde Coria del Río.</b> Domingo 3 de enero de 2027, a las 10.00. Parroquia de Santa María de la Estrella. Emisión: Canal Sur Televisión, en directo.</span>"
+   ],
+   "seo": [
+    "canal-sur-misa-directo-parroquia-estrella-coria",
+    "Canal Sur emite la misa desde la Estrella de Coria",
+    "Canal Sur Televisión emite en directo el domingo 3 de enero de 2027, a las 10.00, la misa de la parroquia de Santa María de la Estrella de Coria del Río.",
+    [
+     "Hermandad de la Estrella",
+     "Canal Sur",
+     "Santa María de la Estrella",
+     "besamanos",
+     "misa televisada"
+    ]
+   ],
+   "hora": "08:28"
   },
   {
    "id": "navidad-a-todo-rio-balance-1500-participaciones-30000-euros",
