@@ -6,6 +6,34 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "26 y 27 dic, 16.00 a 20.00",
+   "que": "X-Mas Challenge",
+   "donde": "Prado de la Soledad",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "28 dic, 17.00",
+   "que": "Entrega de cartas a los Reyes Magos",
+   "donde": "Puerta del Ayuntamiento",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2026-12-28"
+  },
+  {
+   "cuando": "30 dic, 18.30",
+   "que": "Campanadas infantiles",
+   "donde": "Puerta del Ayuntamiento",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2026-12-30"
+  },
+  {
+   "cuando": "3 ene, 17.30",
+   "que": "Heraldo Real",
+   "donde": "Salida del Ayuntamiento",
+   "noticia": "programacion-navidad-coria-2026",
+   "hasta": "2027-01-03"
+  },
+  {
    "cuando": "Del 25 dic al 25 ene",
    "que": "Solicitudes de la Beca 6000 y la Beca Adriano para Bachillerato, FP y otras enseñanzas",
    "donde": "Secretaría Virtual de la Consejería de Educación",
@@ -48,13 +76,6 @@ window.EP = {
    "hasta": "2026-12-29"
   },
   {
-   "cuando": "Hasta el 24 dic",
-   "que": "Alegaciones al reparto provisional de las subvenciones deportivas de 2026",
-   "donde": "Registro o sede electrónica del Ayuntamiento",
-   "noticia": "subvenciones-deporte-coria-2026-clubes-deportistas",
-   "hasta": "2026-12-24"
-  },
-  {
    "cuando": "Hasta el 25 dic",
    "que": "Inscripción en el torneo de cubo de Rubik «Coria SoR al Albur 2027» (10 euros, 50 plazas)",
    "donde": "worldcubeassociation.org",
@@ -83,10 +104,10 @@ window.EP = {
    "hasta": "2026-12-26"
   },
   {
-   "cuando": "27 dic",
-   "que": "San Silvestre Coriana (5 km)",
+   "cuando": "27 dic, 12.00",
+   "que": "San Silvestre Coriana (5 km, 3 euros)",
    "donde": "Kiosco de la Música y Paseo Fluvial",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "san-silvestre-coriana-27-diciembre-2026-horario-inscripcion",
    "hasta": "2026-12-27"
   },
   {
@@ -163,7 +184,7 @@ window.EP = {
    "cuando": "8 ene, 21.00",
    "que": "Igualá de costaleros de Jesús Cautivo",
    "donde": "Casa hermandad del Cautivo",
-   "noticia": "cautivo-dulce-nombre-iguala-costaleros-2027",
+   "noticia": "cautivo-zambomba-cartero-real-26-diciembre-2026",
    "hasta": "2027-01-08"
   },
   {
@@ -177,7 +198,7 @@ window.EP = {
    "cuando": "25 ene, 21.00",
    "que": "Igualá de la cuadrilla de la Virgen del Dulce Nombre (Hermandad del Cautivo)",
    "donde": "Casa hermandad del Cautivo",
-   "noticia": "cautivo-dulce-nombre-iguala-costaleros-2027",
+   "noticia": "cautivo-zambomba-cartero-real-26-diciembre-2026",
    "hasta": "2027-01-25"
   },
   {
@@ -217,6 +238,145 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "banda-municipal-ana-de-caro-sonido-navidad-caritas-2026",
+   "sec": "cultura",
+   "kicker": "Banda Municipal",
+   "iso": "2026-12-25",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Banda Municipal de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/BandadeCoria",
+   "title": "La Banda Municipal de Coria del Río y Ana de Caro llenan la Estrella en un concierto a beneficio de Cáritas",
+   "sub": "«El Sonido de la Navidad» reunió el martes a la banda, un coro de niños y la ganadora de «Yo soy del Sur»",
+   "caption": "Ana de Caro canta con la Banda Municipal en la parroquia de Santa María de la Estrella.",
+   "foto": "banda-municipal-ana-de-caro-sonido-navidad-2026-cv.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "La Banda Municipal de Coria del Río ofreció el martes 22 de diciembre de 2026 su concierto «El Sonido de la Navidad» en la parroquia de Santa María de la Estrella.",
+    "La cantante invitada fue Ana de Caro, ganadora del concurso «Yo soy del Sur».",
+    "Las entradas costaban 8 euros por anticipado y 10 en taquilla, a beneficio de Cáritas.",
+    "La banda cumple 40 años en 2027 y prepara un disco nuevo."
+   ],
+   "body": [
+    "La Banda Municipal de Coria del Río ofreció el martes 22 de diciembre de 2026 su concierto «El Sonido de la Navidad» en la parroquia de Santa María de la Estrella, con la cantante Ana de Caro como invitada. La recaudación de las entradas es para Cáritas, según ha publicado la formación en su perfil de Facebook.",
+    "Dirigió Claudio Gómez Calado. Las imágenes del concierto muestran los bancos de la iglesia ocupados. La banda da las gracias «a todos los que llenasteis de vida este concierto», aunque no ha publicado cuánto dinero se ha reunido.",
+    "## Un villancico de la propia cantante",
+    "Una de las piezas de la noche fue «Al compás de la Nochebuena». La compuso Ana de Caro y la adaptó para banda el propio Gómez Calado. En el concierto sonaron también «Los campanilleros», y la cantante bajó del altar para mezclarse con el público.",
+    "Ana de Caro, cantaora nacida en Huelva, ganó en 2018 el concurso musical «Yo soy del Sur». En otra parte del programa, un grupo de niños cantó con los músicos «Navidad con paz», de Emilio Aragón, en una adaptación de Javier J. López.",
+    "Las entradas se vendieron a 8 euros por anticipado y a 10 en taquilla, en tres comercios de Coria. El concierto cerraba las citas musicales en las parroquias de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
+    "## Cuarenta años y un disco en 2027",
+    "La Banda Municipal cumple 40 años en 2027 y ha anunciado que lo celebrará con un nuevo disco. No ha dado todavía la fecha ni el repertorio. En Spotify ha tenido este año 32.900 oyentes de 88 países y 147.000 reproducciones, según el balance que publicó a principios de diciembre. El número de oyentes ha crecido un 60 %.",
+    "La formación toca durante el año en actos municipales y en Semana Santa. En Coria acompaña a la Virgen del Carmen, de la Hermandad del Gran Poder, el Miércoles Santo; a la Virgen de la Concepción, de la Vera Cruz, el Jueves Santo; y a la Soledad, el Viernes Santo. Este mes puso además la música en la inauguración del <a href='#arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026'>Árbol de la Esperanza</a> del Paseo Martínez de León.",
+    "<span class='howto'><b>Dónde verlo.</b> La Banda Municipal ha publicado en su canal de YouTube el vídeo completo de «Al compás de la Nochebuena», con Ana de Caro.</span>"
+   ],
+   "seo": [
+    "banda-municipal-coria-ana-de-caro-concierto-navidad",
+    "Banda Municipal de Coria y Ana de Caro, por Cáritas",
+    "La Banda Municipal de Coria del Río y Ana de Caro ofrecieron el 22 de diciembre «El Sonido de la Navidad» en la Estrella, a beneficio de Cáritas.",
+    [
+     "Banda Municipal de Coria del Río",
+     "Ana de Caro",
+     "Cáritas",
+     "Claudio Gómez Calado",
+     "El Sonido de la Navidad",
+     "Santa María de la Estrella"
+    ]
+   ],
+   "hora": "08:20"
+  },
+  {
+   "id": "san-silvestre-coriana-27-diciembre-2026-horario-inscripcion",
+   "sec": "deportes",
+   "kicker": "San Silvestre Coriana",
+   "iso": "2026-12-25",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Club Atletismo Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1036208236176528&set=a.106555829141778",
+   "title": "La San Silvestre Coriana sale el domingo a las 12.00 y el dorsal se puede reservar hasta las 10.00",
+   "sub": "Son cinco kilómetros por el Paseo Fluvial, con inscripción de 3 euros y premios de 50 y 100 euros a los mejores disfraces",
+   "caption": "Cartel de la San Silvestre Coriana del domingo 27 de diciembre de 2026.",
+   "foto": "san-silvestre-coriana-2026-cartel-of.jpg",
+   "fotocredito": "Facebook del Club Atletismo Coria",
+   "encuadre": "contain",
+   "claves": [
+    "La San Silvestre Coriana se corre el domingo 27 de diciembre de 2026 a las 12.00, con salida en el Kiosco de la Música de Coria del Río.",
+    "El recorrido es de cinco kilómetros, de ida y vuelta por el Paseo Fluvial, y se puede hacer corriendo o andando.",
+    "La inscripción cuesta 3 euros, que se pagan el mismo día."
+   ],
+   "body": [
+    "La San Silvestre Coriana se corre este domingo, 27 de diciembre de 2026, a las 12.00 en Coria del Río. Son cinco kilómetros de ida y vuelta por el Paseo Fluvial, con salida en el Kiosco de la Música. La organiza el Club Atletismo Coria, que lo ha recordado esta semana en su perfil de Facebook, con el Ayuntamiento.",
+    "La prueba está abierta a todo el mundo y se puede hacer corriendo o andando. La inscripción cuesta 3 euros y se paga el mismo día. El dorsal se puede reservar por internet con el código QR del cartel y hasta dos horas antes de la salida, es decir, hasta las 10.00. Se recoge en el Kiosco.",
+    "## Premios para los disfraces",
+    "Habrá trofeo para los tres primeros de la categoría masculina y las tres primeras de la femenina. El concurso de disfraces reparte 50 euros al mejor disfraz individual y 100 al mejor de grupo. Para optar al segundo hacen falta al menos cuatro personas con la misma temática.",
+    "La Agencia Estatal de Meteorología (Aemet) no espera lluvia el domingo en Coria. La previsión de este viernes da nubes altas, 4 grados de mínima y 19 de máxima.",
+    "## Un club con carreras cada semana",
+    "El Club Atletismo Coria llega a su prueba tras varias salidas en diciembre. El sábado 19 llevó a cinco corredores a la carrera popular de Palomares del Río, y una de ellas, Carmen, fue primera de su categoría y tercera de la clasificación general, según el club. El domingo 20 participó en la media maratón Sevilla-Los Palacios.",
+    "La carrera coincide con la segunda jornada del <a href='#cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto'>torneo de Navidad de minibasket del CB Coria</a>. Ese domingo abre también la <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de hielo del Prado de la Soledad</a>, de 10.00 a 14.00 y de 16.00 a 21.00.",
+    "<span class='howto'><b>San Silvestre Coriana.</b> Domingo 27 de diciembre de 2026, 12.00. Salida y recogida de dorsales: Kiosco de la Música, en el Paseo Marítimo. Distancia: 5 kilómetros. Inscripción: 3 euros, que se pagan ese día. Reserva de dorsal: con el código QR del cartel, hasta las 10.00.</span>"
+   ],
+   "seo": [
+    "san-silvestre-coriana-2026-horario-inscripcion",
+    "San Silvestre Coriana 2026: hora, salida e inscripción",
+    "La San Silvestre Coriana se corre el domingo 27 de diciembre a las 12.00 en Coria del Río: cinco kilómetros, 3 euros de inscripción y premios.",
+    [
+     "San Silvestre Coriana",
+     "Club Atletismo Coria",
+     "Paseo Fluvial",
+     "Kiosco de la Música",
+     "carrera popular",
+     "Navidad 2026"
+    ]
+   ],
+   "hora": "08:20"
+  },
+  {
+   "id": "navidad-a-todo-rio-balance-1500-participaciones-30000-euros",
+   "sec": "economia",
+   "kicker": "Comercio local",
+   "iso": "2026-12-25",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1497028625893136&set=pcb.1497028769226455",
+   "title": "«Navidad a todo Río» cierra con 1.500 participaciones y al menos 30.000 euros en compras en Coria del Río",
+   "sub": "El Ayuntamiento ha repartido 4.500 euros en cheques regalo, que se pueden gastar en los comercios de la campaña hasta el 5 de enero",
+   "caption": "Balance de la campaña «Navidad a todo Río» difundido por el Ayuntamiento de Coria del Río.",
+   "foto": "navidad-a-todo-rio-balance-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La campaña comercial «Navidad a todo Río» ha sumado más de 1.500 participaciones, según el Ayuntamiento de Coria del Río.",
+    "El Consistorio calcula un volumen mínimo de ventas de 30.000 euros en los 50 comercios adheridos.",
+    "Los 4.500 euros en cheques regalo se pueden gastar hasta el 5 de enero de 2027."
+   ],
+   "body": [
+    "La campaña de comercio local «Navidad a todo Río» se ha cerrado en Coria del Río con más de 1.500 participaciones y un mínimo de 30.000 euros en ventas, según el balance que publicó el Ayuntamiento el jueves 24 de diciembre de 2026 en su perfil de Facebook. Se han repartido 4.500 euros en cheques regalo.",
+    "La cifra de ventas cuadra con las reglas del sorteo. Los comercios daban una papeleta por cada 20 euros de compra, así que 1.500 papeletas equivalen a 30.000 euros. Es un mínimo, porque no cuenta lo gastado por debajo de esa cantidad ni las compras de quienes no participaron.",
+    "Repartidos entre los 50 establecimientos, son 600 euros de media por comercio en toda la campaña, que estaba prevista del 1 al 19 de diciembre. Los premios suponen un 15 % de esas ventas mínimas.",
+    "## De 48 a 50 comercios",
+    "La campaña empezó el mes con <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>48 comercios adheridos</a>. La lista final tiene dos más: Semillería El Paraíso e Inmobiliaria Camarón.",
+    "El sorteo iba a ser el sábado 19 en el Kiosco de la Música, pero <a href='#navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre'>la lluvia lo pasó al lunes 21</a> y al Ayuntamiento. Había 50 cheques de 50 euros y 20 de 100, que se repartían en dos tandas entre los pases del videomapping.",
+    "## Hasta cuándo se pueden gastar",
+    "Quienes ganaron un cheque tienen hasta el martes 5 de enero, según <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>las condiciones que difundió el Ayuntamiento en noviembre</a>. Solo valen en los comercios de la campaña, que después recuperan el importe completo.",
+    "En su balance, el Ayuntamiento califica la iniciativa de «éxito» y anima a seguir comprando en el municipio.",
+    "<span class='howto'><b>«Navidad a todo Río», en cifras.</b> Comercios: 50. Participaciones: más de 1.500. Ventas: 30.000 euros como mínimo. Premios: 4.500 euros, en 50 cheques de 50 euros y 20 de 100. Plazo para gastarlos: hasta el 5 de enero de 2027, en los comercios adheridos.</span>"
+   ],
+   "seo": [
+    "navidad-a-todo-rio-balance-coria-2026",
+    "Navidad a todo Río: 30.000 euros en ventas en Coria",
+    "La campaña «Navidad a todo Río» suma 1.500 participaciones y un mínimo de 30.000 euros en compras en 50 comercios de Coria del Río, según el Ayuntamiento.",
+    [
+     "Navidad a todo Río",
+     "comercio local",
+     "cheques regalo",
+     "Ayuntamiento de Coria del Río",
+     "ventas de Navidad"
+    ]
+   ],
+   "hora": "08:20"
+  },
   {
    "id": "coria-1928-foto-aerea-mittelholzer-turismo-navidad",
    "sec": "rio",
@@ -775,10 +935,10 @@ window.EP = {
     "La convocatoria empezaba a las 16.30 y anunciaba a Papá Noel, una nevada artificial, hinchables, juegos, talleres y música. El vídeo difundido por el Ayuntamiento muestra una casa navideña hinchable, globos con el escudo municipal, animadores vestidos de elfos y un buzón rojo para las cartas.",
     "## Tres tardes en tres barrios",
     "El ciclo lleva la programación infantil fuera del centro del municipio. <a href='#navidad-en-tu-barrio-lucero-2026'>Empezó el 10 de diciembre en El Lucero</a>, en la zona del mercadillo. La segunda cita, en la Blanca Paloma, estaba prevista para el viernes 18, pero <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la lluvia obligó a pasarla al martes 22</a>. Por ese cambio, las dos últimas tardes se celebraron en días seguidos.",
-    "El Ayuntamiento no ha informado de cuántas personas han participado.",
+    "En un balance publicado el jueves 24 de diciembre, el Ayuntamiento habla de «miles de niños y niñas» en las tres tardes, sin precisar la cifra. Explica que eligió zonas alejadas del centro y que las actividades municipales vuelven el sábado 26 de diciembre.",
     "## Qué queda del programa de Navidad",
     "La <a href='#programacion-navidad-coria-2026'>programación municipal</a> continúa hasta el 5 de enero. La <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de patinaje sobre hielo</a> del Prado de la Soledad es gratuita y abre hasta el jueves 31 de diciembre, aunque el día 25 estará cerrada.",
-    "El domingo 27 se corre la San Silvestre Coriana, de cinco kilómetros, entre el Kiosco de la Música y el Paseo Fluvial. El programa termina el martes 5 de enero con la Cabalgata de los Reyes Magos, que empieza a las 17.00 en el cruce de la barca y sale del Ayuntamiento a las 18.00.",
+    "El domingo 27, a las 12.00, se corre <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, de cinco kilómetros, entre el Kiosco de la Música y el Paseo Fluvial. El programa termina el martes 5 de enero con la Cabalgata de los Reyes Magos, que empieza a las 17.00 en el cruce de la barca y sale del Ayuntamiento a las 18.00.",
     "Las hermandades añaden sus propias actividades para niños. El sábado 26, <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>el Cartero Real recorre el barrio de San José</a> desde las 12.00, y el mismo día hay otra visita en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del Cautivo</a>, en la calle Guadiamar.",
     "<span class='howto'><b>Próximas citas de Navidad en Coria.</b> Sábado 26 de diciembre, 12.00: Cartero Real en San José y Zambombá del Cautivo. Domingo 27: San Silvestre Coriana. Hasta el 31 de diciembre: pista de hielo en el Prado de la Soledad (cerrada el 25). Martes 5 de enero, 17.00: Cabalgata de los Reyes Magos.</span>"
    ],
@@ -794,7 +954,8 @@ window.EP = {
      "pista de hielo",
      "Cabalgata de Reyes"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-25T08:20"
   },
   {
    "id": "san-jose-cartero-real-beduinos-26-diciembre-2026",
@@ -2899,7 +3060,7 @@ window.EP = {
     "La entrega será el 28 de febrero de 2027, Día de Andalucía, en el Centro Andaluz de Coria del Río. AxSí ha invitado a los vecinos a acudir y anuncia para ese día una jornada de convivencia. Todavía no ha publicado la hora.",
     "Los responsables del partido dieron la noticia en persona a las tejedoras. En las fotografías del encuentro, muchas de ellas llevan una camiseta blanca con el dibujo del árbol.",
     "## Un árbol de cinco metros",
-    "El árbol mide cinco metros y está hecho con cientos de cuadrados de ganchillo cosidos uno a uno sobre una estructura metálica. El Coriano <a href='#arbol-navidad-ganchillo-coria-2026'>contó en noviembre cómo lo preparaban</a> en la Casa de Barrio y en la Asociación Victoria 10, donde la idea empezó a tomar forma en mayo. Una de las colaboradoras explicó entonces que al principio «era como un sueño».",
+    "El árbol mide cinco metros y está hecho con cientos de cuadrados de ganchillo cosidos uno a uno sobre una estructura metálica. El Coriano contó en noviembre cómo lo preparaban en la Casa de Barrio y en la Asociación Victoria 10, donde la idea empezó a tomar forma en mayo. Una de las colaboradoras explicó entonces que al principio «era como un sueño».",
     "Las tejedoras trabajaron contra el reloj en las últimas semanas porque la estructura llegó tarde. El árbol se estrenó el 26 de noviembre, en el <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendido del alumbrado navideño</a>, cuando el alcalde agradeció su trabajo al grupo.",
     "Tejiendo Futuro es un taller gratuito impulsado por el Ayuntamiento, que lo presentó en abril como una actividad para fomentar la convivencia entre los vecinos.",
     "## El galardón de AxSí por el 28F",
@@ -6054,7 +6215,7 @@ window.EP = {
     "## Cartero Real y campanilleros",
     "El Cartero Real estará en la capilla de 15.00 a 18.00 para recoger las cartas de los niños y niñas a los Reyes Magos. Durante el día actuarán varios coros de campanilleros y grupos que cantarán villancicos. La hermandad no ha detallado qué coros participan.",
     "La hermandad tendrá un ambigú con tapas y bebidas a precios populares y ofrecerá chocolatada con buñuelos y dulces típicos. Para los niños habrá animación navideña con actividades y monitores a cargo de Cangiaventura.",
-    "La zambombá del Cautivo se suma a la <a href='#programacion-navidad-coria-2026'>programación navideña del Ayuntamiento</a> y a otras citas de las hermandades de Coria del Río en diciembre. La propia hermandad tiene ya fijadas las igualás de sus cuadrillas para 2027: la de <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>los costaleros de la Virgen del Dulce Nombre</a>, el 25 de enero.",
+    "La zambombá del Cautivo se suma a la <a href='#programacion-navidad-coria-2026'>programación navideña del Ayuntamiento</a> y a otras citas de las hermandades de Coria del Río en diciembre. La propia hermandad tiene ya fijadas las igualás de sus cuadrillas para 2027: la de los costaleros de la Virgen del Dulce Nombre, el 25 de enero.",
     "<span class='howto'>XII Zambombá navideña y visita del Cartero Real: sábado 26 de diciembre, desde las 12.00, calle Guadiamar, ante la capilla de Jesús Cautivo. Cartero Real: de 15.00 a 18.00. Ambigú a precios populares, chocolatada con buñuelos y animación infantil.</span>"
    ],
    "seo": [
@@ -7018,7 +7179,7 @@ window.EP = {
    ],
    "body": [
     "El Coria CF perdió 2-1 ante el CD Montalbeño este domingo 29 de noviembre en el campo municipal Virgen del Valle de Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. El equipo de Coria del Río fue por delante en el marcador, pero encajó el gol de la derrota en el minuto 83, según ha publicado el club en su perfil de Facebook.",
-    "El partido se jugó en Santaella porque el Estadio Calvario de Montalbán está en obras para cambiar el césped, como explicó el Coria CF el sábado en sus redes. El encuentro estaba previsto a las 16.30, el horario que el club <a href='#coria-cf-montalbeno-santaella-29n'>anunció a principios de semana</a>.",
+    "El partido se jugó en Santaella porque el Estadio Calvario de Montalbán está en obras para cambiar el césped, como explicó el Coria CF el sábado en sus redes. El encuentro estaba previsto a las 16.30, el horario que el club anunció a principios de semana.",
     "## Cómo fue el partido",
     "El Coria CF se adelantó en el minuto 31 con un gol de Rojas, que marcó con un disparo lanzado desde casi el centro del campo. Cuando terminaba la primera parte, el árbitro señaló un penalti a favor del Montalbeño y el equipo local lo transformó para empatar 1-1 antes del descanso.",
     "La segunda mitad empezó con una ocasión clara de Arana, cuyo disparo no encontró portería. El partido se mantuvo igualado hasta la recta final, cuando el conjunto cordobés aprovechó una jugada a la contra para marcar el 2-1 en el minuto 83. El club resumió la derrota con un mensaje a la afición: «Toca seguir trabajando para volver a sumar de tres en tres».",
@@ -7113,7 +7274,7 @@ window.EP = {
     "El estadio acoge después otros tres encuentros de la cantera. A las 14.15, el infantil de 2.ª Andaluza recibe al CD Santiponce. El club lo describe como el equipo revelación de la liga: es segundo, a dos puntos del líder, el Arahal Balompié.",
     "A las 16.15 juega el infantil C de 4.ª Andaluza ante el Puebla CF, séptimo con 6 puntos. El equipo coriano, que entrena Adrián Sosa, lleva seis victorias seguidas y suma 18 puntos, los mismos que el líder, el CD Gelves. Cierra la jornada, a las 18.00, el cadete C de 4.ª Andaluza, décimo con 10 puntos, ante el Rico Sport, undécimo con 9. El horario completo de la cantera del fin de semana está en <a href='#coria-cf-cantera-partidos-28-29-noviembre'>el calendario que publicó el club el jueves</a>.",
     "## El primer equipo, en Santaella",
-    "El primer equipo disputa a las 16.30 la jornada 13 de la División de Honor Sénior ante el CD Montalbeño. El partido se juega en el polideportivo municipal Virgen del Valle de Santaella (Córdoba) y no en Montalbán porque el Estadio Calvario está en obras para cambiar el césped, según ha explicado el Coria CF este sábado. Hasta ahora el club no había dado el motivo del cambio de campo, como recogía la <a href='#coria-cf-montalbeno-santaella-29n'>previa del partido</a>.",
+    "El primer equipo disputa a las 16.30 la jornada 13 de la División de Honor Sénior ante el CD Montalbeño. El partido se juega en el polideportivo municipal Virgen del Valle de Santaella (Córdoba) y no en Montalbán porque el Estadio Calvario está en obras para cambiar el césped, según ha explicado el Coria CF este sábado. Hasta ahora el club no había dado el motivo del cambio de campo, como recogía la previa del partido.",
     "El equipo llega con 19 puntos tras empatar 0-0 con La Palma y con una novedad en la delantera: <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje de Sarmiento</a>, máximo goleador de la categoría la temporada pasada según el club.",
     "<span class='howto'><b>Partidos del domingo 29 en el Estadio Guadalquivir.</b> 12.00: Coria CF - Algeciras CF (Liga Nacional Juvenil). 14.15: Coria CF - CD Santiponce (2.ª Andaluza Infantil). 16.15: Coria CF - Puebla CF (4.ª Andaluza Infantil). 18.00: Coria CF - Rico Sport (4.ª Andaluza Cadete). <b>Primer equipo:</b> CD Montalbeño - Coria CF, 16.30, polideportivo municipal Virgen del Valle, Santaella.</span>"
    ],
@@ -7204,7 +7365,7 @@ window.EP = {
     "El fin de semana del baloncesto coriano tuvo otro desplazamiento. El equipo masculino de Liga Nacional N1 visitaba este sábado 28, a las 19.00, al Baloncesto Ciudad de Palos en el pabellón Nuevo Frontón de Palos de la Frontera (Huelva), según el cartel del club. A las 23.00 el club no había publicado el resultado.",
     "Ese equipo viene de ganar 91-45 al Huelva La Luz a mediados de mes, cuando era segundo de su grupo.",
     "## Fútbol el mismo domingo",
-    "El domingo 29, día de las <a href='#participacion-coria-generales-guia-29n'>elecciones generales</a>, también juega fuera el primer equipo del Coria CF, que se mide al <a href='#coria-cf-montalbeno-santaella-29n'>Montalbeño a las 16.30 en Santaella</a>. El Estadio Guadalquivir acoge por la mañana y por la tarde <a href='#coria-cf-cantera-partidos-28-29-noviembre'>los partidos de la cantera</a>, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
+    "El domingo 29, día de las <a href='#participacion-coria-generales-guia-29n'>elecciones generales</a>, también juega fuera el primer equipo del Coria CF, que se mide al Montalbeño a las 16.30 en Santaella. El Estadio Guadalquivir acoge por la mañana y por la tarde <a href='#coria-cf-cantera-partidos-28-29-noviembre'>los partidos de la cantera</a>, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
     "<span class='howto'><b>Baloncesto, domingo 29 de noviembre.</b> Tercera FEB, jornada 9: CBA - Club Baloncesto Coria, a las 12.00, pabellón Ángel Rodríguez (Badajoz). Recogida de alimentos del CB Coria: hasta el 14 de diciembre.</span>"
    ],
    "seo": [
@@ -7374,7 +7535,7 @@ window.EP = {
     "## Salida de Recio",
     "Unas horas antes, el mismo viernes, el Coria CF comunicó en Facebook que Recio se desvincula del club para buscar nuevos retos personales. La entidad le agradeció sus servicios y le deseó suerte, sin dar más detalles sobre su destino. Es la segunda baja que anuncia el club esta semana, después de la de Soufiane, de la que informó el miércoles 25.",
     "## Partido en Santaella",
-    "El equipo ribereño suma 19 puntos tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. Su próximo encuentro, de la jornada 13, será el domingo 29 de noviembre a las 16.30 ante el Montalbeño, en el campo municipal Virgen del Valle de Santaella, como <a href='#coria-cf-montalbeno-santaella-29n'>anunció el club esta semana</a>. Ese mismo domingo se celebran las elecciones generales.",
+    "El equipo ribereño suma 19 puntos tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. Su próximo encuentro, de la jornada 13, será el domingo 29 de noviembre a las 16.30 ante el Montalbeño, en el campo municipal Virgen del Valle de Santaella, como anunció el club esta semana. Ese mismo domingo se celebran las elecciones generales.",
     "## El CB Coria, de viaje",
     "En baloncesto, el Club Baloncesto Coria también jugará fuera este fin de semana, según ha publicado en su perfil de Facebook. Su equipo de Tercera FEB viajará a Badajoz el domingo 29, y el equipo masculino de Primera Nacional se desplazará a Huelva en la misma jornada. El club no ha detallado rivales ni horarios en esas publicaciones.",
     "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba). La cantera del club juega también este fin de semana: <a href='#coria-cf-cantera-partidos-28-29-noviembre'>horarios de los equipos de base</a>.</span>"
@@ -7462,9 +7623,9 @@ window.EP = {
    ],
    "body": [
     "Coria del Río dio la bienvenida a la Navidad la tarde del jueves 26 de noviembre con el encendido del alumbrado, un acto con música de la Banda Municipal de Coria del Río y del Conservatorio Elemental de Música Pedro Gámez Laserna. Así lo han contado en sus perfiles de Facebook el Ayuntamiento, que emitió el acto en directo, y el alcalde, Modesto González Márquez.",
-    "La fiesta tuvo como protagonista el <a href='#arbol-navidad-ganchillo-coria-2026'>árbol de Navidad de ganchillo</a> instalado en la plaza del Ayuntamiento, con una estrella amarilla en lo alto y cientos de cuadrados de lana de colores. El alcalde ha agradecido su trabajo a las personas que forman Tejiendo Futuro, que son quienes lo han tejido, según su publicación. Las imágenes difundidas por el regidor muestran la calle llena de vecinos al pie del árbol, con los arcos de luces ya encendidos.",
+    "La fiesta tuvo como protagonista el árbol de Navidad de ganchillo instalado en la plaza del Ayuntamiento, con una estrella amarilla en lo alto y cientos de cuadrados de lana de colores. El alcalde ha agradecido su trabajo a las personas que forman Tejiendo Futuro, que son quienes lo han tejido, según su publicación. Las imágenes difundidas por el regidor muestran la calle llena de vecinos al pie del árbol, con los arcos de luces ya encendidos.",
     "## Música, seguridad y comercio local",
-    "Según el programa que el Ayuntamiento había <a href='#encendido-alumbrado-navidad-coria-2026'>anunciado esta semana</a>, la tarde empezaba a las 18.00 con un pasacalles desde el Paseo Tierno Galván y seguía con la presentación de la programación navideña y el encendido en la puerta de la Casa Consistorial. Modesto González también ha dado las gracias a los voluntarios de Protección Civil, a los agentes de la Policía Local y a los empleados municipales que han trabajado en el acto.",
+    "Según el programa que el Ayuntamiento había anunciado esta semana, la tarde empezaba a las 18.00 con un pasacalles desde el Paseo Tierno Galván y seguía con la presentación de la programación navideña y el encendido en la puerta de la Casa Consistorial. Modesto González también ha dado las gracias a los voluntarios de Protección Civil, a los agentes de la Policía Local y a los empleados municipales que han trabajado en el acto.",
     "El alcalde avanza «unas semanas llenas de actividades para todas las edades» y anima a los vecinos a participar con su familia y sus amigos. En su mensaje recuerda que en estas fechas aumentan las compras y recomienda que el comercio local sea «la primera opción». El Ayuntamiento no ha publicado todavía en sus redes el detalle día a día de esa programación, que se extiende hasta el 5 de enero.",
     "El mismo jueves, el Consistorio lanzó <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>«Navidad a todo Río»</a>, una campaña que sorteará 4.500 euros en cheques regalo entre quienes compren en las tiendas adheridas del 1 al 19 de diciembre. Los comercios pueden inscribirse gratis hasta el domingo 29 de noviembre.",
     "<span class='howto'><b>Navidad en Coria del Río.</b> El alumbrado ya está encendido y el árbol de ganchillo puede verse en la plaza del Ayuntamiento (calle Cervantes, 69). La programación municipal de Navidad se extiende hasta el 5 de enero. El vídeo del acto está en el perfil de Facebook del Ayuntamiento de Coria del Río.</span>"
@@ -7597,7 +7758,7 @@ window.EP = {
    ],
    "body": [
     "Los equipos de cantera del Coria CF disputan 12 partidos el sábado 28 y el domingo 29 de noviembre, según el calendario que el club ha publicado este jueves en su perfil de Facebook. La mitad se juegan en Coria del Río y el más destacado enfrenta al juvenil de Liga Nacional con el Algeciras CF.",
-    "Ese partido, Coria CF - Algeciras CF, será el domingo 29 a las 12.00 en el Estadio Guadalquivir. Es la categoría más alta del fútbol base del club. El mismo día, a las 16.30, el primer equipo <a href='#coria-cf-montalbeno-santaella-29n'>visita al Montalbeño en Santaella</a> en la División de Honor Sénior, y en Coria se celebran las elecciones generales.",
+    "Ese partido, Coria CF - Algeciras CF, será el domingo 29 a las 12.00 en el Estadio Guadalquivir. Es la categoría más alta del fútbol base del club. El mismo día, a las 16.30, el primer equipo visita al Montalbeño en Santaella en la División de Honor Sénior, y en Coria se celebran las elecciones generales.",
     "## Seis partidos en casa",
     "El Estadio Guadalquivir acoge el domingo otros tres encuentros: el infantil de 2.ª Andaluza ante el CD Santiponce, a las 14.15; el infantil de 4.ª Andaluza ante el Puebla CF, a las 16.15; y el cadete de 4.ª Andaluza ante el CD Rico Sport, a las 18.00. En el polideportivo Alcalde Fernando Suárez juegan el benjamín de 2.ª Andaluza ante la UD Mairena, el sábado a las 10.00, y el alevín femenino de 2.ª Andaluza ante el Camas CF, el domingo a las 10.00.",
     "Fuera de casa, el sábado juegan el juvenil de 2.ª Andaluza en San Sebastián del Viso ante la UP Viso (18.00), el infantil de 3.ª Andaluza en el Estadio Guadiamar ante el Benacazón CF (18.30) y el alevín de 2.ª Andaluza ante la UD Tomares (11.30). El domingo salen el juvenil de 4.ª Andaluza al campo de Cantarrana ante el Puebla CF (11.00), el cadete de 2.ª Andaluza ante el CDSC Dos Hermanas en el Pepe Flores Muñoz (13.00) y el cadete de 3.ª Andaluza ante la UD Pilas en el polideportivo municipal (16.00).",
@@ -7788,7 +7949,7 @@ window.EP = {
     "La cita prepara la procesión que el Niño Jesús hace cada 2 de enero por las calles del pueblo, en la víspera de la festividad del Dulce Nombre de Jesús. La próxima será el sábado 2 de enero de 2027, según el cartel difundido por la corporación. La hermandad recuerda a los asistentes que deben ir con calzado de salida.",
     "La igualá coincide con el domingo de las elecciones generales, una jornada en la que los colegios electorales estarán abiertos de 9.00 a 20.00.",
     "## Una semana de cuadrillas y aniversarios",
-    "La Soledad se suma así al calendario de convocatorias de costaleros que han abierto otras corporaciones del municipio este mes. El Cautivo ya ha fijado para el 25 de enero la <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>igualá de la Virgen del Dulce Nombre</a>, y la Hermandad Sacramental de San José ha anunciado el calendario de sus dos cuadrillas, mientras el Gran Poder <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>toma posesión de su nueva Junta de Gobierno</a> el sábado 28. La propia Soledad entregó el pasado fin de semana el V Jarrillo Soleaero a Fernando Rasero.",
+    "La Soledad se suma así al calendario de convocatorias de costaleros que han abierto otras corporaciones del municipio este mes. El Cautivo ya ha fijado para el 25 de enero la igualá de la Virgen del Dulce Nombre, y la Hermandad Sacramental de San José ha anunciado el calendario de sus dos cuadrillas, mientras el Gran Poder <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>toma posesión de su nueva Junta de Gobierno</a> el sábado 28. La propia Soledad entregó el pasado fin de semana el V Jarrillo Soleaero a Fernando Rasero.",
     "La Hermandad de la Borriquita, por su parte, ha recordado en Facebook que el martes 24 de noviembre se cumplieron trece años desde que firmó su hermanamiento con la Hermandad del Rocío de Coria del Río, sellado en 2013 con una misa de acción de gracias. La corporación afirma que los lazos entre ambas siguen hoy «aún más estrechos».",
     "<span class='howto'><b>Igualá de costaleros del Niño Jesús.</b> Domingo 29 de noviembre, 10.30. Plaza de Nuestra Señora de la Soledad, Coria del Río. Convocados la cuadrilla y los nuevos aspirantes; hay que acudir con calzado de salida. Procesión del Niño Jesús: sábado 2 de enero de 2027.</span>"
    ],
@@ -7927,7 +8088,7 @@ window.EP = {
     "La cuadrilla de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, que sale el Sábado Santo, trabajará ya a las órdenes de su nuevo capataz, Álvaro Pastor Alés. La igualá será el viernes 11 de diciembre a las 21.00, y los ensayos, los sábados 30 de enero y 13 de febrero a las 16.30 y el sábado 13 de marzo a las 17.30.",
     "El paso de palio de María Santísima de Gracia y Esperanza, que hará estación de penitencia el Martes Santo, empezará más tarde. La igualá y el primer ensayo coincidirán el sábado 9 de enero de 2027 a las 16.30; el segundo ensayo será el sábado 23 de enero y el tercero, el domingo 21 de febrero, ambos también a las 16.30. Todas las citas de las dos cuadrillas serán en la casa hermandad.",
     "San José ha convocado además a los hermanos interesados en formar parte del cuerpo de acólitos a una reunión el domingo 29 de noviembre a las 11.45 en el salón de juntas de la casa hermandad, en la calle Pepe Hillo, 8.",
-    "Las cofradías de Coria encaran así el arranque de la preparación de la Cuaresma. El Cautivo ya había anunciado que los costaleros de la Virgen del Dulce Nombre tendrán <a href='#cautivo-dulce-nombre-iguala-costaleros-2027'>su igualá el 25 de enero</a>.",
+    "Las cofradías de Coria encaran así el arranque de la preparación de la Cuaresma. El Cautivo ya había anunciado que los costaleros de la Virgen del Dulce Nombre tendrán su igualá el 25 de enero.",
     "<span class='howto'><b>Gran Poder.</b> Jura y toma de posesión de la nueva Junta de Gobierno: sábado 28 de noviembre, en la misa de las 20.00. <b>San José</b> (casa hermandad, calle Pepe Hillo, 8). Reunión del cuerpo de acólitos: domingo 29 de noviembre, 11.45. Piedad: igualá el viernes 11 de diciembre, 21.00; ensayos el 30 de enero y el 13 de febrero (16.30) y el 13 de marzo (17.30). Gracia y Esperanza: igualá y primer ensayo el sábado 9 de enero, 16.30; ensayos el 23 de enero y el 21 de febrero, 16.30.</span>"
    ],
    "seo": [
@@ -7943,231 +8104,6 @@ window.EP = {
      "Semana Santa 2027"
     ]
    ]
-  },
-  {
-   "id": "arbol-navidad-ganchillo-coria-2026",
-   "sec": "cultura",
-   "kicker": "Navidad 2026",
-   "iso": "2026-11-24",
-   "hora": "23:01",
-   "src": "El Coriano",
-   "fuente_url": "https://www.youtube.com/watch?v=-nh4YP8VCsg&t=0s",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Vecinas de Coria del Río tejen a ganchillo un árbol de Navidad de cinco metros para el Ayuntamiento",
-   "sub": "Colaboradoras de la Casa de Barrio y de la Asociación Victoria 10 preparan también un segundo árbol, de tres metros, y apuran el trabajo para el encendido del jueves 26",
-   "caption": "Una de las vecinas que tejen el árbol de Navidad de ganchillo, en la Casa de Barrio.",
-   "foto": "arbol-navidad-ganchillo-casa-barrio-tv.jpg",
-   "fotocredito": "Coriavisión",
-   "claves": [
-    "Un grupo de vecinas de Coria del Río teje a ganchillo dos árboles de Navidad: uno de cinco metros para el Ayuntamiento y otro de tres para la Casa de Barrio.",
-    "Participan colaboradoras de la Casa de Barrio y de la Asociación Victoria 10; el proyecto arrancó en mayo.",
-    "El árbol del Ayuntamiento debe estar listo para el encendido del alumbrado, el jueves 26 de noviembre."
-   ],
-   "body": [
-    "Un grupo de vecinas de Coria del Río está terminando a contrarreloj un árbol de Navidad de ganchillo de cinco metros de altura que se colocará en el Ayuntamiento y se inaugurará con el encendido del alumbrado navideño, previsto para la tarde del jueves 26 de noviembre. El trabajo se reparte entre la Casa de Barrio y la Asociación Victoria 10.",
-    "No es el único. Las tejedoras preparan un segundo árbol, de tres metros, que quedará en la Casa de Barrio. La prioridad ahora es el del Ayuntamiento, explicaron a El Coriano, porque la estructura metálica sobre la que se monta llegó tarde y no pudieron empezar a coser las piezas sobre ella hasta esta misma semana.",
-    "## De una idea en mayo a la estructura",
-    "El proyecto empezó a fraguarse el pasado mes de mayo en la Asociación Victoria 10. Una de las colaboradoras de la Casa de Barrio recordó que entonces «era como un sueño» y que ahora se está «materializando» en la estructura que ya se levanta junto al edificio.",
-    "El árbol se forma con cientos de cuadrados de ganchillo, los llamados granny, que las participantes miden, clasifican por tamaño y cosen uno a uno. Para que todos queden iguales, Toñi, una de las tejedoras, utiliza una tabla de madera con cuatro varillas de hierro: coloca los cuadrados encima, los humedece con un pulverizador y los deja secar apilados hasta que quedan con la misma medida.",
-    "En el grupo hay tejedoras veteranas y otras que se han sumado hace pocas semanas. Algunas reconocían que les daba vergüenza acercarse al principio; otras, que llegan de otras aficiones y se han apuntado por gusto al ganchillo. Todas coinciden en que la labor «relaja» y en el ambiente de las tardes de costura.",
-    "El encendido del alumbrado será el punto de partida de la <a href='#encendido-alumbrado-navidad-coria-2026'>programación navideña del Ayuntamiento</a>, que se dará a conocer en el mismo acto.",
-    "<span class='howto'><b>Dónde verlo.</b> El árbol de cinco metros se inaugurará el jueves 26 de noviembre en el Ayuntamiento de Coria del Río (calle Cervantes, 69), dentro del acto de encendido del alumbrado: pasacalles a las 18.00, presentación de la programación a las 19.00 y encendido a las 19.30. El reportaje completo puede verse en el canal de YouTube de Coriavisión.</span>"
-   ],
-   "seo": [
-    "arbol-navidad-ganchillo-coria-del-rio-ayuntamiento",
-    "Árbol de Navidad de ganchillo de 5 metros en Coria del Río",
-    "Vecinas de Coria del Río tejen a ganchillo un árbol de Navidad de cinco metros para el Ayuntamiento, que se estrena con el alumbrado del 26 de noviembre.",
-    [
-     "Navidad",
-     "ganchillo",
-     "árbol de Navidad",
-     "Casa de Barrio",
-     "Asociación Victoria 10",
-     "Ayuntamiento de Coria del Río"
-    ]
-   ]
-  },
-  {
-   "id": "pp-psoe-campana-29n-mercadillo-coria",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-24",
-   "hora": "23:01",
-   "src": "El Coriano",
-   "fuente_url": "https://www.youtube.com/watch?v=l6r2ZQBnO-s&t=0s",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "PP y PSOE piden el voto en el mercadillo de Coria del Río a cinco días de las generales",
-   "sub": "Lourdes Fuster y Andrés Parrado, números 4 y 11 del PP al Congreso por Sevilla, defienden el «cambio»; los socialistas apelan a las pensiones y la vivienda",
-   "caption": "A la izquierda, cargos del PP reparten propaganda electoral en el mercadillo de Coria del Río; a la derecha, la mesa informativa del PSOE.",
-   "foto": "campana-29n-mercadillo-pp-psoe-of.jpg",
-   "fotocredito": "Coriavisión (izquierda) y Facebook del PSOE de Coria del Río (derecha)",
-   "claves": [
-    "El PP y el PSOE hicieron campaña este martes 24 de noviembre en el mercadillo de Coria del Río, a cinco días de las elecciones generales.",
-    "Por el PP acudieron Lourdes Fuster Martínez y Andrés Parrado, números 4 y 11 de su lista al Congreso por Sevilla.",
-    "El PSOE local pidió el voto con un mensaje centrado en las pensiones, los derechos sociales, la vivienda y la educación pública."
-   ],
-   "body": [
-    "El Partido Popular (PP) y el PSOE han llevado este martes 24 de noviembre la campaña de las elecciones generales al mercadillo de Coria del Río, donde ambos partidos han pedido el voto a cinco días de la cita con las urnas del domingo 29.",
-    "Por el PP estuvieron Lourdes Fuster Martínez, número 4 de su candidatura al Congreso de los Diputados por Sevilla, y Andrés Parrado, presidente y portavoz del partido en Coria y número 11 de la misma lista. En declaraciones a El Coriano, Fuster sostuvo que el domingo «nos jugamos nuestro país» y prometió, si su partido gobierna con Alberto Núñez Feijóo, «cambiar las mentiras por honradez» y «la propaganda por hechos».",
-    "## Los ejes del PP",
-    "Parrado resumió el programa de su partido en tres puntos: defender a las clases medias y a las familias trabajadoras ante la subida del coste de la vida, renovar las infraestructuras del país y, en sus palabras, derribar el «muro» que a su juicio ha levantado el Gobierno de Pedro Sánchez para tender «puentes de concordia». Entre las infraestructuras pendientes en Sevilla citó el puente del Centenario y el cierre de la SE-40.",
-    "El dirigente local afirmó que el PP fue el partido más votado en Coria en las dos últimas elecciones autonómicas y se marcó como objetivo serlo también, por primera vez, en unas generales en el municipio y en la provincia.",
-    "## El PSOE, en el mismo mercadillo",
-    "El PSOE de Coria del Río también ha estado en el mercadillo este martes, según ha publicado en su perfil de Facebook. Los socialistas aseguran que han recorrido el pueblo para dar a conocer su programa y que en las elecciones del domingo se juegan «seguir revalorizando las pensiones», conquistar derechos sociales y afrontar retos como la vivienda. El partido se presenta como garante de una educación pública, universal y gratuita y critica las propuestas de la «ultraderecha y sus socios».",
-    "Los resultados de las últimas convocatorias en Coria, sección a sección, pueden consultarse en el análisis de las generales de 2016 a 2023 que publicó este periódico.",
-    "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre. Los colegios electorales abren de 9.00 a 20.00. Para votar hay que llevar DNI, pasaporte o permiso de conducir originales y en vigor. Las declaraciones del PP pueden verse completas en el canal de YouTube de Coriavisión.</span>"
-   ],
-   "seo": [
-    "campana-elecciones-29n-coria-del-rio-pp-psoe-mercadillo",
-    "Elecciones 29N: PP y PSOE, en el mercadillo de Coria",
-    "El PP y el PSOE pidieron el voto en el mercadillo de Coria del Río a cinco días de las elecciones generales del 29 de noviembre. Qué defendió cada partido.",
-    [
-     "elecciones generales",
-     "29N",
-     "PP",
-     "PSOE",
-     "Lourdes Fuster",
-     "Andrés Parrado",
-     "campaña electoral"
-    ]
-   ]
-  },
-  {
-   "id": "cautivo-dulce-nombre-iguala-costaleros-2027",
-   "sec": "hermandades",
-   "kicker": "Lunes Santo",
-   "iso": "2026-11-24",
-   "hora": "23:01",
-   "src": "Hermandad del Cautivo (Facebook)",
-   "fuente_url": "https://www.facebook.com/1602534325242911/posts/1611174821045528",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Los costaleros de la Virgen del Dulce Nombre, del Cautivo, tendrán su igualá el 25 de enero",
-   "sub": "El equipo de capataces de Héctor García Autor fija cuatro ensayos en febrero y marzo antes del Lunes Santo, que en 2027 cae el 22 de marzo",
-   "caption": "Cartel de la igualá y los ensayos de la cuadrilla de costaleros de Nuestra Señora del Dulce Nombre.",
-   "foto": "cautivo-dulce-nombre-iguala-2027-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Cautivo",
-   "encuadre": "contain",
-   "claves": [
-    "La cuadrilla de costaleros de Nuestra Señora del Dulce Nombre de María, de la Hermandad del Cautivo de Coria del Río, tiene la igualá el lunes 25 de enero de 2027, a las 21.00, en la casa hermandad.",
-    "Los ensayos serán los lunes 8 y 22 de febrero y 8 y 15 de marzo, a las 21.00.",
-    "El equipo de capataces lo encabeza Héctor García Autor."
-   ],
-   "body": [
-    "La Hermandad de Nuestro Padre Jesús Cautivo de Coria del Río ha convocado a la cuadrilla de costaleros de Nuestra Señora del Dulce Nombre de María a la igualá, que será el lunes 25 de enero de 2027, a las 21.00, en la casa hermandad. Así lo ha publicado la corporación en su perfil de Facebook.",
-    "La convocatoria parte del equipo de capataces de la Virgen, que encabeza Héctor García Autor, y mira a la próxima salida procesional de la hermandad el Lunes Santo, que en 2027 se celebra el 22 de marzo.",
-    "## Cuatro ensayos, todos en lunes",
-    "Tras la igualá, en la que los capataces miden a los costaleros y les asignan su sitio bajo las trabajaderas, la cuadrilla tiene previstos cuatro ensayos: los lunes 8 y 22 de febrero y los lunes 8 y 15 de marzo. Todas las citas son a las 21.00. El último ensayo queda a una semana justa del Lunes Santo.",
-    "El calendario de la Virgen se suma al que la hermandad ya había anunciado para el paso de su titular: los costaleros del Cautivo tienen su igualá el viernes 8 de enero y tres ensayos en sábado, el 16 de enero, el 6 de febrero y el 13 de marzo. Así, las dos cuadrillas de la corporación ensayarán en días distintos de la semana.",
-    "La hermandad no ha detallado en su publicación el punto de salida ni el recorrido de los ensayos.",
-    "<span class='howto'><b>Calendario de la cuadrilla del Dulce Nombre.</b> Igualá: lunes 25 de enero de 2027, 21.00, casa hermandad. Ensayos: lunes 8 y 22 de febrero y lunes 8 y 15 de marzo de 2027, a las 21.00. Lunes Santo: 22 de marzo de 2027.</span>"
-   ],
-   "seo": [
-    "dulce-nombre-cautivo-coria-iguala-ensayos-costaleros",
-    "Dulce Nombre del Cautivo: igualá el 25 de enero en Coria",
-    "Los costaleros del Dulce Nombre, de la Hermandad del Cautivo de Coria del Río, tienen igualá el 25 de enero y cuatro ensayos antes del Lunes Santo.",
-    [
-     "Hermandad del Cautivo",
-     "Dulce Nombre de María",
-     "costaleros",
-     "igualá",
-     "Lunes Santo",
-     "Semana Santa 2027"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-montalbeno-santaella-29n",
-   "sec": "deportes",
-   "kicker": "Coria CF",
-   "iso": "2026-11-24",
-   "hora": "23:01",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2080136159855064",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF jugará ante el Montalbeño el domingo 29 a las 16.30 en Santaella",
-   "sub": "El equipo coriano, con 19 puntos tras el 0-0 ante La Palma, disputa la jornada 13 de División de Honor Sénior el mismo día de las elecciones generales, y sin Soufiane, que deja el club",
-   "caption": "Un jugador del Coria CF, de amarillo, en un partido de esta temporada, en una imagen difundida por el club.",
-   "foto": "coria-cf-partido-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "claves": [
-    "El Coria CF visitará al Montalbeño el domingo 29 de noviembre, a las 16.30, en la División de Honor Sénior.",
-    "El partido se jugará en el campo municipal Virgen del Valle de Santaella (Córdoba), según el club.",
-    "El Coria suma 19 puntos tras empatar 0-0 con La Palma CF en la jornada 12.",
-    "El Coria CF ha anunciado este miércoles la baja de Soufiane."
-   ],
-   "body": [
-    "El Coria CF jugará su próximo partido de la División de Honor Sénior en el campo del Montalbeño el domingo 29 de noviembre, a las 16.30, según ha anunciado el club coriano en su perfil de Facebook. El encuentro se disputará en el campo municipal Virgen del Valle de Santaella, en la provincia de Córdoba.",
-    "Hasta ahora el club solo había avanzado que el equipo visitaría Montalbán en esta jornada, sin día ni hora. El cartel publicado este martes concreta la cita y sitúa el partido en Santaella, localidad vecina de Montalbán de Córdoba. El club no explica en su publicación el motivo de jugar en ese campo.",
-    "El club ha anunciado además este miércoles 25 en Facebook que Soufiane deja de pertenecer al Coria CF. La entidad le agradece sus servicios y le desea suerte en sus próximos retos, sin detallar el motivo de la salida ni su destino.",
-    "## Tras el empate con La Palma",
-    "El equipo ribereño llega al partido con 19 puntos, después de empatar 0-0 con La Palma CF el domingo 22 en el Estadio Guadalquivir, en un duelo de la zona alta de la tabla. Antes había ganado 0-2 en La Rinconada. La jornada coincide con el día de las elecciones generales, que se celebran ese mismo domingo.",
-    "El Coria CF ha publicado también esta semana los resultados de su cantera del fin de semana del 20 al 22 de noviembre y ha enviado ánimos a un jugador de su equipo juvenil que se lesionó en el último partido.",
-    "## La cantera del CB Coria, sin freno",
-    "En baloncesto, el Club Baloncesto Coria ha celebrado en Facebook una nueva victoria de uno de sus equipos en el pabellón municipal, la cuarta de la temporada para ese conjunto, aunque no ha detallado rival ni marcador. El club ha destacado además los partidos de sus equipos premini masculino y babys durante el fin de semana. La semana pasada, su infantil masculino XL cerró la primera fase con cinco victorias en cinco partidos.",
-    "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba).</span>"
-   ],
-   "seo": [
-    "coria-cf-montalbeno-santaella-division-honor-jornada-13",
-    "Coria CF visita al Montalbeño el domingo 29 en Santaella",
-    "El Coria CF juega ante el Montalbeño el domingo 29 de noviembre a las 16.30 en Santaella, en la jornada 13 de División de Honor Sénior, con 19 puntos.",
-    [
-     "Coria CF",
-     "Montalbeño",
-     "División de Honor Sénior",
-     "Santaella",
-     "fútbol",
-     "Club Baloncesto Coria"
-    ]
-   ],
-   "actualizada": "2026-11-25T23:01"
-  },
-  {
-   "id": "encendido-alumbrado-navidad-coria-2026",
-   "sec": "cultura",
-   "kicker": "Navidad 2026",
-   "iso": "2026-11-24",
-   "hora": "08:03",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1464904202438912",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río encenderá el alumbrado de Navidad el jueves 26 de noviembre tras un pasacalles",
-   "sub": "El pasacalles saldrá a las 18.00 del Paseo Tierno Galván y el Ayuntamiento presentará a las 19.00 la programación, que irá hasta el 5 de enero",
-   "caption": "Cartel de la programación de Navidad del Ayuntamiento de Coria del Río.",
-   "foto": "navidad-coria-2026-programa-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "encuadre": "contain",
-   "claves": [
-    "El alumbrado navideño de Coria del Río se encenderá el jueves 26 de noviembre a las 19.30 en la puerta del Ayuntamiento.",
-    "Antes, a las 18.00, saldrá un pasacalles desde el Paseo Tierno Galván, y a las 19.00 se presentará la programación.",
-    "La Navidad municipal irá del 26 de noviembre al 5 de enero."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río encenderá el alumbrado de Navidad el jueves 26 de noviembre, a las 19.30, en la puerta de la Casa Consistorial, después de un pasacalles que saldrá a las 18.00 del Paseo Tierno Galván, junto al Centro de Salud Blas Infante. Así lo ha detallado el Consistorio en su perfil de Facebook este martes 24, tras un primer avance la noche del lunes 23.",
-    "A las 19.00, antes del encendido, el Ayuntamiento presentará la programación de Navidad, que irá del 26 de noviembre al 5 de enero y de la que por ahora no ha avanzado actividades, horarios ni lugares. En el acto se inaugurará también el <a href='#arbol-navidad-ganchillo-coria-2026'>árbol de ganchillo de cinco metros</a> que tejen vecinas del municipio. El Consistorio acompaña sus anuncios de la etiqueta #Navidadcoriana2026.",
-    "## Una semana con varias citas",
-    "El encendido llega en una semana con otras convocatorias en la calle. El miércoles 25, a las 10.00, está prevista la marcha contra la violencia de género que organiza el Ayuntamiento con motivo del 25N, desde la plaza Santa Ángela de la Cruz hasta la Casa Consistorial, dentro de la programación municipal por el Día Internacional para la Eliminación de la Violencia contra la Mujer. El domingo 29 se celebran elecciones generales, con los colegios electorales abiertos en todo el municipio.",
-    "La Navidad ha tenido ya presencia coriana fuera del pueblo: la cantante Pastora Soler interpretó «Quédate conmigo» en el encendido de las luces de Madrid el sábado 21 de noviembre.",
-    "Según la última previsión de la Agencia Estatal de Meteorología (AEMET) para Coria del Río, el jueves 26 estará poco nuboso, con una máxima de 18 grados, una mínima de 7 y sin probabilidad de lluvia.",
-    "<span class='howto'>Encendido del alumbrado navideño de Coria del Río. Cuándo: jueves 26 de noviembre. Pasacalles: 18.00, desde el Paseo Tierno Galván (junto al Centro de Salud Blas Infante). Presentación de la programación: 19.00. Encendido: 19.30. Dónde: puerta del Ayuntamiento, calle Cervantes, 69. La programación navideña se extenderá hasta el 5 de enero. Acceso libre.</span>"
-   ],
-   "seo": [
-    "encendido-alumbrado-navidad-coria-del-rio-2026",
-    "Alumbrado de Navidad en Coria del Río: jueves 26, 19.30",
-    "Coria del Río encenderá su alumbrado navideño el jueves 26 de noviembre a las 19.30, tras un pasacalles a las 18.00; la Navidad irá hasta el 5 de enero.",
-    [
-     "Navidad",
-     "alumbrado navideño",
-     "Ayuntamiento de Coria del Río",
-     "pasacalles",
-     "Navidad coriana 2026"
-    ]
-   ],
-   "actualizada": "2026-11-24T23:01"
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
