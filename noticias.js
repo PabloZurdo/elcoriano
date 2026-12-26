@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -69,18 +69,11 @@ window.EP = {
    "hasta": "2026-12-27"
   },
   {
-   "cuando": "29 dic",
-   "que": "Encuentro de jóvenes de la Hermandad del Rocío (sin hora publicada)",
+   "cuando": "29 dic, 19.30",
+   "que": "Reunión informativa del Grupo Joven de la Hermandad del Rocío",
    "donde": "Las Parroquiales",
    "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
    "hasta": "2026-12-29"
-  },
-  {
-   "cuando": "Hasta el 25 dic",
-   "que": "Inscripción en el torneo de cubo de Rubik «Coria SoR al Albur 2027» (10 euros, 50 plazas)",
-   "donde": "worldcubeassociation.org",
-   "noticia": "cubo-rubik-coria-sor-al-albur-2-3-enero-2027",
-   "hasta": "2026-12-25"
   },
   {
    "cuando": "26 dic, 12.30",
@@ -119,7 +112,7 @@ window.EP = {
   },
   {
    "cuando": "Del 20 al 31 dic",
-   "que": "Pista de patinaje sobre hielo (gratuita; el 25, cerrada)",
+   "que": "Pista de patinaje sobre hielo (gratuita)",
    "donde": "Prado de la Soledad",
    "noticia": "pista-hielo-inaugurada-horario-semana-navidad-2026",
    "hasta": "2026-12-31"
@@ -238,6 +231,92 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "incendio-balcon-vivienda-coria-del-rio-navidad-2026",
+   "sec": "sucesos",
+   "kicker": "Incendio en un balcón",
+   "iso": "2026-12-26",
+   "hora": "08:12",
+   "src": "El Coriano",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Un incendio presuntamente intencionado quema el balcón de un piso de Coria del Río el día de Navidad",
+   "sub": "Había personas dentro de la vivienda y no hubo heridos graves; acudieron los bomberos, la Policía Nacional y la Policía Local",
+   "caption": "Imagen genérica de la sección de Sucesos de El Coriano.",
+   "foto": "generica-sucesos.jpg",
+   "fotocredito": "Archivo El Coriano",
+   "claves": [
+    "El balcón de un piso de Coria del Río ardió el 25 de diciembre de 2026 en un incendio presuntamente intencionado.",
+    "Había personas en la vivienda. No hubo heridos graves.",
+    "Intervinieron los bomberos del Consorcio Provincial, la Policía Nacional y la Policía Local."
+   ],
+   "body": [
+    "El balcón de un piso de Coria del Río ardió el viernes 25 de diciembre de 2026, día de Navidad, en un incendio presuntamente intencionado. Había personas dentro de la vivienda cuando empezó el fuego. No hubo heridos graves.",
+    "Al lugar acudieron los bomberos del Consorcio Provincial de Sevilla y agentes de la Policía Nacional y de la Policía Local. El origen intencionado es por ahora una hipótesis.",
+    "La Diputación de Sevilla, de la que depende el Consorcio, difundió el viernes un balance de la Nochebuena en la provincia. Cuenta 13 avisos en 11 municipios entre las 20.00 del jueves 24 y poco después de las 8.00 del viernes 25. Dos fueron en Coria, para apoyar a la Policía Nacional ante un posible incendio en una vivienda, y en ellos solo tuvo que actuar la policía. El balance no aclara si tienen relación con el fuego del balcón.",
+    "Dos días antes, en la tarde del miércoles 23, bomberos del parque de Mairena del Aljarafe intervinieron en el incendio de un contenedor de residuos orgánicos en la avenida de Palomares, a la altura de la iglesia de San José. No consta relación entre ese fuego y el de Navidad.",
+    "<span class='howto'><b>En caso de incendio.</b> El teléfono de emergencias es el 112. Es gratuito y atiende las 24 horas.</span>"
+   ],
+   "seo": [
+    "incendio-balcon-piso-coria-del-rio-navidad",
+    "Incendio en el balcón de un piso de Coria del Río",
+    "El balcón de un piso de Coria del Río ardió el 25 de diciembre en un incendio presuntamente intencionado, con personas dentro y sin heridos graves.",
+    [
+     "incendio",
+     "sucesos",
+     "Bomberos de Sevilla",
+     "Policía Nacional",
+     "Policía Local",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "junta-asfaltado-8-5-millones-carreteras-aljarafe-2027-coria",
+   "sec": "coria",
+   "kicker": "Carreteras",
+   "iso": "2026-12-26",
+   "hora": "08:12",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/organismos/consejo/sesion/detalle/702871.html",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Junta destina 8,5 millones a renovar en 2027 el firme de carreteras del área metropolitana y el Aljarafe",
+   "sub": "El contrato abarca la zona en la que está Coria del Río, por donde pasan tres carreteras autonómicas: la A-8058, la A-8052 y la A-8051",
+   "caption": "La carretera A-8058 a su paso por Coria del Río, en una imagen de diciembre de 2026.",
+   "foto": "a-8058-coria-del-rio-calzada-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Consejo de Gobierno de la Junta de Andalucía autorizó el 23 de diciembre de 2026 un contrato de 8,5 millones de euros para renovar carreteras del área metropolitana de Sevilla.",
+    "Las obras se harán en 2027 e incluyen las comarcas del Aljarafe y la Vega del Guadalquivir.",
+    "Por Coria del Río pasan tres carreteras autonómicas: la A-8058, la A-8052 y la A-8051."
+   ],
+   "body": [
+    "El Consejo de Gobierno de la Junta de Andalucía autorizó el miércoles 23 de diciembre de 2026 un contrato de 8,5 millones de euros para renovar el firme de las carreteras autonómicas del área metropolitana de Sevilla. Las obras se harán en 2027 y alcanzan al Aljarafe, la comarca de Coria del Río.",
+    "El contrato cubre las zonas norte, este y oeste del área metropolitana, con las comarcas del Aljarafe y la Vega del Guadalquivir. Por el término de Coria pasan tres carreteras de la red autonómica: la A-8058, que comunica el municipio con Sevilla; la A-8052, que va a Bollullos de la Mitación, y la A-8051, que va a Palomares del Río. La nota de la Junta no enumera las vías en las que se trabajará, así que no se puede dar por hecho que estén incluidas.",
+    "La A-8058 fue en 2025 la carretera interurbana del término con más accidentes con víctimas, diez, según la Dirección General de Tráfico. Este mes ha estrenado <a href='#baden-a-8058-rotonda-mercadona-canal-desague'>un badén junto a la rotonda del Mercadona</a>, que el Ayuntamiento asegura haber pedido durante años a la Consejería de Fomento. En esa carretera terminará además <a href='#se-40-expropiaciones-enlace-a-8058-coria-informacion-publica'>el tramo de la SE-40 que viene de Dos Hermanas</a>.",
+    "## Qué trabajos incluye",
+    "El contrato prevé reparar baches y zonas hundidas, retirar el pavimento dañado y reponerlo con nuevas mezclas bituminosas. También incluye reparar las explanadas y las capas inferiores del firme. A eso se suman las labores de sellado, las marcas viales, las barreras de contención y el balizamiento, las juntas de dilatación y las espiras que cuentan los vehículos.",
+    "La Consejería de Fomento y Movilidad adjudicará las obras por procedimiento abierto, con varios criterios de valoración. El Consejo de Gobierno ha tenido que autorizar el gasto porque supera los ocho millones de euros, el límite que fija la Ley del Presupuesto andaluz de 2026.",
+    "## Un plan de 333 millones en Andalucía",
+    "La actuación forma parte del Plan Extraordinario de Asfaltado de la Junta, dotado con 333 millones de euros para toda Andalucía. De esa cantidad, 151,5 millones corresponden a 2026 y 181,5 millones a 2027.",
+    "<span class='howto'><b>Renovación de carreteras del área metropolitana de Sevilla.</b> Importe: 8,5 millones de euros. Zonas: norte, este y oeste, con el Aljarafe y la Vega del Guadalquivir. Obras: en 2027. Responsable: Consejería de Fomento y Movilidad de la Junta de Andalucía.</span>"
+   ],
+   "seo": [
+    "asfaltado-carreteras-aljarafe-2027-coria-del-rio",
+    "Asfaltado de carreteras del Aljarafe en 2027 y Coria",
+    "La Junta autoriza 8,5 millones para renovar en 2027 el firme de carreteras del área metropolitana de Sevilla y el Aljarafe, comarca de Coria del Río.",
+    [
+     "asfaltado",
+     "A-8058",
+     "A-8052",
+     "A-8051",
+     "Junta de Andalucía",
+     "Consejería de Fomento",
+     "Aljarafe"
+    ]
+   ]
+  },
   {
    "id": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
    "sec": "cultura",
@@ -497,7 +576,7 @@ window.EP = {
     "## Un piloto con cámara",
     "Mittelholzer sobrevoló España del 7 al 12 de mayo de 1928. De ese recorrido se conservan 157 imágenes, entre ellas varias de Sevilla, del aeródromo de Tablada y de las islas del Guadalquivir. La de Coria apareció en 1930 en su libro «Mittelmeerflug» («Vuelo por el Mediterráneo»).",
     "Nacido en San Galo en 1894, fue uno de los fundadores de la aviación comercial suiza y llegó a dirigir Swissair. Se hizo famoso en 1927, cuando terminó un vuelo de norte a sur de África en hidroavión. Murió en 1937 en un accidente de escalada en Austria.",
-    "Quien quiera seguir con la historia de la ribera puede visitar <a href='#carpinteria-ribera-exposicion-visitas-colegios-vicente-neria'>la exposición sobre la carpintería de ribera</a>, con fotografías antiguas de paisajes, barcos y escenas de trabajo. Acompaña al <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>libro que el Ayuntamiento presentó el 2 de diciembre</a>.",
+    "Quien quiera seguir con la historia de la ribera puede visitar <a href='#carpinteria-ribera-exposicion-visitas-colegios-vicente-neria'>la exposición sobre la carpintería de ribera</a>, con fotografías antiguas de paisajes, barcos y escenas de trabajo. Acompaña al libro que el Ayuntamiento presentó el 2 de diciembre.",
     "<span class='howto'><b>Dónde ver las fotos de 1928.</b> Archivo de imágenes de la ETH-Bibliothek de Zúrich y Wikimedia Commons, con las referencias LBS_MH02-05-0014 y LBS_MH02-05-0014-A. Se encuentran buscando «Coria del Rio Mittelholzer».</span>"
    ],
    "seo": [
@@ -883,11 +962,11 @@ window.EP = {
     "La hermandad tiene un listado en su capilla para apuntarse. Quien no pueda acercarse puede hacerlo a través de los perfiles oficiales de la corporación o por correo electrónico, en las direcciones del grupo joven y de comunicación. Las normas y el resto de la información se entregan al hacer la inscripción.",
     "El anuncio no indica hasta qué día se admiten participantes.",
     "## Cuatro horas de recorrido",
-    "La salida está fijada a las 17.00 y la entrada, prevista a las 21.00. El Niño Jesús recorre las calles de Coria cada 2 de enero, en la víspera de la festividad del Dulce Nombre de Jesús. La cuadrilla que lo lleva empezó a prepararse el 29 de noviembre, con <a href='#soledad-nino-jesus-iguala-costaleros-2027'>la igualá y el primer ensayo de los costaleros</a> en la plaza de Nuestra Señora de la Soledad.",
+    "La salida está fijada a las 17.00 y la entrada, prevista a las 21.00. El Niño Jesús recorre las calles de Coria cada 2 de enero, en la víspera de la festividad del Dulce Nombre de Jesús. La cuadrilla que lo lleva empezó a prepararse el 29 de noviembre, con la igualá y el primer ensayo de los costaleros en la plaza de Nuestra Señora de la Soledad.",
     "La cita llega tres días antes de la Cabalgata de los Reyes Magos, que cierra el 5 de enero <a href='#programacion-navidad-coria-2026'>el programa municipal de Navidad</a>.",
     "## Otras citas de las hermandades hasta fin de año",
     "Antes de la procesión hay varias convocatorias para los jóvenes de las hermandades. El domingo 27 de diciembre se celebra San Juan Evangelista, patrón de la juventud cofrade. La Hermandad de San José <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>le dedica una misa a las 12.00</a> en su parroquia, y la Borriquita celebra una función a las 20.00 en el altar mayor de Santa María de la Estrella, con predicación del párroco, Antonio Santos Moreno.",
-    "La Hermandad del Rocío ha convocado además a sus jóvenes el martes 29 de diciembre en Las Parroquiales para formar parte de un nuevo proyecto de juventud. La corporación no ha publicado la hora.",
+    "La Hermandad del Rocío ha convocado además a sus jóvenes el martes 29 de diciembre, a las 19.30, en Las Parroquiales. Es una reunión informativa del Grupo Joven, según el cartel que la corporación ha publicado en su perfil de Facebook.",
     "<span class='howto'><b>Procesión del Niño Jesús de la Soledad.</b> Sábado 2 de enero de 2027. Inicio: 17.00. Entrada prevista: 21.00. Participantes: de 2 a 16 años. Inscripción: listado en la capilla de la hermandad, perfiles oficiales o correo electrónico (grupojovensoledadcoria@hotmail.com y comunicaciosoledadcoria@gmail.com).</span>"
    ],
    "seo": [
@@ -902,7 +981,8 @@ window.EP = {
      "Hermandad de la Borriquita",
      "Hermandad del Rocío"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-26T08:12"
   },
   {
    "id": "loteria-nino-2027-numeros-hermandades-coria-san-jose-soledad",
@@ -2091,7 +2171,7 @@ window.EP = {
    "body": [
     "La Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, celebrará su Misa de Navidad el miércoles 23 de diciembre a las 20.45. Será en su capilla de la parroquia de Santa María de la Estrella, según ha publicado la corporación en su perfil de Facebook.",
     "La convocatoria está abierta a hermanos y devotos. La Junta de Gobierno pide a los hermanos que asistan con la medalla de la hermandad, como marcan sus reglas. El anuncio no dice quién presidirá la misa.",
-    "Es la primera Navidad de la actual junta, que <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>tomó posesión el 28 de noviembre</a> y presentó esta semana <a href='#gran-poder-cargos-confianza-vestidores-capataces-pano-humeral-2026'>a sus vestidores, capataces y camareras</a>.",
+    "Es la primera Navidad de la actual junta, que tomó posesión el 28 de noviembre y presentó esta semana <a href='#gran-poder-cargos-confianza-vestidores-capataces-pano-humeral-2026'>a sus vestidores, capataces y camareras</a>.",
     "## Antes, la cabalgata benéfica",
     "La hermandad tiene otra cita en la calle tres días antes. El domingo 20, de 12.00 a 14.00, sale <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>su cabalgata benéfica</a> bajo el lema «Ninguna mesa vacía en Navidad». Parte de la casa hermandad, en la avenida de Andalucía, y recoge alimentos para el convento de las Hermanas de la Cruz y donativos para la Fundación Onuva-Hogar Virgen de las Gracias. La Aemet no prevé lluvia para ese día.",
     "## Las otras misas de las hermandades",
@@ -2826,7 +2906,7 @@ window.EP = {
     "Las imágenes difundidas por el Ayuntamiento muestran una barca colocada en el centro de la sala y una vitrina con herramientas del oficio, alrededor de la cual los niños siguen las explicaciones.",
     "La Delegación explica que la actividad sirve para trabajar varias asignaturas a la vez. La construcción de una barca permite hablar de la madera y de cómo se trabaja, y sus usos ayudan a entender cómo el río ha marcado la historia y el trabajo de muchas familias corianas.",
     "## Una exposición ligada a un libro",
-    "La muestra <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>se inauguró el 2 de diciembre, el mismo día que se presentó el libro del mismo título</a>, un estudio coordinado por el geógrafo Juan Manuel Suárez Japón. Reúne diez paneles y 24 fotografías de paisajes, embarcaciones y escenas de trabajo en la ribera, y la comisaría Antonio Bizcocho Pacheco.",
+    "La muestra se inauguró el 2 de diciembre, el mismo día que se presentó el libro del mismo título, un estudio coordinado por el geógrafo Juan Manuel Suárez Japón. Reúne diez paneles y 24 fotografías de paisajes, embarcaciones y escenas de trabajo en la ribera, y la comisaría Antonio Bizcocho Pacheco.",
     "El oficio tendrá también una escultura en la calle. El Ayuntamiento <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>instalará en la rotonda del Lidl un barco de acero de unos nueve metros</a>, obra de Chiqui Díaz, dedicado a los carpinteros de ribera.",
     "<span class='howto'><b>Exposición «La carpintería de ribera y la cultura fluvial en Coria del Río».</b> Sala de Exposiciones Andrés Martínez de León, en la Biblioteca Pública Municipal Maestro Antonio Pineda. Horario anunciado en la inauguración: de lunes a viernes, de 11.00 a 13.30 y de 17.00 a 20.00. Visitas de colegios: durante diciembre de 2026 y enero de 2027.</span>"
    ],
@@ -2914,7 +2994,7 @@ window.EP = {
     "## Los capataces",
     "El paso del Gran Poder irá a las órdenes de Miguel Ángel González Domínguez, y el de Nuestra Señora del Carmen, a las de Antonio Jesús Gamero Pineda. La publicación no precisa qué cargos se renuevan y cuáles cambian de titular.",
     "Las camareras serán Mercedes Trinidad Vázquez, Concepción Sosa Salas, Ana Reyes Toro, Manuela Franco Colchero y Rocío Franco Durán. Agustina Sosa Cabello y María del Carmen Ávila Flichy serán las responsables de capilla, y Pablo Romero Gallardo, el de acólitos.",
-    "Los nombramientos llegan menos de tres semanas después de que <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>la nueva Junta de Gobierno tomara posesión</a>, el 28 de noviembre. La hermandad ya ha anunciado también que <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal de 2027</a>.",
+    "Los nombramientos llegan menos de tres semanas después de que la nueva Junta de Gobierno tomara posesión, el 28 de noviembre. La hermandad ya ha anunciado también que <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>José Manuel Sosa Rodríguez pondrá voz a las Crónicas de Faja y Costal de 2027</a>.",
     "## Un paño humeral para las reliquias",
     "El mismo miércoles, la hermandad dio a conocer un estreno: un paño humeral bordado en oro sobre seda de color blanco marfil. Lo lució en los <a href='#gran-poder-san-juan-de-la-cruz-reliquia-14-diciembre-2026'>cultos de San Juan de la Cruz</a>, cuya festividad es el 14 de diciembre, y está destinado a las reliquias de este santo y de Santa Teresa de Jesús.",
     "El paño humeral es la pieza con la que el sacerdote se cubre los hombros y las manos para sostener el Santísimo o una reliquia sin tocarlos directamente. El del Gran Poder lo ha diseñado, bordado y donado el propio José Librero, hermano de la corporación. El dibujo es de inspiración tardobarroca, con tallos florales y hojarasca, y se remata con galón de oro y fleco.",
@@ -3557,7 +3637,7 @@ window.EP = {
     "## El cierre de una semana de citas",
     "La misa llega un día después del acto central de la Navidad de la Soledad. El domingo 20, a las 12.30, Daniel Aráez Córdoba pronuncia en la misma capilla la <a href='#soledad-exaltacion-navidad-2026-daniel-araez-zambomba'>XXVIII Exaltación de la Navidad</a>, y al terminar habrá una zambomba en la plazoleta con ambigú, tómbola y la visita del Cartero Real.",
     "En la capilla sigue instalado el <a href='#soledad-coria-bendice-nacimiento-monumental-2026'>Nacimiento monumental que la hermandad bendijo el 8 de diciembre</a>, abierto al público de lunes a viernes.",
-    "La siguiente cita de la corporación en la calle será el sábado 2 de enero de 2027, con la procesión del Niño Jesús. Sus costaleros empezaron a prepararla con la <a href='#soledad-nino-jesus-iguala-costaleros-2027'>igualá y el primer ensayo del 29 de noviembre</a>.",
+    "La siguiente cita de la corporación en la calle será el sábado 2 de enero de 2027, con la procesión del Niño Jesús. Sus costaleros empezaron a prepararla con la igualá y el primer ensayo del 29 de noviembre.",
     "Antonio Santos oficia tres días antes otra misa navideña de una hermandad coriana, la <a href='#rocio-coria-misa-navidad-hermandad-18-diciembre-2026'>del Rocío, el viernes 18 a las 20.30</a>.",
     "<span class='howto'><b>Misa de Navidad por los grupos auxiliares.</b> Lunes 21 de diciembre de 2026, 20.30. Capilla de Nuestra Señora de la Soledad, Coria del Río. Preside Antonio Santos Moreno.</span>"
    ],
@@ -3605,7 +3685,7 @@ window.EP = {
     "## Un barco de 1817 con motor eléctrico",
     "El barco original se botó el 30 de mayo de 1817 en el astillero de Los Remedios, en Triana, por encargo de la Real Compañía de Navegación del Guadalquivir, según la Fundación Nao Victoria, que ha construido la réplica. Ese verano empezó a cubrir una línea regular de pasajeros entre Sevilla, Sanlúcar de Barrameda y Cádiz.",
     "La recreación mide 32 metros de eslora y 10,6 de manga, y tiene capacidad para 150 pasajeros. Conserva las ruedas de palas laterales como elemento visual, pero navega con propulsión eléctrica. La fundación la presentó en junio de 2026 en el Muelle de las Delicias de Sevilla, tras más de 30 meses de trabajos.",
-    "La llegada de la navegación a vapor es uno de los cambios que recoge <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>el libro sobre la carpintería de ribera y la cultura fluvial de Coria</a>, presentado el 2 de diciembre.",
+    "La llegada de la navegación a vapor es uno de los cambios que recoge el libro sobre la carpintería de ribera y la cultura fluvial de Coria, presentado el 2 de diciembre.",
     "El fin de semana coincide con otras citas en el municipio: el sábado es <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>el sorteo de la campaña del comercio local</a> y el domingo sale <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>la cabalgata benéfica del Gran Poder</a>.",
     "<span class='howto'><b>El «Real Fernando» en Coria del Río.</b> Llegada: sábado 19 de diciembre, sobre las 13.50. Visitas en el embarcadero: sábado, de 16.00 a 18.00; domingo 20, de 10.00 a 14.00. Conferencia a bordo: sábado, 18.30. Travesía Coria-Sevilla: domingo, encuentro a las 14.00 y salida a las 14.50; llegada a las 17.00 y regreso en autobús a las 17.30. Invitaciones gratuitas: Oficina de Turismo del Ayuntamiento, desde el martes 15 de diciembre.</span>"
    ],
@@ -3879,7 +3959,7 @@ window.EP = {
     "El PSOE detalló el martes 15 de diciembre, en otra publicación en Facebook, el proyecto de la Plaza de los Carpinteros de Ribera, que presenta como una iniciativa piloto. Plantea conservar el taller, el porche y la maquinaria del oficio, con un «Muro de la Memoria», y convertir la explanada en una zona verde con sombra, suelo permeable y mirador al río.",
     "El partido lo enmarca en una futura red municipal de refugios climáticos y reclama financiación y respaldo institucional. La imagen que ha difundido es una recreación conceptual; no da presupuesto ni plazos.",
     "## La carpintería de ribera, en la agenda",
-    "La carpintería de ribera, el oficio de construir y reparar barcos de madera en la orilla del Guadalquivir, centra varias iniciativas recientes en Coria. El Ayuntamiento <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>presentó el 2 de diciembre un libro y una exposición</a> sobre el oficio, y el pasado domingo anunció que <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>instalará en la rotonda del Lidl un barco de acero de nueve metros</a> en su homenaje.",
+    "La carpintería de ribera, el oficio de construir y reparar barcos de madera en la orilla del Guadalquivir, centra varias iniciativas recientes en Coria. El Ayuntamiento presentó el 2 de diciembre un libro y una exposición sobre el oficio, y el pasado domingo anunció que <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>instalará en la rotonda del Lidl un barco de acero de nueve metros</a> en su homenaje.",
     "La rehabilitación energética también figura en el plan con el que el gobierno municipal de Andalucía por Sí (AxSí) <a href='#plan-edil-coria-del-rio-avanza-7445900-euros'>opta a los fondos europeos EDIL</a>, de 7.445.900 euros entre 2026 y 2030, aunque ese plan se centra en el colegio Manuel Gómez y en edificios municipales.",
     "Andalucía por Sí gobierna el Ayuntamiento con mayoría absoluta y no ha publicado en sus redes ninguna valoración sobre la visita de los socialistas a Bruselas."
    ],
@@ -3926,7 +4006,7 @@ window.EP = {
     "Las fotos difundidas por el Ayuntamiento muestran el casco del barco en el taller, con las cuadernas, las piezas curvas que forman el esqueleto de una embarcación, montadas en acero. Una vez terminada, la obra tendrá un mástil y una iluminación especial, según el Consistorio.",
     "Chiqui Díaz es también el autor del esturión que recibe a quienes entran en Coria desde la carretera de Sevilla, en la primera rotonda, a la altura del Paseo Marítimo y la Gran Avenida. El Ayuntamiento no ha dado la fecha de instalación ni el coste de la nueva escultura; solo indica que se colocará «próximamente».",
     "## Un oficio que se estudia en Coria",
-    "El homenaje llega dos semanas después de que el Ayuntamiento <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>presentara el libro «La carpintería de ribera y la cultura fluvial en Coria del Río»</a> y abriera una exposición sobre el oficio. La carpintería de ribera es la construcción artesanal de barcos de madera en la orilla del río, un trabajo ligado durante generaciones al Guadalquivir y a la pesca en Coria.",
+    "El homenaje llega dos semanas después de que el Ayuntamiento presentara el libro «La carpintería de ribera y la cultura fluvial en Coria del Río» y abriera una exposición sobre el oficio. La carpintería de ribera es la construcción artesanal de barcos de madera en la orilla del río, un trabajo ligado durante generaciones al Guadalquivir y a la pesca en Coria.",
     "El Consistorio presenta la obra como una forma de poner en valor la identidad del municipio y su relación con el río, y de reconocer a través del arte un oficio que considera parte de la memoria colectiva de Coria."
    ],
    "seo": [
@@ -4017,7 +4097,7 @@ window.EP = {
     "La corporación atribuye a esa junta «años de entrega» y señala como el hito principal de su mandato la Coronación Canónica de la Virgen de la Estrella, que según la hermandad «unió para siempre el sentir de todo un pueblo». El mensaje sostiene que la junta saliente deja una hermandad «más viva, más fuerte y más grande».",
     "La hermandad no ha difundido por ahora la composición completa de la nueva junta ni las líneas de trabajo de su mandato.",
     "## Relevo en las hermandades",
-    "La Estrella tiene su sede en la parroquia de Santa María de la Estrella, de la que es párroco Antonio Santos Moreno. Su cambio de junta se suma al de otras corporaciones de Coria del Río este otoño, como el Gran Poder, cuya <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>nueva junta tomó posesión el 28 de noviembre</a>.",
+    "La Estrella tiene su sede en la parroquia de Santa María de la Estrella, de la que es párroco Antonio Santos Moreno. Su cambio de junta se suma al de otras corporaciones de Coria del Río este otoño, como el Gran Poder, cuya nueva junta tomó posesión el 28 de noviembre.",
     "<span class='howto'>Hermandad Sacramental de Nuestra Señora de la Estrella Coronada. Sede: parroquia de Santa María de la Estrella, Coria del Río. Hermano mayor desde el 12 de diciembre de 2026: José Manuel Martín Cano. El vídeo de la toma de posesión está en el perfil de Facebook de la hermandad.</span>"
    ],
    "seo": [
@@ -5004,7 +5084,7 @@ window.EP = {
    ],
    "body": [
     "Coria del Río cerró noviembre de 2026 con 2.352 personas inscritas como paradas en las oficinas de empleo, 278 menos que en noviembre de 2025, lo que supone un descenso del 10,6 %, según la estadística de paro registrado por municipios del Servicio Público de Empleo Estatal (SEPE).",
-    "En comparación con octubre, cuando había 2.385 parados, la cifra bajó en 33 personas, un 1,4 %. Es el segundo mes seguido con un dato por debajo del de un año antes, como ya ocurrió en <a href='#paro-octubre-2026-coria-2385'>octubre, cuando el paro bajó un 10,7 %</a>.",
+    "En comparación con octubre, cuando había 2.385 parados, la cifra bajó en 33 personas, un 1,4 %. Es el segundo mes seguido con un dato por debajo del de un año antes, como ya ocurrió en octubre, cuando el paro bajó un 10,7 %.",
     "Es el dato de noviembre más bajo de los últimos diez años. En noviembre de 2016 había 3.889 parados, de modo que el paro registrado en Coria ha bajado desde entonces en 1.537 personas, un 39,5 %. El máximo de la década en ese mes se dio en 2020, con 3.951 parados.",
     "## Más descenso que en el entorno",
     "La bajada interanual de Coria es algo mayor que la del conjunto de la provincia de Sevilla, donde la suma de los 106 municipios da 129.207 parados, un 10,2 % menos que en noviembre de 2025. Camas terminó el mes con 2.511 parados, un 8,5 % menos que hace un año, y San Juan de Aznalfarache con 2.108, un 6,3 % menos.",
@@ -5380,7 +5460,7 @@ window.EP = {
     "En Coria también ha cargado durante más de veinte años a Nuestro Padre Jesús Cautivo, entre 2004 y 2026, y sus inicios fueron en el misterio de la Hermandad de San José, según detalla la publicación.",
     "Su trayectoria sale además del municipio. En Sevilla ha sido costalero de Nuestra Señora del Rosario, de la Hermandad de Monte-Sión, y de Nuestra Señora del Socorro, de la Hermandad del Amor. La hermandad añade que formará parte de la cuadrilla fundacional de Nuestra Señora de la Salud, de la Hermandad del Santo Ángel.",
     "## Nueva Junta de Gobierno",
-    "El anuncio llega una semana después de que la nueva Junta de Gobierno del Gran Poder jurara sus cargos. La ceremonia se celebró el <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>sábado 28 de noviembre</a> y abrió el mandato 2026-2030, según ha recordado la propia hermandad en sus redes.",
+    "El anuncio llega una semana después de que la nueva Junta de Gobierno del Gran Poder jurara sus cargos. La ceremonia se celebró el sábado 28 de noviembre y abrió el mandato 2026-2030, según ha recordado la propia hermandad en sus redes.",
     "Otras cofradías de Coria también preparan ya la Cuaresma. El Cautivo, donde Sosa ha sido costalero hasta este año, ha fijado el calendario de igualá y ensayos de sus cuadrillas para 2027.",
     "<span class='howto'><b>Crónicas de Faja y Costal 2027.</b> Viernes de Dolores, 19 de marzo de 2027, en la casa hermandad del Gran Poder de Coria del Río. Protagonista: José Manuel Sosa Rodríguez. Hora: por confirmar.</span>"
    ],
@@ -5525,7 +5605,7 @@ window.EP = {
     "La proporción de indefinidos de Coria es mayor que la de sus vecinos. En Camas, 1.588 de los 4.611 contratos de enero a octubre fueron indefinidos iniciales, el 34,4 %. En San Juan de Aznalfarache fueron 920 de 4.682, el 19,6 %. En la provincia de Sevilla, la suma de los 106 municipios da 213.044 indefinidos de 614.683 contratos, el 34,7 %.",
     "En volumen, la evolución es distinta. Camas registró en 2026 casi los mismos contratos que en 2025, un 0,3 % menos; San Juan sumó un 9 % más y la provincia, un 1 % más. Desde 2019, la caída de Coria (61,1 %) es mayor que la de la provincia (35,9 %), Camas (29,8 %) y San Juan (14,1 %).",
     "Por sectores, los servicios suman 2.347 de los contratos de Coria en 2026, el 72,9 %. Les siguen la construcción, con 380; la agricultura, con 266, y la industria, con 228. En 2019, la agricultura registró 844 contratos en esos mismos meses. Por sexo, los hombres firmaron 797 de los indefinidos iniciales y las mujeres, 510. En los temporales fueron 904 mujeres y 853 hombres.",
-    "Los datos de paro de noviembre por municipios aún no están publicados. En octubre, Coria tenía <a href='#paro-octubre-2026-coria-2385'>2.385 parados, la cifra de octubre más baja desde 2007</a>.",
+    "Los datos de paro de noviembre por municipios aún no están publicados. En octubre, Coria tenía 2.385 parados, la cifra de octubre más baja desde 2007.",
     "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de contratos registrados por municipios, de enero de 2016 a octubre de 2026 (<a href='https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Contratos_por_municipios_2026_csv.csv'>fichero de 2026</a>). Se comparan los meses de enero a octubre de cada año porque 2026 llega hasta octubre y el fichero de 2020 no trae diciembre. Los convertidos en indefinidos se calculan como la diferencia entre el total y los contratos iniciales, porque el SEPE oculta las cifras menores de cinco. La provincia es la suma de sus 106 municipios.</span>"
    ],
    "seo": [
@@ -6262,7 +6342,7 @@ window.EP = {
     "## El acto",
     "En la toma de posesión, los miembros de la nueva junta juran sus cargos ante el titular de la hermandad, en este caso en el altar mayor del templo parroquial, donde recibe culto la Virgen de la Estrella. La hermandad no ha difundido todavía la composición completa de la junta.",
     "La Estrella es la patrona de Coria del Río. Su sede es la parroquia de Santa María de la Estrella, de la que es párroco Antonio Santos Moreno.",
-    "El relevo en la Estrella se suma al de otras hermandades de Coria del Río este otoño, como el del Gran Poder, cuya <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>nueva junta tomó posesión el 28 de noviembre</a>.",
+    "El relevo en la Estrella se suma al de otras hermandades de Coria del Río este otoño, como el del Gran Poder, cuya nueva junta tomó posesión el 28 de noviembre.",
     "<span class='howto'>Toma de posesión de la Junta de Gobierno de la Hermandad de la Estrella: sábado 12 de diciembre, 20.00, altar mayor de la parroquia de Santa María de la Estrella, Coria del Río.</span>"
    ],
    "seo": [
@@ -7584,7 +7664,7 @@ window.EP = {
     "Un grupo de 55 visitantes de Olvera (Cádiz) pasó el jueves 26 de noviembre por Coria del Río, donde recorrió el casco histórico y entró en el salón de plenos del Ayuntamiento. Así lo ha contado la Delegación de Turismo del Ayuntamiento en su perfil de Facebook, Turismo Coria del Río.",
     "Según la delegación, durante la jornada se explicó a los visitantes la historia y el patrimonio del municipio, sus tradiciones y costumbres, y el grupo probó platos de la gastronomía local. La publicación no concreta qué entidad organizó el viaje ni qué establecimientos visitaron.",
     "La delegación ha agradecido a los vecinos de Olvera su interés por conocer el municipio y les ha invitado a volver. El alcalde, Modesto González Márquez, compartió la publicación en su perfil de Facebook.",
-    "Quien visite Coria en los próximos días tiene en la agenda municipal la <a href='#libro-carpinteria-ribera-cultura-fluvial-coria'>presentación del libro sobre la carpintería de ribera</a>, el miércoles 2 de diciembre, y la programación de <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>la Navidad que arrancó el 26 de noviembre</a> en la plaza del Ayuntamiento."
+    "Quien visite Coria estas fiestas tiene <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>la Navidad que arrancó el 26 de noviembre</a> con el encendido del alumbrado en la plaza del Ayuntamiento y que termina el 5 de enero de 2027 con la Cabalgata de los Reyes Magos. Hasta el 31 de diciembre abre además <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a> instalada en el Prado de la Soledad."
    ],
    "seo": [
     "visita-olvera-coria-del-rio-turismo-salon-plenos",
@@ -7597,7 +7677,8 @@ window.EP = {
      "salón de plenos",
      "casco histórico"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-26T08:12"
   },
   {
    "id": "coria-cf-ficha-sarmiento-despide-recio",
@@ -7809,7 +7890,7 @@ window.EP = {
     "## Dos horarios publicados",
     "La hermandad ha difundido el horario del besamanos de dos formas que no coinciden. Según el cartel, la Virgen podrá visitarse el sábado de 18.00 a 20.00 y el domingo de 11.00 a 13.00 y de 18.00 a 20.00, y los cultos se cerrarán con una salve solemne el lunes 30 de noviembre a las 20.00.",
     "El texto de la publicación que acompaña al cartel da, en cambio, un horario más amplio: el sábado de 18.00 a 21.00 y el domingo de 10.00 a 13.00 y de 18.00 a 21.00. En esa versión la salve solemne se reza el domingo, al terminar el besamanos. Quien quiera asistir a la salve puede confirmar el día con la hermandad.",
-    "El besamanos es un culto en el que la imagen se baja del altar y se coloca a la altura de los fieles para que puedan acercarse a besar su mano. Ese mismo fin de semana, el sábado 28, la Hermandad del Gran Poder celebra en su misa de las 20.00 la <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>toma de posesión de su nueva Junta de Gobierno</a>, y el domingo 29 la Soledad cita a los <a href='#soledad-nino-jesus-iguala-costaleros-2027'>costaleros del Niño Jesús</a> a las 10.30.",
+    "El besamanos es un culto en el que la imagen se baja del altar y se coloca a la altura de los fieles para que puedan acercarse a besar su mano. Ese mismo fin de semana, el sábado 28, la Hermandad del Gran Poder celebra en su misa de las 20.00 la toma de posesión de su nueva Junta de Gobierno, y el domingo 29 la Soledad cita a los costaleros del Niño Jesús a las 10.30.",
     "<span class='howto'><b>Besamanos de María Santísima de la Victoria.</b> Parroquia de Santa María de la Estrella. Sábado 28 de noviembre, desde las 18.00; domingo 29, desde las 11.00 (10.00 según el texto de la hermandad) hasta las 13.00 y desde las 18.00. Cierre a las 20.00 según el cartel o a las 21.00 según el texto. Salve solemne: lunes 30 a las 20.00 según el cartel; domingo 29 al terminar el besamanos según el texto.</span>"
    ],
    "seo": [
@@ -7918,282 +7999,6 @@ window.EP = {
      "Ministerio del Interior",
      "DNI digital",
      "cómo votar"
-    ]
-   ]
-  },
-  {
-   "id": "marcha-25n-coria-2026-manifiesto",
-   "sec": "coria",
-   "kicker": "25N",
-   "iso": "2026-11-25",
-   "hora": "23:01",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1465878825674783",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Colectivos y alumnos de todos los colegios e institutos de Coria del Río marchan contra la violencia de género el 25N",
-   "sub": "La concejala de Igualdad, Almudena Bizcocho, leyó a las puertas del Ayuntamiento el manifiesto aprobado por el Pleno, y el acto terminó con un minuto de silencio",
-   "caption": "Escolares con pancartas en la marcha del 25N por las calles de Coria del Río.",
-   "foto": "marcha-25n-coria-2026-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "Coria del Río celebró el miércoles 25 de noviembre su marcha por el Día Internacional para la Eliminación de la Violencia contra las Mujeres, con colectivos y alumnos de todos los centros educativos.",
-    "La concejala de Igualdad, Almudena Bizcocho, leyó a las puertas del Ayuntamiento el manifiesto aprobado por el Pleno municipal.",
-    "En el acto se dieron a conocer los ganadores del concurso de dibujo infantil y se proyectó el spot municipal de la campaña 25N 2026.",
-    "El alcalde, Modesto González, cerró las intervenciones antes de un minuto de silencio por las mujeres víctimas de la violencia machista."
-   ],
-   "body": [
-    "Coria del Río ha salido a la calle este miércoles 25 de noviembre, Día Internacional para la Eliminación de la Violencia contra las Mujeres, en una marcha que ha reunido a numerosos colectivos del municipio y a alumnos de todos sus centros educativos, según ha publicado el Ayuntamiento en su perfil de Facebook. El recorrido terminó a las puertas de la Casa Consistorial.",
-    "Allí, la concejala de Igualdad, Almudena Bizcocho, leyó el manifiesto institucional aprobado por el Pleno municipal. El acto incluyó también la entrega de los premios del concurso de dibujo infantil convocado con motivo de la fecha, la proyección del spot de la campaña 25N 2026 y la lectura de una poesía a cargo del Centro de Participación Activa.",
-    "El alcalde, Modesto González, cerró las intervenciones institucionales. Después se guardó un minuto de silencio en recuerdo de las mujeres asesinadas por la violencia machista.",
-    "## Un vídeo sobre el aislamiento",
-    "El Ayuntamiento ha difundido por la tarde el spot que ha producido para esta campaña. El vídeo cuenta la historia de un grupo de amigas que se reúne cada viernes para desayunar y de cómo una de ellas deja de acudir poco a poco a esos encuentros por la influencia de su pareja.",
-    "Con esa situación cotidiana, el Consistorio quiere llamar la atención sobre las formas de violencia que no empiezan con una agresión física, como el control, los celos, el aislamiento y la pérdida progresiva de libertad, y pide a los vecinos que acompañen, escuchen y apoyen a quien pueda estar viviendo una situación así.",
-    "La marcha era la cita central de la campaña municipal «Coria del Río mira de frente a la violencia de género», presentada el 17 de noviembre, que el Centro Municipal de Información a la Mujer completa con charlas, talleres y exposiciones hasta diciembre. Entre ellas está la muestra «Semillas de Igualdad», abierta en Huerta Rita.",
-    "Los partidos también se sumaron a la jornada en sus redes. El PSOE de Coria del Río publicó por la mañana un mensaje en el que se compromete a seguir trabajando por un municipio «más seguro, justo y con más recursos» para proteger a las víctimas.",
-    "<span class='howto'><b>Ayuda y atención.</b> Teléfono 016, gratuito y disponible las 24 horas; no deja rastro en la factura. También por WhatsApp en el 600 000 016 y por correo electrónico en 016-online@igualdad.gob.es. Teléfono del Instituto Andaluz de la Mujer: 900 200 999. En una emergencia, 112. En Coria del Río atiende el Centro Municipal de Información a la Mujer.</span>"
-   ],
-   "seo": [
-    "marcha-25n-coria-del-rio-2026-manifiesto",
-    "Marcha del 25N en Coria del Río con todos los colegios",
-    "Coria del Río marchó el 25N con colectivos y alumnos de todos sus centros; la concejala Almudena Bizcocho leyó el manifiesto del Pleno en el Ayuntamiento.",
-    [
-     "25N",
-     "violencia de género",
-     "Ayuntamiento de Coria del Río",
-     "Almudena Bizcocho",
-     "Centro Municipal de Información a la Mujer",
-     "igualdad"
-    ]
-   ]
-  },
-  {
-   "id": "libro-carpinteria-ribera-cultura-fluvial-coria",
-   "sec": "rio",
-   "kicker": "Carpintería de ribera",
-   "iso": "2026-11-25",
-   "hora": "23:01",
-   "src": "Ayuntamiento de Coria del Río",
-   "fuente_url": "https://www.ayto-coriadelrio.es/es/actualidad/noticias/Coria-del-Rio-recupera-la-memoria-de-su-cultura-fluvial-con-un-libro-un-audiovisual-y-una-exposicion./",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río presenta el libro sobre la carpintería de ribera y abre su exposición sobre el oficio",
-   "sub": "El libro, coordinado por Juan Manuel Suárez Japón y cofinanciado por el Ministerio de Cultura, se presentó el 2 de diciembre en la Biblioteca Maestro Antonio Pineda junto a un audiovisual y una exposición de diez paneles",
-   "caption": "Mesa de la presentación del libro sobre la carpintería de ribera en la Biblioteca Pública Municipal Maestro Antonio Pineda, el 2 de diciembre.",
-   "foto": "libro-carpinteria-ribera-presentacion-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El libro «La carpintería de ribera y la cultura fluvial en Coria del Río» se presentó el miércoles 2 de diciembre en la Biblioteca Pública Municipal Maestro Antonio Pineda.",
-    "Lo coordina Juan Manuel Suárez Japón y firman capítulos Guillermo Valencia Solano, Matías Rodríguez Cárdenas y Francisco Rojas Castellano.",
-    "El proyecto lo cofinancian el Ministerio de Cultura y el Ayuntamiento, según el Consistorio.",
-    "La exposición, con diez paneles y 24 fotografías, abre en la Sala Martínez de León de lunes a viernes."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río presentó el miércoles 2 de diciembre el libro «La carpintería de ribera y la cultura fluvial en Coria del Río», un estudio coordinado por el geógrafo Juan Manuel Suárez Japón, e inauguró la exposición del mismo título. El acto se celebró en la Biblioteca Pública Municipal Maestro Antonio Pineda e incluyó un audiovisual con testimonios de antiguos carpinteros y barqueros.",
-    "Según ha publicado el Ayuntamiento en su perfil de Facebook, la exposición abrió con «un magnífico respaldo de público». El Consistorio subraya que el oficio «corre el riesgo de desaparecer» y que el proyecto busca recuperar los saberes de las familias que vivieron de él.",
-    "La carpintería de ribera es el oficio de construir y reparar a mano embarcaciones de madera en la orilla del agua. El libro, el audiovisual y la exposición forman parte de un proyecto de investigación, conservación y difusión que, según el Ayuntamiento, cofinancian el Ministerio de Cultura y el propio Consistorio. La nota no detalla el importe de esa financiación.",
-    "## Quién firma el libro",
-    "Además de Suárez Japón, firman trabajos en el volumen Guillermo Valencia Solano, Matías Rodríguez Cárdenas y Francisco Rojas Castellano. La coordinación editorial es de Antonio Bizcocho Pacheco, que también comisaría la exposición. El estudio recorre la actividad de carpinteros y barqueros desde los siglos XVI y XVII a partir de contratos notariales, el Catastro de Ensenada y registros municipales, y analiza cómo cambió la ribera tras la corta de La Merlina, la llegada de la navegación a vapor y la mecanización.",
-    "El libro recupera también la memoria de familias de carpinteros como los Palma, los Díaz y los Asián, conocidos como los Hachilla, y la relación del oficio con la pesca, el transporte de mercancías, el paso de una orilla a otra, la extracción de arena y el trabajo de ladrilleros y alfareros. «La carpintería de ribera es mucho más que un oficio. Forma parte de nuestra identidad», ha señalado el alcalde, Modesto González.",
-    "## Testimonios y exposición",
-    "El audiovisual reúne los testimonios de José Antonio Asián García («Hachilla»), Antonio Palma Alfaro («el Hombre Aro»), Hilario Díaz Gómez, Antonio Arteaga Hurtado y Federico Calderón Leal. La exposición, con el mismo título que el libro, reúne diez paneles y 24 fotografías de antiguos paisajes, embarcaciones, escenas de trabajo y protagonistas de la vida en la ribera.",
-    "El río marca buena parte de la vida del municipio: de la barca que lo cruza a la pesca, y a actividades que lo usan como aula, como la recogida de basura que hicieron en la ribera los alumnos del IES Rodrigo Caro.",
-    "<span class='howto'><b>Exposición «La carpintería de ribera y la cultura fluvial en Coria del Río».</b> Sala de Exposiciones Andrés Martínez de León. Se inauguró el miércoles 2 de diciembre, tras la presentación del libro en la Biblioteca Pública Municipal Maestro Antonio Pineda, y puede visitarse de lunes a viernes de 11.00 a 13.30 y de 17.00 a 20.00.</span>"
-   ],
-   "seo": [
-    "libro-carpinteria-ribera-cultura-fluvial-coria-del-rio",
-    "Coria presenta el libro de la carpintería de ribera",
-    "Coria del Río presentó el 2 de diciembre el libro sobre la carpintería de ribera coordinado por Suárez Japón y abrió una exposición de diez paneles.",
-    [
-     "carpintería de ribera",
-     "cultura fluvial",
-     "Guadalquivir",
-     "Biblioteca Maestro Antonio Pineda",
-     "Sala Andrés Martínez de León",
-     "patrimonio"
-    ]
-   ],
-   "actualizada": "2026-12-03T08:25"
-  },
-  {
-   "id": "soledad-nino-jesus-iguala-costaleros-2027",
-   "sec": "hermandades",
-   "kicker": "Niño Jesús",
-   "iso": "2026-11-25",
-   "hora": "23:01",
-   "src": "Hermandad de la Soledad (Facebook)",
-   "fuente_url": "https://www.facebook.com/1568403328657029/posts/1578206704343358",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Soledad convoca el domingo 29 la igualá de los costaleros del Niño Jesús para la procesión del 2 de enero",
-   "sub": "La cuadrilla y los aspirantes nuevos están citados a las 10.30 en la plaza de la Soledad; la Borriquita recuerda los trece años de su hermanamiento con el Rocío",
-   "caption": "Cartel de la igualá de costaleros del Niño Jesús de la Hermandad de la Soledad.",
-   "foto": "soledad-nino-jesus-iguala-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Soledad",
-   "encuadre": "contain",
-   "claves": [
-    "La Hermandad de la Soledad de Coria del Río cita a los costaleros del Niño Jesús y a los nuevos aspirantes el domingo 29 de noviembre a las 10.30.",
-    "La igualá y el primer ensayo serán en la plaza de Nuestra Señora de la Soledad, y la hermandad pide acudir con calzado de salida.",
-    "El Niño Jesús saldrá en procesión el 2 de enero de 2027, víspera de la festividad del Dulce Nombre de Jesús."
-   ],
-   "body": [
-    "La Hermandad de la Soledad de Coria del Río ha convocado a la cuadrilla de costaleros del Niño Jesús y a los nuevos aspirantes a la igualá y el primer ensayo, que se celebrarán el domingo 29 de noviembre a las 10.30 en la plaza de Nuestra Señora de la Soledad, según ha publicado en su perfil de Facebook.",
-    "La cita prepara la procesión que el Niño Jesús hace cada 2 de enero por las calles del pueblo, en la víspera de la festividad del Dulce Nombre de Jesús. La próxima será el sábado 2 de enero de 2027, según el cartel difundido por la corporación. La hermandad recuerda a los asistentes que deben ir con calzado de salida.",
-    "La igualá coincide con el domingo de las elecciones generales, una jornada en la que los colegios electorales estarán abiertos de 9.00 a 20.00.",
-    "## Una semana de cuadrillas y aniversarios",
-    "La Soledad se suma así al calendario de convocatorias de costaleros que han abierto otras corporaciones del municipio este mes. El Cautivo ya ha fijado para el 25 de enero la igualá de la Virgen del Dulce Nombre, y la Hermandad Sacramental de San José ha anunciado el calendario de sus dos cuadrillas, mientras el Gran Poder <a href='#gran-poder-toma-posesion-junta-san-jose-igualas'>toma posesión de su nueva Junta de Gobierno</a> el sábado 28. La propia Soledad entregó el pasado fin de semana el V Jarrillo Soleaero a Fernando Rasero.",
-    "La Hermandad de la Borriquita, por su parte, ha recordado en Facebook que el martes 24 de noviembre se cumplieron trece años desde que firmó su hermanamiento con la Hermandad del Rocío de Coria del Río, sellado en 2013 con una misa de acción de gracias. La corporación afirma que los lazos entre ambas siguen hoy «aún más estrechos».",
-    "<span class='howto'><b>Igualá de costaleros del Niño Jesús.</b> Domingo 29 de noviembre, 10.30. Plaza de Nuestra Señora de la Soledad, Coria del Río. Convocados la cuadrilla y los nuevos aspirantes; hay que acudir con calzado de salida. Procesión del Niño Jesús: sábado 2 de enero de 2027.</span>"
-   ],
-   "seo": [
-    "soledad-nino-jesus-iguala-costaleros-coria-2027",
-    "Igualá del Niño Jesús de la Soledad de Coria, domingo 29",
-    "La Hermandad de la Soledad de Coria del Río cita el domingo 29 de noviembre a las 10.30 a los costaleros del Niño Jesús, que sale el 2 de enero.",
-    [
-     "Hermandad de la Soledad",
-     "Niño Jesús",
-     "costaleros",
-     "igualá",
-     "Hermandad de la Borriquita",
-     "Hermandad del Rocío"
-    ]
-   ]
-  },
-  {
-   "id": "policia-nacional-punto-venta-droga-coria-dos-detenidos",
-   "sec": "sucesos",
-   "kicker": "Tráfico de drogas",
-   "iso": "2026-11-25",
-   "hora": "23:01",
-   "src": "El Coriano",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Policía Nacional desmantela un punto de venta de droga en una vivienda de Coria del Río y detiene a dos personas",
-   "sub": "Los agentes intervinieron cocaína, heroína, una balanza de precisión, más de 1.000 euros y varios cartuchos de escopeta; uno de los detenidos está en prisión provisional",
-   "caption": "Una motocicleta y un coche patrulla de la Policía Nacional. Imagen de recurso.",
-   "foto": "policia-nacional-recurso-wiki.jpg",
-   "fotocredito": "Contando Estrelas / Wikimedia Commons (CC BY-SA 2.0)",
-   "claves": [
-    "La Policía Nacional ha detenido a dos personas como presuntas responsables de un delito contra la salud pública en Coria del Río.",
-    "Los agentes registraron, con autorización judicial, una vivienda que se usaba presuntamente como punto de venta de droga.",
-    "Se intervinieron cocaína, heroína, una balanza de precisión, más de 1.000 euros en efectivo y varios cartuchos de escopeta.",
-    "El juez decretó prisión provisional para uno de los dos detenidos."
-   ],
-   "body": [
-    "La Policía Nacional ha desmantelado un punto de venta de droga que funcionaba en una vivienda de Coria del Río y ha detenido a dos personas como presuntas responsables de un delito contra la salud pública. La operación se ha conocido este miércoles 25 de noviembre.",
-    "La actuación es el resultado de una investigación sobre la venta de sustancias estupefacientes en un domicilio situado en una zona que la Policía considera de especial conflictividad. No se ha precisado en qué barrio está la vivienda.",
-    "## El registro",
-    "Con las pruebas reunidas, los agentes pidieron autorización judicial para entrar en la vivienda y registrarla. En el registro intervinieron cocaína, heroína, una balanza de precisión, más de 1.000 euros en efectivo y varios cartuchos de escopeta. No ha trascendido la cantidad de droga incautada.",
-    "Los dos detenidos pasaron a disposición de la autoridad judicial, que decretó el ingreso en prisión provisional de uno de ellos. La prisión provisional es una medida cautelar que el juez puede acordar mientras se investiga el caso: no es una condena, y los dos investigados mantienen la presunción de inocencia.",
-    "El delito contra la salud pública es el que el Código Penal aplica, entre otros supuestos, a la venta o el tráfico de drogas. Las penas dependen, entre otros factores, de si las sustancias causan o no grave daño a la salud, una categoría en la que los tribunales incluyen la cocaína y la heroína.",
-    "<span class='howto'><b>Cómo denunciar.</b> La venta de droga se puede comunicar a la Policía Nacional en el 091 o, de forma anónima, en el correo antidroga@policia.es. En una emergencia, 112.</span>"
-   ],
-   "seo": [
-    "policia-nacional-punto-venta-droga-coria-del-rio",
-    "Desmantelado un punto de venta de droga en Coria del Río",
-    "La Policía Nacional detiene a dos personas en Coria del Río e interviene cocaína, heroína, más de 1.000 euros y cartuchos de escopeta en una vivienda.",
-    [
-     "Policía Nacional",
-     "tráfico de drogas",
-     "punto de venta",
-     "detenidos",
-     "prisión provisional",
-     "sucesos"
-    ]
-   ]
-  },
-  {
-   "id": "paro-octubre-2026-coria-2385",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "iso": "2026-11-25",
-   "hora": "07:53",
-   "src": "SEPE",
-   "fuente_url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Paro_por_municipios_2026_csv.csv",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El paro baja en Coria del Río a 2.385 personas en octubre, un 10,7 % menos que hace un año",
-   "sub": "Es la cifra de octubre más baja desde 2007 y una caída mayor que la de Camas, San Juan de Aznalfarache y el conjunto de la provincia de Sevilla",
-   "caption": "Gráfico con el paro registrado en Coria del Río en cada mes de octubre desde 2006, según el SEPE.",
-   "foto": "paro-octubre-2026-coria-2385-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "Coria del Río tenía 2.385 parados registrados a final de octubre de 2026, 285 menos que un año antes (un 10,7 % menos), según el SEPE.",
-    "Respecto a septiembre, el paro subió en 13 personas, un 0,5 %.",
-    "En diez años, desde octubre de 2016, el paro registrado en Coria ha bajado un 38,9 %.",
-    "El descenso interanual de Coria supera al de Camas (7,5 %), San Juan de Aznalfarache (4,7 %) y la provincia de Sevilla (9,8 %)."
-   ],
-   "body": [
-    "Coria del Río cerró octubre de 2026 con 2.385 personas inscritas como paradas en las oficinas de empleo, 285 menos que en octubre de 2025, lo que supone un descenso del 10,7 %, según los datos abiertos de paro registrado por municipios del Servicio Público de Empleo Estatal (SEPE).",
-    "En comparación con septiembre, cuando había 2.372 parados, la cifra subió en 13 personas, un 0,5 %.",
-    "Es el dato de octubre más bajo desde 2007, cuando el municipio tenía 1.565 parados. Hace diez años, en octubre de 2016, la cifra era de 3.906, de modo que el paro registrado en Coria ha bajado desde entonces en 1.521 personas, un 38,9 %. En enero de 2013 llegó a haber 5.028 parados.",
-    "## Más descenso que en el entorno",
-    "La bajada interanual de Coria es mayor que la de los municipios vecinos. Camas terminó octubre con 2.580 parados, un 7,5 % menos que hace un año, y San Juan de Aznalfarache con 2.147, un 4,7 % menos. En el conjunto de la provincia de Sevilla, la suma de los 106 municipios da 131.745 parados, un 9,8 % menos que en octubre de 2025.",
-    "En el último mes, Camas sumó 11 parados (un 0,4 % más) y San Juan restó 15 (un 0,7 % menos), mientras que la provincia bajó un 0,3 %. A diez años, el descenso de Coria es similar al de Camas (38,2 %) y la provincia (40,3 %) y mayor que el de San Juan (31,4 %).",
-    "## Quién está en paro en Coria",
-    "Las mujeres son 1.458 de los 2.385 parados, el 61,1 %; los hombres, 927. En el último año el paro femenino ha bajado en 221 personas y el masculino en 64. Los mayores de 45 años suman 1.277 parados, el 53,5 % del total, 190 menos que hace un año. Los menores de 25 son 220, cuatro más que en octubre de 2025.",
-    "Por sectores, los servicios concentran 1.657 parados, el 69,5 %. Les siguen la construcción, con 210; la industria, con 150, y la agricultura, con 144. Otras 224 personas buscan su primer empleo. Todos los sectores tienen menos parados que hace un año.",
-    "El paro registrado cuenta a las personas inscritas como demandantes de empleo sin trabajo en los servicios públicos de empleo. No es la tasa de paro de la Encuesta de Población Activa (EPA), que se calcula por encuesta y no se publica por municipios. Esta información no incluye la afiliación a la Seguridad Social por municipio. Los ficheros abiertos del SEPE no traen los meses de mayo a diciembre de 2013 ni diciembre de 2020.",
-    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de paro registrado por municipios, octubre de 2026, con la serie desde 2006. Los datos de noviembre por municipios se publicarán en diciembre. Hay plazas abiertas hasta el 9 de diciembre en los cursos de Inserta2 para personas desempleadas.</span>"
-   ],
-   "seo": [
-    "paro-coria-del-rio-octubre-2026-sepe",
-    "Paro en Coria del Río: 2.385 personas en octubre de 2026",
-    "El paro registrado en Coria del Río bajó en octubre de 2026 a 2.385 personas, un 10,7 % menos que un año antes y la cifra de octubre más baja desde 2007.",
-    [
-     "paro registrado",
-     "SEPE",
-     "empleo",
-     "Camas",
-     "San Juan de Aznalfarache",
-     "provincia de Sevilla"
-    ]
-   ]
-  },
-  {
-   "id": "gran-poder-toma-posesion-junta-san-jose-igualas",
-   "sec": "hermandades",
-   "kicker": "Juntas y cuadrillas",
-   "iso": "2026-11-25",
-   "hora": "07:58",
-   "src": "Hermandad del Gran Poder (Facebook)",
-   "fuente_url": "https://www.facebook.com/1603774695120649/posts/1614173630747422",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La nueva Junta de Gobierno del Gran Poder de Coria del Río toma posesión el sábado 28 de noviembre",
-   "sub": "La Hermandad de San José fija para el 11 de diciembre y el 9 de enero las igualás de la Piedad y del palio de Gracia y Esperanza",
-   "caption": "Nuestro Padre Jesús del Gran Poder de Coria del Río en su paso, en una imagen de archivo.",
-   "foto": "gran-poder-coria-paso-of.jpg",
-   "fotocredito": "Archivo El Coriano",
-   "claves": [
-    "La nueva Junta de Gobierno del Gran Poder de Coria del Río jura y toma posesión el sábado 28 de noviembre en la misa de las 20.00.",
-    "La Hermandad de San José celebrará la igualá de la Piedad el viernes 11 de diciembre, ya con Álvaro Pastor Alés como capataz.",
-    "La cuadrilla del palio de Gracia y Esperanza hará su igualá y primer ensayo el sábado 9 de enero de 2027."
-   ],
-   "body": [
-    "La nueva Junta de Gobierno de la Hermandad de Nuestro Padre Jesús del Gran Poder y Nuestra Señora del Carmen, de Coria del Río, jurará sus cargos y tomará posesión el sábado 28 de noviembre durante la misa de las 20.00, según ha anunciado la propia hermandad en su perfil de Facebook.",
-    "La corporación ha invitado a todos sus hermanos a acompañar a los nuevos oficiales en el acto, con el que comienza formalmente el mandato del equipo que dirigirá la hermandad en los próximos años. La publicación no detalla la composición de la nueva junta ni quién ocupará el cargo de hermano mayor.",
-    "El Gran Poder cerró este mismo mes sus cultos de noviembre con la misa por sus hermanos difuntos, celebrada el viernes 20 en la capilla de la hermandad.",
-    "## San José fija el calendario de sus cuadrillas",
-    "La Hermandad Sacramental de San José, que estrenó Junta de Gobierno el 13 de noviembre, ha hecho público en Facebook el calendario de igualás y ensayos de sus cuadrillas de costaleros para la Semana Santa de 2027.",
-    "La cuadrilla de la Piedad del Santísimo Cristo de la Misericordia y Nuestra Señora de los Dolores, que sale el Sábado Santo, trabajará ya a las órdenes de su nuevo capataz, Álvaro Pastor Alés. La igualá será el viernes 11 de diciembre a las 21.00, y los ensayos, los sábados 30 de enero y 13 de febrero a las 16.30 y el sábado 13 de marzo a las 17.30.",
-    "El paso de palio de María Santísima de Gracia y Esperanza, que hará estación de penitencia el Martes Santo, empezará más tarde. La igualá y el primer ensayo coincidirán el sábado 9 de enero de 2027 a las 16.30; el segundo ensayo será el sábado 23 de enero y el tercero, el domingo 21 de febrero, ambos también a las 16.30. Todas las citas de las dos cuadrillas serán en la casa hermandad.",
-    "San José ha convocado además a los hermanos interesados en formar parte del cuerpo de acólitos a una reunión el domingo 29 de noviembre a las 11.45 en el salón de juntas de la casa hermandad, en la calle Pepe Hillo, 8.",
-    "Las cofradías de Coria encaran así el arranque de la preparación de la Cuaresma. El Cautivo ya había anunciado que los costaleros de la Virgen del Dulce Nombre tendrán su igualá el 25 de enero.",
-    "<span class='howto'><b>Gran Poder.</b> Jura y toma de posesión de la nueva Junta de Gobierno: sábado 28 de noviembre, en la misa de las 20.00. <b>San José</b> (casa hermandad, calle Pepe Hillo, 8). Reunión del cuerpo de acólitos: domingo 29 de noviembre, 11.45. Piedad: igualá el viernes 11 de diciembre, 21.00; ensayos el 30 de enero y el 13 de febrero (16.30) y el 13 de marzo (17.30). Gracia y Esperanza: igualá y primer ensayo el sábado 9 de enero, 16.30; ensayos el 23 de enero y el 21 de febrero, 16.30.</span>"
-   ],
-   "seo": [
-    "gran-poder-coria-toma-posesion-junta-san-jose-iguala",
-    "Gran Poder de Coria: la nueva junta jura el sábado 28",
-    "La nueva Junta de Gobierno del Gran Poder de Coria del Río toma posesión el 28 de noviembre; San José fija las igualás de la Piedad y de su palio.",
-    [
-     "Hermandad del Gran Poder",
-     "Hermandad de San José",
-     "Junta de Gobierno",
-     "igualá",
-     "costaleros",
-     "Semana Santa 2027"
     ]
    ]
   },
