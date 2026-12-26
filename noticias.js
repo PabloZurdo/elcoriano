@@ -6,10 +6,10 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "26 y 27 dic, 16.00 a 20.00",
-   "que": "X-Mas Challenge",
+   "cuando": "27 dic, 16.00 a 20.00",
+   "que": "X-Mas Challenge (gratuito), con paje real y personajes Disney",
    "donde": "Prado de la Soledad",
-   "noticia": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
+   "noticia": "x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad",
    "hasta": "2026-12-27"
   },
   {
@@ -76,27 +76,6 @@ window.EP = {
    "hasta": "2026-12-29"
   },
   {
-   "cuando": "26 dic, 12.30",
-   "que": "XIV Jornada Navideña de la Hermandad de San José (aplazada desde el 19 por la lluvia)",
-   "donde": "Plaza de San José",
-   "noticia": "lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026",
-   "hasta": "2026-12-26"
-  },
-  {
-   "cuando": "26 dic, 12.00",
-   "que": "XII Zambombá y visita del Cartero Real del Cautivo",
-   "donde": "Calle Guadiamar",
-   "noticia": "cautivo-zambomba-cartero-real-26-diciembre-2026",
-   "hasta": "2026-12-26"
-  },
-  {
-   "cuando": "26 dic",
-   "que": "Gran recogida de juguetes «Rocío de Esperanza»",
-   "donde": "Capilla de la Hermandad del Rocío",
-   "noticia": "rocio-coria-recogida-juguetes-rocio-de-esperanza-2026",
-   "hasta": "2026-12-26"
-  },
-  {
    "cuando": "27 dic, 12.00",
    "que": "San Silvestre Coriana (5 km, 3 euros)",
    "donde": "Salida del Kiosco de la Música",
@@ -104,10 +83,10 @@ window.EP = {
    "hasta": "2026-12-27"
   },
   {
-   "cuando": "26 a 28 dic",
+   "cuando": "27 dic, desde las 10.00; 28 dic, final a las 12.00",
    "que": "Primer Torneo de Navidad de minibasket del CB Coria (U12 masculino)",
-   "donde": "Coria del Río",
-   "noticia": "cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto",
+   "donde": "Pabellón",
+   "noticia": "cb-coria-gana-debut-torneo-navidad-mini-horarios-27-28-diciembre",
    "hasta": "2026-12-28"
   },
   {
@@ -216,13 +195,6 @@ window.EP = {
    "hasta": "2027-03-31"
   },
   {
-   "cuando": "26 dic, 12.00",
-   "que": "Cartero Real con cortejo de beduinos por el barrio de San José",
-   "donde": "Recorrido por el barrio hasta la plaza de San José",
-   "noticia": "san-jose-cartero-real-beduinos-26-diciembre-2026",
-   "hasta": "2026-12-26"
-  },
-  {
    "cuando": "27 dic, 12.00",
    "que": "Misa de San Juan Evangelista de la juventud de la Hermandad de San José",
    "donde": "Parroquia de San José",
@@ -231,6 +203,96 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad",
+   "sec": "cultura",
+   "kicker": "X-Mas Challenge",
+   "iso": "2026-12-26",
+   "hora": "23:12",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1499386895657309&set=pcb.1499386958990636",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El «X-Mas Challenge» de Coria del Río vuelve el domingo con un paje real y entrada libre para los niños",
+   "sub": "El torneo de juegos sigue de 16.00 a 20.00 en el Prado de la Soledad, con hinchables, una diana gigante y premios por puntos",
+   "caption": "Una niña lanza el balón a la diana gigante del «X-Mas Challenge», en Coria del Río, el sábado 26 de diciembre de 2026.",
+   "foto": "x-mas-challenge-26-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El «X-Mas Challenge» celebra su segunda y última tarde el domingo 27 de diciembre de 2026, de 16.00 a 20.00, en el Prado de la Soledad de Coria del Río.",
+    "El acceso es libre y gratuito para todos los niños, según el Ayuntamiento.",
+    "El domingo acuden un paje real y personajes Disney."
+   ],
+   "body": [
+    "El «X-Mas Challenge», el torneo de juegos infantiles del Ayuntamiento de Coria del Río, celebra el domingo 27 de diciembre de 2026 su segunda y última tarde en el Prado de la Soledad, de 16.00 a 20.00. Habrá un paje real, regalos y personajes Disney, según ha publicado el Consistorio en su perfil de Facebook.",
+    "La entrada no tiene coste ni se limita a los vecinos. «El acceso es libre y gratuito para todos los niños y niñas», ha respondido el Ayuntamiento en esa publicación a una pregunta sobre si pueden participar niños de fuera del municipio.",
+    "## En qué consiste el torneo",
+    "Los niños pasan por varias pruebas y suman puntos en cada una. Hay hinchables de surf, baloncesto y fútbol, una diana gigante a la que se lanza un balón y el «Eliminator», una barra giratoria. Los que consiguen mejor resultado reciben premio.",
+    "El sábado 26 fue el primer día. Las fotos municipales muestran a los participantes en la tabla de surf y ante la diana.",
+    "## Qué más hay el domingo",
+    "En el mismo recinto está <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo, también gratuita</a>. El domingo abre de 10.00 a 14.00 y de 16.00 a 21.00. Por la mañana, a las 12.00, sale del Kiosco de la Música <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, de cinco kilómetros.",
+    "La siguiente cita para los niños es el lunes 28 a las 17.00, cuando podrán entregar sus cartas a los Reyes Magos en la puerta del Ayuntamiento. El miércoles 30, a las 19.00, son <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>las campanadas infantiles</a>, en el mismo lugar.",
+    "<span class='howto'><b>«X-Mas Challenge».</b> Domingo 27 de diciembre de 2026, de 16.00 a 20.00. Prado de la Soledad, Coria del Río. Acceso libre y gratuito para niños.</span>"
+   ],
+   "seo": [
+    "x-mas-challenge-coria-del-rio-27-diciembre-2026",
+    "X-Mas Challenge en Coria del Río: domingo 27, gratis",
+    "El «X-Mas Challenge» vuelve al Prado de la Soledad de Coria del Río el domingo 27 de diciembre, de 16.00 a 20.00, con paje real y acceso gratuito.",
+    [
+     "X-Mas Challenge",
+     "Prado de la Soledad",
+     "paje real",
+     "Navidad 2026",
+     "juegos infantiles",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-gana-debut-torneo-navidad-mini-horarios-27-28-diciembre",
+   "sec": "deportes",
+   "kicker": "Torneo de Navidad",
+   "iso": "2026-12-26",
+   "hora": "23:12",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1499475845648414&set=pcb.1499476048981727",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Coria gana en la primera jornada de su Torneo de Navidad mini, que sigue el domingo a las 10.00",
+   "sub": "La final se juega el lunes 28 a las 12.00; el domingo hay ocho partidos entre la mañana y la tarde",
+   "caption": "Un jugador del CB Coria avanza ante varios rivales de El Palo en la primera jornada del Torneo de Navidad.",
+   "foto": "cb-coria-torneo-navidad-primera-jornada-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El CB Coria ganó en la primera jornada de su Torneo de Navidad de minibasket, el sábado 26 de diciembre de 2026.",
+    "El domingo 27 hay partidos a las 10.00, a las 12.00, a las 17.00 y a las 19.00.",
+    "El partido por el primer puesto es el lunes 28 a las 12.00."
+   ],
+   "body": [
+    "El Club Baloncesto Coria ganó el sábado 26 de diciembre de 2026 en la primera jornada de su Torneo de Navidad de minibasket, que reúne a seis equipos en Coria del Río hasta el lunes 28. Lo ha publicado el Ayuntamiento de Coria del Río en su perfil de Facebook, sin dar el marcador.",
+    "El calendario del club situaba al CB Coria frente a El Palo, de Málaga, en el primer partido de la tarde. A la misma hora, las 17.30, jugaban el CB Puerto Real y el CB Alcalá. Es la primera edición del torneo, para <a href='#cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto'>equipos de menores de 12 años</a>.",
+    "Los seis participantes están repartidos en dos grupos. En el A juegan el CB Coria, El Palo y Granada Baloncesto. En el B, el CB Puerto Real, el CB Alcalá y Academia 675.",
+    "## Los partidos del domingo y el lunes",
+    "La segunda jornada empieza el domingo 27 a las 10.00 con dos encuentros. Granada Baloncesto se mide al ganador del partido entre el CB Coria y El Palo, y Academia 675, al ganador del cruce entre Puerto Real y Alcalá. Con el triunfo que anuncia el Ayuntamiento, al equipo coriano le toca jugar a esa hora contra el conjunto granadino.",
+    "Desde las 12.00 los cruces son entre equipos de los dos grupos y dependen de cómo quede cada uno. Hay otros dos partidos a esa hora, dos a las 17.00 y dos a las 19.00.",
+    "El lunes 28 se deciden los puestos. A las 10.00 se juega el quinto; a las 11.00, el tercero, y a las 12.00, el primero.",
+    "El domingo coincide con <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, que sale a las 12.00 del Kiosco de la Música.",
+    "<span class='howto'><b>Primer Torneo de Navidad de minibasket del CB Coria.</b> Domingo 27 de diciembre de 2026: 10.00, 12.00, 17.00 y 19.00. Lunes 28: 10.00 (quinto puesto), 11.00 (tercer puesto) y 12.00 (primer puesto). Lugar: el pabellón, según la publicación del club en Facebook.</span>"
+   ],
+   "seo": [
+    "cb-coria-torneo-navidad-mini-horarios-27-28-diciembre",
+    "Torneo de Navidad del CB Coria: horarios del 27 y 28",
+    "El CB Coria gana en la primera jornada de su Torneo de Navidad mini. El domingo 27 hay partidos en Coria del Río desde las 10.00 y el lunes, la final.",
+    [
+     "CB Coria",
+     "Torneo de Navidad",
+     "minibasket",
+     "El Palo",
+     "Granada Baloncesto",
+     "baloncesto base"
+    ]
+   ]
+  },
   {
    "id": "incendio-balcon-vivienda-coria-del-rio-navidad-2026",
    "sec": "sucesos",
@@ -343,7 +405,7 @@ window.EP = {
     "El Ayuntamiento de Coria del Río celebrará las campanadas infantiles el miércoles 30 de diciembre de 2026, a las 19.00, en la puerta de la Casa Consistorial. Es media hora más tarde de lo que figuraba en el programa de Navidad. La nueva hora aparece en el cartel que el Ayuntamiento ha publicado este viernes 25 en su perfil de Facebook.",
     "La fiesta adelanta un día el cambio de año para los niños. El cartel anuncia música, cotillón, regalos y sorpresas, y pide que cada uno lleve sus doce uvas «o lo que prefieras». <a href='#programacion-navidad-coria-2026'>El programa general, difundido el 30 de noviembre</a>, situaba el acto a las 18.30.",
     "## Torneo de juegos el fin de semana",
-    "Antes, el sábado 26 y el domingo 27, el Prado de la Soledad acoge el «X-Mas Challenge», un torneo de juegos con premios por participación. Es de 16.00 a 20.00 los dos días. El cartel anuncia también la presencia de un paje real y de personajes Disney. No indica edades ni si hace falta inscribirse.",
+    "Antes, el sábado 26 y el domingo 27, el Prado de la Soledad acoge el «X-Mas Challenge», un torneo de juegos con premios por participación. Es de 16.00 a 20.00 los dos días. El cartel anuncia también la presencia de un paje real y de personajes Disney. <a href='#x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad'>El acceso es libre y gratuito para todos los niños</a>, según ha aclarado el Ayuntamiento este sábado en Facebook.",
     "En el mismo recinto está <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a>, que cerró el día de Navidad. Este fin de semana abre de 10.00 a 14.00 y de 16.00 a 21.00, así que el turno de tarde coincide con el torneo.",
     "El domingo 27 es además el día de <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, la carrera de cinco kilómetros que sale a las 12.00 del Kiosco de la Música.",
     "## Las cartas a los Reyes Magos, el lunes",
@@ -363,7 +425,8 @@ window.EP = {
      "Navidad 2026",
      "Ayuntamiento de Coria del Río"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-26T23:12"
   },
   {
    "id": "banda-municipal-ana-de-caro-sonido-navidad-caritas-2026",
