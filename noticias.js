@@ -6,13 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "27 dic, 16.00 a 20.00",
-   "que": "X-Mas Challenge (gratuito), con paje real y personajes Disney",
-   "donde": "Prado de la Soledad",
-   "noticia": "x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "28 dic, 17.00",
    "que": "Entrega de cartas a los Reyes Magos",
    "donde": "Puerta del Ayuntamiento",
@@ -62,13 +55,6 @@ window.EP = {
    "hasta": "2027-01-02"
   },
   {
-   "cuando": "27 dic, 20.00",
-   "que": "Función a San Juan Evangelista de la Hermandad de la Borriquita",
-   "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "29 dic, 19.30",
    "que": "Reunión informativa del Grupo Joven de la Hermandad del Rocío",
    "donde": "Las Parroquiales",
@@ -76,14 +62,7 @@ window.EP = {
    "hasta": "2026-12-29"
   },
   {
-   "cuando": "27 dic, 12.00",
-   "que": "San Silvestre Coriana (5 km, 3 euros)",
-   "donde": "Salida del Kiosco de la Música",
-   "noticia": "san-silvestre-coriana-27-diciembre-2026-horario-inscripcion",
-   "hasta": "2026-12-27"
-  },
-  {
-   "cuando": "27 dic, desde las 10.00; 28 dic, final a las 12.00",
+   "cuando": "28 dic, final a las 12.00",
    "que": "Primer Torneo de Navidad de minibasket del CB Coria (U12 masculino)",
    "donde": "Pabellón",
    "noticia": "cb-coria-gana-debut-torneo-navidad-mini-horarios-27-28-diciembre",
@@ -132,11 +111,11 @@ window.EP = {
    "hasta": "2027-01-05"
   },
   {
-   "cuando": "5 ene, por la tarde",
-   "que": "Besamanos de la Virgen de la Estrella, que abrirán los Reyes Magos",
+   "cuando": "5 ene, por la tarde, tras la visita de los Reyes; 6 ene, 11.00 a 13.00 y 19.00 a 21.00",
+   "que": "Besamanos de la Virgen de la Estrella",
    "donde": "Parroquia de Santa María de la Estrella",
-   "noticia": "reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon",
-   "hasta": "2027-01-05"
+   "noticia": "estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina",
+   "hasta": "2027-01-06"
   },
   {
    "cuando": "6 ene 2027",
@@ -195,21 +174,163 @@ window.EP = {
    "hasta": "2027-03-31"
   },
   {
-   "cuando": "27 dic, 12.00",
-   "que": "Misa de San Juan Evangelista de la juventud de la Hermandad de San José",
-   "donde": "Parroquia de San José",
-   "noticia": "san-jose-cartero-real-beduinos-26-diciembre-2026",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "Del 25 ene, 9.00, al 5 feb",
    "que": "Solicitudes de las ayudas al alquiler de la Junta para personas vulnerables (por orden de llegada)",
    "donde": "Ventanilla Electrónica de la Junta o registros oficiales",
    "noticia": "ayudas-alquiler-vulnerables-junta-25-enero-2027-coria",
    "hasta": "2027-02-05"
+  },
+  {
+   "cuando": "2 ene, 19.30",
+   "que": "Sabatina de la Hermandad de la Estrella",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina",
+   "hasta": "2027-01-02"
+  },
+  {
+   "cuando": "6 ene, 19.30",
+   "que": "Rosario y función de la Epifanía de la Hermandad de la Estrella",
+   "donde": "Parroquia de Santa María de la Estrella",
+   "noticia": "estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina",
+   "hasta": "2027-01-06"
   }
  ],
  "noticias": [
+  {
+   "id": "san-silvestre-coriana-2026-cronica-disfraces-charanga-trofeos",
+   "sec": "deportes",
+   "kicker": "San Silvestre Coriana",
+   "iso": "2026-12-27",
+   "hora": "23:18",
+   "src": "Club Atletismo Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1079420485188636&set=pcb.1079420778521940",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La primera San Silvestre Coriana reúne a corredores, familias y disfraces en una mañana con charanga",
+   "sub": "Hubo trofeos para los tres primeros hombres y las tres primeras mujeres, y premios al mejor disfraz individual y al mejor de grupo",
+   "caption": "Dos participantes, uno de ellos disfrazado de unicornio, durante la San Silvestre Coriana del 27 de diciembre de 2026.",
+   "foto": "san-silvestre-coriana-27-diciembre-2026-unicornio-of.jpg",
+   "fotocredito": "Facebook del Club Atletismo Coria",
+   "claves": [
+    "Coria del Río celebró el domingo 27 de diciembre de 2026 la I San Silvestre Coriana, organizada por el Club Atletismo Coria con el Ayuntamiento.",
+    "La prueba se podía hacer corriendo o andando, y hubo participantes disfrazados.",
+    "Hubo trofeo para los tres primeros de cada categoría y premio a los mejores disfraces."
+   ],
+   "body": [
+    "Coria del Río celebró el domingo 27 de diciembre de 2026 la primera San Silvestre Coriana, con corredores, caminantes, familias enteras y una charanga. El Club Atletismo Coria, que la organiza, ha hecho balance de la mañana en su perfil de Facebook: «Ha sido mucho más que una carrera», afirma.",
+    "La salida estaba fijada a las 12.00 en el Kiosco de la Música, con <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>cinco kilómetros de recorrido</a> por la ribera y las calles del municipio. Se podía completar corriendo o andando, y la inscripción costaba 3 euros.",
+    "El Ayuntamiento de Coria del Río habla en su perfil de Facebook de una «gran participación» de corredores y corredoras de todas las edades. La música corrió a cargo de la charanga The Pingüinos.",
+    "## Trofeos y disfraces",
+    "Se entregaron trofeos a los tres primeros clasificados de la categoría masculina y a las tres primeras de la femenina. También se premió el mejor disfraz individual y el mejor de grupo. El cartel de la prueba anunciaba 50 euros para el primero y 100 para el segundo, reservado a equipos de al menos cuatro personas con la misma temática.",
+    "Las fotos del club muestran a un participante vestido de unicornio y a cuatro mujeres con pelucas de colores y globos dorados en el podio. Los niños recibieron gominolas. Ni el club ni el Ayuntamiento han publicado los nombres de los ganadores, los tiempos ni el número de inscritos.",
+    "El club da las gracias a los participantes, al público y a los colaboradores, y añade: «Prometemos seguir preparando locuras».",
+    "## Qué queda en Coria antes de fin de año",
+    "El deporte sigue el lunes 28 con la última jornada del <a href='#cb-coria-gana-debut-torneo-navidad-mini-horarios-27-28-diciembre'>Torneo de Navidad de minibasket del CB Coria</a>. El partido por el primer puesto empieza a las 12.00.",
+    "Ese mismo lunes, a las 17.00, los niños pueden entregar sus cartas a los Reyes Magos en la puerta del Ayuntamiento. El miércoles 30, a las 19.00, se celebran allí <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>las campanadas infantiles</a>."
+   ],
+   "seo": [
+    "san-silvestre-coriana-2026-cronica",
+    "San Silvestre Coriana 2026: así fue la primera edición",
+    "La primera San Silvestre Coriana juntó disfraces y charanga la mañana del 27 de diciembre de 2026 en Coria del Río, con trofeos y premios al disfraz.",
+    [
+     "San Silvestre Coriana",
+     "Club Atletismo Coria",
+     "carrera popular",
+     "The Pingüinos",
+     "Kiosco de la Música",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Estrella",
+   "iso": "2026-12-27",
+   "hora": "23:18",
+   "src": "Hermandad de la Estrella (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1649141590584266",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El besamanos de la Virgen de la Estrella será el 5 y el 6 de enero en Coria del Río: horarios y cultos",
+   "sub": "La hermandad de la patrona celebra una sabatina el sábado 2 y la función de la Epifanía el día de Reyes, después del rosario de las 19.30",
+   "caption": "La Virgen de la Estrella, patrona de Coria del Río, con el Niño, en una imagen publicada por su hermandad el 27 de diciembre de 2026.",
+   "foto": "estrella-virgen-nino-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Estrella",
+   "claves": [
+    "El besamanos de la Virgen de la Estrella se celebra el 5 y el 6 de enero de 2027 en la parroquia de Santa María de la Estrella de Coria del Río.",
+    "El día 5 empieza tras la visita de los Reyes Magos, prevista por la tarde; el día 6 es de 11.00 a 13.00 y de 19.00 a 21.00, salvo durante las misas.",
+    "El 6 de enero hay rosario a las 19.30 y, al terminar, función solemne de la Epifanía."
+   ],
+   "body": [
+    "La Hermandad de la Estrella celebrará el besamanos de la patrona de Coria del Río el martes 5 y el miércoles 6 de enero de 2027, en la parroquia de Santa María de la Estrella. El primer día empezará tras la visita de los Reyes Magos, según ha publicado la corporación en su perfil de Facebook.",
+    "El horario del cartel es de 11.00 a 13.00 y de 19.00 a 21.00. El día 5, sin embargo, el besamanos no empieza hasta que pasen los Reyes, cuya visita está prevista por la tarde y sin hora publicada. <a href='#reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon'>Los Reyes serán los primeros en participar</a>, según había anunciado la hermandad. El besamanos, en el altar mayor, se interrumpe mientras haya misa.",
+    "## La función del día de Reyes",
+    "El 6 de enero se reza el rosario a las 19.30. Al terminar empieza la función solemne de la Epifanía del Señor, que presidirá Antonio Santos Moreno, párroco y director espiritual de la hermandad.",
+    "## Antes, la sabatina y la misa televisada",
+    "Los cultos de enero empiezan el sábado 2 con la sabatina en honor de la Virgen, a las 19.30. Incluye el rosario, el ejercicio de la sabatina y la eucaristía, también presidida por Santos Moreno.",
+    "El domingo 3, a las 10.00, <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>Canal Sur Televisión emite en directo la misa de la parroquia</a>. La hermandad ha pedido a los vecinos que asistan.",
+    "Son los primeros cultos del año para la Junta de Gobierno de <a href='#estrella-junta-martin-cano-toma-posesion-2026'>José Manuel Martín Cano, que tomó posesión en diciembre</a>. La secretaría de la hermandad <a href='#estrella-secretaria-enero-2027-loteria-nino-47323'>abre de lunes a viernes durante enero</a>, de 18.00 a 20.30, salvo los días 1 y 6.",
+    "<span class='howto'><b>Cultos de la Virgen de la Estrella, enero de 2027.</b> Sábado 2, 19.30: rosario, sabatina y misa. Domingo 3, 10.00: misa televisada. Martes 5: besamanos desde la visita de los Reyes Magos, por la tarde, hasta las 21.00. Miércoles 6: besamanos de 11.00 a 13.00 y de 19.00 a 21.00, salvo durante las misas; a las 19.30, rosario y función de la Epifanía. Lugar: parroquia de Santa María de la Estrella, Coria del Río.</span>"
+   ],
+   "seo": [
+    "besamanos-virgen-estrella-coria-del-rio-enero-2027",
+    "Besamanos de la Estrella de Coria: horario de enero 2027",
+    "La Virgen de la Estrella, patrona de Coria del Río, estará en besamanos el 5 y el 6 de enero de 2027. Horarios, sabatina y función de la Epifanía.",
+    [
+     "Hermandad de la Estrella",
+     "besamanos",
+     "Virgen de la Estrella",
+     "Epifanía",
+     "Antonio Santos Moreno",
+     "cultos de enero"
+    ]
+   ]
+  },
+  {
+   "id": "coro-santa-maria-misa-coronacion-mozart-cantillana-balance-navidad-2026",
+   "sec": "cultura",
+   "kicker": "Coro Santa María",
+   "iso": "2026-12-27",
+   "hora": "23:18",
+   "src": "Coro Santa María de Coria del Río",
+   "fuente_url": "https://corosantamaria.org/2026/12/calendario-domingo-27-de-diciembre-misa-coronacion-kv-317-de-w-a-mozart/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coro Santa María reúne a unas 200 personas en Coria y programa a Mozart para cerrar 2026 en Cantillana",
+   "sub": "La formación de Coria del Río tenía programada para este domingo la «Misa de la Coronación», con orquesta y cuatro solistas",
+   "caption": "El Coro Santa María, con Sergio Asián en el centro y los músicos que lo acompañaron, en la parroquia de San José. Imagen publicada tras el concierto del 20 de diciembre de 2026.",
+   "foto": "coro-santa-maria-san-jose-20-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Coro Santa María de Coria del Río",
+   "claves": [
+    "El Coro Santa María de Coria del Río tenía programada para el domingo 27 de diciembre de 2026, en Cantillana, la «Misa de la Coronación» de Mozart, su última cita del año.",
+    "Unas 200 personas asistieron el 20 de diciembre a su XXVI Concierto de Navidad en la parroquia de San José, según el coro."
+   ],
+   "body": [
+    "El Coro Santa María de Coria del Río programó para cerrar 2026 la «Misa de la Coronación» de Mozart, este domingo 27 de diciembre a las 19.30 en la iglesia de Nuestra Señora de la Asunción de Cantillana. Una semana antes reunió a unas 200 personas en su concierto de Navidad en Coria, según su web.",
+    "La interpretación forma parte del décimo aniversario del Festival de Música «Antonio Paniagua», de Cantillana. El programa preveía una orquesta sinfónica con músicos llegados de Centroeuropa y cuatro solistas: la soprano Kenia Murton, la mezzosoprano María Ogueta, el tenor Juan A. Ortiz y el barítono Javier Barea, bajo la dirección de Sergio Asián.",
+    "La obra, catalogada como KV 317, estaba prevista dentro de la misa de la Sagrada Familia, junto con otras piezas de Mozart como el «Ave verum» y el «Laudate Dominum». Las entradas costaban 10 euros y se destinan a restaurar el órgano de la parroquia.",
+    "## Dos bises en San José",
+    "El coro ha publicado también el balance de su <a href='#coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026'>XXVI Concierto de Navidad</a>, celebrado el 20 de diciembre en la parroquia de San José. Cantó once piezas con el quinteto de cuerdas Da Capo y el pianista Óscar Vicente, y ofreció dos bises.",
+    "Entre las obras estaban «Campana sobre campana», «Fum, fum, fum» y dos composiciones del director, «Nana de Jerez» y «Ojos de mar», una habanera navideña. Al concierto asistió el delegado municipal de Cultura, Victoriano Cancelo.",
+    "## Reconocimientos a tres miembros",
+    "Francisca Palma recibió el escudo de oro por sus 20 años en el coro, y Puri Lama, el de plata por sus diez. Óscar Vicente recogió una placa al cumplirse una década de su colaboración como pianista y organista.",
+    "El ciclo navideño del coro en Coria empezó en 1998. La formación nació en 1993 y Asián la dirige desde 1995."
+   ],
+   "seo": [
+    "coro-santa-maria-mozart-cantillana-diciembre-2026",
+    "Coro Santa María de Coria: Navidad y Mozart en 2026",
+    "El Coro Santa María de Coria del Río reunió a unas 200 personas en San José y programó la «Misa de la Coronación» de Mozart para cerrar el año 2026.",
+    [
+     "Coro Santa María",
+     "Sergio Asián",
+     "Mozart",
+     "Misa de la Coronación",
+     "Cantillana",
+     "Óscar Vicente"
+    ]
+   ]
+  },
   {
    "id": "plan-mosquitos-virus-nilo-2027-2028-diputacion-coria",
    "sec": "coria",
@@ -648,12 +769,12 @@ window.EP = {
    "fotocredito": "Facebook de la Hermandad de la Estrella",
    "claves": [
     "Canal Sur Televisión emite en directo el domingo 3 de enero de 2027, a las 10.00, la misa de la parroquia de Santa María de la Estrella.",
-    "La celebración coincide con el besamanos solemne de la Virgen de la Estrella, patrona de Coria del Río."
+    "La celebración se hace con motivo del besamanos solemne de la Virgen de la Estrella, patrona de Coria del Río."
    ],
    "body": [
     "Canal Sur Televisión emitirá en directo la misa del domingo 3 de enero de 2027 desde la parroquia de Santa María de la Estrella, en Coria del Río. La celebración empieza a las 10.00 y se hace con motivo del besamanos solemne de la patrona, según ha publicado la Hermandad de la Estrella en su perfil de Facebook.",
     "La corporación anima a los vecinos a asistir a la misa en la parroquia. Quien no pueda acudir podrá seguirla en la televisión autonómica.",
-    "La hermandad había anunciado antes que <a href='#reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon'>los Reyes Magos serán los primeros en participar en el besamanos</a>, en la tarde del martes 5 de enero. No ha publicado todavía el horario completo.",
+    "La hermandad había anunciado antes que <a href='#reyes-magos-cartel-cabalgata-2027-andrea-munoz-ceip-martinez-de-leon'>los Reyes Magos serán los primeros en participar en el besamanos</a>, en la tarde del martes 5 de enero. Este domingo ha publicado <a href='#estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina'>el horario completo del besamanos</a>, que se celebra los días 5 y 6.",
     "La emisión llega en el primer mes de <a href='#estrella-junta-martin-cano-toma-posesion-2026'>la nueva Junta de Gobierno</a>, con José Manuel Martín Cano como hermano mayor. La hermandad abrirá además <a href='#estrella-secretaria-enero-2027-loteria-nino-47323'>su secretaría de lunes a viernes durante todo enero</a>, de 18.00 a 20.30.",
     "<span class='howto'><b>Misa televisada desde Coria del Río.</b> Domingo 3 de enero de 2027, a las 10.00. Parroquia de Santa María de la Estrella. Emisión: Canal Sur Televisión, en directo.</span>"
    ],
@@ -669,7 +790,8 @@ window.EP = {
      "misa televisada"
     ]
    ],
-   "hora": "08:28"
+   "hora": "08:28",
+   "actualizada": "2026-12-27T23:18"
   },
   {
    "id": "navidad-a-todo-rio-balance-1500-participaciones-30000-euros",
