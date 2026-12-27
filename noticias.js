@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -200,9 +200,116 @@ window.EP = {
    "donde": "Parroquia de San José",
    "noticia": "san-jose-cartero-real-beduinos-26-diciembre-2026",
    "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Del 25 ene, 9.00, al 5 feb",
+   "que": "Solicitudes de las ayudas al alquiler de la Junta para personas vulnerables (por orden de llegada)",
+   "donde": "Ventanilla Electrónica de la Junta o registros oficiales",
+   "noticia": "ayudas-alquiler-vulnerables-junta-25-enero-2027-coria",
+   "hasta": "2027-02-05"
   }
  ],
  "noticias": [
+  {
+   "id": "plan-mosquitos-virus-nilo-2027-2028-diputacion-coria",
+   "sec": "coria",
+   "kicker": "Virus del Nilo",
+   "iso": "2026-12-27",
+   "hora": "08:20",
+   "src": "Diputación de Sevilla",
+   "fuente_url": "https://www.dipusevilla.es/comunicacion/noticias/El-Pleno-de-la-Diputacion-de-Sevilla-da-el-visto-bueno-a-la-primera-fase-de-la-VPT-de-la-plantilla-y-a-la-renovacion-por-dos-anos-del-Plan-de-Vigilancia-y-Control-de-mosquitos-transmisores-del-VNO-en-la-provincia/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río seguirá hasta 2028 en el plan contra los mosquitos del virus del Nilo, tras nueve casos en 2026",
+   "sub": "La Diputación aprueba más de 6,3 millones de euros para dos años en 15 municipios, con el doble de técnicos permanentes",
+   "caption": "Reunión de la Diputación de Sevilla con los municipios del plan de control de mosquitos, en una imagen difundida en abril de 2026.",
+   "foto": "plan-mosquitos-diputacion-reunion-municipios-abril-2026-of.jpg",
+   "fotocredito": "Facebook de la Diputación de Sevilla",
+   "claves": [
+    "El Pleno de la Diputación de Sevilla aprobó el 21 de diciembre de 2026 más de 6,3 millones de euros para seguir controlando los mosquitos que transmiten el virus del Nilo.",
+    "El plan empieza con 2027, termina el 31 de diciembre de 2028 y cubre 15 municipios, entre ellos Coria del Río.",
+    "Los técnicos permanentes de campo pasan de dos a cuatro.",
+    "Coria del Río registró nueve casos en personas en 2026, según el último balance diario de la Junta de Andalucía, del 3 de noviembre."
+   ],
+   "body": [
+    "La Diputación de Sevilla seguirá otros dos años con el plan de vigilancia y control de los mosquitos que transmiten el virus del Nilo en 15 municipios, entre ellos Coria del Río. El Pleno provincial aprobó la renovación el lunes 21 de diciembre de 2026, con más de 6,3 millones de euros.",
+    "El trabajo lo hará de nuevo Tragsatec, la empresa pública que se ha encargado del plan en 2025 y 2026. El encargo actual vence el 31 de diciembre. El nuevo empieza con 2027 y acaba el 31 de diciembre de 2028. Salió adelante con la abstención del PP, según la nota de la Diputación.",
+    "## Qué cambia en 2027",
+    "Se vigilará un radio de 1,5 kilómetros alrededor de los núcleos de población, también de los secundarios y de los diseminados que ocupen más de 2,5 hectáreas. La extensión a estas zonas ya se anunció para la campaña de 2026. La Diputación asegura que con el nuevo contrato entran lugares habitados que hasta ahora quedaban fuera, sin detallar cuáles.",
+    "El equipo técnico que coordina los trabajos durante todo el año pasa de dos a cuatro profesionales, que aumentarán en las épocas de más riesgo. Los drones se usarán más en cauces, arroyos, canales, marismas y charcas cercanas a los pueblos, donde los equipos de tierra tienen difícil el acceso.",
+    "También se instalarán seis torres de unos 12 metros de altura para atraer a aves que comen insectos y a murciélagos, con capacidad para 150 nidos como máximo. La nota no dice en qué municipios. En los arrozales se probará un larvicida en gránulos para medir su eficacia.",
+    "## Nueve casos en Coria en 2026",
+    "Coria del Río está en la lista de los 15 municipios de mayor riesgo por presencia de mosquitos que la Diputación difundió en marzo, junto a localidades vecinas como La Puebla del Río, Palomares del Río y Almensilla. Los tratamientos de esta campaña empezaron el 2 de ese mes en varias zonas, Coria entre ellas, al encontrarse larvas y pupas.",
+    "La Consejería de Sanidad cuenta nueve casos en personas en Coria del Río en 2026, en el último comunicado diario del año, del 3 de noviembre. Solo hubo más en Villamanrique de la Condesa, con 11, y en Dos Hermanas, con 10. En toda Andalucía fueron 79, de los que 66 se dieron en la provincia de Sevilla. Murieron cinco personas; el comunicado no dice de qué municipios.",
+    "La Junta declaró Coria área en alerta en julio por la circulación del virus. La última alerta en el municipio terminó el 31 de octubre.",
+    "En el conjunto de los 15 municipios, el plan sumó 43.461 revisiones y 7.897 tratamientos terrestres contra las larvas entre el 13 de enero y el 30 de noviembre de 2026. Dentro del casco urbano, el control corresponde a cada ayuntamiento.",
+    "La Junta mantiene este invierno más de 40 trampas en Andalucía, hasta finales de febrero, para detectar antes el virus. Las sitúa en los municipios con más circulación y en los que han tenido casos humanos o en caballos.",
+    "<span class='howto'><b>Cómo evitar las picaduras.</b> La Junta recomienda mantener las precauciones en los días suaves de invierno: vaciar el agua estancada de platos de macetas, cubos, bebederos y piscinas sin mantenimiento, usar repelentes autorizados y llevar ropa que cubra brazos y piernas. No hay vacuna para personas.</span>"
+   ],
+   "seo": [
+    "plan-mosquitos-virus-del-nilo-coria-del-rio-2027-2028",
+    "Virus del Nilo: Coria del Río, en el plan hasta 2028",
+    "Coria del Río, con nueve casos en 2026, sigue en el plan de la Diputación contra los mosquitos del virus del Nilo, renovado hasta 2028 con 6,3 millones.",
+    [
+     "virus del Nilo",
+     "mosquitos",
+     "Diputación de Sevilla",
+     "Tragsatec",
+     "salud pública",
+     "Junta de Andalucía"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-alquiler-vulnerables-junta-25-enero-2027-coria",
+   "sec": "economia",
+   "kicker": "Ayudas al alquiler",
+   "iso": "2026-12-27",
+   "hora": "08:20",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/520/2",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Las familias vulnerables pueden pedir desde el 25 de enero hasta 6.000 euros para el alquiler pagado en 2026",
+   "sub": "La convocatoria de la Junta reserva 3,4 millones para la provincia de Sevilla, con límite de ingresos y por orden de llegada",
+   "caption": "La consejera de Vivienda, Rocío Díaz, en una reunión con la asociación ANFANE, en la imagen que acompaña al anuncio de las ayudas.",
+   "foto": "ayudas-alquiler-vulnerables-rocio-diaz-2026-of.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "La Junta de Andalucía abre el 25 de enero de 2027, a las 9.00, el plazo de las ayudas al alquiler para personas especialmente vulnerables.",
+    "Cubren hasta 500 euros al mes por una vivienda y hasta 200 por una habitación, sobre rentas de 2026.",
+    "Hay que cumplir un límite de ingresos y, en general, llevar más de cinco años empadronado en Andalucía.",
+    "El plazo acaba el 5 de febrero o cuando se agote el dinero."
+   ],
+   "body": [
+    "Los vecinos de Coria del Río en situación de especial vulnerabilidad podrán pedir desde el lunes 25 de enero de 2027 una ayuda de hasta 6.000 euros para el alquiler, que convoca la Junta de Andalucía. La convocatoria se publicó el 23 de diciembre en el Boletín Oficial de la Junta y cubre rentas de 2026.",
+    "La ayuda llega a 500 euros al mes por una vivienda y a 200 euros por una habitación, con un máximo de 2.400 euros en este segundo caso. Esas cantidades incluyen los gastos de comunidad. Quien la pida elige qué meses de 2026 presenta, entre el 1 de enero y el 31 de diciembre. La Junta la abonará en un solo pago.",
+    "## Quién puede pedirla",
+    "Pueden solicitarla las víctimas de violencia de género, de violencia sexual y de trata, las familias con un solo progenitor y las personas desahuciadas de su vivienda habitual. También quienes no tienen hogar o viven en chabolas, en infravivienda o en una emergencia habitacional, y otras personas especialmente vulnerables con dificultades para pagar el alquiler.",
+    "Los ingresos anuales de la familia no pueden superar tres veces el IPREM, el indicador público que se usa para las ayudas. El tope sube a cuatro veces para las familias monoparentales, las numerosas de categoría general y las personas con una discapacidad del 33 % o más. Llega a cinco en las numerosas de categoría especial y con una discapacidad del 65 % o más.",
+    "También se exige llevar más de cinco años empadronado en Andalucía, salvo excepciones que justifiquen los servicios sociales o un certificado de la Policía Local, y no tener otra vivienda en la que se pueda residir. No la puede pedir quien sea familiar de primer o segundo grado o socio de su casero.",
+    "El chabolismo, la infravivienda, la emergencia habitacional y las otras situaciones de vulnerabilidad se acreditan con un informe de los servicios sociales. En Coria, el centro municipal está en la calle Huerta Rita, 1, donde también se tramitará desde el 4 de enero <a href='#ayuda-fse-asistencia-material-basica-familias-menores-coria-2027'>la tarjeta para alimentos del programa FSE+</a>. En los demás casos, como la violencia de género o el desahucio, vale el documento del organismo que corresponda.",
+    "El alquiler no puede pasar de 1.000 euros al mes si es una vivienda ni de 600 si es una habitación. Quedan fuera la fianza y lo que se pague por garaje o trastero.",
+    "## Por orden de llegada",
+    "No hay baremo entre solicitantes. Los expedientes se resuelven según entran en cada provincia, hasta que se acabe el dinero, y el plazo puede cerrarse antes del 5 de febrero por ese motivo.",
+    "La convocatoria reparte 17 millones de euros de fondos del Estado que gestiona la Junta. De ellos, 3.413.532 son para la provincia de Sevilla. La Junta calcula una ayuda media de 4.200 euros y unas 4.000 concesiones en Andalucía. Con esa media, la parte de Sevilla daría para unas 800, según el cálculo de El Coriano.",
+    "La Administración tiene seis meses para contestar a cada solicitud. Si pasa ese tiempo sin respuesta, se entiende denegada.",
+    "<span class='howto'><b>Ayudas al alquiler para personas vulnerables.</b> Plazo: del 25 de enero de 2027, a las 9.00, al 5 de febrero, a las 23.59, o hasta agotar el crédito. Dónde: en la Ventanilla Electrónica de la Junta de Andalucía o, en persona, en los registros oficiales. Cuantía: hasta 500 euros al mes por vivienda y 200 por habitación.</span>"
+   ],
+   "seo": [
+    "ayudas-alquiler-junta-vulnerables-enero-2027-coria-del-rio",
+    "Ayudas al alquiler de la Junta: plazo desde el 25 de enero",
+    "Las familias vulnerables de Coria del Río pueden pedir desde el 25 de enero de 2027 hasta 6.000 euros a la Junta para el alquiler pagado en 2026.",
+    [
+     "ayudas al alquiler",
+     "vivienda",
+     "Junta de Andalucía",
+     "BOJA",
+     "familias vulnerables",
+     "servicios sociales"
+    ]
+   ]
+  },
   {
    "id": "x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad",
    "sec": "cultura",
@@ -592,7 +699,7 @@ window.EP = {
     "La campaña empezó el mes con <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>48 comercios adheridos</a>. La lista final tiene dos más: Semillería El Paraíso e Inmobiliaria Camarón.",
     "El sorteo iba a ser el sábado 19 en el Kiosco de la Música, pero <a href='#navidad-a-todo-rio-sorteo-aplazado-lunes-21-diciembre'>la lluvia lo pasó al lunes 21</a> y al Ayuntamiento. Había 50 cheques de 50 euros y 20 de 100, que se repartían en dos tandas entre los pases del videomapping.",
     "## Hasta cuándo se pueden gastar",
-    "Quienes ganaron un cheque tienen hasta el martes 5 de enero, según <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>las condiciones que difundió el Ayuntamiento en noviembre</a>. Solo valen en los comercios de la campaña, que después recuperan el importe completo.",
+    "Quienes ganaron un cheque tienen hasta el martes 5 de enero, según las condiciones que difundió el Ayuntamiento en noviembre. Solo valen en los comercios de la campaña, que después recuperan el importe completo.",
     "En su balance, el Ayuntamiento califica la iniciativa de «éxito» y anima a seguir comprando en el municipio.",
     "<span class='howto'><b>«Navidad a todo Río», en cifras.</b> Comercios: 50. Participaciones: más de 1.500. Ventas: 30.000 euros como mínimo. Premios: 4.500 euros, en 50 cheques de 50 euros y 20 de 100. Plazo para gastarlos: hasta el 5 de enero de 2027, en los comercios adheridos.</span>"
    ],
@@ -1870,7 +1977,7 @@ window.EP = {
     "La jornada empieza a las 18.00 con un espectáculo de magia. El videomapping se proyectará en la fachada del Ayuntamiento a las 19.00, a las 19.45 y a las 20.30. Los cheques se sortean en los descansos entre pases: la primera tanda, a las 19.15, y la segunda, a las 20.00.",
     "El videomapping ya figuraba en <a href='#programacion-navidad-coria-2026'>el programa municipal de Navidad</a> para los días 21, 22 y 23 de diciembre, con esos mismos tres horarios. El cambio une así dos citas en una sola tarde.",
     "## Setenta cheques para gastar en Coria",
-    "El Ayuntamiento reparte 4.500 euros: 50 cheques de 50 euros y 20 cheques de 100. Solo se pueden gastar en los comercios adheridos del municipio y, según <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>las bases difundidas en noviembre</a>, hay de plazo hasta el 5 de enero.",
+    "El Ayuntamiento reparte 4.500 euros: 50 cheques de 50 euros y 20 cheques de 100. Solo se pueden gastar en los comercios adheridos del municipio y, según las bases difundidas en noviembre, hay de plazo hasta el 5 de enero.",
     "Para llevarse el premio hay que estar el lunes en el recinto con el DNI o NIE original. Quien no pueda ir puede enviar a otra persona con una foto legible de su documento.",
     "Participan quienes hayan comprado en alguno de <a href='#navidad-a-todo-rio-campana-comercio-sorteo-19-diciembre'>los 48 comercios adheridos</a>, que entregan una papeleta por cada 20 euros de gasto. La campaña se anunció con compras válidas del 1 al 19 de diciembre, y el aviso del aplazamiento no menciona ninguna ampliación de ese plazo.",
     "Es el tercer acto navideño que la lluvia mueve de fecha esta semana, después de <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>«Navidad en tu barrio» en la Blanca Paloma y la Jornada Navideña de San José</a>.",
@@ -3295,7 +3402,7 @@ window.EP = {
     "Los responsables del partido dieron la noticia en persona a las tejedoras. En las fotografías del encuentro, muchas de ellas llevan una camiseta blanca con el dibujo del árbol.",
     "## Un árbol de cinco metros",
     "El árbol mide cinco metros y está hecho con cientos de cuadrados de ganchillo cosidos uno a uno sobre una estructura metálica. El Coriano contó en noviembre cómo lo preparaban en la Casa de Barrio y en la Asociación Victoria 10, donde la idea empezó a tomar forma en mayo. Una de las colaboradoras explicó entonces que al principio «era como un sueño».",
-    "Las tejedoras trabajaron contra el reloj en las últimas semanas porque la estructura llegó tarde. El árbol se estrenó el 26 de noviembre, en el <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendido del alumbrado navideño</a>, cuando el alcalde agradeció su trabajo al grupo.",
+    "Las tejedoras trabajaron contra el reloj en las últimas semanas porque la estructura llegó tarde. El árbol se estrenó el 26 de noviembre, en el encendido del alumbrado navideño, cuando el alcalde agradeció su trabajo al grupo.",
     "Tejiendo Futuro es un taller gratuito impulsado por el Ayuntamiento, que lo presentó en abril como una actividad para fomentar la convivencia entre los vecinos.",
     "## El galardón de AxSí por el 28F",
     "El Camarón de Oro de AxSí reconoce a entidades y vecinos del municipio. Comparte nombre con la distinción que se entrega a artistas en la Noche Flamenca de Coria. En febrero de 2024 lo recibió el Coro Santa María por sus 30 años de trayectoria, también en un acto por el Día de Andalucía, según informó entonces la propia formación musical. El coro <a href='#coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026'>canta este domingo en la parroquia de San José</a>.",
@@ -5432,7 +5539,7 @@ window.EP = {
     "## Reuniones y avisos",
     "Para las cenas y fiestas de estas semanas, el cuerpo pide un comportamiento responsable, sobre todo con el alcohol, y no perder de vista las pertenencias. El cartel incluye un icono que recuerda que no se debe conducir después de beber.",
     "Si un vecino ve algo extraño en su barrio, la recomendación es comunicarlo cuanto antes a las autoridades. La Policía Nacional afirma que intensifica su presencia en estas fechas y recomienda descargar AlertCops, la aplicación que permite avisar de incidencias a las Fuerzas y Cuerpos de Seguridad del Estado.",
-    "El Ayuntamiento acompaña la difusión con un agradecimiento a los cuerpos de seguridad y un llamamiento a la prevención y a la colaboración vecinal durante la <a href='#programacion-navidad-coria-2026'>programación de Navidad</a>, que incluye el 19 de diciembre el sorteo de la campaña comercial <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>«Navidad a todo Río»</a>.",
+    "El Ayuntamiento acompaña la difusión con un agradecimiento a los cuerpos de seguridad y un llamamiento a la prevención y a la colaboración vecinal durante la <a href='#programacion-navidad-coria-2026'>programación de Navidad</a>, que incluye el 19 de diciembre el sorteo de la campaña comercial «Navidad a todo Río».",
     "<span class='howto'><b>Teléfonos útiles.</b> Emergencias: 112. Policía Nacional: 091. La aplicación AlertCops es gratuita y se descarga en las tiendas de aplicaciones de Android e iOS.</span>"
    ],
    "seo": [
@@ -5476,7 +5583,7 @@ window.EP = {
     "La hermandad no ha dicho quién dirigirá el encuentro. La publicación lleva las etiquetas #Juventud y #SaludyVictoria, esta última en referencia a sus titulares, el Santísimo Cristo de la Salud y María Santísima de la Victoria.",
     "## Después del aniversario del Cristo de la Salud",
     "La convocatoria llega pocas semanas después de que la Borriquita celebrara el 22 de noviembre los 25 años de la llegada a Coria del Cristo de la Salud en su Sagrada Entrada en Jerusalén, con una misa en la Parroquia de San José. La charla mira ahora a los próximos 25 años.",
-    "A finales de noviembre la hermandad celebró además el <a href='#borriquita-besamanos-virgen-victoria-2026'>besamanos de María Santísima de la Victoria</a> en Santa María de la Estrella, el sábado 28 y el domingo 29, primer domingo de Adviento.",
+    "A finales de noviembre la hermandad celebró además el besamanos de María Santísima de la Victoria en Santa María de la Estrella, el sábado 28 y el domingo 29, primer domingo de Adviento.",
     "El cartel de la charla reproduce en blanco y negro una fotografía del paso del Cristo de la Salud, rodeado de público, ante la fachada encalada de un templo con espadaña.",
     "<span class='howto'><b>Charla «¿Y ahora qué?».</b> Miércoles 9 de diciembre, a las 20.30. Salones parroquiales. Organiza la Hermandad de la Borriquita de Coria del Río. Contacto: secretaria@borriquitadecoria.es y 693 71 43 36.</span>"
    ],
@@ -6587,7 +6694,7 @@ window.EP = {
     "## Cinco victorias en seis partidos en casa",
     "Los equipos que jugaron en Coria ganaron 5 de sus 6 encuentros. En el Estadio Guadalquivir, el infantil de 2.ª Andaluza venció 4-0 al CD Santiponce, el infantil de 4.ª Andaluza ganó 2-0 al Puebla CF y el cadete de 4.ª Andaluza, 5-0 al CD Rico Sport. En el polideportivo Alcalde Fernando Suárez, el benjamín de 2.ª Andaluza superó 4-1 a la UD Mairena y el alevín femenino goleó 10-0 al Camas CF, el resultado más amplio del fin de semana.",
     "El infantil de 4.ª Andaluza llegaba con seis victorias seguidas y 18 puntos, los mismos que el líder, el CD Gelves, según los datos que dio el club antes del partido. Con el 2-0 al Puebla suma su séptimo triunfo consecutivo.",
-    "Fuera de casa el balance fue de tres victorias y tres derrotas. Ganaron el juvenil de 4.ª Andaluza (0-6 en el campo del Puebla CF), el cadete de 2.ª Andaluza (1-2 ante el CDSC Dos Hermanas) y el cadete de 3.ª Andaluza (1-3 ante la UD Pilas). Perdieron el juvenil de 2.ª Andaluza (2-1 ante la UP Viso), el infantil de 3.ª Andaluza (3-2 ante el Benacazón CF) y el alevín de 2.ª Andaluza, que encajó un 10-1 ante la UD Tomares. El equipo alevín de 3.ª Andaluza no tuvo partido, como ya figuraba en el <a href='#coria-cf-cantera-partidos-28-29-noviembre'>calendario del fin de semana</a>.",
+    "Fuera de casa el balance fue de tres victorias y tres derrotas. Ganaron el juvenil de 4.ª Andaluza (0-6 en el campo del Puebla CF), el cadete de 2.ª Andaluza (1-2 ante el CDSC Dos Hermanas) y el cadete de 3.ª Andaluza (1-3 ante la UD Pilas). Perdieron el juvenil de 2.ª Andaluza (2-1 ante la UP Viso), el infantil de 3.ª Andaluza (3-2 ante el Benacazón CF) y el alevín de 2.ª Andaluza, que encajó un 10-1 ante la UD Tomares. El equipo alevín de 3.ª Andaluza no tuvo partido, como ya figuraba en el calendario del fin de semana.",
     "El mismo domingo, el primer equipo <a href='#coria-cf-pierde-montalbeno-santaella'>perdió 2-1 ante el Montalbeño en Santaella</a>. El conjunto de División de Honor vuelve al Estadio Guadalquivir el sábado 5 de diciembre, a las 17.30, <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a>.",
     "<span class='howto'><b>Resultados de la cantera del Coria CF (28 y 29 de noviembre).</b> Liga Nacional Juvenil: Coria CF 0-1 Algeciras CF. 2.ª Andaluza Juvenil: UP Viso 2-1 Coria CF. 4.ª Andaluza Juvenil: Puebla CF 0-6 Coria CF. 2.ª Andaluza Cadete: CDSC Dos Hermanas 1-2 Coria CF. 3.ª Andaluza Cadete: UD Pilas 1-3 Coria CF. 4.ª Andaluza Cadete: Coria CF 5-0 CD Rico Sport. 2.ª Andaluza Infantil: Coria CF 4-0 CD Santiponce. 3.ª Andaluza Infantil: Benacazón CF 3-2 Coria CF. 4.ª Andaluza Infantil: Coria CF 2-0 Puebla CF. 2.ª Andaluza Alevín: UD Tomares 10-1 Coria CF. 2.ª Andaluza Benjamín: Coria CF 4-1 UD Mairena. 2.ª Andaluza Alevín Femenino: Coria CF 10-0 Camas CF.</span>"
    ],
@@ -6800,7 +6907,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ha publicado la programación de la Navidad 2026, con 20 citas que van del miércoles 2 de diciembre al martes 5 de enero de 2027. El cartel, difundido este lunes 30 de noviembre en el perfil de Facebook del Ayuntamiento, incluye una pista de patinaje sobre hielo, un videomapping en la plaza del Ayuntamiento y la Cabalgata de los Reyes Magos.",
-    "La programación arranca el 2 de diciembre a las 18.00 con un cuentacuentos navideño en la Biblioteca Municipal, que repite el 16 de diciembre a la misma hora. Llega una semana después del <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendido del alumbrado del 26 de noviembre</a>.",
+    "La programación arranca el 2 de diciembre a las 18.00 con un cuentacuentos navideño en la Biblioteca Municipal, que repite el 16 de diciembre a la misma hora. Llega una semana después del encendido del alumbrado del 26 de noviembre.",
     "## Patinaje, videomapping y «Navidad en tu barrio»",
     "La pista de patinaje sobre hielo se instalará en el Prado de la Soledad del 19 al 31 de diciembre. En el mismo recinto se celebrará el «X-Mas Challenge» los días 26 y 27, de 16.00 a 20.00. El videomapping navideño ocupará la plaza del Ayuntamiento del 21 al 23 de diciembre, con pases a las 19.00, a las 19.45 y a las 20.30.",
     "«Navidad en tu barrio» lleva actividades a tres zonas, siempre desde las 16.30: El Lucero, en la zona del mercadillo, el 10 de diciembre; la plaza del Cautivo, el 18; y el parque Joaquín Herrera, en la Barriada Guadalquivir, el 23.",
@@ -7135,7 +7242,7 @@ window.EP = {
     "Han votado 18.998 de los 24.795 electores del municipio. En 2023 lo hicieron 15.156 de 23.905, el 63,4 %. Son 3.842 votantes más, mientras que el censo ha crecido en 890 personas. La abstención baja de 8.749 a 5.797 electores.",
     "## Participación en Coria frente a la provincia",
     "La provincia de Sevilla sube del 70,17 % al 80,79 %, con el 99,96 % de las mesas escrutadas: 10,62 puntos. Entre los 20 municipios con 15.000 electores o más, a Coria le siguen Dos Hermanas, con 12,38 puntos; El Viso del Alcor, con 12,02, y Alcalá de Guadaíra, con 12. En los 106 municipios de la provincia, solo Huévar del Aljarafe, Pruna, Benacazón y Almensilla tienen una subida igual o mayor, y ninguno pasa de 6.000 electores.",
-    "La subida acorta la distancia de Coria con la media provincial. En 2023 votó 6,77 puntos menos que el conjunto de la provincia, la mayor diferencia desde 2016, como contó El Coriano en <a href='#participacion-coria-generales-guia-29n'>su análisis previo a la jornada</a>. Ahora la diferencia es de 4,17 puntos. En las generales de 2016 fue de 5,23 puntos; en las de abril de 2019, de 4,9, y en las de noviembre de 2019, de 5.",
+    "La subida acorta la distancia de Coria con la media provincial. En 2023 votó 6,77 puntos menos que el conjunto de la provincia, la mayor diferencia desde 2016, como contó El Coriano en su análisis previo a la jornada. Ahora la diferencia es de 4,17 puntos. En las generales de 2016 fue de 5,23 puntos; en las de abril de 2019, de 4,9, y en las de noviembre de 2019, de 5.",
     "Aun así, Coria sigue entre los municipios grandes que menos votan: es el tercero con menor participación de los 20, por delante solo de San Juan de Aznalfarache y Carmona, los dos con el 75,28 %. En 2023 era el segundo, tras San Juan de Aznalfarache. En Camas la participación sube 11,75 puntos y en San Juan de Aznalfarache, 11,95.",
     "## Dónde van los votos nuevos",
     "Coria suma 3.885 votos válidos más que en 2023. VOX es el partido que más crece en número: pasa de 2.352 a 3.602 votos, 1.250 más. El PP sube de 3.921 a 4.674, 753 más, y el PSOE, de 6.192 a 6.279, 87 más. ADELANTE ANDALUCÍA, que no se presentó en 2023, logra 2.645 votos, 717 más que los 1.928 que obtuvo SUMAR, cuarta fuerza hace tres años y sin candidatura en la provincia de Sevilla en estas elecciones. SALF suma 679 votos y FA, 414.",
@@ -7333,7 +7440,7 @@ window.EP = {
     "## Los avances de la jornada",
     "A las 18.00 había votado en Coria el 65,38 % del censo, 15,92 puntos más que a la misma hora de 2023 (49,46 %): 16.212 electores, frente a 11.825 entonces. A esa hora, la provincia estaba en el 69,18 % (53,33 % en 2023), Andalucía en el 66,82 % (53,18 %) y España en el 68,15 % (53,13 %). Camas registraba un 67,91 % y San Juan de Aznalfarache, un 64,73 %.",
     "En el primer avance, a las 14.00, la participación en Coria era del 42,30 %, 3,27 puntos más que en 2023 (39,03 %). La provincia estaba en el 45,12 %, Andalucía en el 44,09 % y España en el 45,73 %.",
-    "Las generales de 2023 se celebraron en pleno verano. Entonces Coria votó casi siete puntos menos que la provincia, como analizó El Coriano en <a href='#participacion-coria-generales-guia-29n'>su guía previa de participación</a>.",
+    "Las generales de 2023 se celebraron en pleno verano. Entonces Coria votó casi siete puntos menos que la provincia, como analizó El Coriano en su guía previa de participación.",
     "<span class='howto'><b>Cómo se mide.</b> Los avances de las 14.00 y las 18.00 recogen el porcentaje del censo que ha votado en las mesas. La participación final de esta información es la del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) y no incluye el voto de los residentes en el extranjero, que se suma en el escrutinio general.</span>"
    ],
    "seo": [
@@ -7507,7 +7614,7 @@ window.EP = {
     "Según los datos que da el Coria CF, el conjunto ribereño suma 5 puntos y el Algeciras, 10. El club ha pedido a su afición que acuda al estadio para apoyar al equipo, que juega en la categoría más alta del fútbol base de la entidad. La entrada es gratuita con el carné familiar de cantera y para los numerarios colaboradores, cuesta 3 euros a los socios y 5 euros al público general, según el cartel del partido.",
     "## Tres partidos más en el Guadalquivir",
     "El estadio acoge después otros tres encuentros de la cantera. A las 14.15, el infantil de 2.ª Andaluza recibe al CD Santiponce. El club lo describe como el equipo revelación de la liga: es segundo, a dos puntos del líder, el Arahal Balompié.",
-    "A las 16.15 juega el infantil C de 4.ª Andaluza ante el Puebla CF, séptimo con 6 puntos. El equipo coriano, que entrena Adrián Sosa, lleva seis victorias seguidas y suma 18 puntos, los mismos que el líder, el CD Gelves. Cierra la jornada, a las 18.00, el cadete C de 4.ª Andaluza, décimo con 10 puntos, ante el Rico Sport, undécimo con 9. El horario completo de la cantera del fin de semana está en <a href='#coria-cf-cantera-partidos-28-29-noviembre'>el calendario que publicó el club el jueves</a>.",
+    "A las 16.15 juega el infantil C de 4.ª Andaluza ante el Puebla CF, séptimo con 6 puntos. El equipo coriano, que entrena Adrián Sosa, lleva seis victorias seguidas y suma 18 puntos, los mismos que el líder, el CD Gelves. Cierra la jornada, a las 18.00, el cadete C de 4.ª Andaluza, décimo con 10 puntos, ante el Rico Sport, undécimo con 9. El horario completo de la cantera del fin de semana está en el calendario que publicó el club el jueves.",
     "## El primer equipo, en Santaella",
     "El primer equipo disputa a las 16.30 la jornada 13 de la División de Honor Sénior ante el CD Montalbeño. El partido se juega en el polideportivo municipal Virgen del Valle de Santaella (Córdoba) y no en Montalbán porque el Estadio Calvario está en obras para cambiar el césped, según ha explicado el Coria CF este sábado. Hasta ahora el club no había dado el motivo del cambio de campo, como recogía la previa del partido.",
     "El equipo llega con 19 puntos tras empatar 0-0 con La Palma y con una novedad en la delantera: <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje de Sarmiento</a>, máximo goleador de la categoría la temporada pasada según el club.",
@@ -7600,7 +7707,7 @@ window.EP = {
     "El fin de semana del baloncesto coriano tuvo otro desplazamiento. El equipo masculino de Liga Nacional N1 visitaba este sábado 28, a las 19.00, al Baloncesto Ciudad de Palos en el pabellón Nuevo Frontón de Palos de la Frontera (Huelva), según el cartel del club. A las 23.00 el club no había publicado el resultado.",
     "Ese equipo viene de ganar 91-45 al Huelva La Luz a mediados de mes, cuando era segundo de su grupo.",
     "## Fútbol el mismo domingo",
-    "El domingo 29, día de las <a href='#participacion-coria-generales-guia-29n'>elecciones generales</a>, también juega fuera el primer equipo del Coria CF, que se mide al Montalbeño a las 16.30 en Santaella. El Estadio Guadalquivir acoge por la mañana y por la tarde <a href='#coria-cf-cantera-partidos-28-29-noviembre'>los partidos de la cantera</a>, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
+    "El domingo 29, día de las elecciones generales, también juega fuera el primer equipo del Coria CF, que se mide al Montalbeño a las 16.30 en Santaella. El Estadio Guadalquivir acoge por la mañana y por la tarde los partidos de la cantera, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
     "<span class='howto'><b>Baloncesto, domingo 29 de noviembre.</b> Tercera FEB, jornada 9: CBA - Club Baloncesto Coria, a las 12.00, pabellón Ángel Rodríguez (Badajoz). Recogida de alimentos del CB Coria: hasta el 14 de diciembre.</span>"
    ],
    "seo": [
@@ -7727,7 +7834,7 @@ window.EP = {
     "Un grupo de 55 visitantes de Olvera (Cádiz) pasó el jueves 26 de noviembre por Coria del Río, donde recorrió el casco histórico y entró en el salón de plenos del Ayuntamiento. Así lo ha contado la Delegación de Turismo del Ayuntamiento en su perfil de Facebook, Turismo Coria del Río.",
     "Según la delegación, durante la jornada se explicó a los visitantes la historia y el patrimonio del municipio, sus tradiciones y costumbres, y el grupo probó platos de la gastronomía local. La publicación no concreta qué entidad organizó el viaje ni qué establecimientos visitaron.",
     "La delegación ha agradecido a los vecinos de Olvera su interés por conocer el municipio y les ha invitado a volver. El alcalde, Modesto González Márquez, compartió la publicación en su perfil de Facebook.",
-    "Quien visite Coria estas fiestas tiene <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>la Navidad que arrancó el 26 de noviembre</a> con el encendido del alumbrado en la plaza del Ayuntamiento y que termina el 5 de enero de 2027 con la Cabalgata de los Reyes Magos. Hasta el 31 de diciembre abre además <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a> instalada en el Prado de la Soledad."
+    "Quien visite Coria estas fiestas encuentra el alumbrado que se encendió el 26 de noviembre en la plaza del Ayuntamiento. <a href='#programacion-navidad-coria-2026'>El programa de Navidad</a> termina el 5 de enero de 2027 con la Cabalgata de los Reyes Magos. Hasta el 31 de diciembre abre además <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a> instalada en el Prado de la Soledad."
    ],
    "seo": [
     "visita-olvera-coria-del-rio-turismo-salon-plenos",
@@ -7741,7 +7848,7 @@ window.EP = {
      "casco histórico"
     ]
    ],
-   "actualizada": "2026-12-26T08:12"
+   "actualizada": "2026-12-27T08:20"
   },
   {
    "id": "coria-cf-ficha-sarmiento-despide-recio",
@@ -7774,7 +7881,7 @@ window.EP = {
     "El equipo ribereño suma 19 puntos tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. Su próximo encuentro, de la jornada 13, será el domingo 29 de noviembre a las 16.30 ante el Montalbeño, en el campo municipal Virgen del Valle de Santaella, como anunció el club esta semana. Ese mismo domingo se celebran las elecciones generales.",
     "## El CB Coria, de viaje",
     "En baloncesto, el Club Baloncesto Coria también jugará fuera este fin de semana, según ha publicado en su perfil de Facebook. Su equipo de Tercera FEB viajará a Badajoz el domingo 29, y el equipo masculino de Primera Nacional se desplazará a Huelva en la misma jornada. El club no ha detallado rivales ni horarios en esas publicaciones.",
-    "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba). La cantera del club juega también este fin de semana: <a href='#coria-cf-cantera-partidos-28-29-noviembre'>horarios de los equipos de base</a>.</span>"
+    "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba). La cantera del club juega también este fin de semana: horarios de los equipos de base.</span>"
    ],
    "seo": [
     "coria-cf-ficha-sarmiento-delantero-baja-recio",
@@ -7833,235 +7940,6 @@ window.EP = {
      "Silvia Gracia",
      "Empleo público",
      "Servicios sociales"
-    ]
-   ]
-  },
-  {
-   "id": "navidad-coria-2026-encendido-alumbrado-arbol-ganchillo",
-   "sec": "cultura",
-   "kicker": "Navidad 2026",
-   "iso": "2026-11-26",
-   "hora": "23:00",
-   "src": "Alcalde de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1843800194418976/posts/1859843056148023",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río enciende la Navidad con la Banda Municipal, el Conservatorio y un árbol de ganchillo en la plaza del Ayuntamiento",
-   "sub": "El alcalde, Modesto González, agradece el árbol tejido por Tejiendo Futuro y pide a los vecinos que tengan el comercio local como primera opción en sus compras navideñas",
-   "caption": "Vecinos junto al árbol de Navidad de ganchillo, con el alumbrado ya encendido en la calle Cervantes, frente al Ayuntamiento.",
-   "foto": "encendido-navidad-coria-2026-of.jpg",
-   "fotocredito": "Facebook de Modesto González Márquez",
-   "claves": [
-    "Coria del Río encendió el jueves 26 de noviembre el alumbrado de Navidad con un acto en el entorno del Ayuntamiento.",
-    "La Banda Municipal de Coria del Río y el Conservatorio Elemental de Música Pedro Gámez Laserna pusieron la música, según el Ayuntamiento.",
-    "El árbol de ganchillo de la plaza del Ayuntamiento lo han tejido las personas de Tejiendo Futuro, según el alcalde.",
-    "El alcalde, Modesto González, pidió a los vecinos que compren en el comercio local durante las fiestas."
-   ],
-   "body": [
-    "Coria del Río dio la bienvenida a la Navidad la tarde del jueves 26 de noviembre con el encendido del alumbrado, un acto con música de la Banda Municipal de Coria del Río y del Conservatorio Elemental de Música Pedro Gámez Laserna. Así lo han contado en sus perfiles de Facebook el Ayuntamiento, que emitió el acto en directo, y el alcalde, Modesto González Márquez.",
-    "La fiesta tuvo como protagonista el árbol de Navidad de ganchillo instalado en la plaza del Ayuntamiento, con una estrella amarilla en lo alto y cientos de cuadrados de lana de colores. El alcalde ha agradecido su trabajo a las personas que forman Tejiendo Futuro, que son quienes lo han tejido, según su publicación. Las imágenes difundidas por el regidor muestran la calle llena de vecinos al pie del árbol, con los arcos de luces ya encendidos.",
-    "## Música, seguridad y comercio local",
-    "Según el programa que el Ayuntamiento había anunciado esta semana, la tarde empezaba a las 18.00 con un pasacalles desde el Paseo Tierno Galván y seguía con la presentación de la programación navideña y el encendido en la puerta de la Casa Consistorial. Modesto González también ha dado las gracias a los voluntarios de Protección Civil, a los agentes de la Policía Local y a los empleados municipales que han trabajado en el acto.",
-    "El alcalde avanza «unas semanas llenas de actividades para todas las edades» y anima a los vecinos a participar con su familia y sus amigos. En su mensaje recuerda que en estas fechas aumentan las compras y recomienda que el comercio local sea «la primera opción». El Ayuntamiento no ha publicado todavía en sus redes el detalle día a día de esa programación, que se extiende hasta el 5 de enero.",
-    "El mismo jueves, el Consistorio lanzó <a href='#navidad-a-todo-rio-campana-comercio-coria-2026'>«Navidad a todo Río»</a>, una campaña que sorteará 4.500 euros en cheques regalo entre quienes compren en las tiendas adheridas del 1 al 19 de diciembre. Los comercios pueden inscribirse gratis hasta el domingo 29 de noviembre.",
-    "<span class='howto'><b>Navidad en Coria del Río.</b> El alumbrado ya está encendido y el árbol de ganchillo puede verse en la plaza del Ayuntamiento (calle Cervantes, 69). La programación municipal de Navidad se extiende hasta el 5 de enero. El vídeo del acto está en el perfil de Facebook del Ayuntamiento de Coria del Río.</span>"
-   ],
-   "seo": [
-    "navidad-coria-del-rio-encendido-alumbrado-arbol-ganchillo",
-    "Navidad en Coria del Río: encendido y árbol de ganchillo",
-    "Coria del Río encendió el 26 de noviembre su alumbrado de Navidad con la Banda Municipal, el Conservatorio y un árbol de ganchillo de Tejiendo Futuro.",
-    [
-     "Navidad",
-     "alumbrado navideño",
-     "árbol de ganchillo",
-     "Tejiendo Futuro",
-     "Banda Municipal de Coria del Río",
-     "Conservatorio Pedro Gámez Laserna"
-    ]
-   ]
-  },
-  {
-   "id": "navidad-a-todo-rio-campana-comercio-coria-2026",
-   "sec": "economia",
-   "kicker": "Comercio local",
-   "iso": "2026-11-26",
-   "hora": "23:00",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1467060945556571",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río sorteará 4.500 euros en cheques regalo entre quienes compren en el comercio local en diciembre",
-   "sub": "La campaña «Navidad a todo Río» da una papeleta por cada compra de más de 20 euros del 1 al 19 de diciembre; los comercios pueden apuntarse gratis hasta el domingo 29",
-   "caption": "Cartel de la campaña «Navidad a todo Río» del Ayuntamiento de Coria del Río.",
-   "foto": "navidad-a-todo-rio-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Coria del Río repartirá 4.500 euros en cheques regalo de 50 y 100 euros con la campaña «Navidad a todo Río».",
-    "Del 1 al 19 de diciembre, cada compra de más de 20 euros en un comercio adherido da una papeleta para el sorteo.",
-    "El sorteo será presencial el 19 de diciembre en el Kiosco de la Música, y los premios se gastan en los comercios participantes hasta el 5 de enero.",
-    "Los comercios pueden inscribirse gratis hasta el domingo 29 de noviembre; el viernes 27 ya eran más de 40, según el Ayuntamiento."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río sorteará 4.500 euros en cheques regalo de 50 y 100 euros entre los clientes del comercio local con la campaña «Navidad a todo Río», según ha publicado este jueves 26 de noviembre en su perfil de Facebook. Los cheques solo se podrán gastar en las tiendas del municipio que se adhieran. Según el Ayuntamiento, a última hora del viernes 27 ya eran más de 40 los comercios inscritos.",
-    "La mecánica es sencilla. Del 1 al 19 de diciembre, cada compra de más de 20 euros en uno de los establecimientos participantes da derecho a una papeleta. El sorteo será presencial el 19 de diciembre en el Kiosco de la Música, con pasacalles y actuaciones, según el anuncio municipal. Quien gane tendrá hasta el 5 de enero para gastar su premio en los comercios adheridos.",
-    "## Inscripción de comercios hasta el domingo",
-    "Los comercios de Coria interesados deben inscribirse antes del domingo 29 de noviembre a través de un formulario en línea que el Ayuntamiento ha enlazado en su publicación. La inscripción es gratuita. El viernes 27 por la tarde, el Consistorio informó en Facebook de que más de 40 comercios se habían adherido ya y recordó que el plazo termina el domingo. Según el Consistorio, los establecimientos recuperan íntegro el importe de los cheques que canjeen y reciben gratis la cartelería, las papeletas y los folletos de la campaña, además de publicidad para su negocio.",
-    "El Ayuntamiento no ha precisado en su anuncio qué partida del presupuesto municipal financia los 4.500 euros. La campaña se presentó el mismo día en que Coria <a href='#navidad-coria-2026-encendido-alumbrado-arbol-ganchillo'>encendió su alumbrado de Navidad</a>, un acto en el que el alcalde, Modesto González, pidió a los vecinos que tengan el comercio local como primera opción en sus compras de estas fiestas.",
-    "La campaña llega pocas semanas después de que Aldi abriera un supermercado en el municipio. El Ayuntamiento resume su objetivo con el lema de la campaña: que la Navidad «se quede en nuestro pueblo».",
-    "<span class='howto'><b>«Navidad a todo Río».</b> Compras válidas: del 1 al 19 de diciembre, más de 20 euros por compra en comercios adheridos (una papeleta por compra). Sorteo: 19 de diciembre, Kiosco de la Música. Premios: cheques de 50 y 100 euros, hasta 4.500 euros en total, canjeables hasta el 5 de enero. Inscripción de comercios: gratuita, hasta el domingo 29 de noviembre, con el formulario enlazado en el Facebook del Ayuntamiento de Coria del Río.</span>"
-   ],
-   "seo": [
-    "navidad-a-todo-rio-cheques-regalo-comercio-coria",
-    "Navidad a todo Río: 4.500 € en cheques en Coria del Río",
-    "Coria del Río sorteará 4.500 euros en cheques de 50 y 100 euros entre quienes compren más de 20 euros en el comercio local del 1 al 19 de diciembre.",
-    [
-     "Navidad a todo Río",
-     "comercio local",
-     "cheques regalo",
-     "Ayuntamiento de Coria del Río",
-     "Kiosco de la Música",
-     "Navidad"
-    ]
-   ],
-   "actualizada": "2026-11-27T22:59"
-  },
-  {
-   "id": "borriquita-besamanos-virgen-victoria-2026",
-   "sec": "hermandades",
-   "kicker": "Besamanos",
-   "iso": "2026-11-26",
-   "hora": "23:00",
-   "src": "Hermandad de la Borriquita (Facebook)",
-   "fuente_url": "https://www.facebook.com/1574841711352157/posts/1585494826953512",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Borriquita celebra el 28 y 29 de noviembre el besamanos de la Virgen de la Victoria en Santa María de la Estrella",
-   "sub": "La hermandad ha difundido dos horarios distintos: el cartel cierra a las 20.00 y sitúa la salve el lunes 30; el texto de la publicación alarga hasta las 21.00 y la adelanta al domingo",
-   "caption": "María Santísima de la Victoria, ataviada para su besamanos ante el altar en la parroquia de Santa María de la Estrella.",
-   "foto": "borriquita-besamanos-victoria-2026-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Borriquita",
-   "claves": [
-    "La Hermandad de la Borriquita celebra el solemne besamanos de María Santísima de la Victoria el sábado 28 y el domingo 29 de noviembre.",
-    "El culto es en la parroquia de Santa María de la Estrella, sede de la hermandad.",
-    "Según el cartel, el horario es el sábado de 18.00 a 20.00 y el domingo de 11.00 a 13.00 y de 18.00 a 20.00, con salve solemne el lunes 30 a las 20.00.",
-    "El texto que acompaña al cartel en Facebook da horarios más amplios y sitúa la salve el domingo, primero de Adviento."
-   ],
-   "body": [
-    "La Hermandad de la Borriquita de Coria del Río celebra el sábado 28 y el domingo 29 de noviembre el solemne besamanos de María Santísima de la Victoria, su titular mariana, en la parroquia de Santa María de la Estrella, según ha anunciado en su perfil de Facebook. El culto coincide con el primer domingo de Adviento.",
-    "La hermandad, cuyo nombre completo es Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Salud en su Sagrada Entrada en Jerusalén, María Santísima de la Victoria, San Pedro Apóstol y San Juan Evangelista, cierra con este besamanos un mes de celebraciones: el domingo 22 celebró los 25 años del Cristo de la Salud con una misa en la que se estrenó un himno.",
-    "## Dos horarios publicados",
-    "La hermandad ha difundido el horario del besamanos de dos formas que no coinciden. Según el cartel, la Virgen podrá visitarse el sábado de 18.00 a 20.00 y el domingo de 11.00 a 13.00 y de 18.00 a 20.00, y los cultos se cerrarán con una salve solemne el lunes 30 de noviembre a las 20.00.",
-    "El texto de la publicación que acompaña al cartel da, en cambio, un horario más amplio: el sábado de 18.00 a 21.00 y el domingo de 10.00 a 13.00 y de 18.00 a 21.00. En esa versión la salve solemne se reza el domingo, al terminar el besamanos. Quien quiera asistir a la salve puede confirmar el día con la hermandad.",
-    "El besamanos es un culto en el que la imagen se baja del altar y se coloca a la altura de los fieles para que puedan acercarse a besar su mano. Ese mismo fin de semana, el sábado 28, la Hermandad del Gran Poder celebra en su misa de las 20.00 la toma de posesión de su nueva Junta de Gobierno, y el domingo 29 la Soledad cita a los costaleros del Niño Jesús a las 10.30.",
-    "<span class='howto'><b>Besamanos de María Santísima de la Victoria.</b> Parroquia de Santa María de la Estrella. Sábado 28 de noviembre, desde las 18.00; domingo 29, desde las 11.00 (10.00 según el texto de la hermandad) hasta las 13.00 y desde las 18.00. Cierre a las 20.00 según el cartel o a las 21.00 según el texto. Salve solemne: lunes 30 a las 20.00 según el cartel; domingo 29 al terminar el besamanos según el texto.</span>"
-   ],
-   "seo": [
-    "borriquita-besamanos-virgen-victoria-coria-2026",
-    "Besamanos de la Virgen de la Victoria en Coria del Río",
-    "La Borriquita de Coria del Río celebra el 28 y 29 de noviembre el besamanos de la Virgen de la Victoria en Santa María de la Estrella, con salve solemne.",
-    [
-     "Hermandad de la Borriquita",
-     "María Santísima de la Victoria",
-     "besamanos",
-     "Santa María de la Estrella",
-     "Adviento",
-     "cultos"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-cantera-partidos-28-29-noviembre",
-   "sec": "deportes",
-   "kicker": "Cantera del Coria CF",
-   "iso": "2026-11-26",
-   "hora": "23:00",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2082660019602678",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La cantera del Coria CF juega 12 partidos el fin de semana y el juvenil de Liga Nacional recibe al Algeciras",
-   "sub": "Seis de los encuentros son en casa: cuatro en el Estadio Guadalquivir y dos en el polideportivo Alcalde Fernando Suárez",
-   "caption": "Calendario de partidos de la cantera del Coria CF para el fin de semana del 28 y 29 de noviembre.",
-   "foto": "coria-cf-cantera-calendario-28-29-nov-cartel-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "encuadre": "contain",
-   "claves": [
-    "Los equipos de cantera del Coria CF disputan 12 partidos el sábado 28 y el domingo 29 de noviembre, según el calendario del club.",
-    "El juvenil de Liga Nacional recibe al Algeciras CF el domingo 29 a las 12.00 en el Estadio Guadalquivir.",
-    "Seis partidos se juegan en Coria: cuatro en el Estadio Guadalquivir y dos en el polideportivo Alcalde Fernando Suárez.",
-    "El calendario incluye la categoría de 3.ª Andaluza Alevín, pero sin partido asignado."
-   ],
-   "body": [
-    "Los equipos de cantera del Coria CF disputan 12 partidos el sábado 28 y el domingo 29 de noviembre, según el calendario que el club ha publicado este jueves en su perfil de Facebook. La mitad se juegan en Coria del Río y el más destacado enfrenta al juvenil de Liga Nacional con el Algeciras CF.",
-    "Ese partido, Coria CF - Algeciras CF, será el domingo 29 a las 12.00 en el Estadio Guadalquivir. Es la categoría más alta del fútbol base del club. El mismo día, a las 16.30, el primer equipo visita al Montalbeño en Santaella en la División de Honor Sénior, y en Coria se celebran las elecciones generales.",
-    "## Seis partidos en casa",
-    "El Estadio Guadalquivir acoge el domingo otros tres encuentros: el infantil de 2.ª Andaluza ante el CD Santiponce, a las 14.15; el infantil de 4.ª Andaluza ante el Puebla CF, a las 16.15; y el cadete de 4.ª Andaluza ante el CD Rico Sport, a las 18.00. En el polideportivo Alcalde Fernando Suárez juegan el benjamín de 2.ª Andaluza ante la UD Mairena, el sábado a las 10.00, y el alevín femenino de 2.ª Andaluza ante el Camas CF, el domingo a las 10.00.",
-    "Fuera de casa, el sábado juegan el juvenil de 2.ª Andaluza en San Sebastián del Viso ante la UP Viso (18.00), el infantil de 3.ª Andaluza en el Estadio Guadiamar ante el Benacazón CF (18.30) y el alevín de 2.ª Andaluza ante la UD Tomares (11.30). El domingo salen el juvenil de 4.ª Andaluza al campo de Cantarrana ante el Puebla CF (11.00), el cadete de 2.ª Andaluza ante el CDSC Dos Hermanas en el Pepe Flores Muñoz (13.00) y el cadete de 3.ª Andaluza ante la UD Pilas en el polideportivo municipal (16.00).",
-    "El calendario recoge la categoría de 3.ª Andaluza Alevín, pero sin rival ni hora. En el primer equipo, el club ha comunicado esta semana la baja de Soufiane, al que agradece sus servicios.",
-    "<span class='howto'><b>Partidos de la cantera en Coria.</b> Sábado 28: benjamín 2.ª Andaluza, Coria CF - UD Mairena, 10.00, polideportivo Alcalde Fernando Suárez. Domingo 29: alevín femenino, Coria CF - Camas CF, 10.00, polideportivo Alcalde Fernando Suárez; juvenil Liga Nacional, Coria CF - Algeciras CF, 12.00; infantil 2.ª Andaluza, Coria CF - CD Santiponce, 14.15; infantil 4.ª Andaluza, Coria CF - Puebla CF, 16.15; cadete 4.ª Andaluza, Coria CF - CD Rico Sport, 18.00, los cuatro en el Estadio Guadalquivir.</span>"
-   ],
-   "seo": [
-    "coria-cf-cantera-partidos-juvenil-algeciras",
-    "Cantera del Coria CF: 12 partidos este fin de semana",
-    "La cantera del Coria CF juega 12 partidos el 28 y 29 de noviembre; el juvenil de Liga Nacional recibe al Algeciras el domingo a las 12.00 en Coria.",
-    [
-     "Coria CF",
-     "cantera",
-     "Liga Nacional Juvenil",
-     "Algeciras CF",
-     "Estadio Guadalquivir",
-     "fútbol base"
-    ]
-   ]
-  },
-  {
-   "id": "participacion-coria-generales-guia-29n",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-26",
-   "hora": "07:55",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río votó en 2023 casi siete puntos menos que la provincia, la mayor brecha de las últimas generales",
-   "sub": "Cinco de sus 18 secciones bajaron del 60 % de participación, cuando en las dos citas de 2019 no hubo ninguna; el domingo 29 se vota de 9.00 a 20.00",
-   "caption": "Participación en Coria del Río y en la provincia de Sevilla en las elecciones generales de 2016, abril de 2019, noviembre de 2019 y julio de 2023.",
-   "foto": "participacion-coria-generales-guia-29n-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "En las generales de julio de 2023 votó en Coria del Río el 63,4 % del censo de residentes, frente al 70,2 % de la provincia de Sevilla, según el Ministerio del Interior.",
-    "La diferencia de 6,8 puntos fue la mayor de las cuatro generales celebradas desde 2016; en las tres anteriores osciló entre 4,9 y 5,2 puntos.",
-    "Cinco de las 18 secciones censales de Coria tuvieron una participación inferior al 60 % en 2023, con 6.374 electores; en abril y noviembre de 2019 no hubo ninguna.",
-    "Las elecciones generales se celebran el domingo 29 de noviembre de 2026, de 9.00 a 20.00, y se puede votar identificándose con el DNI digital."
-   ],
-   "body": [
-    "Coria del Río votó en las generales de julio de 2023 casi siete puntos menos que el conjunto de la provincia de Sevilla: participó el 63,4 % de su censo, frente al 70,2 % provincial. Es la mayor distancia de las cuatro generales celebradas desde 2016, según los datos del Ministerio del Interior.",
-    "El Coriano ha comparado la participación de Coria con la de la provincia y la de sus secciones censales a tres días de las elecciones del domingo 29 de noviembre. El reparto del voto por partidos en esas mismas secciones está en el análisis publicado el 23 de noviembre.",
-    "## Una brecha que se ensancha",
-    "En junio de 2016 votó en Coria el 64,2 % del censo, 5,2 puntos menos que en la provincia (69,4 %). En abril de 2019 la diferencia fue de 4,9 puntos (70,3 % frente a 75,2 %) y en noviembre de ese año, de 5,0 (65,6 % frente a 70,6 %). En 2023 llegó a 6,8 puntos.",
-    "Entre los municipios de comparación, Camas registró en 2023 una participación del 66,5 % y San Juan de Aznalfarache, del 63,3 %, prácticamente igual que Coria. De los 23.905 electores residentes en Coria, 8.749 no votaron.",
-    "## Cinco secciones por debajo del 60 %",
-    "En 2023, cinco de las 18 secciones de Coria quedaron por debajo del 60 % de participación. En ellas estaban censados 6.374 electores, el 26,7 % del total. En las dos generales de 2019 ninguna sección bajó de ese nivel; en 2016 fueron tres.",
-    "La participación más baja de 2023, el 56,1 %, se dio en la sección de las calles Antonio Gutiérrez, Francisco Gutiérrez y Martinete. La más alta, el 71,9 %, en la de la avenida de Andalucía y las calles Batán y Jesús y María. La distancia entre ambas fue de 15,8 puntos.",
-    "El descenso fue general. Las 15 secciones que han mantenido un tamaño parecido en las cuatro citas votaron menos en 2023 que en abril de 2019, y nueve de ellas también menos que en 2016.",
-    "El domingo, Interior publicará avances de participación a las 14.00 y a las 18.00. Como referencia, en julio de 2023 había votado en Coria el 39,0 % del censo a las 14.00 y el 49,5 % a las 18.00.",
-    "Los porcentajes se calculan sobre el censo de residentes en España y no incluyen el voto de los corianos inscritos en el extranjero, que se cuenta aparte.",
-    "<span class='howto'><b>Cómo votar el domingo 29 de noviembre.</b> Horario: de 9.00 a 20.00; quien esté a esa hora en el colegio o en su acceso todavía puede votar. Identificación: DNI físico o digital (aplicación MiDNI), pasaporte o permiso de conducir, originales y con fotografía; el pasaporte y el permiso de conducir valen aunque estén caducados. No sirven las fotocopias ni el resguardo del DNI en trámite. Dónde votar: lo indica la tarjeta censal, que se envía desde el 2 de noviembre; también se consulta en la sede electrónica del INE con Cl@ve y en el teléfono de la Oficina del Censo Electoral, 900 343 232. Quien trabaje el domingo tiene derecho a hasta cuatro horas retribuidas para votar. El plazo para pedir el voto por correo ya terminó; quien lo solicitó debe entregarlo en Correos dentro del plazo que fija la Junta Electoral Central. Fuentes: Ministerio del Interior y Junta Electoral Central. Datos: Infoelectoral, resultados por municipio y por mesa de las generales de 2016 a 2023. Próxima actualización: el lunes 30 de noviembre, con los resultados del 29N en Coria.</span>"
-   ],
-   "seo": [
-    "participacion-coria-del-rio-generales-29n",
-    "Participación en Coria del Río: generales 2016-2023 y 29N",
-    "Coria del Río votó en 2023 un 63,4 %, casi siete puntos menos que la provincia, y cinco secciones bajaron del 60 %. Cómo votar el domingo 29N.",
-    [
-     "participación electoral",
-     "elecciones generales 29N",
-     "secciones censales",
-     "Ministerio del Interior",
-     "DNI digital",
-     "cómo votar"
     ]
    ]
   },
