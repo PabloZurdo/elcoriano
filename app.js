@@ -46,7 +46,7 @@ function applySeo(a, pageTitle) {
   c.href = s.url;
   let ld = document.getElementById("ld-json");
   if (!ld) { ld = document.createElement("script"); ld.type = "application/ld+json"; ld.id = "ld-json"; document.head.appendChild(ld); }
-  const pub = { "@type": "NewsMediaOrganization", name: "El Coriano", url: SITE, logo: { "@type": "ImageObject", url: SITE + "/publi/icon-512.png" }, parentOrganization: { "@type": "Organization", name: "Viva Studios" } };
+  const pub = { "@type": "NewsMediaOrganization", name: "El Coriano", url: SITE, logo: { "@type": "ImageObject", url: SITE + "/publi/icon-512.png" }, parentOrganization: { "@type": "Organization", name: "Producciones Viva Media S.L." } };
   ld.textContent = JSON.stringify(a ? {
     "@context": "https://schema.org", "@type": a.sec === "opinion" ? "OpinionNewsArticle" : "NewsArticle",
     headline: a.title, alternativeHeadline: a.sub, description: s.desc, image: [`${SITE}/fotos/${a.foto}`],
@@ -310,15 +310,15 @@ function article(a) {
 function howWeWork() {
   return `<article class="full"><a class="back" href="#portada">← Portada</a><span class="kicker">El Coriano</span><h1>Cómo trabajamos</h1>
     <div class="body">
-    <p>El Coriano es el periódico digital de Coria del Río que edita Viva Studios. En él conviven dos formas de trabajo. Los periodistas de Viva Studios y de Coriavisión escriben y firman sus propias piezas. Además, una parte de la información se elabora con un sistema de inteligencia artificial a partir de fuentes públicas: notas del Ayuntamiento y de otras instituciones y boletines oficiales, que se citan y se enlazan en cada pieza. Cuando un hecho lo ha adelantado otro medio, primero se busca la nota o el documento oficial. Si no existe, solo se publica cuando al menos dos medios distintos lo han contado, y se redacta con información propia, sin copiar sus textos ni usar sus fotos. Lo que publica un solo medio y no se puede contrastar no se publica. Los reportajes de Coriavisión los hacen periodistas de Viva Studios y son información propia del periódico.</p>
+    <p>El Coriano es el periódico digital de Coria del Río que edita Producciones Viva Media S.L. En él conviven dos formas de trabajo. Los periodistas de Producciones Viva Media S.L. y de Coriavisión escriben y firman sus propias piezas. Además, una parte de la información se elabora con un sistema de inteligencia artificial a partir de fuentes públicas: notas del Ayuntamiento y de otras instituciones y boletines oficiales, que se citan y se enlazan en cada pieza. Cuando un hecho lo ha adelantado otro medio, primero se busca la nota o el documento oficial. Si no existe, solo se publica cuando al menos dos medios distintos lo han contado, y se redacta con información propia, sin copiar sus textos ni usar sus fotos. Lo que publica un solo medio y no se puede contrastar no se publica. Los reportajes de Coriavisión los hacen periodistas de Producciones Viva Media S.L. y son información propia del periódico.</p>
     <p>Todos los textos siguen las mismas normas: no se inventan datos, nombres ni declaraciones; las valoraciones se atribuyen a quien las hace; cuando dos fuentes no coinciden se cuenta, y lo que no se ha podido comprobar se deja fuera o se dice.</p>
     <h3 class="ladillo">Qué significa cada firma</h3>
     <p><b>«Elaborado con IA».</b> El texto lo ha redactado un sistema de inteligencia artificial y se ha publicado sin revisión humana previa.</p>
     <p><b>«Elaborado con ayuda de IA».</b> Un periodista de la redacción ha revisado y comprobado el texto antes de publicarlo y asume la responsabilidad editorial.</p>
     <p><b>Sin indicación.</b> La pieza la ha escrito un periodista de la redacción.</p>
-    <p>La indicación aparece en la línea de la firma de cada noticia, junto a la fecha. Así lo exige el artículo 50 del Reglamento europeo de Inteligencia Artificial para los textos que informan sobre asuntos de interés público.</p>
+    <p>La indicación aparece en la línea de la firma de cada noticia, junto a la fecha. El artículo 50 del Reglamento europeo de Inteligencia Artificial obliga a avisar cuando un texto sobre asuntos de interés público se ha generado con inteligencia artificial y se publica sin revisión humana.</p>
     <h3 class="ladillo">Opinión y publicidad</h3>
-    <p>La sección de Opinión solo publica columnas firmadas por personas con nombre y apellidos. La publicidad de Vivamóvil se identifica siempre con el rótulo «Publicidad» y no condiciona la información.</p>
+    <p>La sección de Opinión solo publica columnas firmadas por personas con nombre y apellidos. La publicidad se identifica siempre con el rótulo «Publicidad» y no condiciona la información.</p>
     <p>Si detecta un error, escríbanos a redaccion@elcoriano.es y lo corregiremos.</p>
     </div></article>`;
 }
