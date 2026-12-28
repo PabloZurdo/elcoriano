@@ -6,13 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "28 dic, 17.00",
-   "que": "Entrega de cartas a los Reyes Magos",
-   "donde": "Puerta del Ayuntamiento",
-   "noticia": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
-   "hasta": "2026-12-28"
-  },
-  {
    "cuando": "30 dic, 19.00",
    "que": "Campanadas infantiles",
    "donde": "Puerta del Ayuntamiento",
@@ -60,13 +53,6 @@ window.EP = {
    "donde": "Las Parroquiales",
    "noticia": "rocio-coria-carretas-bueyes-romeria-2027",
    "hasta": "2026-12-29"
-  },
-  {
-   "cuando": "28 dic, final a las 12.00",
-   "que": "Primer Torneo de Navidad de minibasket del CB Coria (U12 masculino)",
-   "donde": "Pabellón",
-   "noticia": "cb-coria-gana-debut-torneo-navidad-mini-horarios-27-28-diciembre",
-   "hasta": "2026-12-28"
   },
   {
    "cuando": "Del 20 al 31 dic",
@@ -200,9 +186,272 @@ window.EP = {
    "donde": "Por internet, procedimiento 26078 de la Junta de Andalucía",
    "noticia": "ayudas-ascensores-accesibilidad-edificios-abril-2027-coria",
    "hasta": "2027-05-01"
+  },
+  {
+   "cuando": "Todos los días, 19.00 a 20.00 (cerrado el 31 dic y el 5 ene)",
+   "que": "Belén de las Hermanas de la Cruz",
+   "donde": "Capilla del convento",
+   "noticia": "san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026",
+   "hasta": "2027-01-06"
   }
  ],
  "noticias": [
+  {
+   "id": "ladrilleras-coria-reunion-junta-regularizacion-bien-interes",
+   "sec": "economia",
+   "kicker": "Ladrillo coriano",
+   "iso": "2026-12-28",
+   "hora": "23:23",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1900360848762910&set=a.334091918723152",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río plantea a la Junta regularizar las ladrilleras y proteger el ladrillo coriano",
+   "sub": "El alcalde propone estudiar su reconocimiento como Bien de Interés Patrimonial y como referente de la artesanía tradicional",
+   "caption": "Los asistentes a la reunión sobre las ladrilleras de Coria del Río, junto a un panel de la Junta de Andalucía.",
+   "foto": "ladrilleras-coria-reunion-junta-28-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El alcalde de Coria del Río, Modesto González Márquez, y el delegado de Dinamismo Económico y Empleo, Fran Alfaro, se han reunido con la Junta para tratar el futuro de las ladrilleras.",
+    "El Ayuntamiento quiere regularizar la actividad y estudiar si el ladrillo coriano puede ser reconocido como Bien de Interés Patrimonial.",
+    "El ladrillo coriano se hace con tierra, agua y cascarilla de arroz."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha planteado a la Junta de Andalucía regularizar las ladrilleras del municipio y estudiar una protección para el ladrillo coriano. El alcalde, Modesto González Márquez, dio cuenta de la reunión el lunes 28 de diciembre de 2026 en una publicación de Facebook compartida con el Consistorio.",
+    "Al encuentro acudió también el delegado municipal de Dinamismo Económico y Empleo, Fran Alfaro. Por parte de la Junta estuvieron Iván Pestaña Ruiz y Sebastián Cayetano Domínguez, delegado y secretario general territorial en Sevilla de Economía, Hacienda, Fondos Europeos, Universidad, Industria, Energía e Innovación, según la misma publicación.",
+    "El alcalde habla de «dar continuidad regularizando esta industria histórica» y de impulsar su actividad. Entre las propuestas está estudiar el posible reconocimiento del ladrillo coriano como Bien de Interés Patrimonial y explorar que se considere un referente de la artesanía tradicional.",
+    "El Ayuntamiento dice además que trabajará para fomentar el empleo y buscar alternativas que hagan más sostenibles las ladrilleras. No ha dado plazos ni ha detallado qué trámites faltan para regularizarlas.",
+    "## Barro del Guadalquivir y cascarilla de arroz",
+    "El Consistorio sostiene que es un producto muy cotizado y que se ha usado en numerosos edificios históricos de Andalucía. Su fabricación artesanal está descrita en <a href='http://hornosdecoriadelrio.blogspot.com/'>«Los hornos de ladrillo de Coria del Río»</a>, un blog de 2013 dedicado al oficio.",
+    "Según ese trabajo, la mezcla lleva tierra, agua y cascarilla de arroz, que da consistencia a la pieza y evita que se agriete al cocerse. El barro se moldea a mano en la gavera, un molde sin fondo, se seca al sol y pasa al horno, donde la cocción dura entre 18 y 48 horas. Como la lluvia estropea las piezas sin cocer, el trabajo se concentra en los meses de calor.",
+    "El Instituto Andaluz del Patrimonio Histórico conserva en su archivo digital <a href='https://repositorio.iaph.es/handle/11532/158206'>una imagen del Horno de Roa</a>, en el cortijo Tardón de Coria, procedente del inventario de arquitectura popular de Andalucía. Está clasificada en la categoría de tejares.",
+    "Es el segundo oficio ligado al río que el Ayuntamiento reivindica este mes. A mediados de diciembre anunció <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>una escultura en homenaje a la carpintería de ribera</a> para la rotonda del Lidl."
+   ],
+   "seo": [
+    "ladrilleras-coria-del-rio-junta-regularizar-ladrillo-coriano",
+    "Ladrillo coriano: Coria pide regularizar las ladrilleras",
+    "El Ayuntamiento de Coria del Río y la Junta se reúnen por las ladrilleras: quieren regularizarlas y estudiar una protección para el ladrillo coriano.",
+    [
+     "ladrillo coriano",
+     "ladrilleras",
+     "Modesto González Márquez",
+     "Fran Alfaro",
+     "Junta de Andalucía",
+     "artesanía"
+    ]
+   ]
+  },
+  {
+   "id": "axsi-paro-coria-2013-2026-datos-sepe-contraste",
+   "sec": "politica",
+   "kicker": "Paro registrado",
+   "iso": "2026-12-28",
+   "hora": "23:23",
+   "src": "AxSí Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1189084303611619/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "AxSí destaca la bajada del paro en Coria desde 2013: los datos del SEPE dan un 53,2 % menos",
+   "sub": "El partido habla de una reducción de más del 56 %; los 2.352 parados de noviembre son la cifra mensual más baja desde septiembre de 2008",
+   "caption": "Gráfico con el paro registrado en Coria del Río en enero de cada año desde 2007 y en noviembre de 2026, según el SEPE.",
+   "foto": "axsi-paro-coria-2013-2026-sepe-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "Andalucía Por Sí (AxSí) sostiene que el paro en Coria del Río ha bajado más de un 56 % desde su máximo histórico.",
+    "Según el SEPE, Coria pasó de 5.028 parados inscritos en enero de 2013 a 2.352 en noviembre de 2026, un 53,2 % menos.",
+    "El SEPE publica el número de parados por municipio, no una tasa de paro municipal."
+   ],
+   "body": [
+    "Andalucía Por Sí (AxSí), el partido que gobierna Coria del Río, ha publicado este lunes 28 de diciembre de 2026 en su perfil de Facebook un vídeo del alcalde, Modesto González Márquez, sobre la evolución del paro desde 2013. Los datos oficiales confirman una bajada fuerte, algo menor en número de parados que el porcentaje que da el partido.",
+    "El partido afirma que la tasa de desempleo «rozaba el 35%» cuando los andalucistas llegaron al Gobierno local, en 2013, y que hoy está por debajo del 15 %. Habla de «más de un 56 % de reducción respecto a aquel máximo histórico» y de 2.500 personas empleadas más. La publicación no indica de qué estadística salen las cifras.",
+    "## Lo que dicen los datos del SEPE",
+    "El Servicio Público de Empleo Estatal (SEPE) publica cada mes cuántas personas están inscritas como paradas en cada municipio. En Coria eran 5.028 en enero de 2013, la cifra más alta de los meses disponibles desde 2006. En noviembre de 2026 eran 2.352, es decir, 2.676 menos, un descenso del 53,2 %.",
+    "El SEPE no publica una tasa de paro por municipios. Los porcentajes del 35 % y el 15 % que usa el partido son, por tanto, estimaciones ajenas a esa estadística. Pasar de una a otra supone una reducción de la tasa de alrededor del 57 %, una medida distinta del número de parados.",
+    "La serie muestra también que la subida empezó antes. Coria tenía 1.582 parados en diciembre de 2006 y 4.886 en diciembre de 2012. Desde enero de 2013 la cifra ha bajado casi todos los años; la principal excepción fue la pandemia, con 4.056 inscritos en enero de 2021.",
+    "## La cifra más baja desde 2008",
+    "Los 2.352 parados de noviembre son el dato mensual más bajo desde septiembre de 2008, cuando había 2.255. Si se comparan solo los meses de noviembre, es el tercero mejor desde 2006, por detrás de los de 2006 y 2007. El Coriano analizó este mes <a href='#paro-noviembre-2026-coria-2352'>el paro de noviembre por sexo, edad y sector</a>: en diez años, Coria ha bajado un 39,5 % y la provincia de Sevilla, un 41,7 %.",
+    "El partido atribuye la mejora al «trabajo, esfuerzo y compromiso» y dice que seguirá apoyando a comerciantes y empresarios e impulsando la formación. También admite que «queda mucho por hacer». El dato de los 2.500 empleados más no se puede comprobar con esta estadística, que solo cuenta a personas en paro.",
+    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de paro registrado por municipios, de enero de 2006 a noviembre de 2026. El porcentaje es un cálculo de El Coriano. En los archivos consultados faltan los meses de mayo a diciembre de 2013 y diciembre de 2020. Las publicaciones de AxSí son la posición del partido.</span>"
+   ],
+   "seo": [
+    "axsi-paro-coria-del-rio-2013-2026-datos-sepe",
+    "Paro en Coria del Río desde 2013: AxSí y los datos SEPE",
+    "AxSí dice que el paro en Coria del Río ha bajado más de un 56 % desde su máximo. Los datos del SEPE dan un 53,2 % menos de parados desde enero de 2013.",
+    [
+     "paro registrado",
+     "AxSí",
+     "Modesto González Márquez",
+     "SEPE",
+     "empleo"
+    ]
+   ]
+  },
+  {
+   "id": "cb-coria-campeon-primer-torneo-navidad-mini-2026",
+   "sec": "deportes",
+   "kicker": "CB Coria",
+   "iso": "2026-12-28",
+   "hora": "23:23",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1501414252121240&set=pcb.1501414365454562",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El CB Coria gana su primer Torneo de Navidad de minibasket tras imponerse en la final",
+   "sub": "Seis equipos masculinos de categoría U12 han competido durante tres días en Coria del Río",
+   "caption": "El equipo mini del CB Coria con el trofeo de campeón del I Torneo de Navidad, en el pabellón de Coria del Río.",
+   "foto": "cb-coria-campeon-torneo-navidad-mini-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Club Baloncesto Coria ha ganado el I Torneo de Navidad de minibasket, que organizaba en casa.",
+    "La final estaba programada para el lunes 28 de diciembre de 2026 a las 12.00.",
+    "Participaron seis equipos masculinos de categoría mini U12."
+   ],
+   "body": [
+    "El Club Baloncesto Coria es el campeón del I Torneo de Navidad de minibasket, que organizaba en Coria del Río. El equipo local ganó la final, programada para el lunes 28 de diciembre de 2026 a las 12.00, según ha publicado el Ayuntamiento en su perfil de Facebook. La nota no da el marcador ni el nombre del rival.",
+    "El torneo, de categoría mini masculina U12, ha reunido a seis equipos. En el grupo A jugaban el CB Coria, El Palo y Granada Baloncesto; en el B, el CB Puerto Real, el CB Alcalá y Academia 675. El CB Coria <a href='#cb-coria-gana-debut-torneo-navidad-mini-horarios-27-28-diciembre'>ganó en la primera jornada</a>, el sábado 26, y la competición siguió el domingo 27 con partidos por la mañana y por la tarde.",
+    "El lunes se reservó para los cruces decisivos: el quinto puesto a las 10.00, el tercero a las 11.00 y el primero a las 12.00. Después hubo entrega de trofeos y medallas. Las fotos municipales muestran al alcalde, Modesto González Márquez, con los jugadores en la pista.",
+    "## Un torneo que estrenaba el club",
+    "Es la primera edición. El club la presentó como una cita para menores de 12 años y fue anunciando a los participantes durante diciembre; <a href='#cb-coria-torneo-navidad-mini-academia-675-granada-baloncesto'>Academia 675 y Granada Baloncesto</a> cerraron la lista.",
+    "El primer equipo del CB Coria también termina el año con victoria: ganó <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>a la Unión Linense de Baloncesto por 86-64</a> el sábado 19 de diciembre. Vuelve a jugar el 10 de enero de 2027, en San Fernando."
+   ],
+   "seo": [
+    "cb-coria-campeon-torneo-navidad-minibasket-2026",
+    "CB Coria, campeón de su Torneo de Navidad de minibasket",
+    "El CB Coria gana la final de su primer Torneo de Navidad de minibasket, con seis equipos U12 masculinos en Coria del Río del 26 al 28 de diciembre.",
+    [
+     "CB Coria",
+     "minibasket",
+     "Torneo de Navidad",
+     "baloncesto base",
+     "U12"
+    ]
+   ]
+  },
+  {
+   "id": "reyes-magos-recogen-cartas-ayuntamiento-coria-28-diciembre-2026",
+   "sec": "cultura",
+   "kicker": "Reyes Magos",
+   "iso": "2026-12-28",
+   "hora": "23:23",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1501478342114831&set=pcb.1501478428781489",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Los Reyes Magos recogen las cartas de los niños de Coria del Río en la puerta del Ayuntamiento",
+   "sub": "Quedan las campanadas infantiles del día 30, el Heraldo Real del 3 de enero y la Cabalgata del día 5",
+   "caption": "Los Reyes Magos atienden a los niños en la puerta del Ayuntamiento de Coria del Río, el 28 de diciembre de 2026.",
+   "foto": "reyes-magos-cartas-ayuntamiento-28-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "Los niños de Coria del Río entregaron sus cartas a los Reyes Magos el lunes 28 de diciembre de 2026 en la puerta del Ayuntamiento.",
+    "Las campanadas infantiles son el miércoles 30 de diciembre a las 19.00, en el mismo lugar.",
+    "La Cabalgata sale del Ayuntamiento el martes 5 de enero de 2027 a las 18.00."
+   ],
+   "body": [
+    "Los niños de Coria del Río entregaron sus cartas a los Reyes Magos la tarde del lunes 28 de diciembre de 2026 en la puerta del Ayuntamiento. Las fotos que ha publicado el Consistorio en su perfil de Facebook muestran a los tres Reyes sentados ante la fachada y a decenas de familias que esperan turno detrás de las vallas.",
+    "El acto estaba convocado a las 17.00 y forma parte de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>. Llega después de un fin de semana de juegos en el Prado de la Soledad, donde se celebró <a href='#x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad'>el «X-Mas Challenge»</a>. El domingo hubo hinchables, surf, baloncesto, fútbol, diana y barra giratoria, según el Ayuntamiento.",
+    "## Lo que queda hasta Reyes",
+    "La siguiente cita en el mismo lugar es el miércoles 30, a las 19.00, con <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>las campanadas infantiles</a>. El cartel pide llevar las doce uvas de casa. <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de hielo</a>, gratuita, sigue en el Prado de la Soledad hasta el jueves 31.",
+    "Ya en enero, el Heraldo Real sale del Ayuntamiento el domingo 3 a las 17.30. El martes 5, los Reyes llegan a las 17.00 por el cruce de la barca y la Cabalgata sale a las 18.00 del Ayuntamiento. Los niños de 4 a 12 años se inscriben para las carrozas en <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>la Oficina de Turismo, de 9.00 a 14.00</a>, desde el 9 de diciembre. El cartel no indica cuándo acaba el plazo.",
+    "<span class='howto'><b>Agenda de Reyes en Coria del Río.</b> Campanadas infantiles: miércoles 30 de diciembre, 19.00, puerta del Ayuntamiento. Heraldo Real: domingo 3 de enero de 2027, 17.30, salida del Ayuntamiento. Cabalgata: martes 5 de enero, llegada de los Reyes a las 17.00 por la barca y salida a las 18.00.</span>"
+   ],
+   "seo": [
+    "reyes-magos-cartas-ninos-ayuntamiento-coria-del-rio-2026",
+    "Reyes Magos en Coria del Río: cartas y próximas citas",
+    "Los niños de Coria del Río entregan sus cartas a los Reyes Magos en el Ayuntamiento. Horarios de las campanadas infantiles, el Heraldo y la Cabalgata.",
+    [
+     "Reyes Magos",
+     "Cabalgata de Reyes",
+     "Navidad 2026",
+     "campanadas infantiles",
+     "Heraldo Real"
+    ]
+   ]
+  },
+  {
+   "id": "colegio-asuncion-nuestra-senora-belen-viviente-2026",
+   "sec": "coria",
+   "kicker": "Belén viviente escolar",
+   "iso": "2026-12-28",
+   "hora": "23:23",
+   "src": "El Coriano",
+   "fuente_url": "https://www.youtube.com/watch?v=nkiFhNi0FyI",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El colegio Asunción de Nuestra Señora de Coria monta un belén viviente con mercado y Reyes Magos",
+   "sub": "Los alumnos representan las escenas del nacimiento de Jesús y los de Infantil se encargan de los puestos",
+   "caption": "El mercado del belén viviente del colegio Asunción de Nuestra Señora de Coria del Río, en un fotograma de Coriavisión.",
+   "foto": "colegio-asuncion-belen-viviente-2026-coriavision.jpg",
+   "fotocredito": "Coriavisión",
+   "claves": [
+    "El colegio Asunción de Nuestra Señora de Coria del Río ha celebrado su belén viviente de la Navidad de 2026.",
+    "Los alumnos de Infantil representan un mercado con charcutería, pescadería, frutería y telar.",
+    "El AMPA y los padres participan en el montaje."
+   ],
+   "body": [
+    "El colegio Asunción de Nuestra Señora de Coria del Río ha celebrado esta Navidad su belén viviente, con alumnos vestidos de hebreos, pastores, ángeles y Reyes Magos. El recorrido incluye un mercado al aire libre, atendido por los niños de Infantil. Así se ve en un reportaje de Coriavisión publicado el lunes 28 de diciembre de 2026.",
+    "En los puestos hay charcutería, pescadería, frutería y un telar, además de un zapatero. «Todo lo que podemos encontrar en un mercado lo tenemos aquí, en nuestro belén viviente», cuenta uno de los adultos que participan, en declaraciones a El Coriano.",
+    "## De la posada al portal",
+    "Las escenas siguen el relato del nacimiento de Jesús, con el anuncio del ángel a María, la búsqueda de posada, el portal, la llegada de los Reyes y la persecución de Herodes. En el patio hay también un río hecho con tela, piedras y peces de juguete, en el que los niños simulan pescar con cañas. Entre escena y escena suenan villancicos.",
+    "El montaje ocupó toda la mañana y necesitó varios días de preparación, según explica otro de los adultos entrevistados. El AMPA y los padres «se vuelcan con todas las actividades», asegura.",
+    "El centro es concertado y tenía 212 alumnos de Infantil y Primaria en el curso 2024/2025, según <a href='#alumnos-infantil-primaria-coria-del-rio-2021-2025-junta'>los datos por colegio de la Junta de Andalucía</a>. No es el único belén viviente del municipio: la Vera-Cruz abrió en diciembre <a href='#vera-cruz-ix-belen-viviente-cerro-2026-inauguracion'>la novena edición del suyo</a> en el Cerro."
+   ],
+   "seo": [
+    "colegio-asuncion-nuestra-senora-coria-belen-viviente-2026",
+    "Belén viviente del colegio Asunción de Coria del Río",
+    "Los alumnos del colegio Asunción de Nuestra Señora de Coria del Río representan el nacimiento de Jesús en un belén viviente con mercado y Reyes Magos.",
+    [
+     "colegio Asunción de Nuestra Señora",
+     "belén viviente",
+     "Navidad 2026",
+     "AMPA",
+     "Coriavisión"
+    ]
+   ]
+  },
+  {
+   "id": "san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026",
+   "sec": "hermandades",
+   "kicker": "Hermandad de San José",
+   "iso": "2026-12-28",
+   "hora": "23:23",
+   "src": "Hermandad Sacramental de San José (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122287986290059882&set=pcb.122287986368059882",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "San José lleva productos de higiene a la residencia de las Hermanas de la Cruz en su Jornada Navideña",
+   "sub": "El belén del convento se puede visitar a diario de 19.00 a 20.00, salvo el 31 de diciembre y el 5 de enero",
+   "caption": "Vecinos y músicos en la plaza de San José de Coria del Río durante la XIV Jornada Navideña, el 26 de diciembre de 2026.",
+   "foto": "san-jose-xiv-jornada-navidena-26-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
+   "claves": [
+    "La Hermandad de San José de Coria del Río celebró el sábado 26 de diciembre de 2026 su XIV Jornada Navideña.",
+    "Su Diputación de Caridad entregó productos de higiene personal en la residencia de ancianas de las Hermanas de la Cruz.",
+    "El belén del convento se visita de 19.00 a 20.00, excepto el 31 de diciembre y el 5 de enero."
+   ],
+   "body": [
+    "La Hermandad Sacramental de San José de Coria del Río celebró el sábado 26 de diciembre de 2026 su XIV Jornada Navideña en la plaza de San José. Ese día, su Diputación de Caridad entregó productos de higiene personal en la residencia de ancianas de las Hermanas de la Cruz, según ha contado la corporación en su perfil de Facebook.",
+    "La jornada estaba prevista para el sábado 19, pero <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la lluvia obligó a aplazarla</a> una semana. Hubo churros y chocolate, paella, ambigú y animación infantil. Actuaron el Coro de Campanilleros «San Sebastián» y la Escuela de Tamborileros Antonio Díaz «El Manriqueño».",
+    "También recorrió el barrio <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>el Cartero Real con su cortejo de beduinos</a>, organizado por la Diputación de Juventud.",
+    "## El belén del convento, abierto por las tardes",
+    "Las Hermanas de la Cruz tienen montado además un belén en la capilla de su convento de Coria. Se puede visitar todos los días de 19.00 a 20.00, menos el 31 de diciembre y el 5 de enero, según ha informado la Hermandad de Jesús Cautivo en su perfil de Facebook.",
+    "Otra hermandad ha tenido estos días al convento como destino de su ayuda. El Gran Poder <a href='#gran-poder-balance-cabalgata-benefica-navidad-2026'>le entregó los alimentos</a> que recogió el domingo 20 en su cabalgata benéfica.",
+    "<span class='howto'><b>Belén de las Hermanas de la Cruz.</b> Capilla del convento, Coria del Río. Todos los días de 19.00 a 20.00. Cerrado el 31 de diciembre de 2026 y el 5 de enero de 2027.</span>"
+   ],
+   "seo": [
+    "san-jose-coria-jornada-navidena-hermanas-de-la-cruz-belen",
+    "San José de Coria: Jornada Navideña y belén del convento",
+    "La Hermandad de San José de Coria del Río lleva productos de higiene a las Hermanas de la Cruz. El belén del convento se visita cada día de 19.00 a 20.00.",
+    [
+     "Hermandad de San José",
+     "Hermanas de la Cruz",
+     "belén",
+     "Diputación de Caridad",
+     "Navidad 2026"
+    ]
+   ]
+  },
   {
    "id": "ayudas-ascensores-accesibilidad-edificios-abril-2027-coria",
    "sec": "economia",
@@ -691,7 +940,7 @@ window.EP = {
     "## Los partidos del domingo y el lunes",
     "La segunda jornada empieza el domingo 27 a las 10.00 con dos encuentros. Granada Baloncesto se mide al ganador del partido entre el CB Coria y El Palo, y Academia 675, al ganador del cruce entre Puerto Real y Alcalá. Con el triunfo que anuncia el Ayuntamiento, al equipo coriano le toca jugar a esa hora contra el conjunto granadino.",
     "Desde las 12.00 los cruces son entre equipos de los dos grupos y dependen de cómo quede cada uno. Hay otros dos partidos a esa hora, dos a las 17.00 y dos a las 19.00.",
-    "El lunes 28 se deciden los puestos. A las 10.00 se juega el quinto; a las 11.00, el tercero, y a las 12.00, el primero.",
+    "El lunes 28 se deciden los puestos. A las 10.00 se juega el quinto; a las 11.00, el tercero, y a las 12.00, el primero. El CB Coria <a href='#cb-coria-campeon-primer-torneo-navidad-mini-2026'>ganó la final y es el campeón</a>, según el Ayuntamiento.",
     "El domingo coincide con <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, que sale a las 12.00 del Kiosco de la Música.",
     "<span class='howto'><b>Primer Torneo de Navidad de minibasket del CB Coria.</b> Domingo 27 de diciembre de 2026: 10.00, 12.00, 17.00 y 19.00. Lunes 28: 10.00 (quinto puesto), 11.00 (tercer puesto) y 12.00 (primer puesto). Lugar: el pabellón, según la publicación del club en Facebook.</span>"
    ],
@@ -707,7 +956,8 @@ window.EP = {
      "Granada Baloncesto",
      "baloncesto base"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-28T23:23"
   },
   {
    "id": "incendio-balcon-vivienda-coria-del-rio-navidad-2026",
