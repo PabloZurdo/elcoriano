@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -50,15 +50,15 @@ window.EP = {
   {
    "cuando": "2 ene, 17.00",
    "que": "Procesión del Niño Jesús de la Hermandad de la Soledad (inscripción abierta de 2 a 16 años)",
-   "donde": "Capilla de la Soledad; entrada prevista a las 21.00",
-   "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
+   "donde": "Capilla de la Soledad; llegada prevista a las 20.30",
+   "noticia": "soledad-procesion-nino-jesus-recorrido-2-enero-2027",
    "hasta": "2027-01-02"
   },
   {
    "cuando": "29 dic, 19.30",
    "que": "Reunión informativa del Grupo Joven de la Hermandad del Rocío",
    "donde": "Las Parroquiales",
-   "noticia": "soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos",
+   "noticia": "rocio-coria-carretas-bueyes-romeria-2027",
    "hasta": "2026-12-29"
   },
   {
@@ -193,9 +193,196 @@ window.EP = {
    "donde": "Parroquia de Santa María de la Estrella",
    "noticia": "estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina",
    "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Desde el 1 abr 2027, 9.00, durante un mes",
+   "que": "Solicitudes de las ayudas de la Junta para ascensores y accesibilidad en edificios (comunidades de propietarios)",
+   "donde": "Por internet, procedimiento 26078 de la Junta de Andalucía",
+   "noticia": "ayudas-ascensores-accesibilidad-edificios-abril-2027-coria",
+   "hasta": "2027-05-01"
   }
  ],
  "noticias": [
+  {
+   "id": "ayudas-ascensores-accesibilidad-edificios-abril-2027-coria",
+   "sec": "economia",
+   "kicker": "Ayudas a la vivienda",
+   "iso": "2026-12-28",
+   "hora": "08:24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/248/2",
+   "title": "Las comunidades de vecinos podrán pedir desde abril ayudas de hasta 22.000 euros por piso para ascensores",
+   "sub": "La Junta reserva 3,85 millones para la provincia de Sevilla y cubre hasta el 70 % de la obra, o el 80 % en algunos casos",
+   "caption": "Un ascensor instalado en un bloque de viviendas, en una imagen de archivo de la Junta de Andalucía.",
+   "foto": "ayudas-accesibilidad-ascensor-bloque-viviendas-of.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "Las comunidades de propietarios de Coria del Río podrán pedir desde el 1 de abril de 2027, y durante un mes, ayudas de la Junta para instalar ascensores y eliminar barreras.",
+    "La ayuda cubre hasta el 70 % de la obra, o el 80 % si en el edificio vive una persona mayor de 65 años o con una discapacidad del 33 % o más.",
+    "La provincia de Sevilla tiene reservados 3.853.200 euros de los 16,9 millones de la convocatoria.",
+    "No se pagan obras hechas antes de que se conceda la ayuda."
+   ],
+   "body": [
+    "Las comunidades de propietarios de Coria del Río podrán pedir desde el 1 de abril de 2027 ayudas de la Junta de Andalucía para instalar un ascensor o quitar barreras en sus edificios. La convocatoria, publicada este lunes 28 de diciembre en el Boletín Oficial de la Junta, cubre hasta el 80 % de la obra.",
+    "El plazo dura un mes y se abre a las 9.00 del 1 de abril. Hay 16,9 millones de euros para toda Andalucía, repartidos entre 2027 y 2028. A la provincia de Sevilla le corresponden 3.853.200 euros, la cantidad más alta. La Junta puede añadir hasta 50 millones más si consigue el crédito antes de resolver las solicitudes.",
+    "## Cuánto se puede recibir",
+    "La ayuda general paga hasta el 70 % del coste, con un máximo de 13.000 euros por vivienda. Si en el edificio vive una persona mayor de 65 años o con una discapacidad del 33 % o más, el porcentaje puede subir al 80 % y el tope llega a 18.000 euros por vivienda.",
+    "El límite es de 20.500 euros por vivienda cuando reside alguien con una discapacidad del 65 % o más. Y sube a 22.000 si la obra deja el edificio con accesibilidad universal plena, aunque en ese momento no viva en él ninguna persona con discapacidad.",
+    "Además de ascensores, entran salvaescaleras, rampas, puertas automáticas, videoporteros adaptados, señales luminosas o sonoras y grúas para llegar a zonas comunes como piscinas o jardines. También se pueden incluir los honorarios de los técnicos, las tasas y el IVA que no se pueda recuperar.",
+    "## Requisitos del edificio y de los vecinos",
+    "El bloque tiene que haberse terminado antes de 2006, salvo que viva en él alguien con discapacidad o mayor de 65 años. Al menos la mitad de los pisos deben ser la vivienda habitual de quienes los ocupan. En la mitad como mínimo, los ingresos de los residentes han de ser inferiores a cuatro veces el IPREM, el indicador que se usa para las ayudas públicas.",
+    "La comunidad debe aprobar la obra y la petición de la ayuda antes de presentar la solicitud. El dinero se reparte solo entre las viviendas habituales. Y no se subvencionan trabajos ejecutados antes de la concesión, con excepciones como el proyecto, los informes técnicos o los certificados.",
+    "## Cómo se decide quién la recibe",
+    "No cuenta el orden de llegada. Cada solicitud se puntúa y compite con las de su provincia. Poner ascensor donde no lo hay da 30 puntos, más 0,40 por cada vivienda a la que sirva, hasta 12. También suman los ingresos bajos de los vecinos, que residan personas mayores o con discapacidad y que el edificio sea anterior a 1981.",
+    "La convocatoria se paga con fondos del Plan Estatal de Vivienda 2026-2030. Es distinta de <a href='#ayudas-alquiler-vulnerables-junta-25-enero-2027-coria'>las ayudas al alquiler para familias vulnerables</a>, que se piden desde el 25 de enero.",
+    "<span class='howto'><b>Ayudas de accesibilidad para edificios.</b> Quién: comunidades de propietarios. Plazo: un mes desde las 9.00 del 1 de abril de 2027. Cómo: solo por internet, con el procedimiento 26078 de la Junta de Andalucía. Cuantía máxima: entre 13.000 y 22.000 euros por vivienda, según el caso. Información sobre vivienda de la Junta: 955 060 998.</span>"
+   ],
+   "seo": [
+    "ayudas-ascensores-comunidades-vecinos-coria-del-rio-2027",
+    "Ayudas para ascensores 2027: plazo desde el 1 de abril",
+    "Las comunidades de vecinos de Coria del Río podrán pedir desde el 1 de abril de 2027 ayudas de la Junta de hasta el 80 % para instalar ascensores.",
+    [
+     "ayudas para ascensores",
+     "accesibilidad",
+     "comunidades de propietarios",
+     "vivienda",
+     "Junta de Andalucía",
+     "BOJA"
+    ]
+   ]
+  },
+  {
+   "id": "soledad-procesion-nino-jesus-recorrido-2-enero-2027",
+   "sec": "hermandades",
+   "kicker": "Procesión del Niño Jesús",
+   "iso": "2026-12-28",
+   "hora": "08:24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Soledad (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1614558520708176",
+   "title": "El Niño Jesús de la Soledad recorrerá Coria del Río el 2 de enero con tamborileros, banda y campanilleros",
+   "sub": "La hermandad publica el itinerario por el Altozano, la plaza de la Estrella y la calle San Juan, con llegada a las 20.30",
+   "caption": "Cartel de la salida del Niño Jesús de la Hermandad de la Soledad, el 2 de enero de 2027.",
+   "foto": "soledad-nino-jesus-cartel-salida-2-enero-2027-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Soledad",
+   "encuadre": "contain",
+   "claves": [
+    "La procesión del Niño Jesús de la Hermandad de la Soledad de Coria del Río sale el sábado 2 de enero de 2027 a las 17.00 desde su capilla.",
+    "El cartel sitúa la llegada a la plaza de Nuestra Señora de la Soledad a las 20.30.",
+    "Tocan la sección juvenil de la Banda Municipal y los tamborileros de la escuela Antonio Díaz «El Manriqueño»."
+   ],
+   "body": [
+    "La Hermandad de la Soledad de Coria del Río ha publicado el recorrido de la procesión del Niño Jesús, que saldrá el sábado 2 de enero de 2027 a las 17.00 desde su capilla. El cartel, difundido en su perfil de Facebook, sitúa la llegada a las 20.30 en la plaza de Nuestra Señora de la Soledad.",
+    "En el primer anuncio, la corporación preveía la entrada a las 21.00. La procesión la organiza el Grupo Joven en la víspera de la fiesta del Dulce Nombre de Jesús, y el cortejo lo forman los más jóvenes de la hermandad.",
+    "## El recorrido",
+    "El itinerario empieza por Gravina, Doctor Luis Yáñez, el Altozano, la plaza de Nuestra Señora del Rocío, 3 de Abril y Porche, hasta la plaza de Santa María de la Estrella. Sigue por Iglesia, Palomar, Martijera, San Juan, Méndez Núñez, Antonio Pérez Tinao, Santa María, Isla y Nueva, y termina en la plaza de la hermandad.",
+    "## Tamborileros, banda y campanilleros",
+    "El acompañamiento musical corre a cargo de la Escuela de Tamborileros Antonio Díaz «El Manriqueño» y de la sección juvenil de la Banda Municipal, donde tocan los alumnos de su escuela. La hermandad anuncia además coros de campanilleros durante el recorrido.",
+    "Los niños y jóvenes de 2 a 16 años que quieran salir en el cortejo <a href='#soledad-procesion-nino-jesus-2-enero-2027-inscripcion-ninos'>tienen que inscribirse antes</a> en la capilla, en los perfiles oficiales de la hermandad o por correo electrónico.",
+    "## San Juan Evangelista en San José",
+    "Los grupos jóvenes de las hermandades corianas tuvieron otra cita este domingo 27 de diciembre. La Hermandad de San José celebró una misa por San Juan Evangelista, a quien presenta como patrón de la juventud cofrade, con la asistencia de jóvenes de la Borriquita y del Gran Poder. Después hubo una convivencia en su casa de hermandad, según ha publicado en Facebook.",
+    "<span class='howto'><b>Procesión del Niño Jesús de la Soledad.</b> Sábado 2 de enero de 2027. Salida: 17.00, capilla de Nuestra Señora de la Soledad. Llegada: 20.30. Recorrido: Gravina, Doctor Luis Yáñez, Altozano, plaza del Rocío, 3 de Abril, Porche, plaza de la Estrella, Iglesia, Palomar, Martijera, San Juan, Méndez Núñez, Antonio Pérez Tinao, Santa María, Isla, Nueva y plaza de la Soledad.</span>"
+   ],
+   "seo": [
+    "procesion-nino-jesus-soledad-coria-del-rio-recorrido-2027",
+    "Niño Jesús de la Soledad de Coria: recorrido y horario",
+    "La procesión del Niño Jesús de la Soledad de Coria del Río sale el 2 de enero de 2027 a las 17.00. Consulta el recorrido por calles, la hora y la música.",
+    [
+     "Hermandad de la Soledad",
+     "Niño Jesús",
+     "procesión",
+     "Banda Municipal",
+     "tamborileros",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "banda-municipal-cruz-calle-abajo-lucena-del-puerto-mayo-2027",
+   "sec": "cultura",
+   "kicker": "Banda Municipal",
+   "iso": "2026-12-28",
+   "hora": "08:24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Banda Municipal de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1901368128439455",
+   "title": "La Banda Municipal de Coria del Río tocará en las Cruces de Mayo de 2027 de Lucena del Puerto, en Huelva",
+   "sub": "La formación ha firmado el contrato para acompañar por las calles a la Santa Cruz de la Calle Abajo",
+   "caption": "Firma del contrato entre la Banda Municipal de Coria del Río y la hermandad de la Cruz de la Calle Abajo, en Lucena del Puerto (Huelva).",
+   "foto": "banda-municipal-firma-contrato-lucena-del-puerto-2027-of.jpg",
+   "fotocredito": "Facebook de la Banda Municipal de Coria del Río",
+   "claves": [
+    "La Banda Municipal de Coria del Río acompañará en mayo de 2027 a la Santa Cruz de la Calle Abajo por Lucena del Puerto (Huelva).",
+    "La formación ha anunciado que en 2027 celebrará sus 40 años con un nuevo disco."
+   ],
+   "body": [
+    "La Banda Municipal de Coria del Río acompañará en mayo de 2027 a la Santa Cruz de la Calle Abajo por las calles de Lucena del Puerto, en la provincia de Huelva. La formación publicó el domingo 27 de diciembre en su perfil de Facebook la firma del contrato con la hermandad onubense.",
+    "La actuación será en las Cruces de Mayo del municipio. La banda agradece a la hermandad la confianza, pero no ha dado todavía el día ni el repertorio. Tampoco ha indicado si el acuerdo es para más de un año.",
+    "## Lo que tiene por delante en Coria",
+    "Antes de ese viaje, la formación tiene varias citas en el municipio. La primera es la de su sección juvenil, que tocará el sábado 2 de enero en <a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>la procesión del Niño Jesús de la Soledad</a>.",
+    "En Semana Santa acompaña en Coria a tres imágenes: la Virgen del Carmen, de la Hermandad del Gran Poder, el Miércoles Santo; la Virgen de la Concepción, de la Vera Cruz, el Jueves Santo; y la Soledad, el Viernes Santo.",
+    "## Un disco nuevo",
+    "La banda ha anunciado que en 2027 celebrará sus 40 años con un nuevo disco, del que no ha dado la fecha de salida. El martes 22 de diciembre ofreció <a href='#banda-municipal-ana-de-caro-sonido-navidad-caritas-2026'>el concierto «El Sonido de la Navidad»</a>, dirigido por Claudio Gómez Calado en la parroquia de Santa María de la Estrella, con la cantante Ana de Caro y la recaudación para Cáritas."
+   ],
+   "seo": [
+    "banda-municipal-coria-del-rio-lucena-del-puerto-cruces-2027",
+    "Banda Municipal de Coria: Cruces de Mayo en Huelva 2027",
+    "La Banda Municipal de Coria del Río acompañará en mayo de 2027 a la Santa Cruz de la Calle Abajo de Lucena del Puerto (Huelva). Ya ha firmado el contrato.",
+    [
+     "Banda Municipal",
+     "Lucena del Puerto",
+     "Cruces de Mayo",
+     "Claudio Gómez Calado",
+     "música"
+    ]
+   ]
+  },
+  {
+   "id": "rocio-coria-carretas-bueyes-romeria-2027",
+   "sec": "hermandades",
+   "kicker": "Romería del Rocío 2027",
+   "iso": "2026-12-28",
+   "hora": "08:24",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1640297298136980",
+   "title": "El Rocío de Coria del Río trabaja ya en sus carretas de bueyes para la romería de mayo de 2027",
+   "sub": "La hermandad enseña una carreta ya vestida y otra a medio montar, a menos de cinco meses de Pentecostés",
+   "caption": "Carretas de la Hermandad del Rocío de Coria del Río, en una de las imágenes publicadas el 27 de diciembre de 2026.",
+   "foto": "rocio-coria-carreta-bueyes-romeria-2027-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
+   "claves": [
+    "La Hermandad del Rocío de Coria del Río trabaja en la terminación de sus carretas de bueyes para la Romería de 2027.",
+    "El Domingo de Pentecostés cae en 2027 el 16 de mayo.",
+    "El Grupo Joven de la hermandad se reúne el martes 29 de diciembre a las 19.30 en Las Parroquiales."
+   ],
+   "body": [
+    "La Hermandad de Nuestra Señora del Rocío de Coria del Río trabaja en la terminación de sus carretas de bueyes para la Romería del Rocío de 2027. Lo publicó el domingo 27 de diciembre en su perfil de Facebook, con varias fotografías de los carros.",
+    "De la tarea se ocupa la Alcaldía de Carretas, el grupo de la hermandad encargado de los carros. La corporación las define como «tan características en nuestra hermandad» y asegura que se está «cuidando cada detalle». No ha dicho cuántas prepara ni cuándo estarán listas.",
+    "## Qué se ve en las imágenes",
+    "Una de las carretas aparece ya vestida, con el toldo blanco, cortinas de encaje y lazos morados. Otra está todavía a medio montar, con el interior acolchado a la vista y un andamio junto al armazón. Las ruedas son de radios y están pintadas de blanco.",
+    "## Pentecostés, el 16 de mayo",
+    "La romería se celebra en torno al Domingo de Pentecostés, que en 2027 cae el 16 de mayo. La hermandad todavía no ha publicado el calendario de su camino.",
+    "Antes tiene otra convocatoria. El Grupo Joven celebra una reunión informativa el martes 29 de diciembre a las 19.30 en Las Parroquiales. Este mes, la corporación ha presentado también <a href='#rocio-coria-juego-dalmaticas-donacion-hermanos-2026'>un juego de dalmáticas</a> donado y confeccionado por sus hermanos.",
+    "<span class='howto'><b>Reunión del Grupo Joven del Rocío.</b> Martes 29 de diciembre de 2026, 19.30, Las Parroquiales (Coria del Río). <b>Capilla:</b> abierta de lunes a jueves, de 18.00 a 19.00, según el horario que la hermandad fijó el 30 de noviembre.</span>"
+   ],
+   "seo": [
+    "rocio-coria-del-rio-carretas-bueyes-romeria-2027",
+    "Rocío de Coria del Río: las carretas para la romería 2027",
+    "La Hermandad del Rocío de Coria del Río trabaja en sus carretas de bueyes para la romería de 2027. Pentecostés cae el 16 de mayo y hay una ya vestida.",
+    [
+     "Hermandad del Rocío",
+     "Romería del Rocío",
+     "carretas de bueyes",
+     "Pentecostés 2027"
+    ]
+   ]
+  },
   {
    "id": "san-silvestre-coriana-2026-cronica-disfraces-charanga-trofeos",
    "sec": "deportes",
@@ -293,25 +480,25 @@ window.EP = {
    "kicker": "Coro Santa María",
    "iso": "2026-12-27",
    "hora": "23:18",
-   "src": "Coro Santa María de Coria del Río",
-   "fuente_url": "https://corosantamaria.org/2026/12/calendario-domingo-27-de-diciembre-misa-coronacion-kv-317-de-w-a-mozart/",
+   "src": "Coro Santa María de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1883783173755943",
    "firma": "Redacción El Coriano",
    "elaboracion": "ia",
-   "title": "El Coro Santa María reúne a unas 200 personas en Coria y programa a Mozart para cerrar 2026 en Cantillana",
-   "sub": "La formación de Coria del Río tenía programada para este domingo la «Misa de la Coronación», con orquesta y cuatro solistas",
-   "caption": "El Coro Santa María, con Sergio Asián en el centro y los músicos que lo acompañaron, en la parroquia de San José. Imagen publicada tras el concierto del 20 de diciembre de 2026.",
-   "foto": "coro-santa-maria-san-jose-20-diciembre-2026-of.jpg",
+   "title": "El Coro Santa María de Coria canta la «Misa de la Coronación» de Mozart en Cantillana y cierra su 2026",
+   "sub": "La formación actuó con orquesta de cámara y cuatro solistas, una semana después de reunir a unas 200 personas en Coria",
+   "caption": "El Coro Santa María, los solistas y la orquesta de cámara, con otros asistentes, en la parroquia de Nuestra Señora de la Asunción de Cantillana, el 27 de diciembre de 2026.",
+   "foto": "coro-santa-maria-misa-coronacion-cantillana-27-diciembre-2026-of.jpg",
    "fotocredito": "Facebook del Coro Santa María de Coria del Río",
    "claves": [
-    "El Coro Santa María de Coria del Río tenía programada para el domingo 27 de diciembre de 2026, en Cantillana, la «Misa de la Coronación» de Mozart, su última cita del año.",
+    "El Coro Santa María de Coria del Río interpretó el domingo 27 de diciembre de 2026, en Cantillana, la «Misa de la Coronación» de Mozart, su último acto del año.",
     "Unas 200 personas asistieron el 20 de diciembre a su XXVI Concierto de Navidad en la parroquia de San José, según el coro."
    ],
    "body": [
-    "El Coro Santa María de Coria del Río programó para cerrar 2026 la «Misa de la Coronación» de Mozart, este domingo 27 de diciembre a las 19.30 en la iglesia de Nuestra Señora de la Asunción de Cantillana. Una semana antes reunió a unas 200 personas en su concierto de Navidad en Coria, según su web.",
-    "La interpretación forma parte del décimo aniversario del Festival de Música «Antonio Paniagua», de Cantillana. El programa preveía una orquesta sinfónica con músicos llegados de Centroeuropa y cuatro solistas: la soprano Kenia Murton, la mezzosoprano María Ogueta, el tenor Juan A. Ortiz y el barítono Javier Barea, bajo la dirección de Sergio Asián.",
-    "La obra, catalogada como KV 317, estaba prevista dentro de la misa de la Sagrada Familia, junto con otras piezas de Mozart como el «Ave verum» y el «Laudate Dominum». Las entradas costaban 10 euros y se destinan a restaurar el órgano de la parroquia.",
+    "El Coro Santa María de Coria del Río cantó el domingo 27 de diciembre de 2026 la «Misa de la Coronación» de Mozart en la parroquia de Nuestra Señora de la Asunción de Cantillana. Fue su último acto del año, según ha publicado la formación en su perfil de Facebook.",
+    "Lo acompañó una orquesta de cámara, con cuatro solistas: la soprano Kenia Murton, la mezzosoprano María Ogueta, el tenor Juan A. Ortiz y el barítono Javier Barea. Dirigió Sergio Asián. La actuación formaba parte del Ciclo de Música «Antonio Paniagua», de Cantillana.",
+    "La obra, catalogada como KV 317, sonó dentro de la misa de la Sagrada Familia. El programa anunciado incluía otras piezas de Mozart, como el «Ave verum» y el «Laudate Dominum». Las entradas costaban 10 euros y se destinan a restaurar el órgano de la parroquia.",
     "## Dos bises en San José",
-    "El coro ha publicado también el balance de su <a href='#coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026'>XXVI Concierto de Navidad</a>, celebrado el 20 de diciembre en la parroquia de San José. Cantó once piezas con el quinteto de cuerdas Da Capo y el pianista Óscar Vicente, y ofreció dos bises.",
+    "Una semana antes, el coro reunió a unas 200 personas, según su web, en su <a href='#coro-santa-maria-xxvi-concierto-navidad-20-diciembre-2026'>XXVI Concierto de Navidad</a> de Coria, celebrado el 20 de diciembre en la parroquia de San José. Cantó once piezas con el quinteto de cuerdas Da Capo y el pianista Óscar Vicente, y ofreció dos bises.",
     "Entre las obras estaban «Campana sobre campana», «Fum, fum, fum» y dos composiciones del director, «Nana de Jerez» y «Ojos de mar», una habanera navideña. Al concierto asistió el delegado municipal de Cultura, Victoriano Cancelo.",
     "## Reconocimientos a tres miembros",
     "Francisca Palma recibió el escudo de oro por sus 20 años en el coro, y Puri Lama, el de plata por sus diez. Óscar Vicente recogió una placa al cumplirse una década de su colaboración como pianista y organista.",
@@ -319,8 +506,8 @@ window.EP = {
    ],
    "seo": [
     "coro-santa-maria-mozart-cantillana-diciembre-2026",
-    "Coro Santa María de Coria: Navidad y Mozart en 2026",
-    "El Coro Santa María de Coria del Río reunió a unas 200 personas en San José y programó la «Misa de la Coronación» de Mozart para cerrar el año 2026.",
+    "Coro Santa María de Coria: Mozart en Cantillana",
+    "El Coro Santa María de Coria del Río interpretó en Cantillana la «Misa de la Coronación» de Mozart, con orquesta y solistas, para cerrar el año 2026.",
     [
      "Coro Santa María",
      "Sergio Asián",
@@ -329,7 +516,8 @@ window.EP = {
      "Cantillana",
      "Óscar Vicente"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-28T08:24"
   },
   {
    "id": "plan-mosquitos-virus-nilo-2027-2028-diputacion-coria",
@@ -5984,7 +6172,7 @@ window.EP = {
     "El club resumió el partido como un «triunfo de trabajo y sacrificio» del equipo ribereño y celebró que «los puntos se quedan en casa». La crónica publicada por el Coria CF no detalla los minutos de los goles ni la alineación.",
     "## Tres puntos tras la derrota en Santaella",
     "La victoria llega una semana después de que el equipo <a href='#coria-cf-pierde-montalbeno-santaella'>perdiera 2-1 ante el CD Montalbeño</a> en Santaella (Córdoba), un resultado que lo dejó con 19 puntos. Con el triunfo ante el Almodóvar del Río, el Coria CF suma 22 puntos.",
-    "El encuentro se jugó el sábado a las 17.30 porque el calendario tiene jornadas de liga muy seguidas en el puente de la Constitución, como el club <a href='#coria-cf-almodovar-sabado-5-diciembre'>explicó al anunciar el cambio de fecha</a>. Fue también el primer partido en casa desde la llegada del delantero <a href='#coria-cf-ficha-sarmiento-despide-recio'>Sarmiento, fichado a finales de noviembre</a>.",
+    "El encuentro se jugó el sábado a las 17.30 porque el calendario tiene jornadas de liga muy seguidas en el puente de la Constitución, como el club <a href='#coria-cf-almodovar-sabado-5-diciembre'>explicó al anunciar el cambio de fecha</a>. Fue también el primer partido en casa desde la llegada del delantero Sarmiento, fichado a finales de noviembre.",
     "## Dos partidos en una semana",
     "El Coria CF tiene poco descanso. Según el club, el equipo juega el martes 8 de diciembre en Aroche (Huelva) y el domingo 13 vuelve al Estadio Guadalquivir para recibir al Rayo Sanluqueño.",
     "Tras el partido del primer equipo, el sábado se jugó en el mismo estadio el Coria CF - Camas CF de Cuarta Andaluza Juvenil, y el domingo 6 de diciembre la cantera tiene cuatro partidos en casa, a partir de las 12.00.",
@@ -6718,7 +6906,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ha abierto un nuevo plazo de 20 días hábiles para inscribirse en la bolsa de empleo temporal de auxiliares de ayuda a domicilio. La resolución sale este miércoles 2 de diciembre en el Boletín Oficial de la Provincia (BOP) de Sevilla, número 233, y el plazo empieza a contar el jueves 3 de diciembre.",
-    "La medida cumple lo que la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán, <a href='#bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion'>adelantó la semana pasada en un vídeo del Ayuntamiento</a>. Gracia firmó la resolución 4114/2026 el 27 de noviembre. Las bases fijaban un plazo de diez días hábiles, que terminaba el 3 de diciembre. Según la resolución, el cambio busca «favorecer la concurrencia y facilitar la participación».",
+    "La medida cumple lo que la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán, adelantó la semana pasada en un vídeo del Ayuntamiento. Gracia firmó la resolución 4114/2026 el 27 de noviembre. Las bases fijaban un plazo de diez días hábiles, que terminaba el 3 de diciembre. Según la resolución, el cambio busca «favorecer la concurrencia y facilitar la participación».",
     "## Lo ya presentado sigue valiendo",
     "El nuevo plazo es completo, no una prórroga del anterior. Las solicitudes presentadas, las tasas pagadas, la documentación aportada y las peticiones de exención o bonificación conservan su validez y no hay que repetirlas. Quien ya se inscribió puede, dentro del nuevo plazo, completar la solicitud, aportar más documentos y alegar o acreditar nuevos méritos.",
     "La resolución fija el último día del nuevo plazo como fecha de referencia para cumplir los requisitos, alegar y acreditar méritos y pagar la tasa o justificar la exención. El anuncio no da una fecha de cierre: los 20 días hábiles excluyen sábados, domingos y festivos, por lo que el plazo se prolonga más allá de las fiestas de Navidad.",
@@ -6859,7 +7047,7 @@ window.EP = {
     "El club explica que el cambio se debe a que el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre, dos fechas seguidas en la misma semana del puente de la Constitución. El Coria CF ha pedido el apoyo de la afición con un mensaje en sus redes: «¡Vamos juntos por los tres puntos!».",
     "## Tras la derrota en Santaella",
     "El equipo de Coria llega a esta cita después de <a href='#coria-cf-pierde-montalbeno-santaella'>perder 2-1 ante el CD Montalbeño</a> el domingo 29 de noviembre en Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. Rojas adelantó al Coria CF en el minuto 31 con un disparo desde cerca del centro del campo, pero un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al conjunto cordobés.",
-    "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras empatar 0-0 con La Palma en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que marcó 20 goles la pasada temporada en División de Honor.",
+    "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras empatar 0-0 con La Palma en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció el fichaje del delantero Sarmiento, que marcó 20 goles la pasada temporada en División de Honor.",
     "El Almodóvar del Río es un equipo de la provincia de Córdoba. El Coria CF no ha detallado en su anuncio la posición del rival en la clasificación ni si el partido tendrá precio especial de entrada.",
     "<span class='howto'><b>Coria CF - Almodóvar del Río.</b> División de Honor Sénior. Sábado 5 de diciembre, 17.30, Estadio Guadalquivir (Coria del Río). El partido se adelanta del domingo al sábado por acuerdo entre los dos clubes.</span>"
    ],
@@ -7319,7 +7507,7 @@ window.EP = {
     "## Cómo se presentan reclamaciones",
     "Las personas interesadas pueden examinar el expediente (número 2026/RHU_01/000648) en la Unidad Administrativa de Recursos Humanos del Ayuntamiento, en horario de atención al público, y presentar reclamaciones ante el Pleno. El documento de exposición pública y su anexo también estarán en el tablón de anuncios de la sede electrónica municipal.",
     "Si en ese plazo no hay reclamaciones, la modificación quedará aprobada de forma definitiva sin más trámites. Si las hay, el Pleno tendrá un mes para resolverlas. Firma el anuncio, con fecha del 26 de noviembre, la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán.",
-    "El Servicio de Ayuda a Domicilio tiene abierta además una bolsa de empleo temporal. Sus bases se publicaron el 19 de noviembre y el plazo termina el jueves 3 de diciembre, aunque el Ayuntamiento ha anunciado que <a href='#bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion'>lo ampliará</a>.",
+    "El Servicio de Ayuda a Domicilio tiene abierta además una bolsa de empleo temporal. Sus bases se publicaron el 19 de noviembre y el plazo termina el jueves 3 de diciembre, aunque el Ayuntamiento ha anunciado que lo ampliará.",
     "## Una arquitecta funcionaria de carrera",
     "El mismo boletín publica otro anuncio de Recursos Humanos de Coria. Por la resolución 3809/2026, del 4 de noviembre, el Ayuntamiento ha nombrado a Eva María Rebull Moreno funcionaria de carrera en la plaza de Arquitecta, del subgrupo A1, tras superar un concurso-oposición por turno libre. La plaza estaba incluida en la Oferta de Empleo Público de 2022. La nueva arquitecta municipal tiene un mes para tomar posesión desde que la resolución se publique en el tablón de la sede electrónica.",
     "<span class='howto'><b>Plantilla 2026: reclamaciones.</b> Plazo: 15 días hábiles desde el martes 1 de diciembre de 2026. Dónde consultar el expediente: Unidad de Recursos Humanos del Ayuntamiento de Coria del Río (calle Cervantes, 69), en horario de atención al público, y tablón de la sede electrónica (sede.coriadelrio.es). Las reclamaciones se dirigen al Pleno municipal.</span>"
@@ -7648,7 +7836,7 @@ window.EP = {
     "El Coria CF se adelantó en el minuto 31 con un gol de Rojas, que marcó con un disparo lanzado desde casi el centro del campo. Cuando terminaba la primera parte, el árbitro señaló un penalti a favor del Montalbeño y el equipo local lo transformó para empatar 1-1 antes del descanso.",
     "La segunda mitad empezó con una ocasión clara de Arana, cuyo disparo no encontró portería. El partido se mantuvo igualado hasta la recta final, cuando el conjunto cordobés aprovechó una jugada a la contra para marcar el 2-1 en el minuto 83. El club resumió la derrota con un mensaje a la afición: «Toca seguir trabajando para volver a sumar de tres en tres».",
     "## Una semana de cambios en la plantilla",
-    "Con la derrota, el Coria CF se queda con los 19 puntos que tenía tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. El equipo llegaba a Santaella después de una semana de movimientos en la plantilla: el club anunció las salidas de Soufiane y Recio y <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje del delantero Sarmiento</a>, que llega desde el San Roque de Lepe. La crónica del club no detalla la alineación ni si el delantero debutó.",
+    "Con la derrota, el Coria CF se queda con los 19 puntos que tenía tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. El equipo llegaba a Santaella después de una semana de movimientos en la plantilla: el club anunció las salidas de Soufiane y Recio y el fichaje del delantero Sarmiento, que llega desde el San Roque de Lepe. La crónica del club no detalla la alineación ni si el delantero debutó.",
     "<span class='howto'><b>Resultado.</b> CD Montalbeño 2 - Coria CF 1. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, campo municipal Virgen del Valle, Santaella (Córdoba). Goles: Rojas (0-1, minuto 31), penalti del Montalbeño al final de la primera parte (1-1) y gol local en el minuto 83 (2-1).</span>"
    ],
    "seo": [
@@ -7739,7 +7927,7 @@ window.EP = {
     "A las 16.15 juega el infantil C de 4.ª Andaluza ante el Puebla CF, séptimo con 6 puntos. El equipo coriano, que entrena Adrián Sosa, lleva seis victorias seguidas y suma 18 puntos, los mismos que el líder, el CD Gelves. Cierra la jornada, a las 18.00, el cadete C de 4.ª Andaluza, décimo con 10 puntos, ante el Rico Sport, undécimo con 9. El horario completo de la cantera del fin de semana está en el calendario que publicó el club el jueves.",
     "## El primer equipo, en Santaella",
     "El primer equipo disputa a las 16.30 la jornada 13 de la División de Honor Sénior ante el CD Montalbeño. El partido se juega en el polideportivo municipal Virgen del Valle de Santaella (Córdoba) y no en Montalbán porque el Estadio Calvario está en obras para cambiar el césped, según ha explicado el Coria CF este sábado. Hasta ahora el club no había dado el motivo del cambio de campo, como recogía la previa del partido.",
-    "El equipo llega con 19 puntos tras empatar 0-0 con La Palma y con una novedad en la delantera: <a href='#coria-cf-ficha-sarmiento-despide-recio'>el fichaje de Sarmiento</a>, máximo goleador de la categoría la temporada pasada según el club.",
+    "El equipo llega con 19 puntos tras empatar 0-0 con La Palma y con una novedad en la delantera: el fichaje de Sarmiento, máximo goleador de la categoría la temporada pasada según el club.",
     "<span class='howto'><b>Partidos del domingo 29 en el Estadio Guadalquivir.</b> 12.00: Coria CF - Algeciras CF (Liga Nacional Juvenil). 14.15: Coria CF - CD Santiponce (2.ª Andaluza Infantil). 16.15: Coria CF - Puebla CF (4.ª Andaluza Infantil). 18.00: Coria CF - Rico Sport (4.ª Andaluza Cadete). <b>Primer equipo:</b> CD Montalbeño - Coria CF, 16.30, polideportivo municipal Virgen del Valle, Santaella.</span>"
    ],
    "seo": [
@@ -7971,99 +8159,6 @@ window.EP = {
     ]
    ],
    "actualizada": "2026-12-27T08:20"
-  },
-  {
-   "id": "coria-cf-ficha-sarmiento-despide-recio",
-   "sec": "deportes",
-   "kicker": "Coria CF",
-   "iso": "2026-11-27",
-   "hora": "22:59",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2084242706111076",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF ficha al delantero Sarmiento, que marcó 20 goles en División de Honor la temporada pasada",
-   "sub": "El atacante colombiano llega desde el San Roque de Lepe, de Tercera Federación, el mismo día en que el club ha anunciado la salida de Recio",
-   "caption": "Sarmiento posa con la camiseta del Coria CF en su presentación como nuevo jugador del club.",
-   "foto": "coria-cf-ficha-sarmiento-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "claves": [
-    "El Coria CF ha fichado al delantero centro colombiano Sarmiento, procedente del San Roque de Lepe, de Tercera Federación.",
-    "Según el club, Sarmiento fue la temporada pasada el máximo goleador de la División de Honor Sénior con el Inter Sevilla, con 20 goles en 25 partidos.",
-    "El mismo viernes 27 de noviembre el Coria CF anunció que Recio deja la entidad para buscar nuevos retos personales.",
-    "El equipo juega el domingo 29 a las 16.30 ante el Montalbeño en Santaella (Córdoba)."
-   ],
-   "body": [
-    "El Coria CF ha incorporado al delantero centro Sarmiento, que llega desde el San Roque de Lepe, de Tercera Federación, según ha anunciado el club de Coria del Río este viernes 27 de noviembre en su perfil de Facebook. El fichaje refuerza la delantera de un equipo que pelea por la zona alta de la División de Honor Sénior.",
-    "El club presenta al jugador, de nacionalidad colombiana, como un delantero centro con olfato goleador. Según el Coria CF, la temporada pasada fue el máximo goleador de la División de Honor Sénior con el Inter Sevilla, con 20 goles en 25 partidos. La entidad destaca también su rapidez y sus movimientos dentro del área.",
-    "El anuncio no detalla la duración del contrato ni si el delantero podrá jugar ya este fin de semana.",
-    "## Salida de Recio",
-    "Unas horas antes, el mismo viernes, el Coria CF comunicó en Facebook que Recio se desvincula del club para buscar nuevos retos personales. La entidad le agradeció sus servicios y le deseó suerte, sin dar más detalles sobre su destino. Es la segunda baja que anuncia el club esta semana, después de la de Soufiane, de la que informó el miércoles 25.",
-    "## Partido en Santaella",
-    "El equipo ribereño suma 19 puntos tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. Su próximo encuentro, de la jornada 13, será el domingo 29 de noviembre a las 16.30 ante el Montalbeño, en el campo municipal Virgen del Valle de Santaella, como anunció el club esta semana. Ese mismo domingo se celebran las elecciones generales.",
-    "## El CB Coria, de viaje",
-    "En baloncesto, el Club Baloncesto Coria también jugará fuera este fin de semana, según ha publicado en su perfil de Facebook. Su equipo de Tercera FEB viajará a Badajoz el domingo 29, y el equipo masculino de Primera Nacional se desplazará a Huelva en la misma jornada. El club no ha detallado rivales ni horarios en esas publicaciones.",
-    "<span class='howto'><b>Próximo partido.</b> Montalbeño - Coria CF. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, 16.30. Campo municipal Virgen del Valle, Santaella (Córdoba). La cantera del club juega también este fin de semana: horarios de los equipos de base.</span>"
-   ],
-   "seo": [
-    "coria-cf-ficha-sarmiento-delantero-baja-recio",
-    "El Coria CF ficha al delantero Sarmiento y despide a Recio",
-    "El Coria CF ficha a Sarmiento, delantero que marcó 20 goles en 25 partidos en División de Honor con el Inter Sevilla, y anuncia la baja de Recio.",
-    [
-     "Coria CF",
-     "Sarmiento",
-     "fichajes",
-     "División de Honor Sénior",
-     "Recio",
-     "CB Coria"
-    ]
-   ]
-  },
-  {
-   "id": "bolsa-ayuda-domicilio-ampliacion-plazo-reinscripcion",
-   "sec": "economia",
-   "kicker": "Bolsa de empleo",
-   "iso": "2026-11-27",
-   "hora": "07:58",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/reel/1153642330404299/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río ampliará el plazo de la bolsa de ayuda a domicilio y pide apuntarse también a quien ya estaba",
-   "sub": "La delegada de Recursos Humanos, Silvia Gracia, avisa de que no pagar la tasa o no acreditar la exención al presentar la solicitud deja fuera de la bolsa.",
-   "caption": "Silvia Gracia, teniente de alcalde delegada de Recursos Humanos, en una calle del centro de Coria del Río durante el vídeo sobre la bolsa de ayuda a domicilio.",
-   "foto": "bolsa-sad-dudas-plazo-coria-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ampliará el plazo de la bolsa de auxiliares de ayuda a domicilio, que ahora termina el jueves 3 de diciembre.",
-    "Quien ya figura en la bolsa de ayuda a domicilio debe inscribirse en la nueva, porque las bolsas caducan y solo se contrata desde la vigente.",
-    "La tasa de 30 euros es obligatoria; la exención se acredita al presentar la solicitud y el impago no se puede subsanar.",
-    "La solicitud se presenta por vía telemática o en el Ayuntamiento, de 9.00 a 14.00."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ampliará el plazo para inscribirse en la bolsa de empleo de auxiliares de ayuda a domicilio, que ahora termina el jueves 3 de diciembre. Lo ha adelantado la teniente de alcalde delegada de Recursos Humanos y Régimen Interior, Silvia Gracia Galán, en un vídeo que el Ayuntamiento publicó el jueves 26 de noviembre en su perfil de Facebook.",
-    "La delegada no ha concretado hasta qué día se prorrogará la inscripción. La bolsa se abrió el viernes 20 de noviembre, el día después de que sus bases salieran en el Boletín Oficial de la Provincia (BOP) de Sevilla, con un plazo de diez días hábiles, como contó El Coriano al publicarse la convocatoria.",
-    "## Quién tiene que inscribirse",
-    "Gracia explica en el vídeo que figurar hoy en la bolsa de ayuda a domicilio no exime de apuntarse a la nueva. Según la delegada, las bolsas de empleo tienen caducidad y el Ayuntamiento solo contrata a personas que están en la bolsa actualizada. Puede inscribirse cualquier vecino o vecina que tenga la titulación que piden las bases.",
-    "Esas bases exigen el título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente y una cualificación del ámbito sociosanitario, como el título de Técnico en Atención a Personas en Situación de Dependencia o un certificado de profesionalidad de atención sociosanitaria. No hay examen: la selección es un concurso de méritos con un máximo de 100 puntos, 70 por experiencia y 30 por formación.",
-    "## La tasa no se puede corregir después",
-    "El vídeo dedica su último aviso a la tasa, de 30 euros. Gracia recuerda que el pago es obligatorio y que quien esté exento debe acreditarlo al inicio de la solicitud, porque el impago no es subsanable y puede dejar a la persona fuera de la bolsa. Las bases eximen, entre otras, a las personas demandantes de empleo que cumplan los requisitos de la ordenanza fiscal y a las que tengan una discapacidad igual o superior al 33 %. Las familias numerosas de categoría general pagan 15 euros y las de categoría especial no pagan.",
-    "La solicitud puede presentarse por vía telemática o en persona en el Ayuntamiento, en el horario de atención a la ciudadanía, de 9.00 a 14.00. Las listas de admitidos y las puntuaciones se publicarán en el tablón de la sede electrónica municipal, con cinco días hábiles para reclamar.",
-    "<span class='howto'><b>Bolsa de auxiliares de ayuda a domicilio.</b> Plazo: hasta el jueves 3 de diciembre; el Ayuntamiento ha anunciado que lo ampliará. Dónde: sede electrónica del Ayuntamiento de Coria del Río o Registro General, de 9.00 a 14.00. Qué presentar: solicitud (anexo I) y autobaremación (anexo II) dirigidas al alcalde, con la titulación, los méritos y el justificante de la tasa de 30 euros o el documento que acredite la exención. También deben inscribirse quienes ya estaban en la bolsa anterior.</span>"
-   ],
-   "seo": [
-    "bolsa-ayuda-domicilio-coria-ampliacion-plazo-tasa",
-    "Bolsa de ayuda a domicilio en Coria: se ampliará el plazo",
-    "El Ayuntamiento de Coria del Río prorrogará la bolsa de ayuda a domicilio, abierta hasta el 3 de diciembre, y pide reinscribirse a quien ya estaba.",
-    [
-     "Bolsa de empleo",
-     "Ayuda a domicilio",
-     "Ayuntamiento de Coria del Río",
-     "Silvia Gracia",
-     "Empleo público",
-     "Servicios sociales"
-    ]
-   ]
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
