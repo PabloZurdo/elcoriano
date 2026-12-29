@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -193,9 +193,172 @@ window.EP = {
    "donde": "Capilla del convento",
    "noticia": "san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026",
    "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "15 ene, 21.30",
+   "que": "Igualá de las dos cuadrillas de costaleros de la Hermandad del Gran Poder",
+   "donde": "Hermandad del Gran Poder",
+   "noticia": "gran-poder-iguala-ensayos-costaleros-2027",
+   "hasta": "2027-01-15"
+  },
+  {
+   "cuando": "22 ene, 12 y 26 feb, 21.30",
+   "que": "Ensayos de la cuadrilla de la Virgen del Carmen (Hermandad del Gran Poder); el cuarto, por confirmar",
+   "donde": "Hermandad del Gran Poder",
+   "noticia": "gran-poder-iguala-ensayos-costaleros-2027",
+   "hasta": "2027-02-26"
+  },
+  {
+   "cuando": "29 ene, 19 y 26 feb, 21.30",
+   "que": "Ensayos de la cuadrilla de Nuestro Padre Jesús del Gran Poder",
+   "donde": "Hermandad del Gran Poder",
+   "noticia": "gran-poder-iguala-ensayos-costaleros-2027",
+   "hasta": "2027-02-26"
   }
  ],
  "noticias": [
+  {
+   "id": "activa-t-joven-2027-coria-once-contratos-jovenes",
+   "sec": "economia",
+   "kicker": "Empleo joven",
+   "iso": "2026-12-29",
+   "hora": "08:21",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/249/1",
+   "title": "La Junta reserva a Coria del Río 11 contratos de seis meses para jóvenes en paro si el Ayuntamiento los pide",
+   "sub": "El programa Activa-T Joven paga entre 11.800 y 17.300 euros por cada contratado de 18 a 29 años; el plazo acaba el 15 de febrero",
+   "caption": "Jóvenes contratados con el programa Activa-T Joven en Vegas del Genil (Granada), junto a representantes de la Junta y del Ayuntamiento, en marzo de 2026.",
+   "foto": "activa-t-joven-contratados-vegas-del-genil-2026-of.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "Coria del Río tiene reservados 11 contratos en la convocatoria de 2027 de Activa-T Joven, siempre que el Ayuntamiento presente la solicitud.",
+    "Son contratos de seis meses a jornada completa para personas en paro de 18 a 29 años.",
+    "Los ayuntamientos pueden pedir la ayuda desde el 30 de diciembre de 2026 hasta el 15 de febrero de 2027.",
+    "Los jóvenes tienen que estar inscritos en el Servicio Andaluz de Empleo y en la Garantía Juvenil."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río podrá contratar a 11 jóvenes en paro con dinero de la Junta de Andalucía si se suma a la convocatoria de 2027 del programa Activa-T Joven. La resolución sale este martes 29 de diciembre de 2026 en el Boletín Oficial de la Junta (BOJA).",
+    "Los contratos son de seis meses y a jornada completa. Se dirigen a personas de 18 a 29 años, ambos incluidos, que trabajarán en proyectos municipales de interés general con una duración de 12 meses.",
+    "## Por qué 11 contratos",
+    "La Junta ha dividido los municipios andaluces en cuatro grupos según su población joven y garantiza a cada uno un mínimo: 2, 4, 7 u 11 contratos. Coria del Río está en el grupo más alto, el de 11. Si al final sobra dinero, se repartirán más contratos por orden de llegada de las solicitudes, primero dentro de cada provincia.",
+    "La ayuda depende del puesto. Son 17.300 euros por persona en el grupo de cotización 1, el de los titulados superiores; 15.200 en el 2; 13.000 en el 3, y 11.800 en los grupos del 4 al 10. Hay 1.000 euros más si el empleo figura en la lista de trabajos digitales o verdes.",
+    "El presupuesto para toda Andalucía es de 89.999.400 euros, de los que 16.378.500, según el reparto estimado, son para la provincia de Sevilla. Está pendiente de que haya crédito en las cuentas de 2027. El Fondo Social Europeo Plus puede cubrir hasta el 85 %.",
+    "## Quién la pide y cómo se elige a los jóvenes",
+    "Solo pueden solicitarla los ayuntamientos y las entidades locales autónomas, por internet, desde este miércoles 30 de diciembre hasta el 15 de febrero de 2027. La Junta tiene un máximo de seis meses para resolver y paga el total por adelantado. El proyecto debe empezar en los dos meses siguientes a la notificación. Con estos contratos no se pueden cubrir puestos estructurales de la plantilla.",
+    "Los vecinos no presentan ninguna solicitud a la Junta. Cuando el Ayuntamiento tenga la ayuda, pedirá candidatos al Servicio Andaluz de Empleo (SAE) mediante una oferta. Para entrar hay que estar inscrito en el SAE como demandante no ocupado y ser beneficiario del Sistema Nacional de Garantía Juvenil.",
+    "## El paro joven en Coria",
+    "Coria del Río cerró noviembre con <a href='#paro-noviembre-2026-coria-2352'>212 personas menores de 25 años en el paro</a>, 15 menos que un año antes, sobre un total de 2.352. En la convocatoria anterior de Activa-T Joven, la Junta concedió 85,2 millones de euros a 772 ayuntamientos y entidades locales de Andalucía para 7.295 contratos, según informó en febrero.",
+    "Los vecinos en paro tienen otra vía abierta estos días: <a href='#inserta2-octava-convocatoria-cursos-28-diciembre-19-enero-2027'>los cursos municipales de Inserta2</a>, con inscripción hasta el 19 de enero.",
+    "<span class='howto'><b>Activa-T Joven 2027.</b> Quién solicita: el Ayuntamiento, del 30 de diciembre de 2026 al 15 de febrero de 2027 (procedimiento 25828 de la Junta). Para quién: personas en paro de 18 a 29 años. Requisitos: inscripción en el SAE como demandante no ocupado y en la Garantía Juvenil. Contrato: seis meses, jornada completa.</span>"
+   ],
+   "seo": [
+    "activa-t-joven-2027-coria-del-rio-contratos-jovenes",
+    "Activa-T Joven 2027: 11 contratos para Coria del Río",
+    "La Junta reserva a Coria del Río 11 contratos de seis meses para parados de 18 a 29 años. El Ayuntamiento puede pedirlos hasta el 15 de febrero de 2027.",
+    [
+     "Activa-T Joven",
+     "empleo joven",
+     "Garantía Juvenil",
+     "Servicio Andaluz de Empleo",
+     "ayudas",
+     "Junta de Andalucía"
+    ]
+   ]
+  },
+  {
+   "id": "policia-local-segundo-nombramiento-diez-plazas-agentes-sin-curso",
+   "sec": "coria",
+   "kicker": "Policía Local",
+   "iso": "2026-12-29",
+   "hora": "08:21",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1798502438397-final-1ac4fafb.pdf",
+   "title": "Coria del Río nombra a su segundo policía local de la oposición a diez plazas; otros ocho deben hacer el curso",
+   "sub": "Los dos agentes ya nombrados tenían aprobado el curso; venían de las plantillas de Aguadulce y de Córdoba",
+   "caption": "Agentes de la Policía Local de Coria del Río y autoridades, a las puertas del Ayuntamiento, en una imagen de archivo de octubre de 2026.",
+   "foto": "policia-local-coria-agentes-ayuntamiento-archivo-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Coria del Río",
+   "claves": [
+    "El Ayuntamiento de Coria del Río ha nombrado funcionario de carrera a Enrique Gómez Ruiz de Castro en una de las diez plazas de Policía Local.",
+    "Es el segundo nombramiento de la oposición; el primero, el de Alejandro José Sánchez Alonso, se publicó el 22 de diciembre.",
+    "Los dos habían superado ya el curso de ingreso y eran agentes en otros municipios.",
+    "Los otros ocho aspirantes propuestos tienen pendiente el curso."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha nombrado funcionario de carrera a Enrique Gómez Ruiz de Castro en una de las diez plazas de Policía Local de la oposición convocada en 2023. Es el segundo aspirante que consigue la plaza. El Boletín Oficial de la Provincia (BOP) de Sevilla lo publica este martes 29 de diciembre de 2026.",
+    "La resolución es la 4473/2026, del 23 de diciembre, de la Delegación de Recursos Humanos, Régimen Interior y Limpieza, a cargo de la teniente de alcalde Silvia Gracia Galán. El nuevo agente tiene una calificación final de 7,39 puntos.",
+    "## Por qué no hacen el curso de ingreso",
+    "Quienes aprueban la oposición tienen que superar después un curso de ingreso antes de ser funcionarios de carrera. El tribunal ha eximido a los dos agentes nombrados hasta ahora porque ya lo habían superado en el Instituto de Emergencias y Seguridad Pública de Andalucía (IESPA), según los anuncios publicados en el tablón electrónico del Ayuntamiento. Ambos trabajaban como policías locales en otros municipios.",
+    "Gómez Ruiz de Castro era policía local de Aguadulce, donde tomó posesión el 14 de julio de 2026. Entregó su documentación en Coria el 22 de diciembre, y su renuncia al puesto anterior tiene efectos del día 27. Por eso el tribunal propuso que el nombramiento se hiciera a partir del 28 de diciembre. Sacó un 6,20 en la oposición y un 8,58 en el curso. La nota final es la media de las dos.",
+    "El primero, Alejandro José Sánchez Alonso, había sido nombrado policía local en Córdoba el 28 de julio. Su renuncia se aceptó con efectos del 17 de diciembre. <a href='#policia-local-primer-nombramiento-funcionario-carrera-diez-plazas-bop'>Su nombramiento en Coria</a> salió en el BOP el 22 de diciembre, con una nota final de 8,25.",
+    "## Faltan ocho agentes",
+    "Las otras ocho personas <a href='#policia-local-diez-plazas-fase-oposicion-curso-ingreso'>propuestas por el tribunal este mes</a> tienen pendiente el curso. El orden definitivo de los diez se fijará cuando lo terminen, porque la nota del curso cuenta para la calificación final.",
+    "Las plazas pertenecen a las ofertas de empleo público de 2020, 2021 y 2023. Son de la categoría de policía, subgrupo C1, y se cubren por turno libre. Contra el acuerdo del tribunal cabe recurso de alzada durante un mes.",
+    "<span class='howto'><b>Oposición a diez plazas de Policía Local de Coria del Río.</b> Nombrados: 2. Pendientes del curso de ingreso: 8. Último nombramiento: resolución 4473/2026, de 23 de diciembre, publicada en el BOP de Sevilla n.º 249, de 29 de diciembre de 2026. Expediente: 2023/SEL_01/000852.</span>"
+   ],
+   "seo": [
+    "policia-local-coria-del-rio-segundo-nombramiento-diez-plazas",
+    "Policía Local de Coria: segundo agente de diez plazas",
+    "Coria del Río nombra a Enrique Gómez Ruiz de Castro policía local de carrera, el segundo de las diez plazas. Otros ocho aspirantes deben hacer el curso.",
+    [
+     "Policía Local",
+     "Oposiciones",
+     "Empleo público",
+     "Ayuntamiento de Coria del Río",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "gran-poder-iguala-ensayos-costaleros-2027",
+   "sec": "hermandades",
+   "kicker": "Gran Poder",
+   "iso": "2026-12-29",
+   "hora": "08:21",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad del Gran Poder de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1654053563426095&set=pcb.1654053580092760",
+   "title": "El Gran Poder de Coria del Río fija la igualá de sus dos cuadrillas de costaleros para el 15 de enero",
+   "sub": "Los ensayos del paso del Señor empiezan el 29 de enero y los de la Virgen del Carmen, una semana antes, siempre a las 21.30",
+   "caption": "Calendario de ensayos de 2027 de la cuadrilla de Nuestro Padre Jesús del Gran Poder.",
+   "foto": "gran-poder-calendario-ensayos-2027-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Gran Poder de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Gran Poder de Coria del Río celebra la igualá de sus dos cuadrillas el viernes 15 de enero de 2027 a las 21.30.",
+    "La cuadrilla del Señor ensaya el 29 de enero y el 19 y el 26 de febrero.",
+    "La de la Virgen del Carmen ensaya el 22 de enero y el 12 y el 26 de febrero, con un cuarto ensayo por confirmar."
+   ],
+   "body": [
+    "La Hermandad del Gran Poder de Coria del Río celebrará el viernes 15 de enero de 2027 la igualá de sus dos cuadrillas de costaleros, la de Nuestro Padre Jesús del Gran Poder y la de Nuestra Señora del Carmen. La corporación ha publicado este martes 29 de diciembre el calendario en su perfil de Facebook.",
+    "La igualá es la cita en la que se mide a los costaleros para colocarlos bajo el paso según su altura. Los carteles de las dos cuadrillas citan a los hermanos a las 21.30, tanto ese día como en los ensayos.",
+    "## Las fechas de cada paso",
+    "La cuadrilla del Señor tiene tres ensayos: el 29 de enero, el 19 de febrero y el 26 de febrero. La de la Virgen del Carmen empieza antes, el 22 de enero, y sigue el 12 y el 26 de febrero. Tendrá un cuarto ensayo, pendiente de que lo confirme la Priostía. Todas las fechas anunciadas caen en viernes.",
+    "El capataz del paso del Señor es Miguel Ángel González Domínguez, y el de la Virgen, Antonio Jesús Gamero Pineda. La hermandad <a href='#gran-poder-cargos-confianza-vestidores-capataces-pano-humeral-2026'>los presentó el 16 de diciembre</a> con el resto de cargos de confianza de la nueva Junta de Gobierno.",
+    "## Hacia el Miércoles Santo",
+    "La cofradía sale el Miércoles Santo, que en 2027 es el 24 de marzo. A la Virgen del Carmen la acompaña <a href='#banda-municipal-cruz-calle-abajo-lucena-del-puerto-mayo-2027'>la Banda Municipal de Coria del Río</a>. Unos días antes, el Viernes de Dolores, 19 de marzo, la hermandad celebra <a href='#gran-poder-cronicas-faja-costal-2027-jose-manuel-sosa'>las Crónicas de Faja y Costal</a>, a cargo de José Manuel Sosa Rodríguez, antiguo costalero del Señor.",
+    "Otra hermandad de Coria con fecha para enero es la del Cautivo, que tiene <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la igualá de la cuadrilla de la Virgen del Dulce Nombre</a> el lunes 25.",
+    "<span class='howto'><b>Igualá y ensayos del Gran Poder de Coria del Río, 2027.</b> Igualá de las dos cuadrillas: 15 de enero. Ensayos del Señor: 29 de enero, 19 y 26 de febrero. Ensayos de la Virgen del Carmen: 22 de enero, 12 y 26 de febrero, y un cuarto por confirmar. Hora: 21.30.</span>"
+   ],
+   "seo": [
+    "gran-poder-coria-del-rio-iguala-ensayos-costaleros-2027",
+    "Gran Poder de Coria del Río: igualá y ensayos de 2027",
+    "El Gran Poder de Coria del Río celebra la igualá de sus dos cuadrillas el 15 de enero de 2027. Consulta las fechas de los ensayos del Señor y de la Virgen.",
+    [
+     "Hermandad del Gran Poder",
+     "Nuestra Señora del Carmen",
+     "costaleros",
+     "igualá",
+     "ensayos",
+     "Semana Santa 2027"
+    ]
+   ]
+  },
   {
    "id": "ladrilleras-coria-reunion-junta-regularizacion-bien-interes",
    "sec": "economia",
@@ -3872,7 +4035,7 @@ window.EP = {
     "Se suman «Esta noche», de Andy Beck; «A la puerta del cielo», de Audrey Snyder; «Eterna Navidad», de Rolando Suffos; y «Ale pun», de Ruth Elaine Schram. Otras dos llevan la firma de Sergio Asián: «Nana de Jerez» y «Ojos de mar», una habanera navideña que cierra el programa.",
     "El concierto cuenta con la colaboración del Ayuntamiento y de la parroquia, y figura en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>.",
     "## Un ciclo que empezó en 1998",
-    "El coro nació el 21 de noviembre de 1993 y Asián lo dirige desde 1995. Su primer concierto navideño en San José fue en enero de 1998. La formación reúne a cantores de varios pueblos del Aljarafe y participa en los cultos de las hermandades corianas. En esa misma parroquia cantó en la <a href='#san-jose-bendicion-virgen-refugio'>bendición de la Virgen del Refugio</a>, el 28 de noviembre.",
+    "El coro nació el 21 de noviembre de 1993 y Asián lo dirige desde 1995. Su primer concierto navideño en San José fue en enero de 1998. La formación reúne a cantores de varios pueblos del Aljarafe y participa en los cultos de las hermandades corianas. En esa misma parroquia cantó en la bendición de la Virgen del Refugio, el 28 de noviembre.",
     "Un día antes del concierto de Coria, el sábado 19 a las 20.00, el coro cantará en Sevilla con fines benéficos, en la iglesia del convento de la Visitación, las Salesas. También será con entrada gratuita.",
     "El domingo coincide con otras citas en Coria. La <a href='#gran-poder-cabalgata-benefica-navidad-20-diciembre-2026'>cabalgata benéfica del Gran Poder</a> recorre las calles de 12.00 a 14.00 y la Zambomba coriana empieza a las 17.30 en el Paseo Martínez de León.",
     "<span class='howto'><b>XXVI Concierto de Navidad del Coro Santa María.</b> Domingo 20 de diciembre de 2026, 19.30. Parroquia de San José, Coria del Río. Entrada gratuita hasta completar aforo. El programa de mano se puede descargar en corosantamaria.org.</span>"
@@ -6378,7 +6541,7 @@ window.EP = {
     "La comunidad parroquial había convocado el rosario para después de la misa de las 19.00, según publicó ese mismo día la Hermandad Sacramental de San José en su perfil de Facebook. La imagen salió del templo en sus andas, llevadas a hombros por fieles, y avanzó por las calles detrás de la cruz parroquial y de un grupo de acólitos. Una banda de música acompañó el cortejo.",
     "## Cierre de los actos por la bendición",
     "En declaraciones a El Coriano, uno de los organizadores describió el rosario como el cierre de los actos por la bendición de la Virgen y como el arranque de los días grandes de la Inmaculada en la parroquia, a la que se refirió como una comunidad «concepcionista». Durante el recorrido, los participantes rezaron el avemaría por las calles de la feligresía, en una tarde de temperatura suave.",
-    "La parroquia de San José <a href='#san-jose-bendicion-virgen-refugio'>bendijo la imagen el sábado 28 de noviembre</a>, en una misa con el templo lleno que amadrinó la Hermandad de San Bernardo de Sevilla. La Virgen del Refugio lleva una medalla de la Virgen de la Estrella, patrona de Coria, donada por un devoto. Tras los actos de estas semanas, la hermandad prevé que reciba culto en la hornacina que ocupa ahora la Inmaculada Concepción.",
+    "La parroquia de San José bendijo la imagen el sábado 28 de noviembre, en una misa con el templo lleno que amadrinó la Hermandad de San Bernardo de Sevilla. La Virgen del Refugio lleva una medalla de la Virgen de la Estrella, patrona de Coria, donada por un devoto. Tras los actos de estas semanas, la hermandad prevé que reciba culto en la hornacina que ocupa ahora la Inmaculada Concepción.",
     "El recorrido anunciado partía de la plaza de San José y seguía por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz, para volver por la avenida Primero de Mayo, Pascual Márquez y Juan Belmonte hasta la plaza.",
     "<span class='howto'><b>Próximas citas en San José.</b> Viernes 11 de diciembre, 21.00: igualá de la cuadrilla de la Piedad. Del 11 al 13 de diciembre: triduo a María Santísima de Gracia y Esperanza. Viernes 18 de diciembre: función solemne y besamanos. Sábado 19 de diciembre, desde las 12.30: XIV Jornada Navideña en la plaza de San José.</span>"
    ],
@@ -7023,7 +7186,7 @@ window.EP = {
    ],
    "body": [
     "El Club Baloncesto Coria, de Coria del Río, ganó 68-85 al City of Badajoz Academy en la novena jornada de Tercera FEB, disputada el domingo 29 de noviembre en Badajoz. Es su quinta victoria de la temporada, según ha publicado el club en su perfil de Facebook.",
-    "El club destaca que Chema Campos y Manu Ramos fueron elegidos mejores jugadores del partido. El CB Coria ya había anunciado el <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>desplazamiento a Badajoz</a> como una jornada para buscar «una nueva victoria».",
+    "El club destaca que Chema Campos y Manu Ramos fueron elegidos mejores jugadores del partido. El CB Coria ya había anunciado el desplazamiento a Badajoz como una jornada para buscar «una nueva victoria».",
     "## Derbi ante Dos Hermanas",
     "La décima jornada se jugaba este miércoles 2 de diciembre a las 20.00 en el pabellón de Coria del Río, con el CB Ciudad de Dos Hermanas como rival. El club presentó el partido en sus redes como un derbi y anunció que seguiría la campaña de recogida de alimentos durante el encuentro. A la hora de publicar esta pieza, el club no había difundido el resultado.",
     "La campaña solidaria del CB Coria, con la Fundación Banco de Alimentos de Sevilla y el Ayuntamiento, se mantiene hasta el 14 de diciembre en el pabellón municipal. El club pide a los aficionados alimentos no perecederos para familias con necesidades.",
@@ -7205,7 +7368,7 @@ window.EP = {
     "La relación entre la cofradía y la formación ha durado diez años. La Junta de Gobierno explica que la decisión es «fruto de la reflexión» de sus miembros y que responde a «una nueva orientación en el acompañamiento musical» de sus titulares durante la salida procesional. La hermandad no ha dicho qué formación acompañará a la Piedad a partir de 2027.",
     "El comunicado agradece a los integrantes de De Profundis su trabajo en estos años y menciona en particular a su director, Sergio Asián Almanza. La hermandad añade que espera volver a contar con el grupo en futuros cultos de la corporación.",
     "## Un otoño de cambios en San José",
-    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad y renovó vestidores y capataces. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia <a href='#san-jose-bendicion-virgen-refugio'>bendijo la nueva imagen de Nuestra Señora del Refugio</a>, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
+    "El anuncio llega después de varias decisiones de la misma Junta de Gobierno. En noviembre la hermandad nombró a Álvaro Pastor Alés capataz del paso de la Piedad y renovó vestidores y capataces. La cuadrilla de la Piedad tiene su igualá el viernes 11 de diciembre a las 21.00 en la casa hermandad, en la calle Pepe Hillo, 8. El sábado 28 de noviembre la parroquia bendijo la nueva imagen de Nuestra Señora del Refugio, que saldrá en rosario por el barrio el sábado 5 de diciembre a las 19.30.",
     "## Cultos y convivencia en diciembre",
     "La hermandad ha publicado también su calendario de diciembre. Del viernes 11 al domingo 13 celebra el triduo en honor de María Santísima de Gracia y Esperanza, y el viernes 18, festividad de la Expectación del Parto de la Virgen, la función solemne y el besamanos. Predica en todos esos cultos el sacerdote José Iván Martín Pascual, hermano de la corporación. La convocatoria no detalla los horarios.",
     "El sábado 19 de diciembre, a partir de las 12.30, la plaza de San José acoge la XIV Jornada Navideña de la hermandad. El programa incluye churros con chocolate, una paella, servicio de ambigú, un coro de campanilleros, los Tamborileros de Coria y animación infantil. La hermandad organiza la jornada con la colaboración del Ayuntamiento de Coria del Río y la abre a hermanos y vecinos.",
@@ -7384,7 +7547,7 @@ window.EP = {
     "Para leer la versión digital hay que entrar en la web de la hermandad y seguir la ruta Menú, Hemeroteca y Revistas Digitales. La Vera-Cruz también ha colocado el enlace en el apartado «Revistas» de las historias destacadas de sus redes sociales.",
     "La hermandad agradece en su anuncio la colaboración de quienes han escrito artículos y cedido fotografías, de las empresas patrocinadoras y de la comisión encargada de preparar el boletín, sin la que, según la cofradía, no sería posible su publicación. La publicación no detalla el número de páginas ni la tirada en papel.",
     "## Un otoño de actividad",
-    "La revista sale después de varias semanas con actividad en la hermandad. El grupo infantil Cruzando Vidas, que reúne a los más pequeños de la cofradía, visitó en noviembre un obrador de la localidad y <a href='#vera-cruz-cruzando-vidas-visita-television'>recibió en la ermita a dos periodistas de televisión</a> que les explicaron su oficio.",
+    "La revista sale después de varias semanas con actividad en la hermandad. El grupo infantil Cruzando Vidas, que reúne a los más pequeños de la cofradía, visitó en noviembre un obrador de la localidad y recibió en la ermita a dos periodistas de televisión que les explicaron su oficio.",
     "<span class='howto'><b>Revista «El Cerro», número 59 (diciembre de 2026).</b> Edición digital: web de la Hermandad de la Vera-Cruz de Coria del Río, apartado Menú > Hemeroteca > Revistas Digitales, y enlace en las historias destacadas «Revistas» de sus redes. Edición en papel: repartida a los hermanos.</span>"
    ],
    "seo": [
@@ -7427,7 +7590,7 @@ window.EP = {
     "El cartel no detalla en qué pabellón se jugarán los partidos ni el número de plazas para equipos.",
     "## Un club con cantera en marcha",
     "El torneo se suma a la actividad de la cantera del club, que este fin de semana ha publicado nuevas victorias de su equipo infantil masculino y de su cadete femenino, que sigue sin perder. A finales de noviembre, el infantil masculino cerró la primera fase con cinco victorias.",
-    "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre <a href='#cb-coria-tercera-feb-badajoz-n1-palos'>visitaba Badajoz en la novena jornada</a>. El club mantiene además hasta el 14 de diciembre su recogida solidaria de alimentos.",
+    "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre visitaba Badajoz en la novena jornada. El club mantiene además hasta el 14 de diciembre su recogida solidaria de alimentos.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre. Categoría: U12 mini masculino. Inscripción de equipos: info@clubbaloncestocoria.es o teléfono 670 820 317. Patrocina: Ayuntamiento de Coria del Río.</span>"
    ],
    "seo": [
@@ -8128,7 +8291,7 @@ window.EP = {
     "## Qué aprendieron",
     "Durante la jornada, los alumnos conocieron por qué se han elegido especies como el fresno y el álamo, cómo es el proceso de plantación y por qué es importante proteger el patrimonio natural, según explica el Consistorio. El Ayuntamiento confía en que los escolares trasladen lo aprendido a sus familias, sus compañeros y sus vecinos.",
     "## Las Patrullas Verdes",
-    "El Ayuntamiento presentó las Patrullas Verdes a mediados de noviembre como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla <a href='#patrullas-verdes-primera-batida-lucero'>hizo su primera batida de limpieza en el barrio del Lucero</a>, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
+    "El Ayuntamiento presentó las Patrullas Verdes a mediados de noviembre como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla hizo su primera batida de limpieza en el barrio del Lucero, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
     "No es la primera actividad ambiental con escolares de Coria este otoño: alumnos de primero de ESO del IES Rodrigo Caro recogieron basura en la ribera del Guadalquivir este mes.",
     "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio.</span>"
    ],
@@ -8193,222 +8356,6 @@ window.EP = {
      "CD Montalbeño"
     ]
    ]
-  },
-  {
-   "id": "patrullas-verdes-primera-batida-lucero",
-   "sec": "coria",
-   "kicker": "Patrullas Verdes",
-   "iso": "2026-11-28",
-   "hora": "23:10",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1469141185348547",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Las Patrullas Verdes de Coria del Río hacen su primera batida de limpieza en el barrio del Lucero",
-   "sub": "El Ayuntamiento invita a asociaciones y colectivos a crear sus propias patrullas a través de la Casa de Barrio",
-   "caption": "Taller formativo de las Patrullas Verdes en la Casa de Barrio de Coria del Río.",
-   "foto": "patrullas-verdes-batida-lucero-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "Las Patrullas Verdes de Coria del Río hicieron su primera batida de limpieza en el barrio del Lucero tras un taller formativo en la Casa de Barrio.",
-    "Participaron vecinos y jóvenes del barrio con varios delegados municipales y el alcalde, Modesto González, según el Ayuntamiento.",
-    "Cualquier grupo, asociación o colectivo puede pedir en la Casa de Barrio información para formar su propia patrulla."
-   ],
-   "body": [
-    "Las Patrullas Verdes de Coria del Río, los grupos de vecinos voluntarios que el Ayuntamiento promueve para cuidar el municipio, han hecho su primera batida de limpieza en el barrio del Lucero. Así lo ha publicado el Consistorio este sábado 28 de noviembre en su perfil de Facebook, donde invita a otros colectivos a formar sus propias patrullas.",
-    "Según la publicación municipal, la salida a la calle se hizo después de un taller formativo celebrado en la Casa de Barrio. El Ayuntamiento presentó la iniciativa el 16 de noviembre y convocó esa jornada de formación para el martes 24, a las 16.30. Tras la charla, los participantes recibieron el material y recorrieron el barrio del Lucero recogiendo residuos.",
-    "## Quién participó",
-    "El Consistorio explica que en la batida tomaron parte vecinos y jóvenes del propio barrio, junto a varios delegados municipales encabezados por el alcalde, Modesto González Márquez. La publicación no precisa cuántas personas participaron ni qué calles se limpiaron. Las imágenes del taller que acompañan el mensaje llevan los logotipos de la estrategia ERACIS, de los fondos europeos y de la Consejería de Servicios Sociales, Familias e Igualdad de la Junta de Andalucía.",
-    "Las patrullas tendrán, según el Ayuntamiento, varias tareas: acciones de sensibilización ambiental, batidas de limpieza en espacios naturales y urbanos, vigilancia del buen uso del patrimonio común y otras iniciativas para mantener el pueblo más limpio. Cuando las presentó, el Consistorio citó también la promoción del reciclaje y el cuidado de parques, jardines y zonas comunes.",
-    "## Abierto a más colectivos",
-    "El Ayuntamiento quiere que la iniciativa crezca más allá del Lucero. Cualquier grupo, asociación o colectivo que quiera poner en marcha su propia patrulla, o sumarse a acciones de limpieza, puede dirigirse a la Casa de Barrio, donde le informarán y le ayudarán a organizarla.",
-    "El mismo sábado, el Consistorio difundió en sus redes un vídeo de los baldeos con agua a presión y jabón que hace en distintos puntos del municipio como parte de la limpieza habitual. En ese mensaje pide a los vecinos que usen las papeleras y respeten los espacios comunes.",
-    "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio. El Ayuntamiento no ha publicado un plazo ni un calendario de nuevas batidas.</span>"
-   ],
-   "seo": [
-    "patrullas-verdes-coria-batida-limpieza-lucero",
-    "Patrullas Verdes de Coria: primera batida en el Lucero",
-    "Las Patrullas Verdes de Coria del Río limpian el barrio del Lucero tras un taller en la Casa de Barrio; el Ayuntamiento abre la iniciativa a más grupos.",
-    [
-     "Patrullas Verdes",
-     "barrio del Lucero",
-     "Casa de Barrio",
-     "limpieza",
-     "medio ambiente",
-     "Ayuntamiento de Coria del Río"
-    ]
-   ]
-  },
-  {
-   "id": "cb-coria-tercera-feb-badajoz-n1-palos",
-   "sec": "deportes",
-   "kicker": "Baloncesto",
-   "iso": "2026-11-28",
-   "hora": "23:10",
-   "src": "Club Baloncesto Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/1805624228234571/posts/1820611073402553",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El CB Coria juega en Badajoz el domingo 29 a las 12.00 la novena jornada de Tercera FEB",
-   "sub": "El N1 masculino del club coriano visitaba este sábado al Ciudad de Palos en Palos de la Frontera",
-   "caption": "Cartel del partido de Tercera FEB entre el CBA y el Club Baloncesto Coria.",
-   "foto": "cb-coria-tercera-feb-badajoz-cartel-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "encuadre": "contain",
-   "claves": [
-    "El equipo de Tercera FEB del Club Baloncesto Coria juega el domingo 29 de noviembre a las 12.00 ante el CBA en el pabellón Ángel Rodríguez de Badajoz.",
-    "Es la novena jornada de la liga, según el cartel del club.",
-    "El N1 masculino tenía partido el sábado 28 a las 19.00 en el pabellón Nuevo Frontón de Palos ante el Baloncesto Ciudad de Palos."
-   ],
-   "body": [
-    "El equipo de Tercera FEB del Club Baloncesto Coria, de Coria del Río, juega el domingo 29 de noviembre a las 12.00 en Badajoz, en la novena jornada de la liga. Su rival es el CBA y el partido se disputa en el pabellón Ángel Rodríguez, según el cartel que el club ha publicado en su perfil de Facebook.",
-    "El club presenta el desplazamiento en sus redes como «siguiente nivel y siguiente rival» y anima al equipo a buscar «una nueva victoria». En la octava jornada, el sábado 21, la entrada al partido en Coria fue gratuita a cambio de un alimento, dentro de la recogida solidaria que el club mantiene hasta el 14 de diciembre. El viernes 27, el club compartió además una galería de fotos de ese encuentro.",
-    "## El N1 masculino, en Palos de la Frontera",
-    "El fin de semana del baloncesto coriano tuvo otro desplazamiento. El equipo masculino de Liga Nacional N1 visitaba este sábado 28, a las 19.00, al Baloncesto Ciudad de Palos en el pabellón Nuevo Frontón de Palos de la Frontera (Huelva), según el cartel del club. A las 23.00 el club no había publicado el resultado.",
-    "Ese equipo viene de ganar 91-45 al Huelva La Luz a mediados de mes, cuando era segundo de su grupo.",
-    "## Fútbol el mismo domingo",
-    "El domingo 29, día de las elecciones generales, también juega fuera el primer equipo del Coria CF, que se mide al Montalbeño a las 16.30 en Santaella. El Estadio Guadalquivir acoge por la mañana y por la tarde los partidos de la cantera, con el juvenil de Liga Nacional ante el Algeciras CF a las 12.00.",
-    "<span class='howto'><b>Baloncesto, domingo 29 de noviembre.</b> Tercera FEB, jornada 9: CBA - Club Baloncesto Coria, a las 12.00, pabellón Ángel Rodríguez (Badajoz). Recogida de alimentos del CB Coria: hasta el 14 de diciembre.</span>"
-   ],
-   "seo": [
-    "cb-coria-tercera-feb-badajoz-jornada-9",
-    "CB Coria juega en Badajoz en la jornada 9 de Tercera FEB",
-    "El Club Baloncesto Coria visita al CBA el domingo 29 de noviembre a las 12.00 en Badajoz; el N1 masculino jugaba el sábado en Palos de la Frontera.",
-    [
-     "Club Baloncesto Coria",
-     "Tercera FEB",
-     "Badajoz",
-     "Liga Nacional N1",
-     "Ciudad de Palos",
-     "baloncesto"
-    ]
-   ]
-  },
-  {
-   "id": "vera-cruz-cruzando-vidas-visita-television",
-   "sec": "hermandades",
-   "kicker": "Vera-Cruz",
-   "iso": "2026-11-28",
-   "hora": "07:57",
-   "src": "Hermandad de la Vera-Cruz (Facebook)",
-   "fuente_url": "https://www.facebook.com/1570870608413497/posts/1583093000524591",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El grupo infantil Cruzando Vidas, de la Vera-Cruz de Coria del Río, conoce por dentro el trabajo de una televisión local",
-   "sub": "Dos periodistas de Coriavisión visitaron la ermita el viernes 20 de noviembre para enseñar a los niños cómo se hace una noticia",
-   "caption": "Los niños del grupo Cruzando Vidas posan con los dos periodistas ante el altar de la ermita de la Vera-Cruz.",
-   "foto": "vera-cruz-cruzando-vidas-visita-television-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Vera-Cruz",
-   "claves": [
-    "El grupo infantil Cruzando Vidas, de la Hermandad de la Vera-Cruz de Coria del Río, recibió el viernes 20 de noviembre a dos periodistas de Coriavisión en su ermita.",
-    "Los niños vieron de cerca cámaras y micrófonos y cómo se prepara la información, según la hermandad.",
-    "La hermandad presenta Cruzando Vidas como un espacio para que los niños aprendan y desarrollen su creatividad."
-   ],
-   "body": [
-    "La Hermandad de la Vera-Cruz de Coria del Río ha contado en su perfil de Facebook que su grupo infantil, Cruzando Vidas, recibió el viernes 20 de noviembre la visita de Alba y Adrián, periodistas de Coriavisión, en la ermita de la hermandad. Los niños pudieron ver de cerca cámaras y micrófonos y cómo se prepara la información.",
-    "Según la hermandad, los dos periodistas explicaron a los pequeños algunos detalles de su oficio y les hicieron participar, de modo que por unas horas pasaron de espectadores a protagonistas de la noticia.",
-    "La hermandad presenta Cruzando Vidas como un espacio para que los niños aprendan, desarrollen su creatividad y disfruten de actividades que amplíen sus conocimientos, y agradece a los dos periodistas su disposición."
-   ],
-   "seo": [
-    "vera-cruz-coria-cruzando-vidas-television",
-    "Cruzando Vidas, de la Vera-Cruz de Coria, conoce la tele",
-    "El grupo infantil Cruzando Vidas, de la Hermandad de la Vera-Cruz de Coria del Río, recibió en su ermita a dos periodistas que les enseñaron su oficio.",
-    [
-     "Hermandad de la Vera-Cruz",
-     "Cruzando Vidas",
-     "grupo infantil",
-     "Coriavisión",
-     "hermandades"
-    ]
-   ]
-  },
-  {
-   "id": "san-jose-bendicion-virgen-refugio",
-   "sec": "hermandades",
-   "kicker": "Virgen del Refugio",
-   "iso": "2026-11-28",
-   "hora": "08:05",
-   "src": "Hermandad Sacramental de San José (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02kbKzfMXGxSabUZEerZTcNzbzohzi2E1UjCJvgixokQGaD44GBV3GHuUm7NDTa93il&id=61551796482920",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "San José bendice en Coria del Río a la Virgen del Refugio, que saldrá en rosario el 5 de diciembre",
-   "sub": "La imagen sigue en el altar mayor hasta el viernes 4 de diciembre y el sábado 5, a las 19.30, recorrerá el barrio en un rosario vespertino cantado.",
-   "caption": "Cartel de la hermandad con la bendición de Nuestra Señora del Refugio y el rosario vespertino por las calles del barrio de San José.",
-   "foto": "san-jose-bendicion-virgen-refugio-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad Sacramental de San José",
-   "encuadre": "contain",
-   "claves": [
-    "La parroquia de San José de Coria del Río bendijo el sábado 28 de noviembre la nueva imagen de Nuestra Señora del Refugio, con el templo lleno, según la Hermandad Sacramental de San José.",
-    "La imagen lleva una medalla de la patrona, la Virgen de la Estrella, donada por un devoto, según la Hermandad de la Estrella.",
-    "La Virgen del Refugio estará en el altar mayor hasta el viernes 4 de diciembre, cuando será entronizada en sus andas.",
-    "El sábado 5 de diciembre, a las 19.30, saldrá por las calles del barrio en un rosario vespertino cantado."
-   ],
-   "body": [
-    "La parroquia de San José de Coria del Río bendijo el sábado 28 de noviembre la nueva imagen de Nuestra Señora del Refugio. Según ha publicado la Hermandad Sacramental de San José en su perfil de Facebook, la misa se celebró con el templo lleno y sirvió también para abrir el tiempo de Adviento en la comunidad parroquial.",
-    "Los cantos corrieron a cargo de la Asociación Musical Coro Santa María, de Coria, y la bendición estuvo amadrinada por la Hermandad de San Bernardo de Sevilla. Tras la ceremonia, la casa hermandad acogió un encuentro de convivencia. La parroquia y la hermandad no han informado sobre el autor de la imagen ni sobre cómo ha llegado al templo.",
-    "La nueva imagen lleva una medalla de la Virgen de la Estrella, patrona de Coria, donada por un devoto. Así lo ha contado la Hermandad Sacramental de Nuestra Señora de la Estrella en su perfil de Facebook el mismo sábado, en una publicación en la que trasladó su felicitación a la comunidad parroquial de San José.",
-    "La Virgen del Refugio permanecerá en el altar mayor de la parroquia hasta el viernes 4 de diciembre, cuando será entronizada en sus andas. Después de los actos de esa semana recibirá culto en la hornacina que ocupa ahora la imagen de la Inmaculada Concepción, según la hermandad.",
-    "## Rosario por las calles del barrio",
-    "La imagen saldrá a la calle el sábado 5 de diciembre. La hermandad anunció primero el rosario vespertino para el final de la misa de las 19.00 y, en su última publicación, lo sitúa a las 19.30, ya como rosario vespertino cantado por las calles del barrio de San José.",
-    "El recorrido previsto parte de la plaza de San José y sigue por Montes Paquiro, Padre Suárez Sosa, Manuel de Falla y Duero hasta la barriada de la Paz. Desde allí vuelve por Duero, la avenida Primero de Mayo, Padre Suárez Sosa, Pascual Márquez, Juan Belmonte y Montes Paquiro, para regresar a la plaza de San José.",
-    "La Hermandad de San José vive un mes de cambios: el 16 de noviembre nombró a Álvaro Pastor Alés capataz del paso de la Piedad y dos días después renovó a sus vestidores y a los capataces del palio y del Señor de la Paz.",
-    "Ese mismo sábado 5 de diciembre, a las 19.30, la Hermandad de la Estrella celebra en el altar mayor de la parroquia de Santa María de la Estrella una sabatina en honor de la patrona, con rosario y eucaristía presidida por el párroco, Antonio Santos Moreno, según ha anunciado en su perfil de Facebook.",
-    "<span class='howto'>Nuestra Señora del Refugio: en el altar mayor de la parroquia de San José hasta el viernes 4 de diciembre. Rosario vespertino cantado: sábado 5 de diciembre, a las 19.30, tras la misa de las 19.00, con salida y llegada en la plaza de San José.</span>"
-   ],
-   "seo": [
-    "bendicion-virgen-refugio-parroquia-san-jose-coria",
-    "Coria bendice a la Virgen del Refugio en San José",
-    "La parroquia de San José de Coria del Río bendijo el 28 de noviembre a la Virgen del Refugio, que saldrá en rosario por el barrio el 5 de diciembre.",
-    [
-     "Nuestra Señora del Refugio",
-     "Parroquia de San José",
-     "Hermandad Sacramental de San José",
-     "Hermandad de San Bernardo",
-     "rosario vespertino",
-     "hermandades de Coria"
-    ]
-   ],
-   "actualizada": "2026-11-30T08:05"
-  },
-  {
-   "id": "visita-olvera-turismo-coria",
-   "sec": "coria",
-   "kicker": "Turismo",
-   "iso": "2026-11-28",
-   "hora": "08:05",
-   "src": "Turismo Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1575976047910202/posts/1587912046716602",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Un grupo de 55 vecinos de Olvera visita Coria del Río y su salón de plenos",
-   "sub": "La Delegación de Turismo del Ayuntamiento les enseñó el casco histórico y la gastronomía local el jueves 26 de noviembre",
-   "caption": "El grupo de visitantes de Olvera, en el salón de plenos del Ayuntamiento de Coria del Río.",
-   "foto": "visita-olvera-turismo-coria-of.jpg",
-   "fotocredito": "Facebook de Turismo Coria del Río",
-   "claves": [
-    "Un grupo de 55 visitantes de Olvera (Cádiz) recorrió Coria del Río el jueves 26 de noviembre.",
-    "El programa incluyó el casco histórico, el salón de plenos del Ayuntamiento y la gastronomía local, según la Delegación de Turismo."
-   ],
-   "body": [
-    "Un grupo de 55 visitantes de Olvera (Cádiz) pasó el jueves 26 de noviembre por Coria del Río, donde recorrió el casco histórico y entró en el salón de plenos del Ayuntamiento. Así lo ha contado la Delegación de Turismo del Ayuntamiento en su perfil de Facebook, Turismo Coria del Río.",
-    "Según la delegación, durante la jornada se explicó a los visitantes la historia y el patrimonio del municipio, sus tradiciones y costumbres, y el grupo probó platos de la gastronomía local. La publicación no concreta qué entidad organizó el viaje ni qué establecimientos visitaron.",
-    "La delegación ha agradecido a los vecinos de Olvera su interés por conocer el municipio y les ha invitado a volver. El alcalde, Modesto González Márquez, compartió la publicación en su perfil de Facebook.",
-    "Quien visite Coria estas fiestas encuentra el alumbrado que se encendió el 26 de noviembre en la plaza del Ayuntamiento. <a href='#programacion-navidad-coria-2026'>El programa de Navidad</a> termina el 5 de enero de 2027 con la Cabalgata de los Reyes Magos. Hasta el 31 de diciembre abre además <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a> instalada en el Prado de la Soledad."
-   ],
-   "seo": [
-    "visita-olvera-coria-del-rio-turismo-salon-plenos",
-    "55 vecinos de Olvera visitan Coria del Río",
-    "Un grupo de 55 visitantes de Olvera (Cádiz) recorrió el casco histórico de Coria del Río y su salón de plenos con la Delegación de Turismo municipal.",
-    [
-     "Olvera",
-     "Delegación de Turismo",
-     "turismo en Coria",
-     "salón de plenos",
-     "casco histórico"
-    ]
-   ],
-   "actualizada": "2026-12-27T08:20"
   },
   {
    "id": "criminalidad-coria-del-rio-tercer-trimestre-2026-interior",
