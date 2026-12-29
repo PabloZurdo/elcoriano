@@ -48,13 +48,6 @@ window.EP = {
    "hasta": "2027-01-02"
   },
   {
-   "cuando": "29 dic, 19.30",
-   "que": "Reunión informativa del Grupo Joven de la Hermandad del Rocío",
-   "donde": "Las Parroquiales",
-   "noticia": "rocio-coria-carretas-bueyes-romeria-2027",
-   "hasta": "2026-12-29"
-  },
-  {
    "cuando": "Del 20 al 31 dic",
    "que": "Pista de patinaje sobre hielo (gratuita)",
    "donde": "Prado de la Soledad",
@@ -214,9 +207,237 @@ window.EP = {
    "donde": "Hermandad del Gran Poder",
    "noticia": "gran-poder-iguala-ensayos-costaleros-2027",
    "hasta": "2027-02-26"
+  },
+  {
+   "cuando": "4 ene, 17.00",
+   "que": "Musical familiar «La Nueva Generación K-Pop, Tributo» (desde 17,85 euros)",
+   "donde": "Centro Cultural de la Villa Pastora Soler",
+   "noticia": "k-pop-la-nueva-generacion-tributo-pastora-soler-4-enero-2027",
+   "hasta": "2027-01-04"
+  },
+  {
+   "cuando": "Del 1 ene al 31 dic 2027",
+   "que": "Solicitudes de las ayudas del IAM a víctimas de violencia de género",
+   "donde": "Oficina virtual de la Junta; información en el Centro de Igualdad (954 77 90 00)",
+   "noticia": "ayudas-iam-victimas-violencia-genero-2027-coria",
+   "hasta": "2027-12-31"
   }
  ],
  "noticias": [
+  {
+   "id": "paseo-maritimo-segunda-fase-obras-balaustrada-diciembre-2026",
+   "sec": "rio",
+   "kicker": "Paseo Marítimo",
+   "iso": "2026-12-29",
+   "hora": "23:27",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1545714677418684/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La reforma del Paseo Marítimo de Coria del Río entra en su segunda fase y ya prueba la nueva balaustrada",
+   "sub": "El alcalde cree que los trabajos podrían terminar antes de lo previsto; la obra tiene un presupuesto de 1.018.994,40 euros",
+   "caption": "Varios operarios colocan el nuevo pavimento del Paseo Marítimo de Coria del Río, junto al Guadalquivir.",
+   "foto": "paseo-maritimo-segunda-fase-29-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La segunda fase de la remodelación del Paseo Marítimo de Coria del Río está en marcha desde hace unos días, según el Ayuntamiento.",
+    "La tercera fase cambiará la balaustrada actual por una nueva, de la que ya hay un tramo de prueba.",
+    "El cartel de la obra fija una inversión de 1.018.994,40 euros."
+   ],
+   "body": [
+    "El Ayuntamiento de Coria del Río ha empezado la segunda fase de la remodelación del Paseo Marítimo y ya ha instalado una prueba de la nueva balaustrada. Lo ha contado el alcalde, Modesto González Márquez, en un vídeo publicado este martes 29 de diciembre de 2026 en el perfil de Facebook del Consistorio.",
+    "Según el alcalde, la segunda fase está en marcha «desde hace unos días» y avanza a buen ritmo. González Márquez cree que eso permitirá «probablemente» acabar antes de lo previsto, aunque no da una fecha. El vídeo muestra a los operarios mientras colocan el pavimento junto al río.",
+    "La tercera fase consistirá en sustituir la balaustrada por una nueva. El Ayuntamiento dice que comenzará «muy pronto» y que mejorará la imagen y la seguridad del paseo. Según el alcalde, la nueva irá en la zona de las tablestacas, el muro de contención de la orilla.",
+    "## Una inversión de un millón de euros",
+    "El cartel de la obra que aparece en el vídeo cifra la inversión en 1.018.994,40 euros. El proyecto se llama «Obra de pavimentación y mejoras en el Paseo Marítimo-Fluvial de Coria del Río».",
+    "El Ayuntamiento anunció el comienzo de los trabajos el 9 de octubre, con un plazo de ejecución de seis meses. Entonces explicó que la reforma abarca más de 7.000 metros cuadrados y la presentó como la mayor intervención en el paseo desde que se creó, hace más de 30 años.",
+    "## Tres tramos, de la calle Batán al Riopudio",
+    "Aquel anuncio dividía el paseo en tres tramos. El primero va del restaurante Esturión a la calle Batán y la avenida de Andalucía, con pavimento nuevo, mejor drenaje del agua de lluvia, una barandilla de acero inoxidable de diseño más abierto y zonas de descanso.",
+    "El segundo llega hasta el embarcadero e incluye pavimento, bancos y la reparación del pretil de hormigón. El tercero sigue hasta la desembocadura del arroyo Riopudio, con el mismo modelo y arquetas para el alumbrado de la Feria. El Ayuntamiento no ha precisado si las fases de las que habla ahora coinciden con esos tramos.",
+    "El paseo ocupa dominio público marítimo-terrestre, por lo que la obra necesitaba autorización del Ministerio, según la misma nota municipal.",
+    "No es la única obra anunciada este mes. A mediados de diciembre, el Ayuntamiento informó de <a href='#escultura-barco-carpinteria-ribera-rotonda-lidl-chiqui-diaz'>una escultura en homenaje a la carpintería de ribera</a> para la rotonda del Lidl.",
+    "<span class='howto'><b>La obra, en datos.</b> Inversión: 1.018.994,40 euros. Superficie: más de 7.000 metros cuadrados. Comienzo anunciado: 9 de octubre de 2026. Plazo de ejecución: seis meses. En marcha: segunda fase. Siguiente: tercera fase, con la nueva balaustrada.</span>"
+   ],
+   "seo": [
+    "paseo-maritimo-coria-del-rio-segunda-fase-balaustrada",
+    "Paseo Marítimo de Coria del Río: segunda fase en marcha",
+    "Coria del Río avanza en la segunda fase de la reforma del Paseo Marítimo y prueba la nueva balaustrada. La obra tiene una inversión de 1.018.994 euros.",
+    [
+     "Paseo Marítimo",
+     "obras",
+     "balaustrada",
+     "Modesto González Márquez",
+     "Guadalquivir"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-iam-victimas-violencia-genero-2027-coria",
+   "sec": "economia",
+   "kicker": "Violencia de género",
+   "iso": "2026-12-29",
+   "hora": "23:27",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/245/2",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Las ayudas de la Junta a víctimas de violencia de género se pueden pedir desde el 1 de enero de 2027",
+   "sub": "La convocatoria sube a 2,25 millones de euros y estará abierta todo el año; en Coria informa el Centro de Igualdad Municipal",
+   "caption": "Presupuesto de las ayudas económicas del Instituto Andaluz de la Mujer en 2026 y 2027, por líneas.",
+   "foto": "ayudas-iam-violencia-genero-2027-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "El plazo para pedir las ayudas del Instituto Andaluz de la Mujer va del 1 de enero al 31 de diciembre de 2027.",
+    "El presupuesto es de 2.250.000 euros, medio millón más que en 2026.",
+    "La línea 2, con dos millones, es para mujeres con pocos recursos y especial dificultad para encontrar empleo."
+   ],
+   "body": [
+    "Las mujeres víctimas de violencia de género de Coria del Río y del resto de Andalucía pueden pedir desde el 1 de enero de 2027 las ayudas económicas del Instituto Andaluz de la Mujer (IAM). El plazo acaba el 31 de diciembre, según la convocatoria publicada en el BOJA el 22 de diciembre de 2026.",
+    "El presupuesto es de 2.250.000 euros, 500.000 más que en 2026. La Junta dice que hasta finales de octubre de este año había concedido 214 ayudas, por un importe superior a 1,6 millones.",
+    "## Dos líneas de ayuda",
+    "La línea 1 tiene 250.000 euros. Es para mujeres acogidas en el Servicio Integral de Atención y Acogida del IAM, o que salieron de él en los seis meses anteriores a la solicitud, con ingresos por debajo del salario mínimo interprofesional (SMI). Necesitan además un informe positivo del equipo técnico.",
+    "La línea 2 tiene dos millones. Es para mujeres domiciliadas en Andalucía con rentas que no superen el 75 % del SMI y especiales dificultades para conseguir un empleo, entre otros requisitos. La violencia se acredita con una sentencia, una orden de protección, una medida cautelar o un informe de la Fiscalía.",
+    "En la línea 2, la cuantía general equivale a seis meses de subsidio por desempleo. Puede llegar a 12, 18 o 24 meses según el número de personas a cargo y el grado de discapacidad de la mujer o de sus familiares.",
+    "## Cuándo y cómo se pide",
+    "En la línea 1 se puede solicitar durante la estancia en el servicio de acogida y en los seis meses siguientes a la salida. En la línea 2, mientras estén en vigor la orden de protección o las medidas, o en el mes siguiente al informe de la Fiscalía.",
+    "La Junta tiene tres meses como máximo para resolver y paga la ayuda de una vez. La convocatoria se ha aprobado por anticipado y depende del crédito que incluya el presupuesto de 2027.",
+    "En Coria, el Centro de Igualdad Municipal ofrece asesoría jurídica y gestiona ayudas y recursos para víctimas, según la web del Ayuntamiento. Está en el Corral del Pitero, local 3-B.",
+    "<span class='howto'><b>Cómo pedir la ayuda.</b> Plazo: del 1 de enero al 31 de diciembre de 2027. Solicitud: anexo I de la convocatoria (códigos 22379 y 22380), por internet en <a href='https://ws097.juntadeandalucia.es/oficina/'>la oficina virtual</a> o en los registros oficiales. Impresos: web del IAM y Centro Provincial de la Mujer. En Coria: Centro de Igualdad, 954 77 90 00. En caso de violencia, el 016 atiende las 24 horas, y ante un peligro inmediato, el 112.</span>"
+   ],
+   "seo": [
+    "ayudas-iam-victimas-violencia-genero-2027-coria-del-rio",
+    "Ayudas a víctimas de violencia de género 2027 en Coria",
+    "Las víctimas de violencia de género de Coria del Río pueden pedir las ayudas del IAM del 1 de enero al 31 de diciembre de 2027. Requisitos y cuantías.",
+    [
+     "Instituto Andaluz de la Mujer",
+     "violencia de género",
+     "ayudas",
+     "Junta de Andalucía",
+     "Centro de Igualdad"
+    ]
+   ]
+  },
+  {
+   "id": "marta-cardo-coria-cf-alevin-premio-gala-rfaf-sevilla-2026",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-29",
+   "hora": "23:27",
+   "src": "Coria CF (Instagram)",
+   "fuente_url": "https://www.instagram.com/coriaclubdefutbol/p/Dhh-QEeBDT6/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Marta Cardo, del alevín del Coria CF, premiada con la selección sevillana sub-12 campeona de Andalucía",
+   "sub": "La federación reconoció al equipo en su gala anual, celebrada el lunes en Los Palacios y Villafranca",
+   "caption": "Marta Cardo, jugadora del Coria CF, con el reconocimiento a las campeonas de Andalucía sub-12.",
+   "foto": "marta-cardo-coria-cf-gala-rfaf-28-diciembre-2026-of.jpg",
+   "fotocredito": "Instagram del Coria CF",
+   "claves": [
+    "Marta Cardo, jugadora alevín del Coria CF, recibió el lunes 28 de diciembre un reconocimiento junto a sus compañeras de la selección sevillana sub-12.",
+    "El equipo ganó el Campeonato de Andalucía de la temporada 2025/26 en Almuñécar (Granada), con un 0-4 a Granada en la final."
+   ],
+   "body": [
+    "Marta Cardo, jugadora alevín del Coria CF, recibió el lunes 28 de diciembre de 2026 un reconocimiento de la federación junto a sus compañeras de la selección sevillana sub-12, campeona de Andalucía de la temporada 2025/26. Lo ha publicado el club de Coria del Río este martes en su perfil de Instagram.",
+    "La entrega fue en la gala anual del Juego Limpio y la Deportividad, que organiza la Delegación de Sevilla de la Real Federación Andaluza de Fútbol (RFAF). Se celebró en el Teatro Municipal Pedro Pérez Fernández de Los Palacios y Villafranca y premió también a otras selecciones provinciales, a clubes y a deportistas.",
+    "## Un 0-4 a Granada en la final",
+    "El título se decidió en el campo municipal Río Verde de Almuñécar (Granada), en el fin de semana del 31 de enero y el 1 de febrero de 2026. Sevilla ganó a Granada por 0-4 en la final femenina. Córdoba fue tercera y Málaga, cuarta.",
+    "El Coria CF felicita a la jugadora y dice que el fútbol femenino está en alza en el club, algo que atribuye al trabajo de los técnicos del Coria CF y de su filial, el Fútbol Base Coria.",
+    "## Convocada también en diciembre",
+    "Cardo volvió a aparecer este mes entre <a href='#coria-cf-alevin-femenina-convocadas-seleccion-sevillana'>las cuatro alevines del club y su filial convocadas con la selección sevillana</a>, junto a Valeria Suárez, Manuela Barrera y Ana Tejera. La lista la completaba la prebenjamín Marta Méndez.",
+    "El alevín femenino del Coria CF compite en Segunda Andaluza y quedó <a href='#coria-cf-alevin-femenino-subcampeon-torneo-pilas'>subcampeón del torneo de Pilas</a>, donde perdió la final en los penaltis ante el Córdoba CF."
+   ],
+   "seo": [
+    "marta-cardo-coria-cf-seleccion-sevillana-sub-12-gala-rfaf",
+    "Marta Cardo, del Coria CF, premiada con Sevilla sub-12",
+    "Marta Cardo, alevín del Coria CF, recibe un reconocimiento en la gala de la RFAF en Sevilla por el título andaluz sub-12 con la selección sevillana.",
+    [
+     "Marta Cardo",
+     "Coria CF",
+     "fútbol femenino",
+     "RFAF",
+     "selección sevillana"
+    ]
+   ]
+  },
+  {
+   "id": "vera-cruz-misa-navidad-heraldo-real-cabalgatas-2027",
+   "sec": "hermandades",
+   "kicker": "Vera-Cruz",
+   "iso": "2026-12-29",
+   "hora": "23:27",
+   "src": "Hermandad de la Vera-Cruz (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1619633960203828&set=pcb.1619634033537154",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Vera-Cruz de Coria presenta en su misa de Navidad a quienes encarnarán al Heraldo Real",
+   "sub": "Dos personas asumirán el papel en los cortejos del 3 y el 5 de enero, según la hermandad",
+   "caption": "Tres de los asistentes a la misa de Navidad de la Vera-Cruz, ante el altar de la Ermita de San Juan Bautista.",
+   "foto": "vera-cruz-misa-navidad-heraldo-real-28-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Vera-Cruz",
+   "claves": [
+    "La Hermandad de la Vera-Cruz celebró su misa de Navidad el lunes 28 de diciembre en la Ermita de San Juan Bautista.",
+    "Al terminar presentó a las dos personas que harán de Heraldo Real el 3 y el 5 de enero."
+   ],
+   "body": [
+    "La Hermandad de la Vera-Cruz de Coria del Río celebró el lunes 28 de diciembre de 2026 su misa de Navidad y presentó a las dos personas que encarnarán al Heraldo Real en las cabalgatas del 3 y el 5 de enero. El acto fue en su sede, la Ermita de San Juan Bautista.",
+    "Lo ha publicado la hermandad este martes en su perfil de Facebook, sin dar los nombres de los elegidos. La presentación se hizo después de la eucaristía. Al final, los asistentes pudieron acercarse a besar la imagen del Niño Jesús.",
+    "El Heraldo Real sale del Ayuntamiento el domingo 3 de enero a las 17.30, según <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>. La Cabalgata de los Reyes Magos es el martes 5: los Reyes cruzan el río en la barca a las 17.00 y el cortejo sale a las 18.00 del Ayuntamiento.",
+    "La hermandad abrió además el día 12 en el Cerro de San Juan <a href='#vera-cruz-ix-belen-viviente-cerro-2026-inauguracion'>su IX Belén Viviente</a>, con escenas en la calle San Juan.",
+    "<span class='howto'><b>Las dos citas.</b> Heraldo Real: domingo 3 de enero de 2027, 17.30, salida del Ayuntamiento. Cabalgata de los Reyes Magos: martes 5 de enero, 17.00 en el cruce de la barca y 18.00 en la salida del Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "vera-cruz-coria-del-rio-misa-navidad-heraldo-real-2027",
+    "La Vera-Cruz de Coria presenta al Heraldo Real 2027",
+    "La Hermandad de la Vera-Cruz de Coria del Río presenta en su misa de Navidad a las dos personas que harán de Heraldo Real los días 3 y 5 de enero.",
+    [
+     "Vera-Cruz",
+     "Heraldo Real",
+     "Cabalgata de Reyes",
+     "Ermita de San Juan Bautista"
+    ]
+   ]
+  },
+  {
+   "id": "k-pop-la-nueva-generacion-tributo-pastora-soler-4-enero-2027",
+   "sec": "cultura",
+   "kicker": "Teatro familiar",
+   "iso": "2026-12-29",
+   "hora": "23:27",
+   "src": "OnBeat Producciones",
+   "fuente_url": "https://www.espectaculosonbeat.com/espectaculos/la-nueva-generacion",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Un musical de tributo al K-Pop llega el 4 de enero al Pastora Soler de Coria del Río",
+   "sub": "«La Nueva Generación K-Pop» es a las 17.00 y las entradas se venden por internet desde 17,85 euros",
+   "caption": "Tres de las artistas del espectáculo «La Nueva Generación K-Pop, Tributo», en una imagen de la productora.",
+   "foto": "k-pop-la-nueva-generacion-onbeat-2027-of.jpg",
+   "fotocredito": "OnBeat Producciones",
+   "claves": [
+    "El espectáculo familiar «La Nueva Generación K-Pop, Tributo» se representa el lunes 4 de enero de 2027 a las 17.00 en Coria del Río.",
+    "Las entradas cuestan desde 17,85 euros en la web de El Corte Inglés."
+   ],
+   "body": [
+    "El Centro Cultural de la Villa Pastora Soler, en Coria del Río, acoge el lunes 4 de enero de 2027 a las 17.00 el espectáculo «La Nueva Generación K-Pop, Tributo». Es un montaje musical para público familiar de la compañía madrileña OnBeat Producciones, basado en el pop coreano.",
+    "La historia sigue a un grupo de jóvenes artistas que quieren convertirse en la nueva generación del K-Pop. La amistad y la valentía son los temas de la función, que combina canciones y coreografías, según la productora.",
+    "Las entradas se venden en la web de El Corte Inglés, desde 17,85 euros. El teatro está en la calle de la Cal, 1.",
+    "## La víspera de la Cabalgata",
+    "La función cae entre dos de las citas de <a href='#programacion-navidad-coria-2026'>la programación de Navidad</a>. El Heraldo Real sale del Ayuntamiento el domingo 3 a las 17.30 y la Cabalgata de los Reyes Magos, el martes 5 a las 18.00.",
+    "<span class='howto'><b>«La Nueva Generación K-Pop, Tributo».</b> Cuándo: lunes 4 de enero de 2027, 17.00. Dónde: Centro Cultural de la Villa Pastora Soler, calle de la Cal, 1. Entradas: desde 17,85 euros en <a href='https://www.elcorteingles.es/entradas/teatro/entradas-tributo-la-nueva-generacion-k-pop-coria-del-rio-sevilla/'>la web de El Corte Inglés</a>.</span>"
+   ],
+   "seo": [
+    "k-pop-nueva-generacion-tributo-coria-del-rio-4-enero-2027",
+    "K-Pop en Coria del Río: tributo el 4 de enero de 2027",
+    "Coria del Río acoge el 4 de enero de 2027 el musical familiar «La Nueva Generación K-Pop, Tributo». Es a las 17.00, con entradas desde 17,85 euros.",
+    [
+     "K-Pop",
+     "Pastora Soler",
+     "teatro familiar",
+     "Navidad",
+     "OnBeat Producciones"
+    ]
+   ]
+  },
   {
    "id": "activa-t-joven-2027-coria-once-contratos-jovenes",
    "sec": "economia",
