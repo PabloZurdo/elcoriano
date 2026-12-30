@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -224,6 +224,150 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "centro-proteccion-animal-aljarafe-diputacion-896627-euros-coria",
+   "sec": "coria",
+   "kicker": "Protección animal",
+   "iso": "2026-12-30",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/consulta-de-bops/buscador/BOP-30-12-2026/",
+   "title": "La mancomunidad del Aljarafe, con Coria del Río, recibe 896.627 euros para un centro de protección animal",
+   "sub": "Ocupará un edificio que ya existe en Bormujos y las obras deben terminar antes de que acabe 2028; la ayuda no cubre el personal ni el mantenimiento",
+   "caption": "El diputado Gonzalo Domínguez, el presidente de la Diputación, Javier Fernández, y la presidenta de la Mancomunidad, Isabel Herrera, en la presentación del centro, en una imagen difundida en agosto de 2026.",
+   "foto": "centro-proteccion-animal-aljarafe-presentacion-2026-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "La Diputación de Sevilla ha concedido 896.627,27 euros a la Mancomunidad de Desarrollo y Fomento del Aljarafe para un centro comarcal de protección animal.",
+    "Coria del Río es uno de los 31 municipios de esa mancomunidad.",
+    "El centro estará en el Camino Peralta, 45, de Bormujos, y debe estar terminado el 31 de diciembre de 2028.",
+    "La subvención paga proyectos, obras y equipamiento, pero no los gastos de funcionamiento."
+   ],
+   "body": [
+    "La Diputación de Sevilla ha concedido 896.627,27 euros para poner en marcha un centro comarcal de protección y bienestar animal en Bormujos. El dinero es para la Mancomunidad de Desarrollo y Fomento del Aljarafe, de la que forma parte Coria del Río. El Boletín Oficial de la Provincia (BOP) publica la resolución este miércoles 30 de diciembre de 2026.",
+    "La resolución es la 10162/2026, del 23 de diciembre, y la firma el diputado de Servicios Públicos Supramunicipales. Es una subvención directa, sin concurso, que se paga entera y por adelantado. La Mancomunidad la había solicitado el 8 de julio.",
+    "## Un edificio que ya existe en Bormujos",
+    "El centro ocupará el número 45 del Camino Peralta, en una parcela de 7.328 metros cuadrados donde ya hay un edificio de 1.508. La finca es del Ayuntamiento de Bormujos, que la ha cedido a la Mancomunidad por 30 años en un convenio firmado el 20 de noviembre. Según la resolución, ya tiene autorización como núcleo zoológico y licencia municipal.",
+    "La ayuda cubre los proyectos técnicos, las obras de construcción o reforma, el mobiliario y los equipos. Quedan fuera el personal, los suministros y el mantenimiento, que corresponden a la Mancomunidad. Las obras deben acabar, como tarde, el 31 de diciembre de 2028, y después hay tres meses para justificar el gasto.",
+    "## Qué supone para Coria",
+    "La Ley 7/2023, de bienestar animal, obliga a los ayuntamientos a recoger y atender a los animales abandonados o perdidos. La memoria del proyecto explica que el centro responde a las solicitudes de los municipios para prestar ese servicio de forma conjunta.",
+    "Coria figura entre los 31 municipios de la Mancomunidad, según la web de la entidad. La resolución no detalla cuáles usarán el centro ni cuánto pagará cada uno. La Diputación hablaba en agosto de una quincena de ayuntamientos, y la Mancomunidad, de los 31.",
+    "## El anuncio de agosto",
+    "La Diputación anunció la ayuda el 13 de agosto, dentro del plan Sevilla de Cien. Entonces cifró el coste total del proyecto en cerca de 1,2 millones de euros. La memoria que recoge ahora el BOP lo sitúa en los mismos 896.627,27 euros de la subvención. Participaron en la presentación el presidente de la institución, Javier Fernández; el diputado Gonzalo Domínguez, y la presidenta de la Mancomunidad y alcaldesa de Gelves, Isabel Herrera.",
+    "La Diputación mantiene con Coria otros servicios comunes, como <a href='#plan-mosquitos-virus-nilo-2027-2028-diputacion-coria'>el plan contra los mosquitos del virus del Nilo</a>, en el que el municipio seguirá hasta 2028.",
+    "<span class='howto'><b>Centro comarcal de protección y bienestar animal del Aljarafe.</b> Lugar: Camino Peralta, 45, Bormujos. Promueve: Mancomunidad de Desarrollo y Fomento del Aljarafe. Subvención de la Diputación: 896.627,27 euros. Plazo de ejecución: hasta el 31 de diciembre de 2028. Publicación: BOP de Sevilla n.º 250, de 30 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "centro-proteccion-animal-aljarafe-bormujos-coria-del-rio",
+    "Centro de protección animal del Aljarafe: 896.627 euros",
+    "La Diputación de Sevilla da 896.627 euros para el centro de protección animal del Aljarafe, en Bormujos. Coria del Río forma parte de la mancomunidad.",
+    [
+     "protección animal",
+     "Mancomunidad del Aljarafe",
+     "Diputación de Sevilla",
+     "Bormujos",
+     "Ley de bienestar animal",
+     "animales abandonados"
+    ]
+   ]
+  },
+  {
+   "id": "nochevieja-ano-nuevo-2027-coria-farmacias-autobuses-pista-hielo",
+   "sec": "coria",
+   "kicker": "Nochevieja y Año Nuevo",
+   "iso": "2026-12-30",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "El Coriano",
+   "title": "Farmacias, autobuses y pista de hielo: qué funciona en Coria del Río en Nochevieja y Año Nuevo",
+   "sub": "La farmacia de la avenida de Andalucía, 85 abre la noche del 31 y la de Cantalobos, 8, la del 1; el último autobús de Sevilla sale a las 21.50",
+   "caption": "Servicios abiertos en Coria del Río el 31 de diciembre de 2026 y el 1 de enero de 2027.",
+   "foto": "nochevieja-ano-nuevo-2027-servicios-coria-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "La farmacia de la avenida de Andalucía, 85 está de guardia la noche del 31 de diciembre de 2026, y la de Cantalobos, 8, la del 1 de enero de 2027.",
+    "El último autobús de Sevilla a Coria del Río sale a las 21.50 en Nochevieja.",
+    "La pista de hielo del Prado de la Soledad cierra la temporada el día 31 a las 16.00."
+   ],
+   "body": [
+    "Coria del Río tendrá farmacia de guardia las noches de Nochevieja y Año Nuevo, y los autobuses a Sevilla circularán con servicio reducido. El jueves 31 de diciembre de 2026, el último sale de la capital a las 21.50. El viernes 1 de enero de 2027 solo funcionan las líneas M-140 y M-143.",
+    "## Farmacias de guardia",
+    "El día 31 están de guardia, en horario diurno, las farmacias de la avenida de Andalucía, 85 y de Carretero, 178. Por la noche queda la de la avenida de Andalucía.",
+    "El 1 de enero abren tres durante el día: avenida de Andalucía, 85; Carretero, 178, y Cantalobos, 8. La de la noche es la de Cantalobos. La guardia diurna va de 9.30 a 22.00, y la nocturna, de 22.00 a 9.30.",
+    "## Autobuses con Sevilla",
+    "Las líneas metropolitanas tienen el 31 horario de laborable, pero <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>terminan antes, según el Consorcio de Transporte</a>. La M-140 hace sus dos últimos viajes desde Sevilla a las 21.20 y a las 21.50. Hacia la capital, los últimos salen de La Puebla del Río a las 20.35 y a las 21.05, y tardan unos 12 minutos en llegar a Coria.",
+    "El 1 de enero, la M-140 y la M-143 mantienen su horario de festivo. La M-140 pasa por Coria hacia Sevilla 14 veces, entre las 7.27 y las 22.27. Desde Sevilla sale entre las 8.00 y las 23.00. La M-141 y las dos M-142 no circulan.",
+    "## Último día de la pista de hielo",
+    "<a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de patinaje del Prado de la Soledad</a>, gratuita, abre este miércoles 30 de 16.00 a 21.00. El jueves 31 es su último día, de 10.00 a 16.00.",
+    "Los niños tienen esta tarde <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>sus campanadas infantiles</a>, a las 19.00 en la puerta del Ayuntamiento. El cartel pide que cada uno lleve sus uvas o lo que prefiera.",
+    "La Agencia Estatal de Meteorología (Aemet) prevé los dos días cielo poco nuboso y ninguna probabilidad de lluvia en Coria. Las temperaturas irán de 6 a 18 grados el 31 y de 4 a 17 el día 1.",
+    "## Lo que viene desde el sábado 2",
+    "Los actos vuelven el sábado 2 de enero, con <a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>la procesión del Niño Jesús de la Soledad</a> a las 17.00 y la primera jornada del <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>torneo de cubo de Rubik</a>, que sigue el domingo. El 3 de enero, a las 17.30, sale el Heraldo Real desde el Ayuntamiento.",
+    "<span class='howto'><b>Teléfonos.</b> Farmacias: avenida de Andalucía, 85, 954 770 068; Carretero, 178, 954 771 143; Cantalobos, 8, 954 778 722. Consorcio de Transporte Metropolitano: 955 038 665. Emergencias: 112.</span>"
+   ],
+   "seo": [
+    "nochevieja-ano-nuevo-coria-del-rio-farmacias-autobuses",
+    "Coria del Río en Nochevieja: farmacias y autobuses",
+    "Farmacias de guardia, últimos autobuses con Sevilla, pista de hielo y tiempo previsto en Coria del Río para el 31 de diciembre y el 1 de enero de 2027.",
+    [
+     "Nochevieja",
+     "Año Nuevo",
+     "farmacias de guardia",
+     "M-140",
+     "autobuses metropolitanos",
+     "pista de hielo"
+    ]
+   ]
+  },
+  {
+   "id": "bomberos-diputacion-equipos-rescate-acuatico-altura-2026-coria",
+   "sec": "coria",
+   "kicker": "Bomberos",
+   "iso": "2026-12-30",
+   "hora": "08:20",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Diputación de Sevilla",
+   "fuente_url": "https://www.dipusevilla.es/comunicacion/noticias/La-Diputacion-invierte-casi-17-millones-en-nuevos-equipos-para-el-rescate-acuatico-y-en-altura-del-Sistema-Provincial-de-Bomberos/",
+   "title": "Los bomberos que atienden a Coria del Río reciben equipos para rescates en el agua y en altura",
+   "sub": "La Diputación ha invertido cerca de 1,7 millones en dos furgones, cinco embarcaciones, 18 balsas y trajes para los 18 parques",
+   "caption": "Entrega de los nuevos vehículos y equipos de rescate a los bomberos de la provincia de Sevilla, en una imagen difundida el 29 de diciembre de 2026.",
+   "foto": "bomberos-diputacion-equipos-rescate-29-diciembre-2026-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "La Diputación de Sevilla ha entregado al Consorcio Provincial de Bomberos equipos de rescate acuático y en altura por cerca de 1,7 millones de euros.",
+    "El material incluye dos furgones, cinco embarcaciones a motor y 18 balsas.",
+    "El Consorcio atiende las emergencias de Coria del Río, y el parque más cercano es el de Mairena del Aljarafe."
+   ],
+   "body": [
+    "La Diputación de Sevilla ha entregado a los bomberos de la provincia equipos nuevos para rescates en el agua y en altura, con una inversión cercana a 1,7 millones de euros. Lo comunicó el martes 29 de diciembre de 2026. Los recibe el Consorcio Provincial de Bomberos, el servicio que atiende a Coria del Río.",
+    "La mayor parte del dinero, 1.393.834,49 euros, es para material. Otros 294.030 euros pagan dos vehículos: un furgón de salvamento acuático y otro de rescate técnico, el que se hace con cuerdas.",
+    "## Material para ríos e inundaciones",
+    "El equipo acuático está pensado para actuar en ríos e inundaciones. Lo forman 350 trajes de vadeo, 140 secos y 140 de neopreno, además de 18 balsas, 18 camillas, 18 pértigas y 84 cuerdas. Hay también cinco embarcaciones con motor y remolque.",
+    "La Diputación explica que el material se reparte entre los 18 parques y el centro de coordinación. Está prevista además una formación en rescate acuático para más de 200 efectivos, en cinco meses. A la entrega asistieron el presidente de la institución, Javier Fernández; el diputado Gonzalo Domínguez, vicepresidente del Consorcio, y el gerente, Rafael Pérez.",
+    "## El parque más cercano, en Mairena",
+    "Coria del Río no tiene parque de bomberos propio. El más cercano es el de Mairena del Aljarafe, según explicó el Ayuntamiento en diciembre de 2024. De allí salieron los efectivos que <a href='#incendio-balcon-vivienda-coria-del-rio-navidad-2026'>intervinieron el 23 de diciembre en el incendio de un contenedor</a> en la avenida de Palomares.",
+    "En aquella nota, del 19 de diciembre de 2024, el Ayuntamiento informaba de una moción del Pleno para que la Diputación construyera en Coria el parque previsto en el Aljarafe, junto a la SE-40. Recordaba que en 2013 se instalaron módulos prefabricados para un parque en el polideportivo Alcalde Fernando Suárez Villar, y que el servicio no se había puesto en marcha.",
+    "La nota de la Diputación sobre los nuevos equipos no menciona Coria. Cita los parques nuevos o en proyecto de Morón de la Frontera, Carmona y Estepa, y la remodelación del de Sanlúcar la Mayor.",
+    "<span class='howto'><b>En caso de emergencia.</b> El teléfono es el 112, gratuito y disponible las 24 horas. El 112 avisa a los bomberos.</span>"
+   ],
+   "seo": [
+    "bomberos-sevilla-rescate-acuatico-coria-del-rio",
+    "Bomberos: equipos de rescate acuático para la provincia",
+    "Los bomberos de la provincia de Sevilla, que atienden a Coria del Río, reciben dos furgones, cinco embarcaciones y trajes para rescates en ríos y altura.",
+    [
+     "Bomberos de Sevilla",
+     "Diputación de Sevilla",
+     "rescate acuático",
+     "emergencias",
+     "Mairena del Aljarafe"
+    ]
+   ]
+  },
   {
    "id": "paseo-maritimo-segunda-fase-obras-balaustrada-diciembre-2026",
    "sec": "rio",
@@ -4065,7 +4209,7 @@ window.EP = {
     "El efecto no será inmediato. El propio Ayuntamiento habla de «una pequeña actuación que tendrá un gran valor con el paso del tiempo», porque la sombra dependerá del porte que alcancen los ejemplares. El naranjo conserva la hoja todo el año. El fresno la pierde en otoño, de modo que da sombra en los meses de calor y deja pasar el sol en invierno.",
     "El Consistorio presenta la plantación como una forma de hacer los centros educativos «más sostenibles, agradables y respetuosos con el entorno natural». No ha anunciado si hará lo mismo en otros colegios o institutos del municipio.",
     "## Otras plantaciones con escolares",
-    "No es la primera plantación con estudiantes de este curso. El 27 de noviembre, <a href='#alumnos-alianza-plantan-fresnos-patrullas-verdes'>los alumnos de sexto del colegio La Alianza plantaron fresnos</a> y apadrinaron otros árboles ya instalados, en una jornada vinculada a las Patrullas Verdes, los grupos de vecinos voluntarios que cuidan el entorno.",
+    "No es la primera plantación con estudiantes de este curso. El 27 de noviembre, los alumnos de sexto del colegio La Alianza plantaron fresnos y apadrinaron otros árboles ya instalados, en una jornada vinculada a las Patrullas Verdes, los grupos de vecinos voluntarios que cuidan el entorno.",
     "El Ayuntamiento también ha plantado este mes flores de Pascua en varios puntos del municipio con motivo de la Navidad, y ha avisado de que <a href='#flores-pascua-navidad-vandalismo-coria-2026'>algunas han sufrido actos vandálicos</a>.",
     "<span class='howto'><b>La plantación.</b> Qué: dos naranjos y un fresno. Dónde: patio del IES San José, Coria del Río. Cuándo: miércoles 16 de diciembre de 2026. Quién: Ayuntamiento de Coria del Río, con alumnos del centro.</span>"
    ],
@@ -6805,7 +6949,7 @@ window.EP = {
     "El Coria CF ganó 3-0 al Almodóvar del Río el sábado 5 de diciembre en el Estadio Guadalquivir de Coria del Río, en un partido de la División de Honor Sénior que los dos clubes habían adelantado del domingo al sábado. Los goles fueron de Rafa Toro, Sarmiento Jr. y Julio, según ha publicado el Coria CF en su perfil de Facebook.",
     "El club resumió el partido como un «triunfo de trabajo y sacrificio» del equipo ribereño y celebró que «los puntos se quedan en casa». La crónica publicada por el Coria CF no detalla los minutos de los goles ni la alineación.",
     "## Tres puntos tras la derrota en Santaella",
-    "La victoria llega una semana después de que el equipo <a href='#coria-cf-pierde-montalbeno-santaella'>perdiera 2-1 ante el CD Montalbeño</a> en Santaella (Córdoba), un resultado que lo dejó con 19 puntos. Con el triunfo ante el Almodóvar del Río, el Coria CF suma 22 puntos.",
+    "La victoria llega una semana después de que el equipo perdiera 2-1 ante el CD Montalbeño en Santaella (Córdoba), un resultado que lo dejó con 19 puntos. Con el triunfo ante el Almodóvar del Río, el Coria CF suma 22 puntos.",
     "El encuentro se jugó el sábado a las 17.30 porque el calendario tiene jornadas de liga muy seguidas en el puente de la Constitución, como el club <a href='#coria-cf-almodovar-sabado-5-diciembre'>explicó al anunciar el cambio de fecha</a>. Fue también el primer partido en casa desde la llegada del delantero Sarmiento, fichado a finales de noviembre.",
     "## Dos partidos en una semana",
     "El Coria CF tiene poco descanso. Según el club, el equipo juega el martes 8 de diciembre en Aroche (Huelva) y el domingo 13 vuelve al Estadio Guadalquivir para recibir al Rayo Sanluqueño.",
@@ -7634,12 +7778,12 @@ window.EP = {
    ],
    "body": [
     "Los equipos de cantera del Coria CF, de Coria del Río, ganaron 8 de los 12 partidos que jugaron el sábado 28 y el domingo 29 de noviembre, según el cuadro de resultados que el club publicó el martes 1 de diciembre en su perfil de Facebook. Marcaron 40 goles y encajaron 19.",
-    "El partido de más categoría acabó en derrota. El juvenil de Liga Nacional cayó 0-1 ante el Algeciras CF en el Estadio Guadalquivir. Era el duelo que el club <a href='#coria-cf-juvenil-algeciras-liga-nacional-29n'>había presentado como un choque ante un rival directo</a> para salir de la zona baja: el Coria llegaba con 5 puntos y el Algeciras, con 10.",
+    "El partido de más categoría acabó en derrota. El juvenil de Liga Nacional cayó 0-1 ante el Algeciras CF en el Estadio Guadalquivir. Era el duelo que el club había presentado como un choque ante un rival directo para salir de la zona baja: el Coria llegaba con 5 puntos y el Algeciras, con 10.",
     "## Cinco victorias en seis partidos en casa",
     "Los equipos que jugaron en Coria ganaron 5 de sus 6 encuentros. En el Estadio Guadalquivir, el infantil de 2.ª Andaluza venció 4-0 al CD Santiponce, el infantil de 4.ª Andaluza ganó 2-0 al Puebla CF y el cadete de 4.ª Andaluza, 5-0 al CD Rico Sport. En el polideportivo Alcalde Fernando Suárez, el benjamín de 2.ª Andaluza superó 4-1 a la UD Mairena y el alevín femenino goleó 10-0 al Camas CF, el resultado más amplio del fin de semana.",
     "El infantil de 4.ª Andaluza llegaba con seis victorias seguidas y 18 puntos, los mismos que el líder, el CD Gelves, según los datos que dio el club antes del partido. Con el 2-0 al Puebla suma su séptimo triunfo consecutivo.",
     "Fuera de casa el balance fue de tres victorias y tres derrotas. Ganaron el juvenil de 4.ª Andaluza (0-6 en el campo del Puebla CF), el cadete de 2.ª Andaluza (1-2 ante el CDSC Dos Hermanas) y el cadete de 3.ª Andaluza (1-3 ante la UD Pilas). Perdieron el juvenil de 2.ª Andaluza (2-1 ante la UP Viso), el infantil de 3.ª Andaluza (3-2 ante el Benacazón CF) y el alevín de 2.ª Andaluza, que encajó un 10-1 ante la UD Tomares. El equipo alevín de 3.ª Andaluza no tuvo partido, como ya figuraba en el calendario del fin de semana.",
-    "El mismo domingo, el primer equipo <a href='#coria-cf-pierde-montalbeno-santaella'>perdió 2-1 ante el Montalbeño en Santaella</a>. El conjunto de División de Honor vuelve al Estadio Guadalquivir el sábado 5 de diciembre, a las 17.30, <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a>.",
+    "El mismo domingo, el primer equipo perdió 2-1 ante el Montalbeño en Santaella. El conjunto de División de Honor vuelve al Estadio Guadalquivir el sábado 5 de diciembre, a las 17.30, <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a>.",
     "<span class='howto'><b>Resultados de la cantera del Coria CF (28 y 29 de noviembre).</b> Liga Nacional Juvenil: Coria CF 0-1 Algeciras CF. 2.ª Andaluza Juvenil: UP Viso 2-1 Coria CF. 4.ª Andaluza Juvenil: Puebla CF 0-6 Coria CF. 2.ª Andaluza Cadete: CDSC Dos Hermanas 1-2 Coria CF. 3.ª Andaluza Cadete: UD Pilas 1-3 Coria CF. 4.ª Andaluza Cadete: Coria CF 5-0 CD Rico Sport. 2.ª Andaluza Infantil: Coria CF 4-0 CD Santiponce. 3.ª Andaluza Infantil: Benacazón CF 3-2 Coria CF. 4.ª Andaluza Infantil: Coria CF 2-0 Puebla CF. 2.ª Andaluza Alevín: UD Tomares 10-1 Coria CF. 2.ª Andaluza Benjamín: Coria CF 4-1 UD Mairena. 2.ª Andaluza Alevín Femenino: Coria CF 10-0 Camas CF.</span>"
    ],
    "seo": [
@@ -7680,7 +7824,7 @@ window.EP = {
     "El Coria CF jugará su próximo partido en casa el sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir de Coria del Río, ante el Almodóvar del Río. Los dos clubes han acordado adelantar el encuentro al sábado por la tarde, según ha anunciado el Coria CF en su perfil de Facebook.",
     "El club explica que el cambio se debe a que el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre, dos fechas seguidas en la misma semana del puente de la Constitución. El Coria CF ha pedido el apoyo de la afición con un mensaje en sus redes: «¡Vamos juntos por los tres puntos!».",
     "## Tras la derrota en Santaella",
-    "El equipo de Coria llega a esta cita después de <a href='#coria-cf-pierde-montalbeno-santaella'>perder 2-1 ante el CD Montalbeño</a> el domingo 29 de noviembre en Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. Rojas adelantó al Coria CF en el minuto 31 con un disparo desde cerca del centro del campo, pero un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al conjunto cordobés.",
+    "El equipo de Coria llega a esta cita después de perder 2-1 ante el CD Montalbeño el domingo 29 de noviembre en Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. Rojas adelantó al Coria CF en el minuto 31 con un disparo desde cerca del centro del campo, pero un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al conjunto cordobés.",
     "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras empatar 0-0 con La Palma en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció el fichaje del delantero Sarmiento, que marcó 20 goles la pasada temporada en División de Honor.",
     "El Almodóvar del Río es un equipo de la provincia de Córdoba. El Coria CF no ha detallado en su anuncio la posición del rival en la clasificación ni si el partido tendrá precio especial de entrada.",
     "<span class='howto'><b>Coria CF - Almodóvar del Río.</b> División de Honor Sénior. Sábado 5 de diciembre, 17.30, Estadio Guadalquivir (Coria del Río). El partido se adelanta del domingo al sábado por acuerdo entre los dos clubes.</span>"
@@ -7918,152 +8062,6 @@ window.EP = {
    ]
   },
   {
-   "id": "29n-directo-espana",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "20:48",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Resultados de las elecciones generales del 29N en España, en directo",
-   "sub": "Votos y escaños del Congreso y participación con el escrutinio provisional del Ministerio del Interior, actualizado cada pocos minutos",
-   "caption": "Elecciones generales del 29 de noviembre: resultados en directo.",
-   "foto": "29n-directo-espana-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "claves": [
-    "Interior difunde desde las 21:00 el escrutinio provisional del Congreso; esta página se actualiza con cada envío.",
-    "A las 18:00 había votado el 68,15 % del censo, frente al 53,13 % a la misma hora en julio de 2023.",
-    "La mayoría absoluta del Congreso está en 176 escaños.",
-    "Los gráficos comparan el reparto de escaños con el de las generales de julio de 2023."
-   ],
-   "body": [
-    "El Ministerio del Interior difunde desde las 21:00 el escrutinio provisional de las elecciones generales de este domingo 29 de noviembre. El Coriano sigue en esta página, en directo, el recuento de votos y escaños del Congreso, la participación y la comparación con 2023, con los datos oficiales que Interior publica en su web de resultados. Las cifras se actualizan solas.",
-    "## Participación más alta que en 2023",
-    "Las sumas de escaños para una investidura se siguen en <a href='#29n-pactos-directo'>¿Quién suma 176?</a>, que se recalcula con cada avance del escrutinio.",
-    "A las 18:00 había votado el 68,15 % de los 35.953.542 electores residentes, frente al 53,13 % a la misma hora en las generales del 23 de julio de 2023. A las 14:00 la participación era del 45,73 %, 5,25 puntos más que entonces.",
-    "## Cómo leer el escrutinio",
-    "Los datos de esta noche son provisionales. Los transmiten las mesas al terminar el recuento y no incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general. Los resultados oficiales los proclama la Junta Electoral de cada provincia. El reparto de escaños cambia a medida que avanzan las mesas contadas. La participación en Coria del Río se sigue en <a href='#29n-participacion-coria'>la pieza de participación de El Coriano</a>, y los resultados del municipio también aparecen al final de esta página."
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-espana-directo",
-    "Resultados de las elecciones generales del 29N, en directo",
-    "Escrutinio del Congreso en directo: votos y escaños por partido, participación y comparación con 2023, con los datos oficiales del Ministerio del Interior.",
-    [
-     "elecciones generales",
-     "29N",
-     "resultados",
-     "escrutinio",
-     "Congreso",
-     "Ministerio del Interior",
-     "sondeo"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "29n-pactos-directo",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "20:55",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "¿Quién suma 176? Las cuentas de escaños para la investidura, en directo",
-   "sub": "Las sumas de escaños de los partidos en el Congreso, recalculadas con cada avance del escrutinio del Ministerio del Interior, y una calculadora para hacer las propias",
-   "caption": "Sumas de escaños en el Congreso tras las elecciones generales del 29 de noviembre.",
-   "foto": "29n-pactos-directo-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "La mayoría absoluta del Congreso está en 176 de los 350 diputados.",
-    "Esta página suma en directo los escaños del escrutinio provisional del Ministerio del Interior.",
-    "Las sumas son aritméticas: no indican acuerdos entre partidos ni el sentido de su voto.",
-    "Un candidato puede ser investido en segunda votación con más síes que noes, sin llegar a 176."
-   ],
-   "body": [
-    "El reparto de los 350 escaños del Congreso decide quién puede formar Gobierno tras las elecciones generales de este domingo 29 de noviembre. El Coriano recalcula en esta página, con cada avance del escrutinio provisional del Ministerio del Interior, las sumas de escaños de distintas combinaciones de partidos y las compara con la mayoría absoluta, fijada en 176 diputados.",
-    "Las combinaciones que aparecen agrupan a partidos por cercanía ideológica o por su voto en investiduras anteriores, y también la suma de los dos partidos con más escaños. Son cuentas, no pronósticos: que una suma llegue a 176 no significa que esos partidos vayan a ponerse de acuerdo. La calculadora permite marcar cualquier otra combinación.",
-    "## Con el escrutinio provisional",
-    "Las cifras son las del reparto provisional de escaños que difunde el Ministerio del Interior y cambian a medida que avanzan las mesas contadas. No incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general y puede mover algún escaño.",
-    "## Cómo se elige al presidente",
-    "Tras la constitución de las Cortes, el Rey propone un candidato después de consultar a los grupos. Según el artículo 99 de la Constitución, en la primera votación necesita la mayoría absoluta del Congreso, 176 votos. Si no la consigue, 48 horas después basta la mayoría simple: más votos a favor que en contra. Por eso las abstenciones cuentan. Si en dos meses desde la primera votación ningún candidato obtiene la confianza de la Cámara, se disuelven las Cortes y se convocan nuevas elecciones.",
-    "Los resultados completos del recuento están en <a href='#29n-directo-espana'>el directo de las elecciones generales en España</a>."
-   ],
-   "seo": [
-    "pactos-investidura-29n-sumas-escanos-directo",
-    "¿Quién suma 176? Pactos y escaños del 29N, en directo",
-    "Sumas de escaños de los partidos en el Congreso tras el 29N, en directo con el escrutinio de Interior, y calculadora para comprobar quién llega a la mayoría absoluta.",
-    [
-     "elecciones generales",
-     "29N",
-     "pactos",
-     "investidura",
-     "mayoría absoluta",
-     "Congreso",
-     "escaños"
-    ]
-   ]
-  },
-  {
-   "id": "29n-escrutinio-directo",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "01:30",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "rel": [
-    "29n-resultados-coria",
-    "29n-resultados-provincia-sevilla",
-    "29n-resultados-andalucia",
-    "29n-resultados-espana"
-   ],
-   "title": "Escrutinio del 29N al 99,97 %: PP 132 escaños, PSOE 116 y VOX 52; en Sevilla, PP y PSOE logran 4 diputados",
-   "sub": "En Coria del Río, con el 100 % escrutado, el PSOE gana con el 33,46 %, por delante del PP (24,91 %) y VOX (19,19 %)",
-   "caption": "Escaños provisionales del Congreso por candidatura con el 99,97 % de las mesas escrutadas en España, a las 01.30 del lunes 30 de noviembre.",
-   "foto": "29n-escrutinio-directo-gfx-0134.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "Con el 99,97 % de las mesas escrutadas en España, el PP obtiene 132 escaños con el 32,53 % de los votos; el PSOE, 116 con el 28,87 %, y VOX, 52 con el 16,10 %.",
-    "En la provincia de Sevilla, con el 99,92 % escrutado, el reparto provisional de los 12 diputados es PP 4, PSOE 4, VOX 2 y ADELANTE ANDALUCÍA 2; en 2023 fue PSOE 5, PP 4, SUMAR 2 y VOX 1.",
-    "En Coria del Río, con las 40 mesas escrutadas, el PSOE suma 6.279 votos (33,46 %), el PP 4.674 (24,91 %) y VOX 3.602 (19,19 %).",
-    "Es el último dato de la noche: los resultados son provisionales y el voto de los residentes en el extranjero se suma en el escrutinio general."
-   ],
-   "body": [
-    "<i>Actualizado a las 01:30 con el 99,97 % escrutado en España, el 99,92 % en la provincia de Sevilla y el 100 % en Coria del Río.</i>",
-    "El Partido Popular (PP) suma 132 escaños, el Partido Socialista Obrero Español (PSOE) 116 y VOX 52 con el 99,97 % de las mesas escrutadas en las elecciones generales del domingo 29 de noviembre, según el escrutinio provisional del Ministerio del Interior a la 01.30 del lunes. En la provincia de Sevilla, PP y PSOE logran cuatro diputados cada uno y el PP es la lista más votada.",
-    "## Coria del Río",
-    "Coria del Río tiene escrutadas sus 40 mesas desde poco antes de la medianoche. El PSOE es la candidatura más votada, con 6.279 votos (33,46 %), seguido del PP, con 4.674 (24,91 %); VOX, con 3.602 (19,19 %), y ADELANTE ANDALUCÍA, con 2.645 (14,09 %). La participación es del 76,62 %. El detalle está en <a href='#29n-resultados-coria'>los resultados de Coria</a>.",
-    "## Provincia de Sevilla",
-    "En la circunscripción de Sevilla se han escrutado 2.623 de las 2.625 mesas (99,92 %). El PP suma 398.313 votos (31,92 %) y cuatro escaños; el PSOE, 359.258 (28,79 %) y cuatro; VOX, 209.900 (16,82 %) y dos, y ADELANTE ANDALUCÍA, 180.979 (14,50 %) y dos. La participación es del 80,79 %. El análisis frente a 2023 y los senadores están en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
-    "## Andalucía y España",
-    "En Andalucía, con el 99,96 % escrutado, el PP obtiene 23 escaños; el PSOE, 19; VOX, 14, y ADELANTE ANDALUCÍA, 4 (<a href='#29n-resultados-andalucia'>resultados de Andalucía</a>). En España, con 61.019 de las 61.033 mesas contadas, les siguen ERC (11), FA (10), EH BILDU (7), JxCat (5), ADELANTE ANDALUCÍA (4), COMPROMIS-EUPV-PODEM-ERPV, BNG y EAJ-PNV (3 cada uno) y CCa-1ºCAN y UPN-PP (2). La participación es del 79,52 % (<a href='#29n-resultados-espana'>resultados de España</a>).",
-    "La participación de la jornada está en <a href='#29n-participacion-coria'>esta información</a> y las cuentas para la investidura, en <a href='#29n-pactos-directo'>¿Quién suma 176?</a>.",
-    "<span class='howto'><b>Dónde consultar los datos.</b> El Ministerio del Interior publica el escrutinio provisional, mesa a mesa y por municipio, en resultados.29neleccionesgenerales.es. Los porcentajes son sobre votos válidos. El voto de los residentes en el extranjero se suma en el escrutinio general, que empieza el miércoles 2 de diciembre, y los resultados oficiales los proclaman las juntas electorales provinciales.</span>"
-   ],
-   "seo": [
-    "escrutinio-elecciones-generales-29n-coria-sevilla-directo",
-    "Escrutinio 29N en directo: Coria, Sevilla y España",
-    "Al 99,97 % escrutado, el PP suma 132 escaños y el PSOE 116. En Coria del Río gana el PSOE con el 33,46 % y en Sevilla PP y PSOE logran 4 diputados.",
-    [
-     "elecciones generales 29N",
-     "escrutinio",
-     "Coria del Río",
-     "provincia de Sevilla",
-     "Ministerio del Interior",
-     "Congreso de los Diputados",
-     "resultados electorales"
-    ]
-   ]
-  },
-  {
    "id": "29n-resultados-coria",
    "sec": "politica",
    "kicker": "Elecciones 29N",
@@ -8093,9 +8091,9 @@ window.EP = {
     "Con más votantes que hace tres años, los tres primeros partidos suben en número de votos, pero no todos en porcentaje. El PSOE gana 87 votos y pierde 8,16 puntos; el PP gana 753 votos y pierde 1,44 puntos, y VOX gana 1.250 votos y 3,38 puntos. La distancia entre PSOE y PP pasa de 2.271 votos y 15,27 puntos en 2023 a 1.605 votos y 8,55 puntos.",
     "El PSOE ya había sido la lista más votada en Coria en las cuatro generales anteriores, como recogió El Coriano en su repaso de los resultados de 2016 a 2023.",
     "## Participación y municipios vecinos",
-    "Han votado 18.998 de los 24.795 electores del censo, el 76,62 %. En julio de 2023 votaron 15.156, el 63,4 %, por lo que la participación sube 13,22 puntos. La evolución de la jornada está en <a href='#29n-participacion-coria'>la información sobre la participación</a>.",
+    "Han votado 18.998 de los 24.795 electores del censo, el 76,62 %. En julio de 2023 votaron 15.156, el 63,4 %, por lo que la participación sube 13,22 puntos.",
     "En los municipios vecinos el PSOE también es la candidatura más votada, con el escrutinio completo. En Camas obtiene el 31,06 % (40,37 % en 2023) y en San Juan de Aznalfarache, el 34,24 % (40,73 % en 2023). En los dos, el PP es segundo y VOX, tercero.",
-    "El reparto de los 12 diputados de la provincia de Sevilla y de España se sigue en <a href='#29n-escrutinio-directo'>el escrutinio en directo de El Coriano</a>.",
+    "El reparto de escaños está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia de Sevilla</a> y en <a href='#29n-resultados-espana'>los de España</a>.",
     "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional que publica el Ministerio del Interior en resultados.29neleccionesgenerales.es, con el 100 % de las mesas de Coria del Río contadas. Los porcentajes son sobre votos válidos. Los resultados oficiales los proclama la Junta Electoral Provincial de Sevilla tras el escrutinio general, que suma el voto de los residentes en el extranjero.</span>"
    ],
    "seo": [
@@ -8241,7 +8239,7 @@ window.EP = {
     "El PP gana 46.211 votos y pierde 1,45 puntos, y mantiene sus cuatro diputados. El PSOE pierde 27.255 votos, 7,84 puntos y un escaño. VOX suma 69.378 votos y 3,50 puntos y pasa de uno a dos diputados. ADELANTE ANDALUCÍA entra en el reparto con dos escaños, el mismo número que tuvo SUMAR, que no figura con esa denominación entre las candidaturas de Sevilla en estas elecciones. La diferencia entre PP y PSOE es de 39.055 votos y 3,13 puntos.",
     "## Senado",
     "Con el 98,17 % de las mesas escrutadas a las 01.31, los cuatro senadores provisionales por Sevilla son Juan Manuel Ávila Gutiérrez (492.768 votos) y María Teresa Astolfi González-Mogena (483.382), del PP, y Rosario Andújar Torrejón (397.403) y Antonio Gutiérrez Limones (384.677), de la candidatura SDP (PSOE-IU-MS). La siguiente es Eva Patricia Bueno Campanario, de SDP, con 377.191 votos, 7.486 menos que el cuarto senador. El primer candidato de VOX, Luis Valseca Tejerina, suma 230.805.",
-    "En Coria del Río el PSOE fue la lista más votada, con el 33,46 %, como detalla <a href='#29n-resultados-coria'>la información sobre los resultados en Coria</a>. El reparto en Andalucía está en <a href='#29n-resultados-andalucia'>los resultados de la comunidad</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "En Coria del Río el PSOE fue la lista más votada, con el 33,46 %, como detalla <a href='#29n-resultados-coria'>la información sobre los resultados en Coria</a>. El reparto en Andalucía está en <a href='#29n-resultados-andalucia'>los resultados de la comunidad</a>.",
     "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) con el 99,92 % de las mesas del Congreso y el 98,17 % de las del Senado. Los porcentajes del Congreso son sobre votos válidos. La Junta Electoral Provincial de Sevilla proclamará los electos tras el escrutinio general, que suma el voto de los residentes en el extranjero.</span>"
    ],
    "seo": [
@@ -8288,7 +8286,7 @@ window.EP = {
     "## Frente a julio de 2023",
     "El orden de las tres primeras fuerzas se mantiene. En las generales del 23 de julio de 2023, el PP sacó en Andalucía 1.588.179 votos (36,44 %) y 25 diputados; el PSOE, 1.459.264 (33,48 %) y 21; VOX, 668.279 (15,33 %) y 9, y SUMAR, 520.826 (11,95 %) y 6. ADELANTE ANDALUCÍA obtuvo entonces 9.064 votos (0,20 %) y ningún escaño.",
     "El PP gana 165.757 votos, pierde 2,03 puntos y dos diputados. El PSOE pierde 35.365 votos, 5,55 puntos y dos escaños. VOX suma 347.113 votos y 4,59 puntos y pasa de 9 a 14 diputados. ADELANTE ANDALUCÍA pasa de 9.064 a 541.211 votos y logra cuatro escaños, dos de ellos en la provincia de Sevilla.",
-    "El reparto en la provincia está en <a href='#29n-resultados-provincia-sevilla'>los resultados de Sevilla</a>; el del conjunto del país, en <a href='#29n-resultados-espana'>los resultados de España</a>, y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "El reparto en la provincia está en <a href='#29n-resultados-provincia-sevilla'>los resultados de Sevilla</a>; el del conjunto del país, en <a href='#29n-resultados-espana'>los resultados de España</a>.",
     "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) con el 99,96 % de las mesas andaluzas. Los porcentajes son sobre votos válidos. No incluyen el voto de los residentes en el extranjero, que se suma en el escrutinio general.</span>"
    ],
    "seo": [
@@ -8334,7 +8332,7 @@ window.EP = {
     "## Frente a julio de 2023",
     "El PP y el PSOE mantienen el primer y el segundo puesto. En el escrutinio provisional del 23 de julio de 2023, el PP logró 8.091.840 votos (33,05 %) y 136 escaños; el PSOE, 7.760.970 (31,70 %) y 122, y VOX, 3.033.744 (12,39 %) y 33. Tras sumar el voto exterior, el reparto definitivo de 2023 fue de 137 diputados para el PP y 121 para el PSOE. SUMAR, cuarta fuerza en 2023 con 31 escaños, no figura con esa denominación entre las candidaturas que obtienen escaño en estas elecciones.",
     "Con más votantes que hace tres años, el PP gana 1.109.739 votos y pierde 0,52 puntos; el PSOE gana 406.071 votos y pierde 2,83 puntos, y VOX suma 1.520.314 votos y 3,71 puntos. La distancia entre PP y PSOE es de 1.034.538 votos y 3,66 puntos. Entre los demás, ERC pasa de 7 a 11 diputados, EH BILDU de 6 a 7, BNG de 1 a 3, JxCat de 7 a 5 y EAJ-PNV de 5 a 3.",
-    "Las sumas de escaños para una investidura están en <a href='#29n-pactos-directo'>¿Quién suma 176?</a>. Los resultados en Andalucía están en <a href='#29n-resultados-andalucia'>esta información</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "Los resultados en Andalucía están en <a href='#29n-resultados-andalucia'>esta información</a>.",
     "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) con el 99,97 % de las mesas. Los porcentajes son sobre votos válidos. El voto de los residentes en el extranjero se suma en el escrutinio general y puede mover algún escaño.</span>"
    ],
    "seo": [
@@ -8349,232 +8347,6 @@ window.EP = {
      "PSOE",
      "VOX",
      "escaños"
-    ]
-   ]
-  },
-  {
-   "id": "29n-participacion-coria",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "01:30",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río vota al 76,62 % en las generales, 13,22 puntos más que en julio de 2023",
-   "sub": "Con las 40 mesas escrutadas, han votado 18.998 vecinos; en la provincia de Sevilla la participación provisional es del 80,79 % y en España, del 79,52 %",
-   "caption": "Participación en el escrutinio provisional de las elecciones generales del 29 de noviembre de 2026 y participación de julio de 2023 en Coria del Río, la provincia de Sevilla, Andalucía y España.",
-   "foto": "29n-participacion-coria-gfx-0134.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "La participación en Coria del Río en las generales del 29 de noviembre es del 76,62 %, con las 40 mesas escrutadas; en julio de 2023 fue del 63,4 %.",
-    "Han votado 18.998 de los 24.795 electores del censo, 3.842 más que en 2023.",
-    "A las 18.00 había votado en Coria el 65,38 % del censo, frente al 49,46 % a la misma hora de 2023.",
-    "Con más del 99,9 % escrutado, la participación provisional es del 80,79 % en la provincia de Sevilla, del 78,90 % en Andalucía y del 79,52 % en España."
-   ],
-   "body": [
-    "<i>Actualizado a las 01:30 con el 100 % escrutado en Coria del Río, el 99,92 % en la provincia de Sevilla, el 99,96 % en Andalucía y el 99,97 % en España.</i>",
-    "La participación en Coria del Río en las elecciones generales del domingo 29 de noviembre ha sido del 76,62 %, según el escrutinio provisional del Ministerio del Interior con las 40 mesas del municipio contadas. Han votado 18.998 de los 24.795 electores del censo, 13,22 puntos más que en las generales del 23 de julio de 2023, cuando la participación fue del 63,4 %, con 15.156 votantes.",
-    "La abstención ha sido del 23,37 %. Los votos en blanco suponen el 1,27 % y los nulos, el 1,24 %. Los resultados por partido están en <a href='#29n-resultados-coria'>la información sobre los resultados en Coria</a>.",
-    "## La provincia, Andalucía y España",
-    "A la 01.30, con el 99,92 % de las mesas escrutadas, la participación provisional en la provincia de Sevilla es del 80,79 % (70,17 % en 2023). En Andalucía, con el 99,96 %, es del 78,90 % (68,99 % en 2023) y en España, con el 99,97 %, del 79,52 % (70,40 % en 2023). Coria queda 4,17 puntos por debajo de la provincia; en 2023 la diferencia fue de 6,77 puntos.",
-    "En los municipios vecinos, con todas sus mesas contadas, la participación es del 78,23 % en Camas (66,48 % en 2023) y del 75,28 % en San Juan de Aznalfarache (63,33 % en 2023). El reparto de escaños se sigue en <a href='#29n-escrutinio-directo'>el escrutinio en directo de El Coriano</a>.",
-    "## Los avances de la jornada",
-    "A las 18.00 había votado en Coria el 65,38 % del censo, 15,92 puntos más que a la misma hora de 2023 (49,46 %): 16.212 electores, frente a 11.825 entonces. A esa hora, la provincia estaba en el 69,18 % (53,33 % en 2023), Andalucía en el 66,82 % (53,18 %) y España en el 68,15 % (53,13 %). Camas registraba un 67,91 % y San Juan de Aznalfarache, un 64,73 %.",
-    "En el primer avance, a las 14.00, la participación en Coria era del 42,30 %, 3,27 puntos más que en 2023 (39,03 %). La provincia estaba en el 45,12 %, Andalucía en el 44,09 % y España en el 45,73 %.",
-    "Las generales de 2023 se celebraron en pleno verano. Entonces Coria votó casi siete puntos menos que la provincia, como analizó El Coriano en su guía previa de participación.",
-    "<span class='howto'><b>Cómo se mide.</b> Los avances de las 14.00 y las 18.00 recogen el porcentaje del censo que ha votado en las mesas. La participación final de esta información es la del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) y no incluye el voto de los residentes en el extranjero, que se suma en el escrutinio general.</span>"
-   ],
-   "seo": [
-    "participacion-coria-del-rio-elecciones-29n-escrutinio",
-    "Participación en Coria del Río en las elecciones del 29N",
-    "Coria del Río vota al 76,62 % en las generales del 29N, con sus 40 mesas escrutadas: 13,22 puntos más que en 2023, según el Ministerio del Interior.",
-    [
-     "participación electoral",
-     "elecciones generales 29N",
-     "Ministerio del Interior",
-     "provincia de Sevilla",
-     "avance de participación"
-    ]
-   ]
-  },
-  {
-   "id": "29n-incidencias-colegios-sevilla",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "19:30",
-   "src": "El Coriano",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Tres colegios de la provincia de Sevilla cerrarán después de las 20.00 por retrasos en la apertura",
-   "sub": "La Subdelegación del Gobierno cita la falta de papeletas en Las Navas de la Concepción y en Villanueva del Río y Minas; no consta ninguna incidencia en Coria del Río",
-   "caption": "Datos de la jornada electoral del 29 de noviembre de 2026 en la provincia de Sevilla facilitados por la Subdelegación del Gobierno.",
-   "foto": "29n-incidencias-colegios-sevilla-gfx-1930.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "Tres colegios electorales de la provincia de Sevilla cerrarán más tarde de las 20.00 para compensar los retrasos en el inicio de la votación, según la Subdelegación del Gobierno.",
-    "Los retrasos se deben a la falta de papeletas del Senado en Las Navas de la Concepción y de papeletas del PP en Villanueva del Río y Minas.",
-    "La Subdelegación da por normal la apertura de los 683 recintos de la provincia, con todas las mesas constituidas a las 9.23.",
-    "Entre las incidencias comunicadas no figura ninguna en Coria del Río."
-   ],
-   "body": [
-    "Tres colegios electorales de la provincia de Sevilla cerrarán este domingo 29 de noviembre después de las 20.00, la hora oficial de cierre de las elecciones generales, para compensar los retrasos que sufrieron al empezar la votación, según el balance de la jornada de la Subdelegación del Gobierno en Sevilla.",
-    "El origen de esos retrasos fue la falta de papeletas: las del Senado en Las Navas de la Concepción y las del Partido Popular (PP) en Villanueva del Río y Minas. La Subdelegación no ha precisado a qué hora cerrarán los colegios afectados. El escrutinio provisional de la provincia no estará completo hasta que voten esas mesas.",
-    "## Una apertura sin incidencias graves",
-    "La Subdelegación describe como normal la apertura de los 683 recintos electorales de la provincia. La primera mesa se constituyó a las 8.00 en el colegio público La Inmaculada de Pruna y a las 9.23 estaban formadas todas.",
-    "Entre las incidencias menores de la mañana figuran dificultades puntuales para leer el DNI digital de la aplicación MiDNI en el móvil. En Tomares, la presidenta de una mesa siguió en su puesto con una camiseta con un mensaje sobre Gaza después de que la Junta Electoral de Zona lo permitiera. En la relación de incidencias que ha trascendido no aparece ninguna en Coria del Río.",
-    "## 1,6 millones de electores",
-    "En la provincia tienen derecho a voto 1.607.023 personas: 1.563.228 residentes y 43.795 que viven en el extranjero. Votan en 2.625 mesas. Se pidieron 44.425 votos por correo, frente a los 131.995 de las generales de julio de 2023, que se celebraron en verano.",
-    "Sevilla elige 12 diputados entre 11 candidaturas al Congreso y 4 senadores entre 8 candidaturas al Senado. La participación de Coria y de la provincia hasta las 18.00 está en <a href='#29n-participacion-coria'>esta información de El Coriano</a>, que se actualizará con el escrutinio."
-   ],
-   "seo": [
-    "incidencias-colegios-electorales-sevilla-29n-cierre",
-    "Tres colegios de Sevilla cierran tarde en el 29N",
-    "Tres colegios de la provincia de Sevilla cerrarán después de las 20.00 por falta de papeletas al abrir. En Coria del Río no consta ninguna incidencia.",
-    [
-     "elecciones generales 29N",
-     "Subdelegación del Gobierno en Sevilla",
-     "colegios electorales",
-     "provincia de Sevilla",
-     "incidencias electorales"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-pierde-montalbeno-santaella",
-   "sec": "deportes",
-   "kicker": "Coria CF",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2086515725883774",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF pierde 2-1 en Santaella ante el Montalbeño con un gol local en el minuto 83",
-   "sub": "Rojas adelantó al equipo ribereño con un disparo desde cerca del centro del campo, pero un penalti y una contra dieron la victoria a los cordobeses",
-   "caption": "Imagen con la que el Coria CF anunció en sus redes el resultado del partido ante el Montalbeño.",
-   "foto": "coria-cf-pierde-montalbeno-santaella-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "claves": [
-    "El CD Montalbeño ganó 2-1 al Coria CF el domingo 29 de noviembre en la jornada 13 de la División de Honor Sénior.",
-    "Rojas marcó el 0-1 en el minuto 31 con un disparo desde casi el centro del campo, según el club.",
-    "Un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al Montalbeño.",
-    "El Coria CF se queda con 19 puntos, los que tenía antes de la jornada."
-   ],
-   "body": [
-    "El Coria CF perdió 2-1 ante el CD Montalbeño este domingo 29 de noviembre en el campo municipal Virgen del Valle de Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. El equipo de Coria del Río fue por delante en el marcador, pero encajó el gol de la derrota en el minuto 83, según ha publicado el club en su perfil de Facebook.",
-    "El partido se jugó en Santaella porque el Estadio Calvario de Montalbán está en obras para cambiar el césped, como explicó el Coria CF el sábado en sus redes. El encuentro estaba previsto a las 16.30, el horario que el club anunció a principios de semana.",
-    "## Cómo fue el partido",
-    "El Coria CF se adelantó en el minuto 31 con un gol de Rojas, que marcó con un disparo lanzado desde casi el centro del campo. Cuando terminaba la primera parte, el árbitro señaló un penalti a favor del Montalbeño y el equipo local lo transformó para empatar 1-1 antes del descanso.",
-    "La segunda mitad empezó con una ocasión clara de Arana, cuyo disparo no encontró portería. El partido se mantuvo igualado hasta la recta final, cuando el conjunto cordobés aprovechó una jugada a la contra para marcar el 2-1 en el minuto 83. El club resumió la derrota con un mensaje a la afición: «Toca seguir trabajando para volver a sumar de tres en tres».",
-    "## Una semana de cambios en la plantilla",
-    "Con la derrota, el Coria CF se queda con los 19 puntos que tenía tras empatar 0-0 con La Palma el domingo 22 en el Estadio Guadalquivir. El equipo llegaba a Santaella después de una semana de movimientos en la plantilla: el club anunció las salidas de Soufiane y Recio y el fichaje del delantero Sarmiento, que llega desde el San Roque de Lepe. La crónica del club no detalla la alineación ni si el delantero debutó.",
-    "<span class='howto'><b>Resultado.</b> CD Montalbeño 2 - Coria CF 1. División de Honor Sénior, jornada 13. Domingo 29 de noviembre, campo municipal Virgen del Valle, Santaella (Córdoba). Goles: Rojas (0-1, minuto 31), penalti del Montalbeño al final de la primera parte (1-1) y gol local en el minuto 83 (2-1).</span>"
-   ],
-   "seo": [
-    "coria-cf-pierde-montalbeno-santaella-division-honor",
-    "Coria CF pierde 2-1 ante el Montalbeño en Santaella",
-    "El Coria CF cae 2-1 ante el CD Montalbeño en Santaella en la jornada 13 de División de Honor Sénior pese al gol de Rojas; el 2-1 llegó en el minuto 83.",
-    [
-     "Coria CF",
-     "CD Montalbeño",
-     "División de Honor Sénior",
-     "Santaella",
-     "fútbol andaluz"
-    ]
-   ],
-   "iso": "2026-11-29",
-   "hora": "22:57"
-  },
-  {
-   "id": "alumnos-alianza-plantan-fresnos-patrullas-verdes",
-   "sec": "coria",
-   "kicker": "Patrullas Verdes",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/1456808846581781/posts/1470122021917130",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Alumnos de sexto del colegio La Alianza plantan fresnos y apadrinan árboles en Coria del Río",
-   "sub": "El Ayuntamiento enmarca la jornada en las Patrullas Verdes, los grupos de voluntarios que ha puesto en marcha este mes",
-   "caption": "Alumnos de sexto de Primaria del CEIP La Asunción de Nuestra Señora, durante la jornada de plantación en Coria del Río.",
-   "foto": "alumnos-alianza-plantan-fresnos-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "claves": [
-    "Alumnos de sexto de Primaria del CEIP La Asunción de Nuestra Señora, conocido como La Alianza, plantaron fresnos el viernes 27 de noviembre en Coria del Río.",
-    "Los escolares apadrinaron además árboles ya instalados en el mismo espacio, según el Ayuntamiento.",
-    "El Consistorio vincula la actividad a las Patrullas Verdes, los grupos de voluntarios para el cuidado del entorno."
-   ],
-   "body": [
-    "Los alumnos de sexto de Primaria del CEIP La Asunción de Nuestra Señora de Coria del Río, conocido como La Alianza, participaron el viernes 27 de noviembre en una jornada de plantación de fresnos organizada por el Ayuntamiento. Así lo ha publicado el Consistorio este domingo 29 en su perfil de Facebook, donde relaciona la actividad con las Patrullas Verdes.",
-    "Según la publicación municipal, los escolares plantaron nuevos fresnos y apadrinaron algunos de los árboles que ya se han instalado en ese espacio, de modo que se encargarán de seguir su cuidado. El Ayuntamiento no precisa en qué zona del municipio se hizo la plantación ni cuántos árboles se pusieron.",
-    "## Qué aprendieron",
-    "Durante la jornada, los alumnos conocieron por qué se han elegido especies como el fresno y el álamo, cómo es el proceso de plantación y por qué es importante proteger el patrimonio natural, según explica el Consistorio. El Ayuntamiento confía en que los escolares trasladen lo aprendido a sus familias, sus compañeros y sus vecinos.",
-    "## Las Patrullas Verdes",
-    "El Ayuntamiento presentó las Patrullas Verdes a mediados de noviembre como grupos de vecinos voluntarios para cuidar el municipio. Tras un taller en la Casa de Barrio, la primera patrulla hizo su primera batida de limpieza en el barrio del Lucero, según publicó el Consistorio el sábado 28. Las tareas previstas incluyen la sensibilización ambiental, la limpieza de espacios naturales y urbanos y la vigilancia del buen uso de los espacios comunes.",
-    "No es la primera actividad ambiental con escolares de Coria este otoño: alumnos de primero de ESO del IES Rodrigo Caro recogieron basura en la ribera del Guadalquivir este mes.",
-    "<span class='howto'><b>Cómo sumarse a las Patrullas Verdes.</b> Pueden participar vecinos, grupos, asociaciones y colectivos de Coria del Río. Información y puesta en marcha de nuevas patrullas: Casa de Barrio.</span>"
-   ],
-   "seo": [
-    "alumnos-alianza-plantan-fresnos-coria-del-rio",
-    "Alumnos de La Alianza plantan fresnos en Coria del Río",
-    "Alumnos de sexto del colegio La Alianza plantaron fresnos y apadrinaron árboles en Coria del Río dentro de la iniciativa municipal de las Patrullas Verdes.",
-    [
-     "Patrullas Verdes",
-     "CEIP La Asunción de Nuestra Señora",
-     "La Alianza",
-     "educación ambiental",
-     "arbolado",
-     "Ayuntamiento de Coria del Río"
-    ]
-   ],
-   "iso": "2026-11-29",
-   "hora": "22:57"
-  },
-  {
-   "id": "coria-cf-juvenil-algeciras-liga-nacional-29n",
-   "sec": "deportes",
-   "kicker": "Cantera del Coria CF",
-   "iso": "2026-11-29",
-   "hora": "07:57",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/2069782470890433/posts/2085027929365887",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El juvenil del Coria CF, con 5 puntos, recibe al Algeciras para intentar salir de la zona baja de la Liga Nacional",
-   "sub": "El primer equipo juega a las 16.30 en Santaella porque el Montalbeño está cambiando el césped de su estadio",
-   "caption": "Cartel del partido de Liga Nacional Juvenil entre el Coria CF y el Algeciras CF en el Estadio Guadalquivir.",
-   "foto": "coria-cf-juvenil-algeciras-cartel-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "encuadre": "contain",
-   "claves": [
-    "El juvenil de Liga Nacional del Coria CF recibe al Algeciras CF este domingo 29 de noviembre a las 12.00 en el Estadio Guadalquivir.",
-    "El Coria suma 5 puntos y el Algeciras, 10, según el club, que presenta el partido como un duelo ante un rival directo.",
-    "El primer equipo juega a las 16.30 en Santaella porque el Estadio Calvario de Montalbán está en obras de cambio de césped."
-   ],
-   "body": [
-    "El equipo juvenil del Coria CF, de Coria del Río, recibe este domingo 29 de noviembre al Algeciras CF en la Liga Nacional Juvenil, a las 12.00 en el Estadio Guadalquivir. El club ha presentado en su perfil de Facebook el partido como un duelo ante un rival directo para escapar de la zona baja de la tabla.",
-    "Según los datos que da el Coria CF, el conjunto ribereño suma 5 puntos y el Algeciras, 10. El club ha pedido a su afición que acuda al estadio para apoyar al equipo, que juega en la categoría más alta del fútbol base de la entidad. La entrada es gratuita con el carné familiar de cantera y para los numerarios colaboradores, cuesta 3 euros a los socios y 5 euros al público general, según el cartel del partido.",
-    "## Tres partidos más en el Guadalquivir",
-    "El estadio acoge después otros tres encuentros de la cantera. A las 14.15, el infantil de 2.ª Andaluza recibe al CD Santiponce. El club lo describe como el equipo revelación de la liga: es segundo, a dos puntos del líder, el Arahal Balompié.",
-    "A las 16.15 juega el infantil C de 4.ª Andaluza ante el Puebla CF, séptimo con 6 puntos. El equipo coriano, que entrena Adrián Sosa, lleva seis victorias seguidas y suma 18 puntos, los mismos que el líder, el CD Gelves. Cierra la jornada, a las 18.00, el cadete C de 4.ª Andaluza, décimo con 10 puntos, ante el Rico Sport, undécimo con 9. El horario completo de la cantera del fin de semana está en el calendario que publicó el club el jueves.",
-    "## El primer equipo, en Santaella",
-    "El primer equipo disputa a las 16.30 la jornada 13 de la División de Honor Sénior ante el CD Montalbeño. El partido se juega en el polideportivo municipal Virgen del Valle de Santaella (Córdoba) y no en Montalbán porque el Estadio Calvario está en obras para cambiar el césped, según ha explicado el Coria CF este sábado. Hasta ahora el club no había dado el motivo del cambio de campo, como recogía la previa del partido.",
-    "El equipo llega con 19 puntos tras empatar 0-0 con La Palma y con una novedad en la delantera: el fichaje de Sarmiento, máximo goleador de la categoría la temporada pasada según el club.",
-    "<span class='howto'><b>Partidos del domingo 29 en el Estadio Guadalquivir.</b> 12.00: Coria CF - Algeciras CF (Liga Nacional Juvenil). 14.15: Coria CF - CD Santiponce (2.ª Andaluza Infantil). 16.15: Coria CF - Puebla CF (4.ª Andaluza Infantil). 18.00: Coria CF - Rico Sport (4.ª Andaluza Cadete). <b>Primer equipo:</b> CD Montalbeño - Coria CF, 16.30, polideportivo municipal Virgen del Valle, Santaella.</span>"
-   ],
-   "seo": [
-    "coria-cf-juvenil-algeciras-liga-nacional-cantera",
-    "Coria CF juvenil recibe al Algeciras en el Guadalquivir",
-    "El juvenil del Coria CF, con 5 puntos, recibe al Algeciras el 29 de noviembre a las 12.00 en el Estadio Guadalquivir; el primer equipo juega en Santaella.",
-    [
-     "Coria CF",
-     "Liga Nacional Juvenil",
-     "Algeciras CF",
-     "cantera",
-     "Estadio Guadalquivir",
-     "CD Montalbeño"
     ]
    ]
   },
