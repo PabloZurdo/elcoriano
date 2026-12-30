@@ -6,13 +6,6 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "30 dic, 19.00",
-   "que": "Campanadas infantiles",
-   "donde": "Puerta del Ayuntamiento",
-   "noticia": "campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes",
-   "hasta": "2026-12-30"
-  },
-  {
    "cuando": "3 ene, 17.30",
    "que": "Heraldo Real",
    "donde": "Salida del Ayuntamiento",
@@ -69,10 +62,10 @@ window.EP = {
    "hasta": "2027-01-03"
   },
   {
-   "cuando": "3 ene",
+   "cuando": "3 ene, 12.00",
    "que": "Fútbol: Coria CF - Inter de Sevilla (División de Honor)",
    "donde": "Estadio Guadalquivir",
-   "noticia": "coria-cf-empata-isla-cristina-2-2-jornada-17",
+   "noticia": "coria-cf-inter-sevilla-previa-3-enero-2027",
    "hasta": "2027-01-03"
   },
   {
@@ -225,6 +218,139 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "proteccion-civil-consejos-nochevieja-2026-coria",
+   "sec": "coria",
+   "kicker": "Nochevieja",
+   "iso": "2026-12-30",
+   "hora": "23:11",
+   "src": "Protección Civil de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1543382427925062&set=a.397610222502294",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Protección Civil de Coria del Río pide no conducir si se bebe y no dejar estufas sin vigilancia en Nochevieja",
+   "sub": "La agrupación recomienda precaución con los petardos, que en la calle están prohibidos sin permiso del alcalde",
+   "caption": "Cartel de Protección Civil de Coria del Río con sus recomendaciones para la Nochevieja de 2026.",
+   "foto": "proteccion-civil-consejos-nochevieja-2026-of.jpg",
+   "fotocredito": "Facebook de Protección Civil de Coria del Río",
+   "encuadre": "contain",
+   "claves": [
+    "Protección Civil de Coria del Río aconseja usar un transporte alternativo al coche propio si se bebe en Nochevieja.",
+    "Pide no dejar estufas ni aparatos eléctricos encendidos sin vigilancia y comprobarlo antes de salir de casa.",
+    "La ordenanza municipal prohíbe usar petardos en la vía pública sin autorización del alcalde, con multas de hasta 300 euros."
+   ],
+   "body": [
+    "La agrupación de voluntarios de Protección Civil de Coria del Río ha difundido este miércoles 30 de diciembre de 2026 sus recomendaciones para la Nochevieja. Pide no conducir si se ha bebido, tener cuidado con los petardos y no dejar encendidos estufas ni aparatos eléctricos sin vigilancia, según ha publicado en su perfil de Facebook.",
+    "## Volver a casa sin conducir",
+    "Quien vaya a beber debe buscar un transporte alternativo y respetar los controles policiales, aconseja la agrupación. Para los que vuelvan de la capital, <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>el último autobús metropolitano</a> del jueves 31 sale de Sevilla a las 21.50. El viernes 1, la línea M-140 empieza a circular desde Sevilla a las 8.00.",
+    "## Petardos: qué se puede y qué no",
+    "Protección Civil pide respetar las edades permitidas, usar solo artículos autorizados y cumplir las normas y los horarios municipales. También recuerda que el ruido puede causar «mucho sufrimiento» a personas mayores, enfermas o con autismo y a los animales. A quienes tengan mascotas les aconseja procurar que estén tranquilas y seguras.",
+    "En Coria, la ordenanza de convivencia prohíbe vender, tener o usar pirotecnia en la vía pública sin una autorización expresa del alcalde. La multa puede llegar a 300 euros, según <a href='#bando-pirotecnia-navidad-coria-2026'>el bando municipal del 11 de diciembre</a>. La edad mínima para comprar es de 12 años en los artículos de categoría F1, de 16 en los F2 y de 18 en los F3, T1 y P1.",
+    "## Antes de salir de casa",
+    "Las estufas y los aparatos eléctricos no deben quedarse encendidos sin nadie que los vigile. Antes de salir, conviene comprobar que todo queda apagado y seguro.",
+    "Si hay una urgencia, el teléfono es el 112. También se puede pedir ayuda a la Policía Local, la Policía Nacional o la Guardia Civil. El Coriano ha reunido en otra información <a href='#nochevieja-ano-nuevo-2027-coria-farmacias-autobuses-pista-hielo'>las farmacias de guardia y los servicios abiertos</a> el 31 de diciembre y el 1 de enero.",
+    "<span class='howto'><b>Para esta Nochevieja.</b> Emergencias: 112. Último autobús de Sevilla a Coria el día 31: 21.50. Farmacia de guardia esa noche: avenida de Andalucía, 85 (954 770 068), de 22.00 a 9.30. Petardos en la vía pública: prohibidos sin autorización del alcalde, con multa de hasta 300 euros.</span>"
+   ],
+   "seo": [
+    "proteccion-civil-consejos-nochevieja-coria-del-rio-2026",
+    "Nochevieja en Coria: consejos de Protección Civil",
+    "Protección Civil de Coria del Río pide en Nochevieja no conducir si se bebe, tener cuidado con los petardos y no dejar estufas encendidas sin vigilar.",
+    [
+     "Protección Civil",
+     "Nochevieja",
+     "petardos",
+     "seguridad en el hogar",
+     "112"
+    ]
+   ]
+  },
+  {
+   "id": "coria-cf-inter-sevilla-previa-3-enero-2027",
+   "sec": "deportes",
+   "kicker": "Coria CF",
+   "iso": "2026-12-30",
+   "hora": "23:11",
+   "src": "Coria CF (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122114663475570402&set=a.122102456169570402",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "El Coria CF abre 2027 en casa contra el Inter de Sevilla, penúltimo, el domingo 3 de enero a las 12.00",
+   "sub": "El rival suma ocho puntos y seis derrotas seguidas; los corianos vuelven al Estadio Guadalquivir con 26 puntos",
+   "caption": "Cartel del Coria CF para el partido contra el Inter de Sevilla del domingo 3 de enero de 2027.",
+   "foto": "coria-cf-inter-sevilla-3-enero-2027-cartel-of.jpg",
+   "fotocredito": "Facebook del Coria CF",
+   "encuadre": "contain",
+   "claves": [
+    "El Coria CF recibe al Inter de Sevilla el domingo 3 de enero de 2027 a las 12.00 en el Estadio Guadalquivir.",
+    "Es la jornada 18 de la División de Honor Sénior.",
+    "El Inter de Sevilla es penúltimo del grupo 1, con 8 puntos en 16 partidos."
+   ],
+   "body": [
+    "El Coria CF, de Coria del Río, vuelve a la competición el domingo 3 de enero de 2027, después de dos semanas de parón. Recibe al Inter de Sevilla a las 12.00 en el Estadio Guadalquivir, en la jornada 18 de la División de Honor Sénior. El club ha anunciado el horario en su perfil de Facebook.",
+    "El equipo que entrena Dioni Arroyo se fue al parón navideño con 26 puntos en 16 partidos del grupo 1: siete victorias, cinco empates y cuatro derrotas. Ha marcado 26 goles y ha encajado 18. En la última jornada <a href='#coria-cf-empata-isla-cristina-2-2-jornada-17'>empató 2-2 en Isla Cristina</a>, tras ir perdiendo por dos goles y fallar un penalti en el minuto 93.",
+    "## Un rival en apuros",
+    "El Inter de Sevilla es penúltimo del grupo 1, con 8 puntos. Ha ganado dos partidos, ha empatado dos y ha perdido doce. Es además el equipo que más goles ha recibido, con 51, y el que menos ha marcado, con 15.",
+    "Llega con seis derrotas seguidas, en las que ha encajado 25 goles y ha hecho tres. Su última victoria fue el 15 de noviembre, en Aroche (1-2). La derrota más reciente llegó el 20 de diciembre, en su campo, contra la Unión Polideportiva Viso (0-2). La anterior, el 13, en el del Atlético Palma del Río, líder del grupo (5-1).",
+    "## Tres semanas sin jugar en casa",
+    "El Coria CF no juega en el Guadalquivir desde el domingo 13 de diciembre, cuando <a href='#coria-cf-pierde-rayo-sanluqueno-1-2'>perdió 1-2 contra el Rayo Sanluqueño</a>. El partido coincide el domingo con otras citas en Coria del Río: <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa de la Estrella que emite Canal Sur</a>, a las 10.00, y la segunda jornada del <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>torneo de cubo de Rubik</a>.",
+    "<span class='howto'><b>El partido.</b> Coria CF - Inter de Sevilla. División de Honor Sénior, grupo 1, jornada 18. Domingo 3 de enero de 2027, 12.00. Estadio Guadalquivir, Coria del Río.</span>"
+   ],
+   "seo": [
+    "coria-cf-inter-de-sevilla-3-enero-2027-previa",
+    "Coria CF - Inter de Sevilla: 3 de enero a las 12.00",
+    "El Coria CF recibe al Inter de Sevilla el domingo 3 de enero de 2027 a las 12.00 en el Estadio Guadalquivir. El rival es penúltimo, con ocho puntos.",
+    [
+     "Coria CF",
+     "Inter de Sevilla",
+     "División de Honor Sénior",
+     "Estadio Guadalquivir",
+     "fútbol andaluz"
+    ]
+   ]
+  },
+  {
+   "id": "casa-barrio-coria-empleo-vacunacion-psicologa-eracis-diciembre-2026",
+   "sec": "coria",
+   "kicker": "Casa Barrio",
+   "iso": "2026-12-30",
+   "hora": "23:11",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1503277441934921&set=pcb.1503285195267479",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Casa Barrio de Coria del Río reúne orientación laboral, vacunación y sesiones con una psicóloga",
+   "sub": "El Ayuntamiento repasa las últimas actividades del centro, que se enmarcan en un plan social con fondos europeos",
+   "caption": "Varias mujeres en torno a una mesa en la Casa Barrio de Coria del Río, en una imagen difundida por el Ayuntamiento.",
+   "foto": "casa-barrio-coria-juegos-mesa-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "La Casa Barrio de Coria del Río ha acogido atención del servicio Andalucía Orienta para quienes buscan empleo y una jornada de vacunación contra la gripe y la covid-19.",
+    "Las actividades forman parte del plan local de la estrategia ERACIS+, cofinanciada por el Fondo Social Europeo Plus."
+   ],
+   "body": [
+    "La Casa Barrio de Coria del Río ha acogido en sus últimas actividades atención del servicio de empleo Andalucía Orienta, una jornada de vacunación contra la gripe y la covid-19 y una nueva sesión de grupo con la psicóloga. El Ayuntamiento lo ha publicado este miércoles 30 de diciembre de 2026 en su perfil de Facebook, sin detallar las fechas.",
+    "La atención de Andalucía Orienta ayuda a mejorar la preparación para encontrar trabajo. Las sesiones con la psicóloga se plantean como un lugar para compartir experiencias y aprender herramientas de bienestar emocional, según el Ayuntamiento.",
+    "## Reunión con los bloques de vecinos",
+    "El centro también ha reunido a representantes de los bloques vecinales. Hablaron de la gestión de los espacios comunes, la mejora del entorno y la convivencia. Aparte, el equipo ha tenido un encuentro de trabajo con el Centro de Información a la Mujer para planificar actuaciones conjuntas.",
+    "Mujeres de las asociaciones Coria sin Barreras, Fibroguadalquivir y Victoria Díez compartieron además una mañana de juegos de mesa con otras colaboradoras. Antes habían terminado los árboles de Navidad de ganchillo.",
+    "## Un plan hasta 2028",
+    "Las actividades se enmarcan en el Plan Local de Intervención en Zonas Desfavorecidas, que aplica en Coria la Estrategia Regional Andaluza para la Cohesión e Inclusión Social (ERACIS+). La cofinancia la Unión Europea con el Fondo Social Europeo Plus, el mismo que cofinancia <a href='#ayuda-fse-asistencia-material-basica-familias-menores-coria-2027'>la tarjeta para alimentos de familias con menores</a>.",
+    "<a href='https://coriadelrio.es/export/sites/coriadelrio/.galleries/DOCUMENTOS-noticias/plzonasdesf2024208.pdf'>El plan municipal</a>, previsto para el periodo 2024-2028, analiza la Barriada del Lucero, antes conocida como El Pozo-Cuatro Caminos. Tiene cuatro ejes: desarrollo económico y comunitario, bienestar y cohesión social, mejora del hábitat y la convivencia, y trabajo en red."
+   ],
+   "seo": [
+    "casa-barrio-coria-del-rio-empleo-vacunacion-eracis",
+    "Casa Barrio de Coria del Río: empleo, salud y apoyo",
+    "La Casa Barrio de Coria del Río ha acogido orientación laboral, vacunación contra la gripe y la covid-19 y sesiones con psicóloga, con fondos europeos.",
+    [
+     "Casa Barrio",
+     "ERACIS+",
+     "El Lucero",
+     "Andalucía Orienta",
+     "servicios sociales",
+     "Fondo Social Europeo"
+    ]
+   ]
+  },
+  {
    "id": "centro-proteccion-animal-aljarafe-diputacion-896627-euros-coria",
    "sec": "coria",
    "kicker": "Protección animal",
@@ -302,11 +428,11 @@ window.EP = {
     "Las líneas metropolitanas tienen el 31 horario de laborable, pero <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>terminan antes, según el Consorcio de Transporte</a>. La M-140 hace sus dos últimos viajes desde Sevilla a las 21.20 y a las 21.50. Hacia la capital, los últimos salen de La Puebla del Río a las 20.35 y a las 21.05, y tardan unos 12 minutos en llegar a Coria.",
     "El 1 de enero, la M-140 y la M-143 mantienen su horario de festivo. La M-140 pasa por Coria hacia Sevilla 14 veces, entre las 7.27 y las 22.27. Desde Sevilla sale entre las 8.00 y las 23.00. La M-141 y las dos M-142 no circulan.",
     "## Último día de la pista de hielo",
-    "<a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de patinaje del Prado de la Soledad</a>, gratuita, abre este miércoles 30 de 16.00 a 21.00. El jueves 31 es su último día, de 10.00 a 16.00.",
-    "Los niños tienen esta tarde <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>sus campanadas infantiles</a>, a las 19.00 en la puerta del Ayuntamiento. El cartel pide que cada uno lleve sus uvas o lo que prefiera.",
+    "<a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de patinaje del Prado de la Soledad</a>, gratuita, abre por último día el jueves 31, de 10.00 a 16.00.",
+    "<a href='#proteccion-civil-consejos-nochevieja-2026-coria'>Protección Civil de Coria</a> recomienda para la noche del 31 no conducir si se bebe, no dejar estufas encendidas sin vigilancia y tener precaución con los petardos.",
     "La Agencia Estatal de Meteorología (Aemet) prevé los dos días cielo poco nuboso y ninguna probabilidad de lluvia en Coria. Las temperaturas irán de 6 a 18 grados el 31 y de 4 a 17 el día 1.",
     "## Lo que viene desde el sábado 2",
-    "Los actos vuelven el sábado 2 de enero, con <a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>la procesión del Niño Jesús de la Soledad</a> a las 17.00 y la primera jornada del <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>torneo de cubo de Rubik</a>, que sigue el domingo. El 3 de enero, a las 17.30, sale el Heraldo Real desde el Ayuntamiento.",
+    "Los actos vuelven el sábado 2 de enero, con <a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>la procesión del Niño Jesús de la Soledad</a> a las 17.00 y la primera jornada del <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>torneo de cubo de Rubik</a>, que sigue el domingo. El domingo 3 no hay misa en la capilla de la Soledad, según ha avisado la hermandad en su perfil de Facebook, porque Canal Sur emite a las 10.00 <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la de la parroquia de Santa María de la Estrella</a>. A las 12.00, <a href='#coria-cf-inter-sevilla-previa-3-enero-2027'>el Coria CF recibe al Inter de Sevilla</a>, y a las 17.30 sale el Heraldo Real desde el Ayuntamiento.",
     "<span class='howto'><b>Teléfonos.</b> Farmacias: avenida de Andalucía, 85, 954 770 068; Carretero, 178, 954 771 143; Cantalobos, 8, 954 778 722. Consorcio de Transporte Metropolitano: 955 038 665. Emergencias: 112.</span>"
    ],
    "seo": [
@@ -321,7 +447,8 @@ window.EP = {
      "autobuses metropolitanos",
      "pista de hielo"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-30T23:11"
   },
   {
    "id": "bomberos-diputacion-equipos-rescate-acuatico-altura-2026-coria",
