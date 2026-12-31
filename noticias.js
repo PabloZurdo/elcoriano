@@ -41,13 +41,6 @@ window.EP = {
    "hasta": "2027-01-02"
   },
   {
-   "cuando": "Del 20 al 31 dic",
-   "que": "Pista de patinaje sobre hielo (gratuita)",
-   "donde": "Prado de la Soledad",
-   "noticia": "pista-hielo-inaugurada-horario-semana-navidad-2026",
-   "hasta": "2026-12-31"
-  },
-  {
    "cuando": "Hasta el 3 ene",
    "que": "Donativos para la campaña de ropa infantil de la Borriquita y Cáritas",
    "donde": "Hermandad de la Borriquita (tel. 693 71 43 36)",
@@ -225,6 +218,142 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "muere-jose-cardo-romero-futbolista-coriano-betis-coria-cf",
+   "sec": "deportes",
+   "kicker": "José Cardo",
+   "iso": "2026-12-31",
+   "hora": "23:12",
+   "src": "Real Betis Balompié (X)",
+   "fuente_url": "https://x.com/RealBetis/status/2138266608799977862",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Muere a los 91 años José Cardo, futbolista de Coria del Río que jugó en el Betis en la temporada 1956-57",
+   "sub": "Salió del Coria CF y disputó 149 partidos en Segunda División, casi todos con el Extremadura y el Recreativo de Huelva",
+   "caption": "José Cardo Romero, en una imagen de su época de futbolista difundida por la Peña Cultural Bética Manuel Ruiz.",
+   "foto": "jose-cardo-romero-futbolista-coria-del-rio-of.jpg",
+   "fotocredito": "Facebook de la Peña Cultural Bética Manuel Ruiz",
+   "claves": [
+    "José Cardo Romero ha muerto en Coria del Río a los 91 años, según informó el Real Betis el 30 de diciembre de 2026.",
+    "Jugó en el Coria CF antes de fichar por el Betis, con el que debutó el 16 de junio de 1957.",
+    "Disputó 149 partidos en Segunda División entre 1957 y 1966, según la base de datos BDFutbol."
+   ],
+   "body": [
+    "José Cardo Romero, futbolista coriano que vistió la camiseta del Real Betis en la temporada 1956-57, ha muerto en Coria del Río a los 91 años. El club verdiblanco comunicó su fallecimiento el miércoles 30 de diciembre de 2026 en su cuenta de la red social X, donde muestra su «máximo pesar».",
+    "El Coria CF, en el que jugó antes de llegar al Betis, ha lamentado este jueves «la triste pérdida» en su perfil de Facebook y ha dado el pésame a familiares y amigos. La Peña Cultural Bética Manuel Ruiz, de Coria, lo recordó el miércoles como «un paisano que formó parte de la historia de nuestro club».",
+    "## De Coria a Heliópolis",
+    "Cardo nació en Coria del Río el 19 de diciembre de 1935 y era centrocampista. Debutó en partido oficial con el Betis el 16 de junio de 1957, con 21 años, en el campo de Heliópolis. Fue en la jornada 38 de Segunda División, contra el San Fernando, y ganó el equipo sevillano. Fue su único encuentro oficial como bético, según los registros de BDFutbol.",
+    "## Siete temporadas más en Segunda",
+    "Su carrera siguió lejos de Sevilla. Con el Extremadura jugó 56 partidos de Liga en las temporadas 1958-59 y 1959-60, y marcó un gol en la segunda de ellas. Después pasó por el Recreativo de Huelva, el equipo con el que más jugó: 92 partidos de Liga entre las temporadas 1961-62 y 1965-66.",
+    "En total sumó 149 partidos en Segunda División y otros 17 de Copa, de acuerdo con la misma base de datos. La temporada en la que más jugó en Liga fue la de 1959-60, con 29 encuentros.",
+    "Cardo es uno de los corianos que han pasado por el primer equipo del Betis. Otro es Paco Bizcocho, campeón de Copa en 1977, al que Coria dedicó en diciembre <a href='#paco-bizcocho-libro-romualdo-cedillo-betis-pastora-soler'>la presentación de un libro sobre su vida</a>.",
+    "El Coria CF vuelve a jugar en casa el domingo 3 de enero, a las 12.00, <a href='#coria-cf-inter-sevilla-previa-3-enero-2027'>contra el Inter de Sevilla</a> en el Estadio Guadalquivir."
+   ],
+   "seo": [
+    "muere-jose-cardo-futbolista-coria-del-rio-betis",
+    "Muere José Cardo, futbolista coriano que jugó en el Betis",
+    "José Cardo Romero ha muerto en Coria del Río a los 91 años. Jugó en el Coria CF, el Real Betis, el Extremadura y el Recreativo de Huelva hasta 1966.",
+    [
+     "José Cardo Romero",
+     "Real Betis Balompié",
+     "Coria CF",
+     "Recreativo de Huelva",
+     "CF Extremadura",
+     "obituario"
+    ]
+   ]
+  },
+  {
+   "id": "campanadas-infantiles-coria-30-diciembre-2026-cronica",
+   "sec": "cultura",
+   "kicker": "Campanadas infantiles",
+   "iso": "2026-12-31",
+   "hora": "23:12",
+   "src": "Ayuntamiento de Coria del Río (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1111205718604765/",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "Coria del Río celebra las campanadas infantiles con charanga, confeti y nieve en la puerta del Ayuntamiento",
+   "sub": "La charanga fue desde el Kiosco de la Música hasta la fiesta, donde se repartieron bolsas de cotillón y barritas luminosas",
+   "caption": "Público ante el escenario de las campanadas infantiles, el 30 de diciembre de 2026 en la puerta del Ayuntamiento.",
+   "foto": "campanadas-infantiles-coria-30-diciembre-2026-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
+   "claves": [
+    "Coria del Río celebró sus campanadas infantiles el miércoles 30 de diciembre de 2026 en la puerta del Ayuntamiento.",
+    "Siete voluntarios y dos vehículos de Protección Civil acompañaron a la charanga y vigilaron el acto.",
+    "La siguiente cita del programa de Reyes es el Heraldo Real, el domingo 3 de enero a las 17.30."
+   ],
+   "body": [
+    "Los niños de Coria del Río despidieron 2026 con un día de adelanto, en las campanadas infantiles del miércoles 30 de diciembre, en la puerta del Ayuntamiento. Hubo cotillón, música, confeti, nieve y un fotomatón, según ha publicado este jueves el Ayuntamiento en su perfil de Facebook.",
+    "La tarde empezó en el Kiosco de la Música. De allí salió una charanga que fue hasta la puerta de la Casa Consistorial, acompañada por Protección Civil. En la fiesta se repartieron bolsas de cotillón y barritas luminosas para los pequeños.",
+    "El Ayuntamiento ha difundido <a href='https://www.facebook.com/reel/1111205718604765/'>un vídeo del acto</a>. Se ven el escenario montado junto a la fachada, con una pantalla y actuaciones, el confeti sobre el público y varias personas disfrazadas de personajes infantiles.",
+    "La agrupación de voluntarios de Protección Civil participó con dos vehículos y siete personas. Estuvieron pendientes «de la seguridad y el bienestar de todos los niños y niñas», <a href='https://www.facebook.com/reel/1868676397656363/'>según cuenta en su perfil de Facebook</a>.",
+    "El cartel convocaba a las 19.00, <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>media hora más tarde de lo que decía el programa de Navidad</a>, y pedía que cada niño llevara de casa sus doce uvas «o lo que prefieras».",
+    "Es el segundo acto para niños de esta semana en el mismo lugar. El lunes 28, <a href='#reyes-magos-recogen-cartas-ayuntamiento-coria-28-diciembre-2026'>los Reyes Magos recogieron allí sus cartas</a>. Los próximos son ya en enero, dentro de <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>los actos de Coria hasta el día de Reyes</a>.",
+    "<span class='howto'><b>Lo que viene.</b> Heraldo Real: domingo 3 de enero de 2027, 17.30, salida del Ayuntamiento. Cabalgata de los Reyes Magos: martes 5 de enero, 17.00 en el cruce de la barca y 18.00 desde el Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "campanadas-infantiles-coria-del-rio-30-diciembre-2026",
+    "Campanadas infantiles de Coria del Río 2026: así fueron",
+    "Coria del Río celebró el 30 de diciembre las campanadas infantiles en la puerta del Ayuntamiento, con charanga, cotillón, confeti, nieve y un fotomatón.",
+    [
+     "campanadas infantiles",
+     "Navidad 2026",
+     "Protección Civil",
+     "Kiosco de la Música",
+     "Ayuntamiento de Coria del Río"
+    ]
+   ]
+  },
+  {
+   "id": "casa-blas-infante-restauracion-techos-galeria-central-2026",
+   "sec": "cultura",
+   "kicker": "Casa de Blas Infante",
+   "iso": "2026-12-31",
+   "hora": "23:12",
+   "src": "Museo de la Autonomía de Andalucía",
+   "fuente_url": "https://www.museodelaautonomia.es/noticias/la-casa-de-blas-infante-restaura-los-techos-de-la-galeria-central-para-mejorar-su-conservacion",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La Casa de Blas Infante, en Coria del Río, restaura los techos de yeso y madera de su galería central",
+   "sub": "Los trabajos, hechos en septiembre y octubre, han cerrado grietas, fijado la pintura y recuperado el color donde se había perdido",
+   "caption": "Uno de los techos de la galería central de la Casa de Blas Infante, en Coria del Río.",
+   "foto": "casa-blas-infante-techo-galeria-central-2026-of.jpg",
+   "fotocredito": "Museo de la Autonomía de Andalucía",
+   "claves": [
+    "La Casa de Blas Infante restauró los techos de su galería central en septiembre y octubre de 2026.",
+    "La Comisión Provincial de Patrimonio Histórico informó a favor del proyecto el 29 de julio.",
+    "La pintura recuperada se ha hecho con acuarela y se puede distinguir de la original.",
+    "La casa se visita siempre con guía y con reserva previa."
+   ],
+   "body": [
+    "La Casa de Blas Infante, en Coria del Río, ha restaurado los techos de su galería central. Los trabajos se hicieron en septiembre y octubre de 2026 para frenar el deterioro del yeso, la madera y la pintura, según la nota que publicó el 2 de diciembre el Museo de la Autonomía de Andalucía.",
+    "La galería es el pasillo que recorre la planta baja desde la puerta principal y da paso a las habitaciones. Tiene tres tramos, separados por dos arcos de herradura. En el primero y el tercero los techos son de yeso. En el del centro hay un alfarje, un techo decorativo de madera con lazos y estrellas de ocho puntas.",
+    "## Grietas y pintura levantada",
+    "Los techos no estaban en estado grave, pero tenían daños que convenía tratar. Había grietas y fisuras en las uniones de las placas de yeso, algunas deformadas al separarse, y pequeñas aberturas en la madera. La pintura se había levantado o perdido en varias zonas y se acumulaba suciedad.",
+    "Los restauradores limpiaron con brochas y pinceles de pelo suave y con aspiración. En el yeso rellenaron las grietas con escayola. En la madera usaron resinas, adhesivos y pequeñas piezas de madera de balsa. Coordinó la intervención Juan Carlos Castro, técnico de conservación del museo.",
+    "## Un color que se distingue del original",
+    "La pintura solo se ha recuperado donde faltaba. Se ha hecho con acuarela y sobre todo con rayado, una técnica de trazos pequeños que integra la zona a la vista y permite diferenciarla de la decoración original. Después se aplicó una capa de protección.",
+    "El museo ha fotografiado los techos antes, durante y después de los trabajos. Con ese material hará la memoria final, que servirá para vigilar cómo se conservan.",
+    "## La segunda intervención desde 2008",
+    "La casa ya tuvo una restauración completa entre 2008 y 2010, que incluyó estos techos. Más de quince años después, la Comisión Provincial de Patrimonio Histórico informó a favor del nuevo proyecto en su reunión del 29 de julio.",
+    "Blas Infante diseñó la vivienda, a la que llamó Casa de la Alegría, y está declarada Bien de Interés Cultural. La gestiona la Fundación Centro de Estudios Andaluces, junto con el museo y los jardines. <a href='#ana-mestre-museo-autonomia-casa-blas-infante-coria'>La presidenta del Parlamento andaluz, Ana Mestre, la visitó</a> el 15 de diciembre.",
+    "<span class='howto'><b>Visitar la casa.</b> Siempre con guía y con reserva previa en <a href='https://www.museodelaautonomia.es/informacion-visitas'>la web del museo</a>. De martes a sábado, de 10.00 a 14.00 y de 17.00 a 20.00; domingos, de 10.00 a 14.00. Cierra los lunes y los días 1 y 6 de enero. Grupos: 955 65 69 90.</span>"
+   ],
+   "seo": [
+    "casa-blas-infante-coria-restauracion-techos-galeria",
+    "Casa de Blas Infante: restaurados los techos de la galería",
+    "La Casa de Blas Infante, en Coria del Río, ha restaurado los techos de yeso y madera de su galería central: grietas cerradas, pintura fijada y color.",
+    [
+     "Casa de Blas Infante",
+     "Museo de la Autonomía de Andalucía",
+     "restauración",
+     "patrimonio histórico",
+     "Casa de la Alegría",
+     "Centro de Estudios Andaluces"
+    ]
+   ]
+  },
+  {
    "id": "navidad-coria-actos-hasta-reyes-2-al-6-enero-2027",
    "sec": "cultura",
    "kicker": "Navidad y Reyes",
@@ -258,7 +387,7 @@ window.EP = {
     "El miércoles 6, <a href='#estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina'>el besamanos</a> es de 11.00 a 13.00 y de 19.00 a 21.00, salvo durante las misas. El rosario y la función de la Epifanía empiezan a las 19.30.",
     "## Un belén abierto por las tardes",
     "<a href='#san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026'>El belén de las Hermanas de la Cruz</a>, en la capilla de su convento, se visita de 19.00 a 20.00. Cierra este jueves 31 de diciembre y el 5 de enero, según la Hermandad de Jesús Cautivo.",
-    "La Agencia Estatal de Meteorología (Aemet) prevé lluvia escasa para la tarde del sábado 2, con una probabilidad del 50 %. El domingo 3 la probabilidad es del 30 %. Para el día de la Cabalgata anuncia cielo poco nuboso, entre 10 y 22 grados y ninguna probabilidad de lluvia. La predicción es de las 7.03 de este jueves y puede cambiar.",
+    "La Agencia Estatal de Meteorología (Aemet) da para el sábado 2 un 65 % de probabilidad de lluvia en Coria, que desde el mediodía es del 50 %. El domingo 3 es del 35 % para todo el día y baja al 10 % en ese mismo tramo. Para el martes 5, el día de la Cabalgata, no espera lluvia y prevé entre 9 y 21 grados. La predicción es de las 21.03 de este jueves y puede cambiar.",
     "<span class='howto'><b>Horas de salida.</b> Niño Jesús de la Soledad: sábado 2 de enero, 17.00, capilla de la Soledad. Heraldo Real: domingo 3, 17.30, Ayuntamiento. Cabalgata de los Reyes Magos: martes 5, 17.00 en el cruce de la barca y 18.00 desde el Ayuntamiento.</span>"
    ],
    "seo": [
@@ -273,7 +402,8 @@ window.EP = {
      "besamanos",
      "belenes"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T23:12"
   },
   {
    "id": "ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros",
