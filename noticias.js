@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -9,7 +9,7 @@ window.EP = {
    "cuando": "3 ene, 17.30",
    "que": "Heraldo Real",
    "donde": "Salida del Ayuntamiento",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "navidad-coria-actos-hasta-reyes-2-al-6-enero-2027",
    "hasta": "2027-01-03"
   },
   {
@@ -79,7 +79,7 @@ window.EP = {
    "cuando": "5 ene, 17.00",
    "que": "Cabalgata de los Reyes Magos (salida del Ayuntamiento a las 18.00)",
    "donde": "Cruce de la barca y Ayuntamiento",
-   "noticia": "programacion-navidad-coria-2026",
+   "noticia": "navidad-coria-actos-hasta-reyes-2-al-6-enero-2027",
    "hasta": "2027-01-05"
   },
   {
@@ -214,9 +214,117 @@ window.EP = {
    "donde": "Oficina virtual de la Junta; información en el Centro de Igualdad (954 77 90 00)",
    "noticia": "ayudas-iam-victimas-violencia-genero-2027-coria",
    "hasta": "2027-12-31"
+  },
+  {
+   "cuando": "Del 3 may al 30 jun 2027",
+   "que": "Solicitudes de las ayudas de la Junta a nuevos autónomos (actividad iniciada entre el 1 oct 2026 y el 30 abr 2027)",
+   "donde": "Por internet, sede electrónica de la Junta",
+   "noticia": "ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros",
+   "hasta": "2027-06-30"
   }
  ],
  "noticias": [
+  {
+   "id": "navidad-coria-actos-hasta-reyes-2-al-6-enero-2027",
+   "sec": "cultura",
+   "kicker": "Navidad y Reyes",
+   "iso": "2026-12-31",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "El Coriano",
+   "title": "Procesión, Heraldo Real y Cabalgata: los actos de Coria del Río del 2 al 6 de enero",
+   "sub": "El Niño Jesús de la Soledad sale el sábado 2, el Heraldo Real el domingo 3 y los Reyes Magos el martes 5, a las 18.00 desde el Ayuntamiento",
+   "caption": "Principales actos de Navidad y Reyes en Coria del Río del 2 al 6 de enero de 2027.",
+   "foto": "navidad-reyes-2-6-enero-2027-coria-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "La procesión del Niño Jesús de la Soledad sale el sábado 2 de enero de 2027 a las 17.00 desde su capilla.",
+    "El Heraldo Real sale del Ayuntamiento de Coria del Río el domingo 3 de enero a las 17.30.",
+    "La Cabalgata de los Reyes Magos empieza el martes 5 a las 17.00 en el cruce de la barca y sale a las 18.00 desde el Ayuntamiento.",
+    "El belén de las Hermanas de la Cruz se visita de 19.00 a 20.00, salvo el 31 de diciembre y el 5 de enero."
+   ],
+   "body": [
+    "Coria del Río cierra la Navidad con tres cortejos: la procesión del Niño Jesús de la Soledad, el sábado 2 de enero de 2027; el Heraldo Real, el domingo 3, y la Cabalgata de los Reyes Magos, el martes 5. Hay también un torneo de cubo de Rubik, un musical y cultos.",
+    "## Sábado 2: el Niño Jesús y el cubo de Rubik",
+    "<a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>La procesión del Niño Jesús</a> sale a las 17.00 de la capilla de la Soledad y tiene prevista la llegada a las 20.30. La acompañan tamborileros y la sección juvenil de la Banda Municipal. A las 19.30 hay sabatina en la parroquia de Santa María de la Estrella.",
+    "El CEIP Maestro Manuel Gómez acoge <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>un torneo oficial de cubo de Rubik</a>, con entrada gratuita para el público. El sábado abre a las 9.00 y la primera prueba es a las 9.30. El domingo sigue desde las 9.00.",
+    "## Domingo 3: misa por televisión y Heraldo Real",
+    "Canal Sur Televisión emite en directo <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa de las 10.00 en la parroquia de la Estrella</a>. Por la tarde, a las 17.30, el Heraldo Real sale del Ayuntamiento. La Hermandad de la Vera-Cruz ya ha presentado a <a href='#vera-cruz-misa-navidad-heraldo-real-cabalgatas-2027'>las dos personas que encarnarán al personaje</a> el 3 y el 5 de enero.",
+    "El lunes 4, a las 17.00, el Centro Cultural de la Villa Pastora Soler acoge <a href='#k-pop-la-nueva-generacion-tributo-pastora-soler-4-enero-2027'>un musical familiar de tributo al K-Pop</a>, con entradas desde 17,85 euros.",
+    "## Martes 5: la Cabalgata",
+    "<a href='https://www.facebook.com/photo/?fbid=1471340291795303&set=a.413911467538196'>El programa municipal</a> da dos horas para la Cabalgata: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento. Esa tarde los Reyes visitan también la parroquia de la Estrella. Tras su paso empieza el besamanos de la patrona.",
+    "El miércoles 6, <a href='#estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina'>el besamanos</a> es de 11.00 a 13.00 y de 19.00 a 21.00, salvo durante las misas. El rosario y la función de la Epifanía empiezan a las 19.30.",
+    "## Un belén abierto por las tardes",
+    "<a href='#san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026'>El belén de las Hermanas de la Cruz</a>, en la capilla de su convento, se visita de 19.00 a 20.00. Cierra este jueves 31 de diciembre y el 5 de enero, según la Hermandad de Jesús Cautivo.",
+    "La Agencia Estatal de Meteorología (Aemet) prevé lluvia escasa para la tarde del sábado 2, con una probabilidad del 50 %. El domingo 3 la probabilidad es del 30 %. Para el día de la Cabalgata anuncia cielo poco nuboso, entre 10 y 22 grados y ninguna probabilidad de lluvia. La predicción es de las 7.03 de este jueves y puede cambiar.",
+    "<span class='howto'><b>Horas de salida.</b> Niño Jesús de la Soledad: sábado 2 de enero, 17.00, capilla de la Soledad. Heraldo Real: domingo 3, 17.30, Ayuntamiento. Cabalgata de los Reyes Magos: martes 5, 17.00 en el cruce de la barca y 18.00 desde el Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "navidad-reyes-coria-del-rio-actos-2-al-6-enero-2027",
+    "Cabalgata de Reyes 2027 en Coria del Río y otros actos",
+    "Coria del Río celebra del 2 al 6 de enero de 2027 la procesión del Niño Jesús, el Heraldo Real, la Cabalgata de Reyes y el besamanos de la Estrella.",
+    [
+     "Cabalgata de Reyes",
+     "Heraldo Real",
+     "Niño Jesús de la Soledad",
+     "Navidad 2026",
+     "besamanos",
+     "belenes"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros",
+   "sec": "economia",
+   "kicker": "Nuevos autónomos",
+   "iso": "2026-12-31",
+   "hora": "08:12",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOJA",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/251/4",
+   "title": "La Junta dará en 2027 ayudas de 3.800 o 5.000 euros a los nuevos autónomos de municipios como Coria del Río",
+   "sub": "Pueden pedirla quienes empiecen su actividad entre el 1 de octubre de 2026 y el 30 de abril de 2027; las solicitudes se abren el 3 de mayo",
+   "caption": "Cuantía de la ayuda de la Junta a nuevos autónomos en municipios de 10.000 habitantes o más, como Coria del Río.",
+   "foto": "ayudas-nuevos-autonomos-junta-2027-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "La Junta de Andalucía convoca para 2027 ayudas de 3.800 y 5.000 euros para nuevos autónomos en municipios como Coria del Río.",
+    "Hay que haber iniciado la actividad entre el 1 de octubre de 2026 y el 30 de abril de 2027 y tener la cuota reducida.",
+    "El plazo de solicitud va del 3 de mayo al 30 de junio de 2027, salvo que antes se agote el dinero."
+   ],
+   "body": [
+    "Los nuevos autónomos de Coria del Río podrán pedir a la Junta de Andalucía una ayuda de 3.800 o de 5.000 euros en 2027. El Boletín Oficial de la Junta (BOJA) publica la convocatoria este jueves 31 de diciembre de 2026. Es para quienes empiecen entre el 1 de octubre y el 30 de abril.",
+    "La cantidad depende de la edad y el sexo. Reciben 5.000 euros las mujeres menores de 35 años y los hombres menores de 30. Para el resto son 3.800. La edad que cuenta es la del día en que se presenta la solicitud.",
+    "La Junta paga más en los municipios de menos de 10.000 habitantes: 5.500 y 5.000 euros. Coria no entra en ese grupo, porque tiene 31.434 vecinos según el padrón del INE de enero de 2026.",
+    "## Qué requisitos hay que cumplir",
+    "Quien la pida debe estar dado de alta como autónomo y trabajar en Andalucía. También tiene que ser beneficiario de la cuota reducida de la Seguridad Social que prevé el artículo 38 ter del Estatuto del Trabajo Autónomo. La convocatoria admite además a mujeres que hayan pasado de esa cuota a la bonificación del artículo 38 bis.",
+    "Hace falta un plan de viabilidad con beneficios previstos antes de impuestos en todos los años. El modelo es uno de los anexos de la convocatoria.",
+    "La ayuda obliga a seguir como autónomo doce meses sin interrupción, contados desde el día de la solicitud. En ese periodo se puede compaginar con un empleo por cuenta ajena, pero no más del 25 % del tiempo. Quien incumpla tendrá que devolver el dinero.",
+    "## Cómo y cuándo se pide",
+    "Las solicitudes se presentan solo por internet, en la sede electrónica de la Junta, del 3 de mayo al 30 de junio de 2027. El plazo puede acabar antes si se agota el presupuesto. La Junta tiene cuatro meses para responder, y si no lo hace la petición se entiende denegada.",
+    "La convocatoria tiene 50 millones de euros para toda Andalucía. A la provincia de Sevilla le corresponden 11.460.577 euros, la cantidad más alta de las ocho.",
+    "El mismo boletín incluye un extracto de la convocatoria con datos distintos: habla de 2025 y 2026 y cierra el plazo el 30 de junio de 2026. Los de esta información son los de la resolución completa para 2027.",
+    "Para empresas y entidades que contratan, la Junta tiene otras líneas. Coria tiene reservados <a href='#activa-t-joven-2027-coria-once-contratos-jovenes'>11 contratos de seis meses para jóvenes en paro</a> si el Ayuntamiento los solicita.",
+    "<span class='howto'><b>Ayuda a nuevos autónomos, línea 2.</b> Para quién: actividad iniciada entre el 1 de octubre de 2026 y el 30 de abril de 2027, con cuota reducida. Cuantía en Coria del Río: 5.000 euros (mujeres menores de 35 años y hombres menores de 30) o 3.800 euros (resto). Plazo: del 3 de mayo al 30 de junio de 2027. Dónde: sede electrónica de la Junta de Andalucía. Convocatoria: BOJA n.º 251, de 31 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "ayudas-nuevos-autonomos-junta-andalucia-2027-coria",
+    "Ayudas a nuevos autónomos 2027 en Coria del Río",
+    "La Junta de Andalucía dará 3.800 o 5.000 euros en 2027 a los nuevos autónomos de Coria del Río. Requisitos, plazo desde el 3 de mayo y cómo pedirla.",
+    [
+     "autónomos",
+     "ayudas de la Junta",
+     "cuota reducida",
+     "trabajo autónomo",
+     "BOJA",
+     "emprendedores"
+    ]
+   ]
+  },
   {
    "id": "proteccion-civil-consejos-nochevieja-2026-coria",
    "sec": "coria",
@@ -653,7 +761,7 @@ window.EP = {
    "body": [
     "La Hermandad de la Vera-Cruz de Coria del Río celebró el lunes 28 de diciembre de 2026 su misa de Navidad y presentó a las dos personas que encarnarán al Heraldo Real en las cabalgatas del 3 y el 5 de enero. El acto fue en su sede, la Ermita de San Juan Bautista.",
     "Lo ha publicado la hermandad este martes en su perfil de Facebook, sin dar los nombres de los elegidos. La presentación se hizo después de la eucaristía. Al final, los asistentes pudieron acercarse a besar la imagen del Niño Jesús.",
-    "El Heraldo Real sale del Ayuntamiento el domingo 3 de enero a las 17.30, según <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>. La Cabalgata de los Reyes Magos es el martes 5: los Reyes cruzan el río en la barca a las 17.00 y el cortejo sale a las 18.00 del Ayuntamiento.",
+    "El Heraldo Real sale del Ayuntamiento el domingo 3 de enero a las 17.30, según <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>la programación municipal de Navidad</a>. La Cabalgata de los Reyes Magos es el martes 5: los Reyes cruzan el río en la barca a las 17.00 y el cortejo sale a las 18.00 del Ayuntamiento.",
     "La hermandad abrió además el día 12 en el Cerro de San Juan <a href='#vera-cruz-ix-belen-viviente-cerro-2026-inauguracion'>su IX Belén Viviente</a>, con escenas en la calle San Juan.",
     "<span class='howto'><b>Las dos citas.</b> Heraldo Real: domingo 3 de enero de 2027, 17.30, salida del Ayuntamiento. Cabalgata de los Reyes Magos: martes 5 de enero, 17.00 en el cruce de la barca y 18.00 en la salida del Ayuntamiento.</span>"
    ],
@@ -693,7 +801,7 @@ window.EP = {
     "La historia sigue a un grupo de jóvenes artistas que quieren convertirse en la nueva generación del K-Pop. La amistad y la valentía son los temas de la función, que combina canciones y coreografías, según la productora.",
     "Las entradas se venden en la web de El Corte Inglés, desde 17,85 euros. El teatro está en la calle de la Cal, 1.",
     "## La víspera de la Cabalgata",
-    "La función cae entre dos de las citas de <a href='#programacion-navidad-coria-2026'>la programación de Navidad</a>. El Heraldo Real sale del Ayuntamiento el domingo 3 a las 17.30 y la Cabalgata de los Reyes Magos, el martes 5 a las 18.00.",
+    "La función cae entre dos de las citas de <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>la programación de Navidad</a>. El Heraldo Real sale del Ayuntamiento el domingo 3 a las 17.30 y la Cabalgata de los Reyes Magos, el martes 5 a las 18.00.",
     "<span class='howto'><b>«La Nueva Generación K-Pop, Tributo».</b> Cuándo: lunes 4 de enero de 2027, 17.00. Dónde: Centro Cultural de la Villa Pastora Soler, calle de la Cal, 1. Entradas: desde 17,85 euros en <a href='https://www.elcorteingles.es/entradas/teatro/entradas-tributo-la-nueva-generacion-k-pop-coria-del-rio-sevilla/'>la web de El Corte Inglés</a>.</span>"
    ],
    "seo": [
@@ -1005,7 +1113,7 @@ window.EP = {
    ],
    "body": [
     "Los niños de Coria del Río entregaron sus cartas a los Reyes Magos la tarde del lunes 28 de diciembre de 2026 en la puerta del Ayuntamiento. Las fotos que ha publicado el Consistorio en su perfil de Facebook muestran a los tres Reyes sentados ante la fachada y a decenas de familias que esperan turno detrás de las vallas.",
-    "El acto estaba convocado a las 17.00 y forma parte de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>. Llega después de un fin de semana de juegos en el Prado de la Soledad, donde se celebró <a href='#x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad'>el «X-Mas Challenge»</a>. El domingo hubo hinchables, surf, baloncesto, fútbol, diana y barra giratoria, según el Ayuntamiento.",
+    "El acto estaba convocado a las 17.00 y forma parte de la programación municipal de Navidad. Llega después de un fin de semana de juegos en el Prado de la Soledad, donde se celebró <a href='#x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad'>el «X-Mas Challenge»</a>. El domingo hubo hinchables, surf, baloncesto, fútbol, diana y barra giratoria, según el Ayuntamiento.",
     "## Lo que queda hasta Reyes",
     "La siguiente cita en el mismo lugar es el miércoles 30, a las 19.00, con <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>las campanadas infantiles</a>. El cartel pide llevar las doce uvas de casa. <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de hielo</a>, gratuita, sigue en el Prado de la Soledad hasta el jueves 31.",
     "Ya en enero, el Heraldo Real sale del Ayuntamiento el domingo 3 a las 17.30. El martes 5, los Reyes llegan a las 17.00 por el cruce de la barca y la Cabalgata sale a las 18.00 del Ayuntamiento. Los niños de 4 a 12 años se inscriben para las carrozas en <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>la Oficina de Turismo, de 9.00 a 14.00</a>, desde el 9 de diciembre. El cartel no indica cuándo acaba el plazo.",
@@ -1724,7 +1832,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río celebrará las campanadas infantiles el miércoles 30 de diciembre de 2026, a las 19.00, en la puerta de la Casa Consistorial. Es media hora más tarde de lo que figuraba en el programa de Navidad. La nueva hora aparece en el cartel que el Ayuntamiento ha publicado este viernes 25 en su perfil de Facebook.",
-    "La fiesta adelanta un día el cambio de año para los niños. El cartel anuncia música, cotillón, regalos y sorpresas, y pide que cada uno lleve sus doce uvas «o lo que prefieras». <a href='#programacion-navidad-coria-2026'>El programa general, difundido el 30 de noviembre</a>, situaba el acto a las 18.30.",
+    "La fiesta adelanta un día el cambio de año para los niños. El cartel anuncia música, cotillón, regalos y sorpresas, y pide que cada uno lleve sus doce uvas «o lo que prefieras». El programa general, difundido el 30 de noviembre, situaba el acto a las 18.30.",
     "## Torneo de juegos el fin de semana",
     "Antes, el sábado 26 y el domingo 27, el Prado de la Soledad acoge el «X-Mas Challenge», un torneo de juegos con premios por participación. Es de 16.00 a 20.00 los dos días. El cartel anuncia también la presencia de un paje real y de personajes Disney. <a href='#x-mas-challenge-segundo-dia-27-diciembre-2026-paje-real-prado-soledad'>El acceso es libre y gratuito para todos los niños</a>, según ha aclarado el Ayuntamiento este sábado en Facebook.",
     "En el mismo recinto está <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>la pista de hielo gratuita</a>, que cerró el día de Navidad. Este fin de semana abre de 10.00 a 14.00 y de 16.00 a 21.00, así que el turno de tarde coincide con el torneo.",
@@ -1775,7 +1883,7 @@ window.EP = {
     "## Un villancico de la propia cantante",
     "Una de las piezas de la noche fue «Al compás de la Nochebuena». La compuso Ana de Caro y la adaptó para banda el propio Gómez Calado. En el concierto sonaron también «Los campanilleros», y la cantante bajó del altar para mezclarse con el público.",
     "Ana de Caro, cantaora nacida en Huelva, ganó en 2018 el concurso musical «Yo soy del Sur». En otra parte del programa, un grupo de niños cantó con los músicos «Navidad con paz», de Emilio Aragón, en una adaptación de Javier J. López.",
-    "Las entradas se vendieron a 8 euros por anticipado y a 10 en taquilla, en tres comercios de Coria. El concierto cerraba las citas musicales en las parroquias de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
+    "Las entradas se vendieron a 8 euros por anticipado y a 10 en taquilla, en tres comercios de Coria. El concierto cerraba las citas musicales en las parroquias de la programación municipal de Navidad.",
     "## Cuarenta años y un disco en 2027",
     "La Banda Municipal cumple 40 años en 2027 y ha anunciado que lo celebrará con un nuevo disco. No ha dado todavía la fecha ni el repertorio. En Spotify ha tenido este año 32.900 oyentes de 88 países y 147.000 reproducciones, según el balance que publicó a principios de diciembre. El número de oyentes ha crecido un 60 %.",
     "La formación toca durante el año en actos municipales y en Semana Santa. En Coria acompaña a la Virgen del Carmen, de la Hermandad del Gran Poder, el Miércoles Santo; a la Virgen de la Concepción, de la Vera Cruz, el Jueves Santo; y a la Soledad, el Viernes Santo. Este mes puso además la música en la inauguración del <a href='#arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026'>Árbol de la Esperanza</a> del Paseo Martínez de León.",
@@ -2300,7 +2408,7 @@ window.EP = {
     "Al CB Coria lo dirigen Francisco Blanco y Elena Risco, con una plantilla de trece jugadores. El CB Alcalá viene con José Carlos Arriaza Riego y Antonio J. del Castillo González como entrenadores y once jugadores en la lista.",
     "Academia 675 participa con el equipo que denomina «Academia 675 Negro», que entrenan José Sánchez Senderos y Bernardo Rodríguez. Al frente del conjunto granadino, que el anuncio presenta con las siglas G+B, están Carmen Servillera y Claudia Cañadas. El CB Coria no ha publicado todavía los horarios ni la pista de los partidos.",
     "## Un fin de semana con más deporte",
-    "El torneo lo organiza el club con el Ayuntamiento de Coria del Río. La segunda jornada coincide con la San Silvestre Coriana, la carrera de cinco kilómetros que se corre el domingo 27, dentro de <a href='#programacion-navidad-coria-2026'>la programación municipal de Navidad</a>.",
+    "El torneo lo organiza el club con el Ayuntamiento de Coria del Río. La segunda jornada coincide con la San Silvestre Coriana, la carrera de cinco kilómetros que se corre el domingo 27, dentro de la programación municipal de Navidad.",
     "El primer equipo del club, que compite en Tercera FEB, está de vacaciones tras cerrar el año con <a href='#cb-coria-gana-ulb-la-linea-86-64-jornada-12'>una victoria por 86-64 ante la ULB de La Línea</a>.",
     "<span class='howto'><b>Primer Torneo de Navidad Mini del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026, en Coria del Río. Categoría: U12. Equipos: CB Coria, CB Alcalá, CB El Palo (Málaga), CB Puerto Real (Cádiz), Academia 675 y Granada Baloncesto. Contacto del club: info@clubbaloncestocoria.es y 670 820 317.</span>"
    ],
@@ -2348,7 +2456,7 @@ window.EP = {
     "El anuncio no indica hasta qué día se admiten participantes.",
     "## Cuatro horas de recorrido",
     "La salida está fijada a las 17.00 y la entrada, prevista a las 21.00. El Niño Jesús recorre las calles de Coria cada 2 de enero, en la víspera de la festividad del Dulce Nombre de Jesús. La cuadrilla que lo lleva empezó a prepararse el 29 de noviembre, con la igualá y el primer ensayo de los costaleros en la plaza de Nuestra Señora de la Soledad.",
-    "La cita llega tres días antes de la Cabalgata de los Reyes Magos, que cierra el 5 de enero <a href='#programacion-navidad-coria-2026'>el programa municipal de Navidad</a>.",
+    "La cita llega tres días antes de la Cabalgata de los Reyes Magos, que cierra el 5 de enero el programa municipal de Navidad.",
     "## Otras citas de las hermandades hasta fin de año",
     "Antes de la procesión hay varias convocatorias para los jóvenes de las hermandades. El domingo 27 de diciembre se celebra San Juan Evangelista, patrón de la juventud cofrade. La Hermandad de San José <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>le dedica una misa a las 12.00</a> en su parroquia, y la Borriquita celebra una función a las 20.00 en el altar mayor de Santa María de la Estrella, con predicación del párroco, Antonio Santos Moreno.",
     "La Hermandad del Rocío ha convocado además a sus jóvenes el martes 29 de diciembre, a las 19.30, en Las Parroquiales. Es una reunión informativa del Grupo Joven, según el cartel que la corporación ha publicado en su perfil de Facebook.",
@@ -2493,7 +2601,7 @@ window.EP = {
     "El ciclo lleva la programación infantil fuera del centro del municipio. <a href='#navidad-en-tu-barrio-lucero-2026'>Empezó el 10 de diciembre en El Lucero</a>, en la zona del mercadillo. La segunda cita, en la Blanca Paloma, estaba prevista para el viernes 18, pero <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>la lluvia obligó a pasarla al martes 22</a>. Por ese cambio, las dos últimas tardes se celebraron en días seguidos.",
     "En un balance publicado el jueves 24 de diciembre, el Ayuntamiento habla de «miles de niños y niñas» en las tres tardes, sin precisar la cifra. Explica que eligió zonas alejadas del centro y que las actividades municipales vuelven el sábado 26 de diciembre.",
     "## Qué queda del programa de Navidad",
-    "La <a href='#programacion-navidad-coria-2026'>programación municipal</a> continúa hasta el 5 de enero. La <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de patinaje sobre hielo</a> del Prado de la Soledad es gratuita y abre hasta el jueves 31 de diciembre, aunque el día 25 estará cerrada.",
+    "La programación municipal continúa hasta el 5 de enero. La <a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>pista de patinaje sobre hielo</a> del Prado de la Soledad es gratuita y abre hasta el jueves 31 de diciembre, aunque el día 25 estará cerrada.",
     "El domingo 27, a las 12.00, se corre <a href='#san-silvestre-coriana-27-diciembre-2026-horario-inscripcion'>la San Silvestre Coriana</a>, de cinco kilómetros, con salida en el Kiosco de la Música. El programa termina el martes 5 de enero con la Cabalgata de los Reyes Magos, que empieza a las 17.00 en el cruce de la barca y sale del Ayuntamiento a las 18.00.",
     "Las hermandades añaden sus propias actividades para niños. El sábado 26, <a href='#san-jose-cartero-real-beduinos-26-diciembre-2026'>el Cartero Real recorre el barrio de San José</a> desde las 12.00, y el mismo día hay otra visita en <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá del Cautivo</a>, en la calle Guadiamar.",
     "<span class='howto'><b>Próximas citas de Navidad en Coria.</b> Sábado 26 de diciembre, 12.00: Cartero Real en San José y Zambombá del Cautivo. Domingo 27: San Silvestre Coriana. Hasta el 31 de diciembre: pista de hielo en el Prado de la Soledad (cerrada el 25). Martes 5 de enero, 17.00: Cabalgata de los Reyes Magos.</span>"
@@ -2765,7 +2873,7 @@ window.EP = {
     "El repertorio mezcló villancicos populares andaluces con letras que nombran a Coria."
    ],
    "body": [
-    "La Zambomba Coria en Belén actuó el domingo 20 de diciembre en Coria del Río dentro de la zambomba navideña que organizó el Ayuntamiento. La cita estaba convocada a las 17.30 en el Paseo Martínez de León y figuraba en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a> presentada a finales de noviembre.",
+    "La Zambomba Coria en Belén actuó el domingo 20 de diciembre en Coria del Río dentro de la zambomba navideña que organizó el Ayuntamiento. La cita estaba convocada a las 17.30 en el Paseo Martínez de León y figuraba en la programación municipal de Navidad presentada a finales de noviembre.",
     "El Ayuntamiento anunció en su perfil de Facebook la actuación de dos grupos: la Zambomba Coria en Belén y la Zambomba de la Ribera. Las imágenes grabadas para El Coriano, de algo más de seis minutos, recogen la actuación de la primera.",
     "## Tres voces, guitarras y baile",
     "El grupo salió con varias voces, femeninas y masculinas, acompañadas por dos guitarras españolas y percusión. Hubo también baile ante el escenario durante varios temas, ya de noche y con el escenario iluminado con luces rojas.",
@@ -2955,7 +3063,7 @@ window.EP = {
     "El acto de este domingo abrió la cuenta atrás de la Cabalgata. El Ayuntamiento lo había <a href='#reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026'>convocado a las 10.45</a>, un cuarto de hora antes de lo que figuraba en el programa de Navidad. Las fotografías difundidas por el Consistorio muestran a los tres Reyes Magos en el presbiterio del templo, ante los bancos ocupados por familias con niños.",
     "La publicación municipal no da a conocer quiénes encarnan este año a Melchor, Gaspar y Baltasar. El cartel de Andrea Muñoz será la imagen de los actos de Reyes de las próximas semanas.",
     "## El recorrido del 5 de enero",
-    "Según el <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, los Reyes Magos llegarán el martes 5 de enero de 2027 a las 17.00 por el cruce de la barca y la Cabalgata saldrá del Ayuntamiento a las 18.00. El plazo para que los niños de 4 a 12 años se inscriban para desfilar en las carrozas sigue abierto en la Oficina de Turismo, como contó El Coriano al <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>abrirse la inscripción</a>.",
+    "Según el programa municipal de Navidad, los Reyes Magos llegarán el martes 5 de enero de 2027 a las 17.00 por el cruce de la barca y la Cabalgata saldrá del Ayuntamiento a las 18.00. El plazo para que los niños de 4 a 12 años se inscriban para desfilar en las carrozas sigue abierto en la Oficina de Turismo, como contó El Coriano al <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>abrirse la inscripción</a>.",
     "Esa misma tarde, los Reyes volverán a la parroquia de Santa María de la Estrella. Serán los primeros en participar en el besamanos de la Virgen de la Estrella, patrona de Coria, según ha anunciado su hermandad en su perfil de Facebook. La publicación no da la hora.",
     "Antes de esa fecha, la programación navideña de Coria mantiene esta semana el sorteo aplazado de «Navidad a todo Río», el lunes 21 a las 18.00 ante el Ayuntamiento, y las jornadas de «Navidad en tu barrio» de los días 22 y 23.",
     "<span class='howto'>Cabalgata de los Reyes Magos de Coria del Río: martes 5 de enero de 2027. Llegada de los Reyes por el cruce de la barca a las 17.00 y salida desde el Ayuntamiento a las 18.00. Inscripción de niños de 4 a 12 años para las carrozas: Oficina de Turismo, de 9.00 a 14.00.</span>"
@@ -3190,7 +3298,7 @@ window.EP = {
     "La Agencia Estatal de Meteorología (Aemet) daba un 100 % de probabilidad de lluvia en el municipio para el sábado. Para el lunes <a href='#lluvia-coria-fin-de-semana-19-diciembre-2026-actos-navidad'>no espera precipitaciones</a>.",
     "## Cómo queda la tarde del lunes",
     "La jornada empieza a las 18.00 con un espectáculo de magia. El videomapping se proyectará en la fachada del Ayuntamiento a las 19.00, a las 19.45 y a las 20.30. Los cheques se sortean en los descansos entre pases: la primera tanda, a las 19.15, y la segunda, a las 20.00.",
-    "El videomapping ya figuraba en <a href='#programacion-navidad-coria-2026'>el programa municipal de Navidad</a> para los días 21, 22 y 23 de diciembre, con esos mismos tres horarios. El cambio une así dos citas en una sola tarde.",
+    "El videomapping ya figuraba en el programa municipal de Navidad para los días 21, 22 y 23 de diciembre, con esos mismos tres horarios. El cambio une así dos citas en una sola tarde.",
     "## Setenta cheques para gastar en Coria",
     "El Ayuntamiento reparte 4.500 euros: 50 cheques de 50 euros y 20 cheques de 100. Solo se pueden gastar en los comercios adheridos del municipio y, según las bases difundidas en noviembre, hay de plazo hasta el 5 de enero.",
     "Para llevarse el premio hay que estar el lunes en el recinto con el DNI o NIE original. Quien no pueda ir puede enviar a otra persona con una foto legible de su documento.",
@@ -3241,7 +3349,7 @@ window.EP = {
     "Zamora presenta como objetivo que Coria sea «un río de ilusión» que llegue «hasta la Alcaldía». El mensaje no adelanta medidas de programa ni nombres para la lista.",
     "## De dónde parte el PP",
     "AxSí gobierna Coria con mayoría absoluta: 12 de los 21 concejales, incluido el alcalde, Modesto González Márquez. El PSOE tiene cinco ediles; el PP, tres, y VOX, uno, según la composición que publica el Ayuntamiento.",
-    "En las elecciones generales del 29 de noviembre, el PP fue la segunda candidatura más votada en el municipio, con 4.674 votos y el 24,91 %, por detrás del PSOE, que obtuvo el 33,46 %, según <a href='#29n-resultados-coria'>el escrutinio provisional</a>. Las municipales son otro tipo de elección y en ellas compite además AxSí. Dos días después, la agrupación local del PP <a href='#psoe-pp-coria-agradecen-voto-29n'>fijó como «próximo objetivo» mayo de 2027</a>.",
+    "En las elecciones generales del 29 de noviembre, el PP fue la segunda candidatura más votada en el municipio, con 4.674 votos y el 24,91 %, por detrás del PSOE, que obtuvo el 33,46 %, según el escrutinio provisional. Las municipales son otro tipo de elección y en ellas compite además AxSí. Dos días después, la agrupación local del PP <a href='#psoe-pp-coria-agradecen-voto-29n'>fijó como «próximo objetivo» mayo de 2027</a>.",
     "## Los otros nombres",
     "El PSOE de Coria ya tiene candidato a la Alcaldía: su portavoz municipal y secretario general, David Díaz García. El partido ha presentado sus propuestas sobre carpintería de ribera y eficiencia energética, <a href='#psoe-coria-parlamento-europeo-bruselas-eficiencia-energetica'>llevadas este mes al Parlamento Europeo</a>, como base de su programa.",
     "<span class='howto'><b>Elecciones municipales de 2027.</b> Se celebran en mayo en toda España. En Coria del Río se eligen 21 concejales. Reparto actual: AxSí, 12; PSOE, 5; PP, 3; VOX, 1.</span>"
@@ -3290,7 +3398,7 @@ window.EP = {
     "## Navidad, Año Nuevo y Reyes",
     "El 25 de diciembre, el 1 de enero y el 6 de enero no circulan la M-141, la M-142A ni la M-142B, como cualquier festivo. Sí lo hacen la M-140 y la M-143, sin cambios en su horario de domingos y festivos.",
     "Con ese horario, la M-140 pasa por Coria hacia Sevilla 14 veces al día, entre las 7.27 y las 22.27. Desde el Paseo de las Delicias, en Sevilla, la primera salida de la mañana es a las 8.00 y la última, a las 23.00.",
-    "El 5 de enero, día de <a href='#programacion-navidad-coria-2026'>la Cabalgata de Reyes</a>, no aparece en el aviso del Consorcio con ningún cambio general.",
+    "El 5 de enero, día de la Cabalgata de Reyes, no aparece en el aviso del Consorcio con ningún cambio general.",
     "<span class='howto'><b>Últimos autobuses, 24 y 31 de diciembre.</b> Desde Sevilla: M-140, 21.20 y 21.50; M-141, 20.00 y 21.00; M-142A, 20.40; M-142B, 20.10; M-143, 20.55. Hacia Sevilla: M-140, 20.35 y 21.05 desde La Puebla; M-141, 19.00 y 20.00 desde La Puebla; M-142A, 19.35 y M-142B, 19.05 desde Coria; M-143, 19.40 desde Isla Mayor. <b>25 de diciembre, 1 y 6 de enero:</b> solo M-140 y M-143, horario de festivo. Información: 955 038 665 y ctas.es.</span>"
    ],
    "seo": [
@@ -3331,7 +3439,7 @@ window.EP = {
    ],
    "body": [
     "Los Reyes Magos que encabezarán la Cabalgata de Coria del Río se presentan este domingo 20 de diciembre a las 10.45 en la parroquia de Santa María de la Estrella. El Ayuntamiento ha publicado el cartel del acto en su perfil de Facebook e invita a las familias a dar la bienvenida a Melchor, Gaspar y Baltasar.",
-    "La hora es un cuarto de hora antes que la del <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, que a finales de noviembre la fijó a las 11.00. El texto y el cartel más recientes coinciden en las 10.45.",
+    "La hora es un cuarto de hora antes que la del programa municipal de Navidad, que a finales de noviembre la fijó a las 11.00. El texto y el cartel más recientes coinciden en las 10.45.",
     "## Las citas hasta el 5 de enero",
     "Los niños podrán entregar sus cartas a los Reyes el lunes 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento. El Heraldo Real saldrá de ese mismo lugar el domingo 3 de enero a las 17.30. La Cabalgata será el martes 5: el cartel del programa cita las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
     "Los niños de 4 a 12 años que quieran participar en el cortejo pueden apuntarse en la Oficina de Turismo, de 9.00 a 14.00. <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>La inscripción está abierta desde el 9 de diciembre</a>.",
@@ -3870,7 +3978,7 @@ window.EP = {
     "## La Blanca Paloma, el martes 22",
     "La cita municipal conserva el lugar y la hora: la plaza de Jesús Cautivo, desde las 16.30. El Ayuntamiento anuncia pintacaras, baile, atracciones, talleres, fotomatón y un encuentro con Papá Noel. Es la segunda de las tres tardes de esta actividad, que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó el 10 de diciembre en El Lucero</a>.",
     "Con el cambio, las dos tardes que faltan quedan en días seguidos. La última sigue fijada para el miércoles 23, también a las 16.30, en el parque Joaquín Herrera, en la Barriada Guadalquivir.",
-    "El martes 22 hay más actos en el <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>. El videomapping se proyecta en la plaza del Ayuntamiento a las 19.00, a las 19.45 y a las 20.30, y la Banda Municipal toca a las 20.00 en la parroquia de Santa María de la Estrella. La Aemet da por ahora un 5 % de probabilidad de lluvia para ese día.",
+    "El martes 22 hay más actos en el programa municipal de Navidad. El videomapping se proyecta en la plaza del Ayuntamiento a las 19.00, a las 19.45 y a las 20.30, y la Banda Municipal toca a las 20.00 en la parroquia de Santa María de la Estrella. La Aemet da por ahora un 5 % de probabilidad de lluvia para ese día.",
     "## San José coincide con el Cautivo",
     "La Hermandad Sacramental de San José mantiene la hora y el sitio de <a href='#san-jose-xiv-jornada-navidena-19-diciembre-2026'>su XIV Jornada Navideña</a>: a partir de las 12.30 en la plaza de San José. El nuevo cartel incluye churros con chocolate, paella, ambigú y animación infantil. Actuarán el Coro de Campanilleros «San Sebastián», de La Puebla del Río, y la Escuela de Tamborileros Antonio Díaz «El Manriqueño».",
     "La nueva fecha coincide con <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>la Zambombá de la Hermandad del Cautivo</a>, que empieza ese mismo sábado a las 12.00 en la calle Guadiamar, con la visita del Cartero Real de 15.00 a 18.00.",
@@ -3962,7 +4070,7 @@ window.EP = {
    ],
    "body": [
     "La pista de patinaje sobre hielo de Coria del Río abrirá el domingo 20 de diciembre en el Prado de la Soledad y funcionará hasta el jueves 31. Se podrá usar de forma gratuita, según ha publicado el Ayuntamiento este jueves 17 en su perfil de Facebook, donde ha difundido también los horarios.",
-    "La apertura llega un día después de lo previsto. La <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, presentada el 30 de noviembre, situaba el estreno de la pista el sábado 19. La Aemet preveía lluvia para ese día, aunque el Ayuntamiento no ha explicado el motivo del cambio.",
+    "La apertura llega un día después de lo previsto. La programación municipal de Navidad, presentada el 30 de noviembre, situaba el estreno de la pista el sábado 19. La Aemet preveía lluvia para ese día, aunque el Ayuntamiento no ha explicado el motivo del cambio.",
     "## Horario de la pista de hielo",
     "De lunes a viernes se podrá patinar de 16.00 a 21.00. Los sábados y domingos habrá dos turnos, de 10.00 a 14.00 y de 16.00 a 21.00. La apertura del domingo 20 sigue ese segundo horario.",
     "Hay tres días con un régimen distinto. El 24 y el 31 de diciembre, Nochebuena y Nochevieja, la pista abre de 10.00 a 16.00. El 25, día de Navidad, permanecerá cerrada. En total son 11 días de apertura.",
@@ -4015,7 +4123,7 @@ window.EP = {
     "## Gana el más completo",
     "Las siglas «SoR» del nombre corresponden a «Sum of Ranks», la suma de los puestos que cada participante logra en todas las pruebas. Quien menos puntos acumula queda mejor. La organización hará un podio con esa clasificación, aunque el ganador del conjunto no tiene carácter oficial. Habrá además tres clasificaciones por grupos de pruebas.",
     "El límite es de 50 competidores y este jueves 17 de diciembre quedaban 19 plazas. No hay categorías por edad. La inscripción se hace en la web de la WCA, cuesta 10 euros y no se podrá formalizar el mismo día del torneo. El sábado a las 9.15 habrá una explicación para quienes compitan por primera vez.",
-    "La cita coincide con los últimos actos de la <a href='#programacion-navidad-coria-2026'>programación navideña del municipio</a>: el Heraldo Real sale del Ayuntamiento el domingo 3 de enero a las 17.30.",
+    "La cita coincide con los últimos actos de la programación navideña del municipio: el Heraldo Real sale del Ayuntamiento el domingo 3 de enero a las 17.30.",
     "<span class='howto'><b>Coria SoR al Albur 2027.</b> CEIP Maestro Manuel Gómez, entrada por la calle Seguiriyas (Coria del Río). Sábado 2 de enero, de 9.00 a 20.25; domingo 3, desde las 9.00, con entrega de premios a las 14.25. Público: entrada gratuita. Inscripción para competir: 10 euros, hasta las 23.59 del 25 de diciembre, en worldcubeassociation.org.</span>"
    ],
    "seo": [
@@ -4247,7 +4355,7 @@ window.EP = {
     "## Dos bolsas distintas",
     "Esta bolsa procede del concurso para estabilizar 66 plazas de auxiliar. La forman quienes se presentaron y no obtuvieron plaza, y se publicó por primera vez en julio de 2025. Desde entonces el Ayuntamiento la ha revisado varias veces para reflejar los cambios.",
     "La lista no tiene que ver con la bolsa que el Ayuntamiento convocó en noviembre. Esa segunda bolsa, que se resolverá por concurso de méritos, sigue abierta: <a href='#bolsa-ayuda-domicilio-nuevo-plazo-20-dias-bop'>el nuevo plazo de 20 días hábiles empezó el 3 de diciembre</a> y se prolonga hasta después de las fiestas. La resolución de esta semana no explica cómo se coordinarán las dos listas cuando la nueva esté lista.",
-    "El servicio está además pendiente de un cambio de plantilla. El Ayuntamiento <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>aprobó de forma inicial la creación de 130 plazas de auxiliar de ayuda a domicilio</a>.",
+    "El servicio está además pendiente de un cambio de plantilla. El Ayuntamiento aprobó de forma inicial la creación de 130 plazas de auxiliar de ayuda a domicilio.",
     "<span class='howto'><b>Cómo consultar la lista.</b> Tablón de la sede electrónica del Ayuntamiento de Coria del Río (sede.coriadelrio.es), anuncio «Publicación movimientos bolsa SAD», del 16 de diciembre de 2026; estará expuesto hasta el 31 de diciembre. <b>Bolsa nueva:</b> solicitudes en la sede electrónica o en el Registro del Ayuntamiento, calle Cervantes, 69.</span>"
    ],
    "seo": [
@@ -4525,7 +4633,7 @@ window.EP = {
     "El programa de mano recoge once piezas bajo el título «La Navidad de nuestras vidas». Hay villancicos populares como «Campana sobre campana», en la versión de Jimmy Bass; «Los pastores a Belén», de T. Cunningham; «A la nanita nana» y «Estrella blanca», de Víctor C. Johnson; y «Fum, fum, fum», de Greg Gilpin.",
     "## Dos obras del director",
     "Se suman «Esta noche», de Andy Beck; «A la puerta del cielo», de Audrey Snyder; «Eterna Navidad», de Rolando Suffos; y «Ale pun», de Ruth Elaine Schram. Otras dos llevan la firma de Sergio Asián: «Nana de Jerez» y «Ojos de mar», una habanera navideña que cierra el programa.",
-    "El concierto cuenta con la colaboración del Ayuntamiento y de la parroquia, y figura en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>.",
+    "El concierto cuenta con la colaboración del Ayuntamiento y de la parroquia, y figura en la programación municipal de Navidad.",
     "## Un ciclo que empezó en 1998",
     "El coro nació el 21 de noviembre de 1993 y Asián lo dirige desde 1995. Su primer concierto navideño en San José fue en enero de 1998. La formación reúne a cantores de varios pueblos del Aljarafe y participa en los cultos de las hermandades corianas. En esa misma parroquia cantó en la bendición de la Virgen del Refugio, el 28 de noviembre.",
     "Un día antes del concierto de Coria, el sábado 19 a las 20.00, el coro cantará en Sevilla con fines benéficos, en la iglesia del convento de la Visitación, las Salesas. También será con entrada gratuita.",
@@ -4845,7 +4953,7 @@ window.EP = {
     "## El apoyo del alcalde",
     "El alcalde, Modesto González Márquez, escribió también su deseo y lo colgó. En declaraciones a El Coriano, definió la propuesta como «una iniciativa magnífica» que parte de mujeres muy conocidas en el pueblo y que estaba «condenada a tener éxito».",
     "El Ayuntamiento había detallado la <a href='#arbol-esperanza-puentes-de-vida-paseo-martinez-de-leon-2026'>inauguración del árbol, el viernes 11</a>, con los futbolistas Mario Díaz y Fran García como padrinos. Ramírez expresó entonces su deseo de repetir la cita cada año.",
-    "El mismo paseo acogerá el domingo 20 de diciembre, a las 17.30, la Zambomba coriana, dentro de la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>."
+    "El mismo paseo acogerá el domingo 20 de diciembre, a las 17.30, la Zambomba coriana, dentro de la programación municipal de Navidad."
    ],
    "seo": [
     "arbol-de-la-esperanza-puentes-de-vida-coria",
@@ -4930,7 +5038,7 @@ window.EP = {
    "body": [
     "La Biblioteca Pública Municipal «Maestro Antonio Pineda» de Coria del Río acoge el miércoles 16 de diciembre, a las 18.00, la última sesión de 2026 de «La Nave de los Cuentos». Será una tarde de «aventuras navideñas» y el taller no volverá hasta 2027, según ha publicado el Ayuntamiento en su perfil de Facebook.",
     "La entrada es libre hasta completar el aforo, de modo que no hace falta inscribirse. El cartel presenta la actividad como un taller de cuentacuentos dinamizado por Cangiaventura. No indica la edad recomendada ni cuántas plazas hay.",
-    "La sesión figura en la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>, que arrancó el 2 de diciembre con otro cuentacuentos en la misma biblioteca.",
+    "La sesión figura en la programación municipal de Navidad, que arrancó el 2 de diciembre con otro cuentacuentos en la misma biblioteca.",
     "## El martes 22, en la Blanca Paloma",
     "La siguiente cita para los niños estaba prevista para el viernes 18 de diciembre, pero el Ayuntamiento la <a href='#lluvia-aplaza-navidad-en-tu-barrio-jornada-san-jose-2026'>ha aplazado al martes 22 por la lluvia</a>. «Navidad en tu barrio» se instala ese día desde las 16.30 en la plaza de Jesús Cautivo, en la Blanca Paloma, con hinchables, baile, pintacaras y fotomatón. El Ayuntamiento ha anunciado también la visita de Papá Noel.",
     "Es la segunda de las tres tardes de esta actividad, que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó el 10 de diciembre en El Lucero</a> con talleres y bailes. La última será el miércoles 23 en el parque Joaquín Herrera, en la Barriada Guadalquivir, a la misma hora.",
@@ -5117,7 +5225,7 @@ window.EP = {
     "La preinscripción se hace en un formulario en línea. Se llega a él con el código QR del cartel o con el enlace que acompaña a la publicación municipal. El anuncio no dice cuántas plazas hay ni cómo se repartirán si se presentan más solicitudes que puestos.",
     "Quien se apunte a todo el periodo debe contar con que no hay servicio el 31 de diciembre ni el 6 de enero. El 5 de enero sí abre, la misma fecha en la que sale por la tarde la Cabalgata de los Reyes Magos, para la que el Ayuntamiento <a href='#cabalgata-reyes-2027-inscripcion-ninos-coria'>tiene abierta otra inscripción, dirigida a niños de 4 a 12 años</a>.",
     "## Otras citas infantiles de estas fiestas",
-    "La escuela se suma a las actividades para menores <a href='#programacion-navidad-coria-2026'>del programa municipal de Navidad</a>. Este miércoles 16 de diciembre hay un cuentacuentos a las 18.00 en la Biblioteca Municipal, y el viernes 18 llega a la plaza del Cautivo «Navidad en tu barrio», que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó en El Lucero con talleres e hinchables</a>. La pista de patinaje sobre hielo abrirá el sábado 19 en el Prado de la Soledad.",
+    "La escuela se suma a las actividades para menores del programa municipal de Navidad. Este miércoles 16 de diciembre hay un cuentacuentos a las 18.00 en la Biblioteca Municipal, y el viernes 18 llega a la plaza del Cautivo «Navidad en tu barrio», que <a href='#navidad-en-tu-barrio-lucero-2026'>empezó en El Lucero con talleres e hinchables</a>. La pista de patinaje sobre hielo abrirá el sábado 19 en el Prado de la Soledad.",
     "<span class='howto'><b>Escuela de Valores de Navidad.</b> Para quién: niños de 3 a 15 años. Cuándo: 28, 29 y 30 de diciembre; 4, 5, 7 y 8 de enero. Horario: de 9.00 a 14.00, con aula matinal opcional desde las 8.00. Dónde: CEPER Ribera del Guadalquivir, calle Cervantes, 8. Precio: gratuita. Preinscripción: en línea, hasta el viernes 18 de diciembre, con el código QR del cartel o el <a href='https://www.facebook.com/photo/?fbid=1486463413616324'>enlace de la publicación del Ayuntamiento</a>.</span>"
    ],
    "seo": [
@@ -5612,7 +5720,7 @@ window.EP = {
    ],
    "body": [
     "La asociación Puentes de Vida inauguró el viernes 11 de diciembre en Coria del Río el Árbol de la Esperanza, una iniciativa solidaria que seguirá abierta hasta el domingo 13. Los vecinos pueden comprar una bola, escribir en ella un deseo y colgarla del árbol, según ha publicado el Ayuntamiento en su perfil de Facebook.",
-    "El programa municipal de Navidad sitúa la cita en el Paseo Martínez de León, del 11 al 13 de diciembre, dentro de la <a href='#programacion-navidad-coria-2026'>veintena de actividades que el Ayuntamiento presentó a finales de noviembre</a>. Junto al árbol se han instalado carpas con dulces navideños y chocolate con churros.",
+    "El programa municipal de Navidad sitúa la cita en el Paseo Martínez de León, del 11 al 13 de diciembre, dentro de la veintena de actividades que el Ayuntamiento presentó a finales de noviembre. Junto al árbol se han instalado carpas con dulces navideños y chocolate con churros.",
     "## «Nace del dolor convertido en esperanza»",
     "En el acto de apertura intervino la presidenta de Puentes de Vida, Charo Ramírez. Según la nota municipal, explicó que la asociación «nace del dolor convertido en esperanza» y con ganas de ayudar, y expresó su deseo de que el Árbol de la Esperanza se repita cada año en el municipio.",
     "El alcalde, Modesto González Márquez, aseguró que el Ayuntamiento apoyará las iniciativas que surgen de los propios vecinos, a las que ofreció colaboración municipal. La Banda Municipal de Coria del Río puso la música a la inauguración.",
@@ -5665,7 +5773,7 @@ window.EP = {
     "Según la información publicada por la hermandad esa misma mañana, el horario era de 11.00 a 14.00 y de 15.30 a 20.00, hora de cierre de la taquilla. La entrada y la venta de entradas estaban en la esquina de la calle San Juan con la calle Méndez Núñez.",
     "La entrada costaba 5 euros para adultos, con una consumición incluida, y 1 euro para niños de hasta 10 años. El ambigú se instaló en la casa hermandad, donde se canjeaba la consumición de la entrada. En anuncios anteriores, la cofradía había situado el límite de edad de la entrada infantil en 12 años.",
     "## Un mes de cultos y Navidad",
-    "El belén cerró un periodo intenso para la hermandad del Cerro, que <a href='#vera-cruz-funcion-principal-purisima-2026-homilia'>celebró el 8 de diciembre la función principal en honor de la Purísima Concepción</a> después de su triduo en la ermita. El Belén Viviente forma parte del <a href='#programacion-navidad-coria-2026'>programa municipal de Navidad</a>, que continúa con la Zambomba coriana del domingo 20 y la Cabalgata de Reyes del 5 de enero.",
+    "El belén cerró un periodo intenso para la hermandad del Cerro, que <a href='#vera-cruz-funcion-principal-purisima-2026-homilia'>celebró el 8 de diciembre la función principal en honor de la Purísima Concepción</a> después de su triduo en la ermita. El Belén Viviente forma parte del programa municipal de Navidad, que continúa con la Zambomba coriana del domingo 20 y la Cabalgata de Reyes del 5 de enero.",
     "La Vera-Cruz no ha publicado todavía cuántas personas visitaron el belén ni cuánto se recaudó."
    ],
    "seo": [
@@ -5932,7 +6040,7 @@ window.EP = {
     "El recinto, vallado y decorado con motivos navideños, reunió durante la tarde a familias con niños de distintas edades. Había castillos hinchables, un tren infantil, un puesto de globos y un pintacaras. Un grupo de animadores vestidos de elfos dirigió bailes con los pequeños en el centro de la explanada.",
     "## Talleres, tiro de feria y Papá Noel",
     "Uno de los puestos con más cola fue el taller de manualidades, donde los niños trabajaron con pintura, pegamento y purpurina. También hubo un tiro de feria con escopetas de juguete y un árbol en el que los participantes colgaban sus propias bolas. Papá Noel recibió a los niños sentado en un trono, donde muchas familias se hicieron fotos.",
-    "La actividad forma parte de la <a href='#programacion-navidad-coria-2026'>programación de Navidad presentada el 30 de noviembre</a>, con 20 citas hasta la Cabalgata del 5 de enero. Según ese programa, «Navidad en tu barrio» sigue el viernes 18 de diciembre en la plaza del Cautivo y termina el miércoles 23 en el parque Joaquín Herrera, en la Barriada Guadalquivir, siempre desde las 16.30. Durante la tarde se anunció una sorpresa para la última cita, sin dar más detalles.",
+    "La actividad forma parte de la programación de Navidad presentada el 30 de noviembre, con 20 citas hasta la Cabalgata del 5 de enero. Según ese programa, «Navidad en tu barrio» sigue el viernes 18 de diciembre en la plaza del Cautivo y termina el miércoles 23 en el parque Joaquín Herrera, en la Barriada Guadalquivir, siempre desde las 16.30. Durante la tarde se anunció una sorpresa para la última cita, sin dar más detalles.",
     "Antes de esa última parada, el Prado de la Soledad estrenará el 19 de diciembre la pista de patinaje sobre hielo, abierta hasta el 31, y la plaza del Ayuntamiento acogerá del 21 al 23 el videomapping navideño.",
     "<span class='howto'>Próximas citas de «Navidad en tu barrio»: viernes 18 de diciembre, plaza del Cautivo; miércoles 23 de diciembre, parque Joaquín Herrera (Barriada Guadalquivir). Ambas desde las 16.30. El programa municipal no indica precio ni inscripción previa.</span>"
    ],
@@ -5976,7 +6084,7 @@ window.EP = {
     "El cartel del acto indica que el exaltador será presentado por la hermana María Palma Suárez. La parte musical correrá a cargo de Voces Marianas, del coro de la Hermandad del Rocío de Coria del Río y de un grupo de amigos del exaltador.",
     "## Zambomba en la plazoleta",
     "Al terminar la exaltación, la hermandad celebrará en la plazoleta de su capilla la tradicional zambomba navideña. La programación incluye ambigú con precios populares, actuaciones en directo, churros con chocolate, una tómbola, juegos y actividades para niños y la visita del Cartero Real.",
-    "La Soledad agrupa estas citas en su programación navideña, que arrancó con la <a href='#soledad-coria-bendice-nacimiento-monumental-2026'>bendición de su Nacimiento monumental</a> el 8 de diciembre, durante la misa de la Inmaculada. Ese belén puede visitarse de lunes a viernes en la capilla. La zambomba coincide el mismo domingo con la que organiza el Ayuntamiento en el Paseo Martínez de León a las 17.30, dentro de la <a href='#programacion-navidad-coria-2026'>programación municipal de Navidad</a>.",
+    "La Soledad agrupa estas citas en su programación navideña, que arrancó con la <a href='#soledad-coria-bendice-nacimiento-monumental-2026'>bendición de su Nacimiento monumental</a> el 8 de diciembre, durante la misa de la Inmaculada. Ese belén puede visitarse de lunes a viernes en la capilla. La zambomba coincide el mismo domingo con la que organiza el Ayuntamiento en el Paseo Martínez de León a las 17.30, dentro de la programación municipal de Navidad.",
     "La Hermandad del Rocío, cuyo coro canta en la exaltación, <a href='#rocio-coria-recogida-juguetes-rocio-de-esperanza-2026'>recorrerá antes las calles de Coria, del 14 al 16 de diciembre, con su cuestación «Rocío de Esperanza»</a> para recoger juguetes. El cartel de la Soledad no menciona precio de entrada para el acto de la capilla. La zambomba empezará al terminar la exaltación, sin hora fija.",
     "<span class='howto'>XXVIII Exaltación de la Navidad de la Hermandad de la Soledad: domingo 20 de diciembre, 12.30, capilla de Nuestra Señora de la Soledad. Exaltador: Daniel Aráez Córdoba. Después, zambomba en la plazoleta con ambigú, tómbola, churros con chocolate y visita del Cartero Real.</span>"
    ],
@@ -6335,7 +6443,7 @@ window.EP = {
     "Las papeletas se acumulan según el gasto: quien compre por valor de 40 euros recibe dos; quien gaste 60 euros, tres, y así sucesivamente. El alcalde, Modesto González Márquez, ha difundido también la campaña en sus redes.",
     "## El día del sorteo",
     "El sorteo del 19 de diciembre irá acompañado de una jornada con pasacalles, personajes de animación y espectáculos. El Ayuntamiento no ha detallado todavía la hora ni los premios, y remite a sus redes sociales para conocer el programa completo.",
-    "La campaña usa el lema «Compra en Coria del Río» y forma parte de la <a href='#programacion-navidad-coria-2026'>programación de Navidad del municipio</a>, que reúne una veintena de citas hasta la Cabalgata de Reyes.",
+    "La campaña usa el lema «Compra en Coria del Río» y forma parte de la programación de Navidad del municipio, que reúne una veintena de citas hasta la Cabalgata de Reyes.",
     "## Qué comercios participan",
     "La lista municipal incluye joyerías, papelerías, tiendas de moda infantil y de adultos, ferreterías, estancos, fruterías, una farmacia, tiendas de electrodomésticos y muebles, centros de estética, una aseguradora y una panadería, entre otros negocios.",
     "<span class='howto'><b>Navidad a todo Río.</b> Una papeleta por cada 20 euros de compra. Sorteo: sábado 19 de diciembre de 2026, Quiosco de la Música. Comercios adheridos: Joyería Doblas, Clínica Auditiva Sonarim, Ferretería La Marina, Papelería Los Naranjos, Frutería Manuel Losquiño, El Rincón de Aga, Estanco n.º 2, Estanco n.º 7, Tejidos Ilde, Perfumarte, Rutes Hogar, Estela Henares Modas, Joyería R. Quintero, Oxígeno Sport, El Caminito, El Rincón Serrano, Afrodita, Electrocoria, Arcoírisdebebé, Moda Dyamond, CCP Informática, Garabateando Papelería, Electromuebles Roma, Bambin@s Moda Infantil, Papelería Gran Plaza, Farmacia Blanca Paloma, Fernando Sosa Japón, Elena Calzados y Accesorios, Marina Moda Infantil, Casual Plus Coria, Casual Kids Coria, Casual Coria, MaríayPunto, Juanvishop, Anandala Estética Avanzada y Bienestar, Alimentación Los Niños, Tecnorojas, Muebles Cardo, Animar Audiovisual Multimedia, Studio41, Panadería Virgen del Rocío, Librería Papelería Musical Paco, Araume, Musass, Koketa, Eva Franco Seguros, Confluencegroup y Aro Mercería Lencería.</span>"
@@ -6570,7 +6678,7 @@ window.EP = {
     "Quien quiera participar puede echar un donativo en las huchas durante el recorrido de esas tres tardes. La hermandad acepta también juguetes nuevos y no bélicos, que se pueden entregar en su capilla, que permanecerá abierta para recibirlos junto con las aportaciones económicas.",
     "Para quien no pueda acercarse, la hermandad ha habilitado su Bizum, el 627 17 36 58, con el concepto «Navidad Solidaria». La corporación ha avanzado que dará a conocer más adelante las calles por las que pasará la cuestación.",
     "El cartel de la campaña fija además una gran recogida de juguetes el sábado 26 de diciembre en la capilla del Rocío de Coria del Río. La hermandad no ha detallado el horario de esa jornada.",
-    "Desde el 30 de noviembre, <a href='#rocio-coria-apertura-capilla-diciembre-2026'>la capilla abre de lunes a jueves de 18.00 a 19.00</a>, según comunicó entonces la Junta de Gobierno.",
+    "Desde el 30 de noviembre, la capilla abre de lunes a jueves de 18.00 a 19.00, según comunicó entonces la Junta de Gobierno.",
     "## Otras campañas solidarias de Navidad",
     "No es la única recogida de estas semanas en Coria. El Club Baloncesto Coria mantiene hasta el 14 de diciembre su campaña de recogida de alimentos para el Banco de Alimentos de Sevilla, a la que se ha sumado el Ayuntamiento, según ha publicado el club.",
     "<span class='howto'><b>Rocío de Esperanza.</b> Cuestación por las calles: 14, 15 y 16 de diciembre, desde las 18.00 (recorrido por anunciar). Se aceptan juguetes nuevos y no bélicos y donativos. Entrega en la capilla de la Hermandad del Rocío o por Bizum al 627 17 36 58, concepto «Navidad Solidaria». Gran recogida: sábado 26 de diciembre, en la capilla.</span>"
@@ -6754,7 +6862,7 @@ window.EP = {
     "## Reuniones y avisos",
     "Para las cenas y fiestas de estas semanas, el cuerpo pide un comportamiento responsable, sobre todo con el alcohol, y no perder de vista las pertenencias. El cartel incluye un icono que recuerda que no se debe conducir después de beber.",
     "Si un vecino ve algo extraño en su barrio, la recomendación es comunicarlo cuanto antes a las autoridades. La Policía Nacional afirma que intensifica su presencia en estas fechas y recomienda descargar AlertCops, la aplicación que permite avisar de incidencias a las Fuerzas y Cuerpos de Seguridad del Estado.",
-    "El Ayuntamiento acompaña la difusión con un agradecimiento a los cuerpos de seguridad y un llamamiento a la prevención y a la colaboración vecinal durante la <a href='#programacion-navidad-coria-2026'>programación de Navidad</a>, que incluye el 19 de diciembre el sorteo de la campaña comercial «Navidad a todo Río».",
+    "El Ayuntamiento acompaña la difusión con un agradecimiento a los cuerpos de seguridad y un llamamiento a la prevención y a la colaboración vecinal durante la programación de Navidad, que incluye el 19 de diciembre el sorteo de la campaña comercial «Navidad a todo Río».",
     "<span class='howto'><b>Teléfonos útiles.</b> Emergencias: 112. Policía Nacional: 091. La aplicación AlertCops es gratuita y se descarga en las tiendas de aplicaciones de Android e iOS.</span>"
    ],
    "seo": [
@@ -6889,7 +6997,7 @@ window.EP = {
     "Las inscripciones se harán de forma presencial en la Oficina de Turismo del Ayuntamiento, en horario de 9.00 a 14.00. El Ayuntamiento invita a las familias a que sus hijos vivan la Cabalgata desde dentro, como parte del cortejo.",
     "El cartel no indica cuántas plazas hay, cuándo termina el plazo ni si la participación tiene algún coste. Tampoco detalla qué papel tendrán los menores en el desfile.",
     "## La Cabalgata, el 5 de enero",
-    "La Cabalgata es la última cita de la <a href='#programacion-navidad-coria-2026'>programación de Navidad del Ayuntamiento</a>, que reúne una veintena de actividades desde el 2 de diciembre. El cartel municipal fija dos horas para el martes 5 de enero: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
+    "La Cabalgata es la última cita de la programación de Navidad del Ayuntamiento, que reúne una veintena de actividades desde el 2 de diciembre. El cartel municipal fija dos horas para el martes 5 de enero: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
     "Antes llegarán otras citas con los Reyes Magos como protagonistas. Sus Majestades se presentarán el domingo 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella, y los niños podrán entregarles sus cartas el lunes 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento. El Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30.",
     "Las hermandades también tienen sus propias citas para los más pequeños. El Cautivo recibirá al <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>Cartero Real en su zambombá del 26 de diciembre</a>.",
     "<span class='howto'><b>Inscripción para la Cabalgata de Reyes 2027.</b> Quién: niños y niñas de 4 a 12 años. Desde cuándo: miércoles 9 de diciembre. Dónde: Oficina de Turismo del Ayuntamiento de Coria del Río. Horario: de 9.00 a 14.00. Cabalgata: martes 5 de enero, salida a las 18.00 desde el Ayuntamiento.</span>"
@@ -7353,7 +7461,7 @@ window.EP = {
     "La hermandad ha mostrado ya en sus redes a la Purísima Concepción ataviada para los cultos. La imagen luce saya bordada en oro sobre tisú de plata, su tradicional manto celeste de aplicación, toca de sobremanto bordada en oro y un fajín celeste de tipo militar con la medalla de oro de la villa concedida a la hermandad. Entre las joyas destacan una cruz de esmeraldas y oro, el escudo en oro de la Hermandad del Rocío de Coria y un ramillete de azucenas en plata de ley.",
     "## Vigilia, función y besamanos",
     "La predicación del triduo correrá a cargo del párroco de Santa María de la Estrella y director espiritual de la hermandad, Antonio Santos Moreno, que también oficiará la función principal. La noche del lunes 7, a las 23.00, la hermandad celebrará la vigilia de la Inmaculada.",
-    "Según el cartel, durante la misa del día 8 las hermanas harán pública protestación de fe, el acto en el que los miembros de la corporación proclaman los dogmas de la Iglesia y, de forma especial, el de la Inmaculada Concepción. Al terminar la eucaristía, la Virgen quedará expuesta en besamanos y la hermandad hará una ofrenda floral al Simpecado de la Hermandad del Rocío de Coria, que estos días <a href='#rocio-coria-apertura-capilla-diciembre-2026'>abre su capilla por las tardes</a>.",
+    "Según el cartel, durante la misa del día 8 las hermanas harán pública protestación de fe, el acto en el que los miembros de la corporación proclaman los dogmas de la Iglesia y, de forma especial, el de la Inmaculada Concepción. Al terminar la eucaristía, la Virgen quedará expuesta en besamanos y la hermandad hará una ofrenda floral al Simpecado de la Hermandad del Rocío de Coria, que estos días abre su capilla por las tardes.",
     "El nombre completo de la corporación es Humilde y Antigua Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Vera-Cruz, Purísima Concepción de María Santísima y San Juan Bautista. La hermandad acaba de repartir entre sus hermanos el <a href='#vera-cruz-revista-el-cerro-59'>número 59 de su revista, «El Cerro»</a> que anunciaba estos cultos.",
     "## Belén Viviente el 12 de diciembre",
     "La Vera-Cruz prepara también su IX Belén Viviente, que se celebrará el sábado 12 de diciembre en el Cerro. Según ha publicado la cofradía en sus redes, las entradas cuestan 5 euros para adultos, con consumición incluida, y 1 euro para niños de hasta 12 años, sin consumición. Se venden en la Floristería Nuestra Señora de la Estrella, la Tintorería Merche y La Victoria Joyas. La hermandad no ha detallado todavía el horario del belén.",
@@ -7535,7 +7643,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Coria del Río ha aprobado de forma definitiva dos modificaciones del presupuesto de 2026 que suman 1.393.000 euros, según publica este jueves 3 de diciembre el Boletín Oficial de la Provincia (BOP) de Sevilla. Casi todo el dinero sale del remanente de tesorería, y la partida mayor, 605.000 euros, es para reformar la piscina de verano.",
-    "El Pleno aprobó los dos expedientes de forma inicial en la sesión extraordinaria y urgente del 27 de octubre, la misma en la que dio luz verde a la <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>creación de 130 plazas para el servicio de ayuda a domicilio</a>. Según los anuncios, firmados por el alcalde, Modesto González Márquez, nadie presentó reclamaciones durante la exposición pública, así que los cambios quedan aprobados sin una nueva votación.",
+    "El Pleno aprobó los dos expedientes de forma inicial en la sesión extraordinaria y urgente del 27 de octubre, la misma en la que dio luz verde a la creación de 130 plazas para el servicio de ayuda a domicilio. Según los anuncios, firmados por el alcalde, Modesto González Márquez, nadie presentó reclamaciones durante la exposición pública, así que los cambios quedan aprobados sin una nueva votación.",
     "El remanente de tesorería para gastos generales es el dinero del que dispone el Ayuntamiento al cierre de ejercicios anteriores, una vez pagadas sus obligaciones y descontado lo que prevé no cobrar. La ley permite usarlo para gastos nuevos o para ampliar partidas que se quedan cortas, siempre con una modificación aprobada por el Pleno.",
     "## Crédito extraordinario de 957.000 euros",
     "El primer expediente, el 2026/CEX_01/000002, es un crédito extraordinario, la figura para gastos que no tenían partida en el presupuesto. Suma 957.000 euros: 951.000 salen del remanente y 6.000 de anular la subvención nominativa prevista para la asociación de Riacheros. Además de la piscina, incluye 100.000 euros para reponer pasos peatonales en la vía pública, 50.000 para el monumento a Blas Infante y Pastora Soler y 40.000 para pilonas telescópicas en varias calles.",
@@ -7592,7 +7700,7 @@ window.EP = {
     "## Bandera e himno en el Ayuntamiento",
     "El viernes 4 de diciembre, a las 11.30, está previsto el despliegue de la bandera de Andalucía y la interpretación del himno andaluz en el Ayuntamiento de Coria del Río. La publicación municipal no detalla quién intervendrá en el acto.",
     "El 4 de diciembre de 1977 hubo manifestaciones en toda Andalucía para pedir la autonomía. La fecha la reivindican cada año los partidos andalucistas, entre ellos Andalucía por Sí, que gobierna Coria del Río con el alcalde Modesto González Márquez. El 28 de febrero, aniversario del referéndum de 1980, es el Día de Andalucía oficial.",
-    "Los actos del 4D coinciden con el arranque de la <a href='#programacion-navidad-coria-2026'>programación de Navidad del Ayuntamiento</a>, que reúne una veintena de citas hasta la Cabalgata de Reyes.",
+    "Los actos del 4D coinciden con el arranque de la programación de Navidad del Ayuntamiento, que reúne una veintena de citas hasta la Cabalgata de Reyes.",
     "<span class='howto'>Concierto de Diego Valdivia & Compañía: jueves 3 de diciembre, 21.00, Centro Cultural de la Villa Pastora Soler. Entrada gratuita con invitación, en la oficina de Turismo (planta baja del Ayuntamiento) o en Giglon.com. Bandera e himno de Andalucía: viernes 4 de diciembre, 11.30, Ayuntamiento de Coria del Río.</span>"
    ],
    "seo": [
@@ -7771,7 +7879,7 @@ window.EP = {
     "## Cartero Real y campanilleros",
     "El Cartero Real estará en la capilla de 15.00 a 18.00 para recoger las cartas de los niños y niñas a los Reyes Magos. Durante el día actuarán varios coros de campanilleros y grupos que cantarán villancicos. La hermandad no ha detallado qué coros participan.",
     "La hermandad tendrá un ambigú con tapas y bebidas a precios populares y ofrecerá chocolatada con buñuelos y dulces típicos. Para los niños habrá animación navideña con actividades y monitores a cargo de Cangiaventura.",
-    "La zambombá del Cautivo se suma a la <a href='#programacion-navidad-coria-2026'>programación navideña del Ayuntamiento</a> y a otras citas de las hermandades de Coria del Río en diciembre. La propia hermandad tiene ya fijadas las igualás de sus cuadrillas para 2027: la de los costaleros de la Virgen del Dulce Nombre, el 25 de enero.",
+    "La zambombá del Cautivo se suma a la programación navideña del Ayuntamiento y a otras citas de las hermandades de Coria del Río en diciembre. La propia hermandad tiene ya fijadas las igualás de sus cuadrillas para 2027: la de los costaleros de la Virgen del Dulce Nombre, el 25 de enero.",
     "<span class='howto'>XII Zambombá navideña y visita del Cartero Real: sábado 26 de diciembre, desde las 12.00, calle Guadiamar, ante la capilla de Jesús Cautivo. Cartero Real: de 15.00 a 18.00. Ambigú a precios populares, chocolatada con buñuelos y animación infantil.</span>"
    ],
    "seo": [
@@ -7816,7 +7924,7 @@ window.EP = {
     "El nuevo plazo es completo, no una prórroga del anterior. Las solicitudes presentadas, las tasas pagadas, la documentación aportada y las peticiones de exención o bonificación conservan su validez y no hay que repetirlas. Quien ya se inscribió puede, dentro del nuevo plazo, completar la solicitud, aportar más documentos y alegar o acreditar nuevos méritos.",
     "La resolución fija el último día del nuevo plazo como fecha de referencia para cumplir los requisitos, alegar y acreditar méritos y pagar la tasa o justificar la exención. El anuncio no da una fecha de cierre: los 20 días hábiles excluyen sábados, domingos y festivos, por lo que el plazo se prolonga más allá de las fiestas de Navidad.",
     "El resto de las bases no cambia. Se publicaron en el BOP número 224, del 19 de noviembre, y exigen el título de Graduado en ESO o equivalente y una cualificación sociosanitaria, como el título de Técnico en Atención a Personas en Situación de Dependencia. No hay examen: la selección es un concurso de méritos de hasta 100 puntos, 70 por experiencia y 30 por formación. La tasa es de 30 euros, con exenciones y bonificaciones previstas en las bases. El proceso sigue tramitándose por urgencia.",
-    "La bolsa servirá para contrataciones temporales en el servicio de ayuda a domicilio, el mismo para el que el Ayuntamiento <a href='#plantilla-130-plazas-ayuda-domicilio-coria-2026'>aprobó de forma inicial la creación de 130 plazas de auxiliar</a> en la plantilla municipal.",
+    "La bolsa servirá para contrataciones temporales en el servicio de ayuda a domicilio, el mismo para el que el Ayuntamiento aprobó de forma inicial la creación de 130 plazas de auxiliar en la plantilla municipal.",
     "<span class='howto'><b>Cómo inscribirse.</b> Plazo: 20 días hábiles desde el jueves 3 de diciembre de 2026. Requisitos: título de Graduado en ESO o equivalente y cualificación sociosanitaria. Tasa: 30 euros (hay exenciones y bonificaciones). Dónde: sede electrónica (sede.coriadelrio.es) o Registro del Ayuntamiento, calle Cervantes, 69; teléfono 954 77 00 50. Quien ya presentó la solicitud no tiene que repetirla. Expediente 2026/RHU_01/000551.</span>"
    ],
    "seo": [
@@ -7995,8 +8103,8 @@ window.EP = {
     "El PSOE de Coria del Río ha dado las gracias a «las 6.279 corianas y corianos» que le votaron y que lo convirtieron, según su mensaje, en «la fuerza política más respaldada del municipio». La agrupación agradece también el trabajo de quienes estuvieron el domingo en los colegios electorales como interventores y apoderados del partido, y cierra su publicación con un compromiso: «Seguiremos trabajando con todas nuestras fuerzas».",
     "El PP de Coria del Río ha publicado un mensaje de agradecimiento a sus votantes y a sus apoderados. El partido califica la jornada de «día histórico para España», habla de una «victoria histórica del PP en la provincia de Sevilla» y da las gracias por la confianza en Alberto Núñez Feijóo como «próximo presidente del gobierno». La agrupación cifra en 6.348 los corianos que cogieron una papeleta del PP al Congreso o al Senado y termina con un aviso: «Próximo objetivo: mayo del 2027», la fecha de las próximas elecciones municipales.",
     "## Lo que dice el escrutinio",
-    "Según los datos del Ministerio del Interior con las 40 mesas del municipio escrutadas, el PSOE obtuvo en Coria 6.279 votos al Congreso, el 33,46 %. El PP sumó 4.674 votos (24,91 %); VOX, 3.602 (19,19 %), y ADELANTE ANDALUCÍA, 2.645 (14,09 %). La cifra de 6.348 que da el PP mezcla papeletas del Congreso y del Senado, y no coincide con sus votos al Congreso. El detalle por partidos y la comparación con 2023 están en <a href='#29n-resultados-coria'>los resultados de Coria del Río</a>.",
-    "En la provincia de Sevilla, el PP fue la candidatura más votada y empató con el PSOE a cuatro diputados, como recoge <a href='#29n-resultados-provincia-sevilla'>la información de la circunscripción</a>. En el conjunto de España, el PP obtuvo 132 escaños; el PSOE, 116, y VOX, 52, según el escrutinio provisional.",
+    "Según los datos del Ministerio del Interior con las 40 mesas del municipio escrutadas, el PSOE obtuvo en Coria 6.279 votos al Congreso, el 33,46 %. El PP sumó 4.674 votos (24,91 %); VOX, 3.602 (19,19 %), y ADELANTE ANDALUCÍA, 2.645 (14,09 %). La cifra de 6.348 que da el PP mezcla papeletas del Congreso y del Senado, y no coincide con sus votos al Congreso.",
+    "En la provincia de Sevilla, el PP fue la candidatura más votada y empató con el PSOE a cuatro diputados. En el conjunto de España, el PP obtuvo 132 escaños; el PSOE, 116, y VOX, 52, según el escrutinio provisional.",
     "A las 8.00 de este martes, Andalucía por Sí, el partido del alcalde, Modesto González Márquez, no había publicado ninguna valoración de los resultados en su perfil de Facebook.",
     "<span class='howto'><b>Resultados en Coria del Río (Congreso, escrutinio provisional al 100 %).</b> PSOE: 6.279 votos (33,46 %). PP: 4.674 (24,91 %). VOX: 3.602 (19,19 %). ADELANTE ANDALUCÍA: 2.645 (14,09 %). Participación: 76,62 %. Fuente: Ministerio del Interior. Las próximas elecciones municipales están previstas para mayo de 2027.</span>"
    ],
@@ -8095,385 +8203,6 @@ window.EP = {
      "Torneo de Navidad",
      "Baloncesto base",
      "Ayuntamiento de Coria del Río"
-    ]
-   ]
-  },
-  {
-   "id": "programacion-navidad-coria-2026",
-   "sec": "cultura",
-   "kicker": "Navidad 2026",
-   "iso": "2026-11-30",
-   "hora": "23:05",
-   "src": "Ayuntamiento de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/photo/?fbid=1471340291795303&set=a.413911467538196",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río presenta su programa de Navidad: 20 citas del 2 de diciembre a la Cabalgata del 5 de enero",
-   "sub": "Habrá pista de patinaje sobre hielo en el Prado de la Soledad del 19 al 31 de diciembre, videomapping en la plaza del Ayuntamiento y tres jornadas de «Navidad en tu barrio».",
-   "caption": "Cartel de la programación de Navidad 2026 del Ayuntamiento de Coria del Río.",
-   "foto": "programacion-navidad-coria-2026-cartel-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Coria del Río",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Coria del Río ha publicado la programación de Navidad 2026, con 20 citas entre el 2 de diciembre y el 5 de enero.",
-    "La pista de patinaje sobre hielo estará en el Prado de la Soledad del 19 al 31 de diciembre.",
-    "El videomapping navideño se proyectará en la plaza del Ayuntamiento del 21 al 23 de diciembre, a las 19.00, 19.45 y 20.30.",
-    "La Cabalgata de los Reyes Magos del 5 de enero empieza a las 17.00 en el cruce de la barca y sale a las 18.00 desde el Ayuntamiento."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha publicado la programación de la Navidad 2026, con 20 citas que van del miércoles 2 de diciembre al martes 5 de enero de 2027. El cartel, difundido este lunes 30 de noviembre en el perfil de Facebook del Ayuntamiento, incluye una pista de patinaje sobre hielo, un videomapping en la plaza del Ayuntamiento y la Cabalgata de los Reyes Magos.",
-    "La programación arranca el 2 de diciembre a las 18.00 con un cuentacuentos navideño en la Biblioteca Municipal, que repite el 16 de diciembre a la misma hora. Llega una semana después del encendido del alumbrado del 26 de noviembre.",
-    "## Patinaje, videomapping y «Navidad en tu barrio»",
-    "La pista de patinaje sobre hielo se instalará en el Prado de la Soledad del 19 al 31 de diciembre. En el mismo recinto se celebrará el «X-Mas Challenge» los días 26 y 27, de 16.00 a 20.00. El videomapping navideño ocupará la plaza del Ayuntamiento del 21 al 23 de diciembre, con pases a las 19.00, a las 19.45 y a las 20.30.",
-    "«Navidad en tu barrio» lleva actividades a tres zonas, siempre desde las 16.30: El Lucero, en la zona del mercadillo, el 10 de diciembre; la plaza del Cautivo, el 18; y el parque Joaquín Herrera, en la Barriada Guadalquivir, el 23.",
-    "El Paseo Martínez de León acogerá «El árbol de la esperanza» del 11 al 13 de diciembre y la Zambomba coriana el domingo 20 a las 17.30. El IX Belén Viviente abrirá el sábado 12 desde las 11.30 en la Ermita de San Juan Bautista.",
-    "## Conciertos en las parroquias",
-    "El cartel incluye tres conciertos. El de Navidad de la parroquia de San José será el 20 de diciembre a las 19.30, y la Banda Municipal de Coria del Río tocará el 22 a las 20.00 en la parroquia de Santa María de la Estrella. El programa sitúa el concierto del Orfeón de Sevilla el 13 de diciembre a las 20.00 en el Centro Cultural de la Villa Pastora Soler; cuando se presentó, sus organizadores anunciaron dos funciones, el 12 a las 20.00 y el 13 a las 19.00.",
-    "## Del Heraldo a la Cabalgata",
-    "Los Reyes Magos se presentarán el 20 de diciembre a las 11.00 en la parroquia de Santa María de la Estrella. Los niños podrán entregarles sus cartas el 28 de diciembre desde las 17.00 en la puerta del Ayuntamiento, donde el 30 habrá <a href='#campanadas-infantiles-30-diciembre-2026-x-mas-challenge-cartas-reyes'>campanadas infantiles a las 19.00</a>. El programa las situaba a las 18.30, pero el Ayuntamiento publicó el 25 de diciembre un cartel con la nueva hora.",
-    "El 27 de diciembre a las 12.00 sale desde el quiosco de la música la San Silvestre Coriana. Ya en 2027, el Heraldo Real saldrá del Ayuntamiento el domingo 3 de enero a las 17.30. La Cabalgata del 5 de enero tiene dos horas en el cartel: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento.",
-    "<span class='howto'>Programa completo: perfil de Facebook del Ayuntamiento de Coria del Río (30 de noviembre). Primeras citas: cuentacuentos, miércoles 2 de diciembre a las 18.00 en la Biblioteca Municipal; «Navidad en tu barrio», jueves 10 de diciembre desde las 16.30 en El Lucero. El cartel no indica precios ni si hace falta inscripción.</span>"
-   ],
-   "seo": [
-    "programacion-navidad-coria-del-rio-2026",
-    "Navidad en Coria del Río 2026: programa del 2 dic al 5 ene",
-    "Coria del Río programa 20 citas navideñas: pista de hielo en el Prado de la Soledad, videomapping, Belén Viviente y Cabalgata de Reyes el 5 de enero.",
-    [
-     "Navidad",
-     "Cabalgata de Reyes",
-     "pista de hielo",
-     "Prado de la Soledad",
-     "Belén Viviente",
-     "Ayuntamiento de Coria del Río"
-    ]
-   ],
-   "actualizada": "2026-12-25T23:18"
-  },
-  {
-   "id": "rocio-coria-apertura-capilla-diciembre-2026",
-   "sec": "hermandades",
-   "kicker": "Hermandad del Rocío",
-   "iso": "2026-11-30",
-   "hora": "23:05",
-   "src": "Hermandad del Rocío de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/hdadrociocoria/posts/pfbid026EHJqSC8CEKtSkaVtg3oPQKbbwqhJvy3RHhLqMGqfScCA4VWUEJsBuEngDsz5KQEl",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Hermandad del Rocío de Coria del Río abre su capilla de lunes a jueves de 18.00 a 19.00",
-   "sub": "La apertura comenzó este lunes 30 de noviembre, según ha comunicado la Junta de Gobierno en sus redes sociales.",
-   "caption": "Comunicado de la Hermandad del Rocío de Coria del Río sobre la apertura de su capilla.",
-   "foto": "rocio-coria-apertura-capilla-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Rocío de Coria del Río",
-   "encuadre": "contain",
-   "claves": [
-    "La Hermandad del Rocío de Coria del Río abre su capilla desde el lunes 30 de noviembre.",
-    "El horario es de lunes a jueves, de 18.00 a 19.00.",
-    "Lo ha comunicado la Junta de Gobierno en el perfil de Facebook de la hermandad."
-   ],
-   "body": [
-    "La Real, Imperial, Ilustre y Antigua Hermandad de Nuestra Señora del Rocío de Coria del Río abre su capilla desde este lunes 30 de noviembre, de lunes a jueves y de 18.00 a 19.00. Lo ha comunicado su Junta de Gobierno en un aviso publicado en el perfil de Facebook de la hermandad.",
-    "El comunicado se dirige a hermanos y devotos y no fija una fecha de final para este horario. La capilla es también la casa hermandad, el lugar donde la corporación atendió en noviembre las inscripciones para su encuentro de Navidad.",
-    "Ese encuentro se celebró el sábado 28 de noviembre en la Hacienda Dehesa del Rey, con un almuerzo para los hermanos inscritos y, por la tarde, una actuación de la Zambomba Flamenca «Adviento» con acceso libre, según el programa que la hermandad había difundido en sus redes.",
-    "<span class='howto'>Capilla de la Hermandad del Rocío de Coria del Río: abierta de lunes a jueves, de 18.00 a 19.00, desde el 30 de noviembre de 2026. Fuente: comunicado de la Junta de Gobierno en Facebook.</span>"
-   ],
-   "seo": [
-    "hermandad-rocio-coria-apertura-capilla",
-    "El Rocío de Coria abre su capilla de lunes a jueves",
-    "La Hermandad del Rocío de Coria del Río abre su capilla desde el 30 de noviembre de lunes a jueves, de 18.00 a 19.00, según su Junta de Gobierno.",
-    [
-     "Hermandad del Rocío",
-     "Rocío de Coria",
-     "capilla",
-     "hermandades de Coria"
-    ]
-   ]
-  },
-  {
-   "id": "29n-resultados-coria",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "00:30",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El PSOE gana las generales en Coria del Río con el 33,46 % y 8,55 puntos de ventaja sobre el PP",
-   "sub": "Con las 40 mesas escrutadas, VOX es tercero con el 19,19 % y ADELANTE ANDALUCÍA cuarto con el 14,09 %; la participación sube al 76,62 %",
-   "caption": "Porcentaje de votos de las principales candidaturas en Coria del Río en las generales del 29 de noviembre de 2026 y en las de julio de 2023.",
-   "foto": "29n-resultados-coria-gfx-0033.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "El PSOE es la candidatura más votada en Coria del Río en las elecciones generales del 29 de noviembre, con 6.279 votos (33,46 %), según el escrutinio provisional al 100 % del Ministerio del Interior.",
-    "El PP obtiene 4.674 votos (24,91 %); VOX, 3.602 (19,19 %), y ADELANTE ANDALUCÍA, 2.645 (14,09 %).",
-    "Frente a julio de 2023, el PSOE pierde 8,16 puntos y gana 87 votos; el PP baja 1,44 puntos y suma 753 votos, y VOX sube 3,38 puntos y 1.250 votos.",
-    "La participación es del 76,62 %, con 18.998 votantes, 13,22 puntos más que en 2023."
-   ],
-   "body": [
-    "El Partido Socialista Obrero Español (PSOE) ha ganado en Coria del Río las elecciones generales del domingo 29 de noviembre de 2026, con 6.279 votos y el 33,46 % de los votos válidos, según el escrutinio provisional del Ministerio del Interior con las 40 mesas del municipio contadas. El Partido Popular (PP) es segundo y VOX, tercero.",
-    "El PP suma 4.674 votos (24,91 %); VOX, 3.602 (19,19 %), y ADELANTE ANDALUCÍA, 2.645 (14,09 %). Les siguen SALF, con 679 votos (3,61 %); FA, con 414 (2,20 %); PACMA, con 87 (0,46 %), y PODEMOS, con 55 (0,29 %). El resto de candidaturas no llega a 50 votos. Los votos en blanco son el 1,27 % y los nulos, el 1,24 %.",
-    "## Frente a julio de 2023",
-    "El orden de las tres primeras fuerzas es el mismo que en las generales del 23 de julio de 2023, cuando el PSOE obtuvo en Coria 6.192 votos (41,62 %); el PP, 3.921 (26,35 %), y VOX, 2.352 (15,81 %). La cuarta fuerza fue entonces SUMAR, con 1.928 votos (12,96 %), una candidatura que no figura en la papeleta de la provincia de Sevilla en estas elecciones. ADELANTE ANDALUCÍA no se presentó en Coria en 2023.",
-    "Con más votantes que hace tres años, los tres primeros partidos suben en número de votos, pero no todos en porcentaje. El PSOE gana 87 votos y pierde 8,16 puntos; el PP gana 753 votos y pierde 1,44 puntos, y VOX gana 1.250 votos y 3,38 puntos. La distancia entre PSOE y PP pasa de 2.271 votos y 15,27 puntos en 2023 a 1.605 votos y 8,55 puntos.",
-    "El PSOE ya había sido la lista más votada en Coria en las cuatro generales anteriores, como recogió El Coriano en su repaso de los resultados de 2016 a 2023.",
-    "## Participación y municipios vecinos",
-    "Han votado 18.998 de los 24.795 electores del censo, el 76,62 %. En julio de 2023 votaron 15.156, el 63,4 %, por lo que la participación sube 13,22 puntos.",
-    "En los municipios vecinos el PSOE también es la candidatura más votada, con el escrutinio completo. En Camas obtiene el 31,06 % (40,37 % en 2023) y en San Juan de Aznalfarache, el 34,24 % (40,73 % en 2023). En los dos, el PP es segundo y VOX, tercero.",
-    "El reparto de escaños está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia de Sevilla</a> y en <a href='#29n-resultados-espana'>los de España</a>.",
-    "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional que publica el Ministerio del Interior en resultados.29neleccionesgenerales.es, con el 100 % de las mesas de Coria del Río contadas. Los porcentajes son sobre votos válidos. Los resultados oficiales los proclama la Junta Electoral Provincial de Sevilla tras el escrutinio general, que suma el voto de los residentes en el extranjero.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-coria-del-rio",
-    "Resultados de las generales del 29N en Coria del Río",
-    "El PSOE gana las generales en Coria del Río con el 33,46 % y 6.279 votos. El PP logra el 24,91 % y VOX el 19,19 %, con las 40 mesas escrutadas.",
-    [
-     "elecciones generales 29N",
-     "resultados electorales",
-     "PSOE",
-     "PP",
-     "VOX",
-     "ADELANTE ANDALUCÍA",
-     "Ministerio del Interior"
-    ]
-   ]
-  },
-  {
-   "id": "plantilla-130-plazas-ayuda-domicilio-coria-2026",
-   "sec": "economia",
-   "kicker": "Ayuda a domicilio",
-   "iso": "2026-11-30",
-   "hora": "08:05",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1795996823761-final-529fcc67.pdf",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río aprueba de forma inicial crear 130 plazas de auxiliar de ayuda a domicilio en su plantilla",
-   "sub": "La modificación de la plantilla de 2026 sale a información pública durante 15 días hábiles y quedará aprobada si nadie presenta reclamaciones.",
-   "caption": "Fachada de la Casa Consistorial de Coria del Río, en la calle Cervantes.",
-   "foto": "ayuntamiento-coria-fachada-wiki.jpg",
-   "fotocredito": "CarlosVdeHabsburgo / Wikimedia Commons (CC BY-SA 4.0)",
-   "claves": [
-    "El Pleno de Coria del Río aprobó de forma inicial el 27 de octubre crear 130 plazas de personal laboral de Auxiliar de Ayuda a Domicilio.",
-    "La modificación también adapta la jornada de las plazas del servicio afectadas.",
-    "El expediente está en información pública 15 días hábiles desde el martes 1 de diciembre, según el BOP de Sevilla del 30 de noviembre.",
-    "El mismo boletín publica el nombramiento de Eva María Rebull Moreno como arquitecta municipal funcionaria de carrera."
-   ],
-   "body": [
-    "El Ayuntamiento de Coria del Río ha sacado a información pública la modificación de su plantilla orgánica de 2026, que crea 130 plazas de personal laboral de Auxiliar de Ayuda a Domicilio. El anuncio salió el lunes 30 de noviembre en el Boletín Oficial de la Provincia (BOP) de Sevilla y abre 15 días hábiles para reclamar.",
-    "El Pleno municipal aprobó el cambio de forma inicial en una sesión extraordinaria y urgente celebrada el 27 de octubre. Según el anuncio, la modificación afecta a la plantilla y a su anexo, y tiene dos partes: la creación de las 130 plazas y la adaptación de las condiciones de jornada de las plazas del servicio afectadas.",
-    "La plantilla orgánica es la relación de plazas que el Ayuntamiento tiene dotadas en su presupuesto. Crear una plaza en ella no equivale a contratar a una persona: las plazas se cubren después mediante los procesos de selección que correspondan. El anuncio no detalla cómo se cubrirán estas plazas, qué jornada tendrán ni su coste.",
-    "## Cómo se presentan reclamaciones",
-    "Las personas interesadas pueden examinar el expediente (número 2026/RHU_01/000648) en la Unidad Administrativa de Recursos Humanos del Ayuntamiento, en horario de atención al público, y presentar reclamaciones ante el Pleno. El documento de exposición pública y su anexo también estarán en el tablón de anuncios de la sede electrónica municipal.",
-    "Si en ese plazo no hay reclamaciones, la modificación quedará aprobada de forma definitiva sin más trámites. Si las hay, el Pleno tendrá un mes para resolverlas. Firma el anuncio, con fecha del 26 de noviembre, la teniente de alcalde delegada de Recursos Humanos, Régimen Interior y Limpieza, Silvia Gracia Galán.",
-    "El Servicio de Ayuda a Domicilio tiene abierta además una bolsa de empleo temporal. Sus bases se publicaron el 19 de noviembre y el plazo termina el jueves 3 de diciembre, aunque el Ayuntamiento ha anunciado que lo ampliará.",
-    "## Una arquitecta funcionaria de carrera",
-    "El mismo boletín publica otro anuncio de Recursos Humanos de Coria. Por la resolución 3809/2026, del 4 de noviembre, el Ayuntamiento ha nombrado a Eva María Rebull Moreno funcionaria de carrera en la plaza de Arquitecta, del subgrupo A1, tras superar un concurso-oposición por turno libre. La plaza estaba incluida en la Oferta de Empleo Público de 2022. La nueva arquitecta municipal tiene un mes para tomar posesión desde que la resolución se publique en el tablón de la sede electrónica.",
-    "<span class='howto'><b>Plantilla 2026: reclamaciones.</b> Plazo: 15 días hábiles desde el martes 1 de diciembre de 2026. Dónde consultar el expediente: Unidad de Recursos Humanos del Ayuntamiento de Coria del Río (calle Cervantes, 69), en horario de atención al público, y tablón de la sede electrónica (sede.coriadelrio.es). Las reclamaciones se dirigen al Pleno municipal.</span>"
-   ],
-   "seo": [
-    "plantilla-coria-130-plazas-ayuda-domicilio",
-    "Coria del Río crea 130 plazas de ayuda a domicilio",
-    "El Ayuntamiento de Coria del Río saca a información pública la modificación de su plantilla de 2026, que crea 130 plazas de auxiliar de ayuda a domicilio.",
-    [
-     "Servicio de Ayuda a Domicilio",
-     "plantilla orgánica",
-     "Ayuntamiento de Coria del Río",
-     "BOP de Sevilla",
-     "empleo público",
-     "Silvia Gracia"
-    ]
-   ]
-  },
-  {
-   "id": "participacion-coria-29n-subida-municipios-grandes-sevilla",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "04:27",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "Coria del Río es el municipio grande de Sevilla donde más sube la participación el 29N: 13,22 puntos",
-   "sub": "Votan 3.842 vecinos más que en 2023 y la distancia con la media provincial baja de 6,77 a 4,17 puntos; VOX es el partido que más votos gana",
-   "caption": "Participación en las elecciones generales en Coria del Río y en la provincia de Sevilla desde 2016, con el escrutinio provisional del 29 de noviembre de 2026.",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "La participación en Coria del Río en las generales del 29 de noviembre de 2026 es del 76,62 %, 13,22 puntos más que en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
-    "Es la mayor subida entre los 20 municipios de la provincia de Sevilla con 15.000 electores o más; en el conjunto de la provincia la participación sube 10,62 puntos.",
-    "La diferencia con la participación provincial pasa de 6,77 puntos en 2023 a 4,17 puntos, la menor de las cinco generales celebradas desde 2016.",
-    "De los votos válidos que se suman respecto a 2023, VOX gana 1.250, el PP 753 y el PSOE 87."
-   ],
-   "body": [
-    "Coria del Río ha sido el municipio de la provincia de Sevilla con 15.000 electores o más donde más ha crecido la participación en las elecciones generales del domingo 29 de noviembre de 2026. Votó el 76,62 % del censo, 13,22 puntos más que en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
-    "Han votado 18.998 de los 24.795 electores del municipio. En 2023 lo hicieron 15.156 de 23.905, el 63,4 %. Son 3.842 votantes más, mientras que el censo ha crecido en 890 personas. La abstención baja de 8.749 a 5.797 electores.",
-    "## Participación en Coria frente a la provincia",
-    "La provincia de Sevilla sube del 70,17 % al 80,79 %, con el 99,96 % de las mesas escrutadas: 10,62 puntos. Entre los 20 municipios con 15.000 electores o más, a Coria le siguen Dos Hermanas, con 12,38 puntos; El Viso del Alcor, con 12,02, y Alcalá de Guadaíra, con 12. En los 106 municipios de la provincia, solo Huévar del Aljarafe, Pruna, Benacazón y Almensilla tienen una subida igual o mayor, y ninguno pasa de 6.000 electores.",
-    "La subida acorta la distancia de Coria con la media provincial. En 2023 votó 6,77 puntos menos que el conjunto de la provincia, la mayor diferencia desde 2016, como contó El Coriano en su análisis previo a la jornada. Ahora la diferencia es de 4,17 puntos. En las generales de 2016 fue de 5,23 puntos; en las de abril de 2019, de 4,9, y en las de noviembre de 2019, de 5.",
-    "Aun así, Coria sigue entre los municipios grandes que menos votan: es el tercero con menor participación de los 20, por delante solo de San Juan de Aznalfarache y Carmona, los dos con el 75,28 %. En 2023 era el segundo, tras San Juan de Aznalfarache. En Camas la participación sube 11,75 puntos y en San Juan de Aznalfarache, 11,95.",
-    "## Dónde van los votos nuevos",
-    "Coria suma 3.885 votos válidos más que en 2023. VOX es el partido que más crece en número: pasa de 2.352 a 3.602 votos, 1.250 más. El PP sube de 3.921 a 4.674, 753 más, y el PSOE, de 6.192 a 6.279, 87 más. ADELANTE ANDALUCÍA, que no se presentó en 2023, logra 2.645 votos, 717 más que los 1.928 que obtuvo SUMAR, cuarta fuerza hace tres años y sin candidatura en la provincia de Sevilla en estas elecciones. SALF suma 679 votos y FA, 414.",
-    "En porcentaje, el PSOE baja del 41,62 % al 33,46 % y sigue como primera fuerza, como recoge <a href='#29n-resultados-coria'>la información de los resultados en Coria</a>. Su ventaja sobre el PP se reduce de 2.271 a 1.605 votos. Entre los 20 municipios grandes de la provincia, Coria es el quinto donde el PSOE logra mayor porcentaje. El reparto de los 12 diputados de Sevilla está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
-    "Interior todavía no ha publicado los resultados de 2026 por sección censal, por lo que no es posible saber en qué barrios de Coria ha crecido más la participación.",
-    "<span class='howto'><b>De dónde salen los datos.</b> Escrutinio provisional del Congreso del Ministerio del Interior (resultados.29neleccionesgenerales.es), consultado el 30 de noviembre a las 4.20, con el 100 % de las mesas de Coria y de los 20 municipios grandes escrutadas, y comparación con los resultados de julio de 2023 que publica la misma web. La participación es el porcentaje del censo que vota. No incluye el voto de los residentes en el extranjero. Los resultados oficiales llegarán con el escrutinio general de la Junta Electoral Provincial de Sevilla, y los datos por mesa, en la web Infoelectoral de Interior.</span>"
-   ],
-   "seo": [
-    "participacion-coria-del-rio-generales-29n-subida",
-    "Participación 29N en Coria del Río: sube 13,22 puntos",
-    "La participación en Coria del Río sube 13,22 puntos en las generales del 29N, hasta el 76,62 %, la mayor subida de los municipios grandes de Sevilla.",
-    [
-     "elecciones generales 29N",
-     "participación electoral",
-     "provincia de Sevilla",
-     "PSOE",
-     "PP",
-     "VOX",
-     "ADELANTE ANDALUCÍA",
-     "Ministerio del Interior"
-    ]
-   ],
-   "foto": "participacion-coria-29n-subida-municipios-grandes-sevilla-gfx.jpg"
-  },
-  {
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:30",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "id": "29n-resultados-provincia-sevilla",
-   "foto": "29n-resultados-provincia-sevilla-gfx-0134.jpg",
-   "title": "El PP gana en la provincia de Sevilla y empata con el PSOE a cuatro diputados; VOX y ADELANTE ANDALUCÍA logran dos",
-   "sub": "Con el 99,92 % escrutado, el PSOE pierde un escaño y 7,84 puntos frente a 2023; en el Senado, PP y SDP se reparten los cuatro senadores",
-   "caption": "Porcentaje de voto de las candidaturas con escaño en la provincia de Sevilla en las generales del 29 de noviembre de 2026 y en las de julio de 2023.",
-   "claves": [
-    "El PP es la candidatura más votada en la provincia de Sevilla, con 398.313 votos (31,92 %) y 4 de los 12 diputados, según el escrutinio provisional del Ministerio del Interior con el 99,92 % de las mesas.",
-    "El PSOE obtiene 359.258 votos (28,79 %) y 4 escaños, uno menos que en 2023; VOX, 209.900 (16,82 %) y 2, uno más, y ADELANTE ANDALUCÍA, 180.979 (14,50 %) y 2.",
-    "En 2023 el PSOE fue primero en la provincia con el 36,63 % y 5 diputados, por delante del PP (33,37 %, 4), SUMAR (14,00 %, 2) y VOX (13,32 %, 1).",
-    "En el Senado, con el 98,17 % escrutado, los cuatro senadores provisionales son dos del PP y dos de SDP (PSOE-IU-MS)."
-   ],
-   "body": [
-    "El Partido Popular (PP) ha sido la candidatura más votada en la provincia de Sevilla en las elecciones generales del domingo 29 de noviembre de 2026, con 398.313 votos y el 31,92 %, según el escrutinio provisional del Ministerio del Interior con 2.623 de las 2.625 mesas contadas (99,92 %). PP y Partido Socialista Obrero Español (PSOE) obtienen cuatro de los 12 diputados cada uno.",
-    "El PSOE suma 359.258 votos (28,79 %). VOX logra 209.900 (16,82 %) y dos escaños, y ADELANTE ANDALUCÍA, 180.979 (14,50 %) y otros dos. Sin diputado quedan FA, con 38.028 votos (3,04 %); SALF, con 32.489 (2,60 %); PACMA, con 5.059 (0,40 %), y PODEMOS, con 4.474 (0,35 %). La participación es del 80,79 %, frente al 70,17 % de julio de 2023.",
-    "## Frente a julio de 2023",
-    "PP y PSOE intercambian sus posiciones. En las generales del 23 de julio de 2023 el PSOE fue primero en la provincia, con 386.513 votos (36,63 %) y cinco diputados, y el PP segundo, con 352.102 (33,37 %) y cuatro. SUMAR, con 147.773 votos (14,00 %), logró dos escaños y VOX, con 140.522 (13,32 %), uno.",
-    "El PP gana 46.211 votos y pierde 1,45 puntos, y mantiene sus cuatro diputados. El PSOE pierde 27.255 votos, 7,84 puntos y un escaño. VOX suma 69.378 votos y 3,50 puntos y pasa de uno a dos diputados. ADELANTE ANDALUCÍA entra en el reparto con dos escaños, el mismo número que tuvo SUMAR, que no figura con esa denominación entre las candidaturas de Sevilla en estas elecciones. La diferencia entre PP y PSOE es de 39.055 votos y 3,13 puntos.",
-    "## Senado",
-    "Con el 98,17 % de las mesas escrutadas a las 01.31, los cuatro senadores provisionales por Sevilla son Juan Manuel Ávila Gutiérrez (492.768 votos) y María Teresa Astolfi González-Mogena (483.382), del PP, y Rosario Andújar Torrejón (397.403) y Antonio Gutiérrez Limones (384.677), de la candidatura SDP (PSOE-IU-MS). La siguiente es Eva Patricia Bueno Campanario, de SDP, con 377.191 votos, 7.486 menos que el cuarto senador. El primer candidato de VOX, Luis Valseca Tejerina, suma 230.805.",
-    "En Coria del Río el PSOE fue la lista más votada, con el 33,46 %, como detalla <a href='#29n-resultados-coria'>la información sobre los resultados en Coria</a>. El reparto en Andalucía está en <a href='#29n-resultados-andalucia'>los resultados de la comunidad</a>.",
-    "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) con el 99,92 % de las mesas del Congreso y el 98,17 % de las del Senado. Los porcentajes del Congreso son sobre votos válidos. La Junta Electoral Provincial de Sevilla proclamará los electos tras el escrutinio general, que suma el voto de los residentes en el extranjero.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-provincia-sevilla",
-    "Resultados del 29N en la provincia de Sevilla",
-    "El PP gana en Sevilla con el 31,92 % y empata a cuatro diputados con el PSOE. VOX y ADELANTE ANDALUCÍA logran dos, con el 99,92 % escrutado.",
-    [
-     "elecciones generales 29N",
-     "provincia de Sevilla",
-     "resultados electorales",
-     "Senado",
-     "PP",
-     "PSOE",
-     "VOX",
-     "ADELANTE ANDALUCÍA"
-    ]
-   ]
-  },
-  {
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:30",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "id": "29n-resultados-andalucia",
-   "foto": "29n-resultados-andalucia-gfx-0134.jpg",
-   "title": "El PP gana las generales en Andalucía con 23 diputados; el PSOE logra 19, VOX 14 y ADELANTE ANDALUCÍA 4",
-   "sub": "Con el 99,96 % escrutado, VOX suma cinco escaños más que en 2023 y PP y PSOE pierden dos cada uno",
-   "caption": "Porcentaje de voto de las candidaturas con escaño en Andalucía en las generales del 29 de noviembre de 2026 y en las de julio de 2023.",
-   "claves": [
-    "El PP es la fuerza más votada en Andalucía en las generales del 29 de noviembre, con 1.753.936 votos (34,41 %) y 23 diputados, según el escrutinio provisional del Ministerio del Interior con el 99,96 % de las mesas.",
-    "El PSOE obtiene 1.423.899 votos (27,93 %) y 19 escaños; VOX, 1.015.392 (19,92 %) y 14, y ADELANTE ANDALUCÍA, 541.211 (10,61 %) y 4.",
-    "Frente a 2023, PP y PSOE pierden dos diputados cada uno, VOX gana cinco y ADELANTE ANDALUCÍA entra con cuatro; SUMAR tuvo entonces seis.",
-    "La participación en la comunidad es del 78,90 %, frente al 68,99 % de 2023."
-   ],
-   "body": [
-    "El Partido Popular (PP) ha ganado en Andalucía las elecciones generales del domingo 29 de noviembre de 2026, con 1.753.936 votos (34,41 %) y 23 diputados, según el escrutinio provisional del Ministerio del Interior con 10.491 de las 10.495 mesas de la comunidad contadas (99,96 %).",
-    "El Partido Socialista Obrero Español (PSOE) es segundo, con 1.423.899 votos (27,93 %) y 19 escaños. VOX logra 1.015.392 votos (19,92 %) y 14 diputados, y ADELANTE ANDALUCÍA, 541.211 (10,61 %) y 4. FA, con 128.240 votos (2,51 %), y SALF, con 123.153 (2,41 %), no obtienen escaño. La participación es del 78,90 %, 9,91 puntos más que en julio de 2023 (68,99 %).",
-    "## Frente a julio de 2023",
-    "El orden de las tres primeras fuerzas se mantiene. En las generales del 23 de julio de 2023, el PP sacó en Andalucía 1.588.179 votos (36,44 %) y 25 diputados; el PSOE, 1.459.264 (33,48 %) y 21; VOX, 668.279 (15,33 %) y 9, y SUMAR, 520.826 (11,95 %) y 6. ADELANTE ANDALUCÍA obtuvo entonces 9.064 votos (0,20 %) y ningún escaño.",
-    "El PP gana 165.757 votos, pierde 2,03 puntos y dos diputados. El PSOE pierde 35.365 votos, 5,55 puntos y dos escaños. VOX suma 347.113 votos y 4,59 puntos y pasa de 9 a 14 diputados. ADELANTE ANDALUCÍA pasa de 9.064 a 541.211 votos y logra cuatro escaños, dos de ellos en la provincia de Sevilla.",
-    "El reparto en la provincia está en <a href='#29n-resultados-provincia-sevilla'>los resultados de Sevilla</a>; el del conjunto del país, en <a href='#29n-resultados-espana'>los resultados de España</a>.",
-    "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) con el 99,96 % de las mesas andaluzas. Los porcentajes son sobre votos válidos. No incluyen el voto de los residentes en el extranjero, que se suma en el escrutinio general.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-andalucia",
-    "Resultados de las generales del 29N en Andalucía",
-    "El PP gana en Andalucía con el 34,41 % y 23 diputados; el PSOE logra 19, VOX 14 y ADELANTE ANDALUCÍA 4, con el 99,96 % escrutado por Interior.",
-    [
-     "elecciones generales 29N",
-     "Andalucía",
-     "resultados electorales",
-     "PP",
-     "PSOE",
-     "VOX",
-     "ADELANTE ANDALUCÍA"
-    ]
-   ]
-  },
-  {
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:30",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "id": "29n-resultados-espana",
-   "foto": "29n-resultados-espana-gfx-0134.jpg",
-   "title": "El PP gana las elecciones generales con 132 escaños; el PSOE obtiene 116 y VOX, 52",
-   "sub": "Con el 99,97 % escrutado, ningún partido alcanza la mayoría absoluta de 176; la participación sube al 79,52 %",
-   "caption": "Porcentaje de voto de las cinco candidaturas más votadas en España en las generales del 29 de noviembre de 2026 y en las de julio de 2023.",
-   "claves": [
-    "El PP gana las elecciones generales del 29 de noviembre con 9.201.579 votos (32,53 %) y 132 escaños, según el escrutinio provisional del Ministerio del Interior con el 99,97 % de las mesas.",
-    "El PSOE obtiene 8.167.041 votos (28,87 %) y 116 diputados, y VOX, 4.554.058 (16,10 %) y 52.",
-    "Frente al escrutinio provisional de 2023, el PP pierde 4 escaños, el PSOE 6 y VOX gana 19.",
-    "La participación es del 79,52 %, 9,12 puntos más que en julio de 2023."
-   ],
-   "body": [
-    "El Partido Popular (PP) ha ganado las elecciones generales del domingo 29 de noviembre de 2026 con 9.201.579 votos (32,53 %) y 132 de los 350 escaños del Congreso, según el escrutinio provisional del Ministerio del Interior con 61.019 de las 61.033 mesas contadas (99,97 %). La mayoría absoluta está en 176 diputados.",
-    "El Partido Socialista Obrero Español (PSOE) es segundo, con 8.167.041 votos (28,87 %) y 116 escaños, y VOX tercero, con 4.554.058 (16,10 %) y 52. Les siguen ERC, con 11 diputados; FA, con 10; EH BILDU, con 7; JxCat, con 5; ADELANTE ANDALUCÍA, con 4; COMPROMIS-EUPV-PODEM-ERPV, BNG y EAJ-PNV, con 3 cada uno, y CCa-1ºCAN y UPN-PP, con 2. SALF, con 462.486 votos (1,63 %), se queda sin escaño. La participación es del 79,52 %.",
-    "## Frente a julio de 2023",
-    "El PP y el PSOE mantienen el primer y el segundo puesto. En el escrutinio provisional del 23 de julio de 2023, el PP logró 8.091.840 votos (33,05 %) y 136 escaños; el PSOE, 7.760.970 (31,70 %) y 122, y VOX, 3.033.744 (12,39 %) y 33. Tras sumar el voto exterior, el reparto definitivo de 2023 fue de 137 diputados para el PP y 121 para el PSOE. SUMAR, cuarta fuerza en 2023 con 31 escaños, no figura con esa denominación entre las candidaturas que obtienen escaño en estas elecciones.",
-    "Con más votantes que hace tres años, el PP gana 1.109.739 votos y pierde 0,52 puntos; el PSOE gana 406.071 votos y pierde 2,83 puntos, y VOX suma 1.520.314 votos y 3,71 puntos. La distancia entre PP y PSOE es de 1.034.538 votos y 3,66 puntos. Entre los demás, ERC pasa de 7 a 11 diputados, EH BILDU de 6 a 7, BNG de 1 a 3, JxCat de 7 a 5 y EAJ-PNV de 5 a 3.",
-    "Los resultados en Andalucía están en <a href='#29n-resultados-andalucia'>esta información</a>.",
-    "<span class='howto'><b>Datos provisionales.</b> Son los del escrutinio provisional del Ministerio del Interior (resultados.29neleccionesgenerales.es) con el 99,97 % de las mesas. Los porcentajes son sobre votos válidos. El voto de los residentes en el extranjero se suma en el escrutinio general y puede mover algún escaño.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-espana-escanos",
-    "Resultados de las elecciones generales del 29N en España",
-    "El PP gana las generales del 29N con 132 escaños y el 32,53 %; el PSOE logra 116 y VOX 52, con el 99,97 % escrutado según el Ministerio del Interior.",
-    [
-     "elecciones generales 29N",
-     "Congreso de los Diputados",
-     "resultados electorales",
-     "PP",
-     "PSOE",
-     "VOX",
-     "escaños"
     ]
    ]
   },
