@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
@@ -259,6 +259,54 @@ window.EP = {
      "Recreativo de Huelva",
      "CF Extremadura",
      "obituario"
+    ]
+   ]
+  },
+  {
+   "id": "compraventa-viviendas-coria-del-rio-tercer-trimestre-2026",
+   "sec": "economia",
+   "kicker": "Compraventa de viviendas",
+   "iso": "2027-01-01",
+   "hora": "06:20",
+   "src": "El Coriano",
+   "fuente_url": "https://cdn.transportes.gob.es/estadistica/BoletinOnline2/34010210.xls",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "title": "La compraventa de viviendas cae un 25 % en Coria del Río en el tercer trimestre de 2026, con 75 ventas",
+   "sub": "El valor tasado de la vivienda libre sube un 8,3 % en un año y llega a 1.405 euros por metro cuadrado",
+   "caption": "Gráfico con las viviendas vendidas en Coria del Río en el tercer trimestre de cada año, de 2020 a 2026, según el Ministerio de Vivienda y Agenda Urbana.",
+   "foto": "compraventa-viviendas-coria-del-rio-tercer-trimestre-2026-gfx.jpg",
+   "fotocredito": "Gráfico El Coriano",
+   "encuadre": "contain",
+   "claves": [
+    "En Coria del Río se vendieron 75 viviendas entre julio y septiembre de 2026, 25 menos que en el mismo trimestre de 2025, según el Ministerio de Vivienda y Agenda Urbana.",
+    "La caída es del 25 %, mayor que la de la provincia de Sevilla (11,8 %) y parecida a la de San Juan de Aznalfarache (26 %); en Camas fue del 31,3 %.",
+    "En los nueve primeros meses del año hubo 267 ventas, un 4,3 % menos que un año antes.",
+    "La vivienda libre se tasó de media en 1.405 euros por metro cuadrado en el segundo trimestre, un 8,3 % más que un año antes."
+   ],
+   "body": [
+    "En Coria del Río se vendieron 75 viviendas entre julio y septiembre de 2026, 25 menos que en el mismo trimestre de 2025, según los datos del Ministerio de Vivienda y Agenda Urbana que ha analizado El Coriano. La caída es del 25 %, más del doble que la de la provincia de Sevilla, que fue del 11,8 %.",
+    "Es el trimestre con menos ventas en Coria desde el tercero de 2023, cuando hubo 71. Los municipios cercanos de comparación también bajan. En Camas las operaciones pasaron de 163 a 112, un 31,3 % menos, y en San Juan de Aznalfarache, de 104 a 77, un 26 % menos.",
+    "## El año, un 4,3 % por debajo",
+    "El comienzo de 2026 fue mejor. Entre enero y marzo se vendieron 101 viviendas en Coria, 17 más que un año antes. En el segundo trimestre fueron 91, frente a 95. El balance de los nueve primeros meses es de 267 ventas, 12 menos que en el mismo periodo de 2025. En la provincia, el descenso hasta septiembre es del 6,6 %; en Camas, del 3,8 %, y en San Juan de Aznalfarache, del 24,6 %.",
+    "De las 267 operaciones, 245 fueron de vivienda libre, 27 menos que un año antes. Las de vivienda protegida subieron de siete a 22.",
+    "Aun con la bajada, en Coria se vende más que hace una década. En los nueve primeros meses de 2016 se registraron 95 ventas, y en los de 2015, 78, el mínimo de la serie, que empieza en 2004. El máximo es de 2007, con 545.",
+    "## La vivienda se tasa un 8,3 % más cara",
+    "El valor medio de la vivienda libre en Coria fue de 1.405 euros por metro cuadrado en el segundo trimestre de 2026, el último con datos de tasaciones. Son 107,2 euros más que un año antes, un 8,3 %, y es la cifra más alta desde el tercer trimestre de 2011. En Camas el metro cuadrado se tasó en 1.768,7 euros, un 18,2 % más, y en Mairena del Aljarafe, en 2.136,5, un 9,2 % más.",
+    "Para quienes viven de alquiler, las familias vulnerables podrán pedir <a href='#ayudas-alquiler-vulnerables-junta-25-enero-2027-coria'>desde el 25 de enero la ayuda de la Junta para las rentas pagadas en 2026</a>.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Ministerio de Vivienda y Agenda Urbana: <a href='https://cdn.transportes.gob.es/estadistica/BoletinOnline2/34010210.xls'>transacciones inmobiliarias de viviendas por municipios</a> y <a href='https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls'>valor tasado medio de la vivienda libre en municipios de más de 25.000 habitantes</a>. <b>Método:</b> se compara cada trimestre con el mismo del año anterior. Son compraventas firmadas en escritura pública ante notario. El tercer trimestre de 2026 es provisional y puede cambiar. Con cifras tan pequeñas, unas pocas operaciones mueven mucho el porcentaje.</span>"
+   ],
+   "seo": [
+    "compraventa-viviendas-coria-del-rio-tercer-trimestre-2026",
+    "Compraventa de viviendas en Coria del Río: cae un 25 %",
+    "Coria del Río registró 75 ventas de viviendas entre julio y septiembre de 2026, frente a 100 un año antes. El metro cuadrado se tasa en 1.405 euros.",
+    [
+     "compraventa de viviendas",
+     "precio de la vivienda",
+     "vivienda protegida",
+     "Ministerio de Vivienda y Agenda Urbana",
+     "Camas",
+     "San Juan de Aznalfarache"
     ]
    ]
   },
