@@ -167,7 +167,7 @@ window.EP = {
    "hasta": "2027-05-01"
   },
   {
-   "cuando": "Todos los días, 19.00 a 20.00 (cerrado el 31 dic y el 5 ene)",
+   "cuando": "Todos los días, 19.00 a 20.00 (cerrado el 5 ene)",
    "que": "Belén de las Hermanas de la Cruz",
    "donde": "Capilla del convento",
    "noticia": "san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026",
@@ -214,9 +214,198 @@ window.EP = {
    "donde": "Por internet, sede electrónica de la Junta",
    "noticia": "ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros",
    "hasta": "2027-06-30"
+  },
+  {
+   "cuando": "5 ene, 19.00 a 22.30 (aprox.)",
+   "que": "Autobuses M-140 y M-143: última parada en Sevilla, avenida Blas Infante, por la Cabalgata de Sevilla",
+   "donde": "Sin servicio en Paseo de las Delicias, República Argentina 15, Glorieta de las Cigarreras y avenida de Luján 48",
+   "noticia": "autobuses-m-140-m-143-cabalgata-sevilla-5-enero-2027-coria",
+   "hasta": "2027-01-05"
   }
  ],
  "noticias": [
+  {
+   "id": "autobuses-m-140-m-143-cabalgata-sevilla-5-enero-2027-coria",
+   "sec": "coria",
+   "kicker": "Autobuses y Reyes",
+   "iso": "2027-01-01",
+   "hora": "08:13",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Consorcio de Transporte Metropolitano del Área de Sevilla",
+   "fuente_url": "https://ctas.es/noticias/Sevilla-CabalgataReyesMagos",
+   "title": "Los autobuses M-140 y M-143 de Coria no llegarán al Paseo de las Delicias por la Cabalgata de Sevilla",
+   "sub": "El cambio está previsto el martes 5 de enero, entre las 19.00 y las 22.30; en Sevilla, la última parada será la de Blas Infante",
+   "caption": "Cambios previstos en las líneas metropolitanas que pasan por Coria del Río la tarde del 5 de enero de 2027.",
+   "foto": "autobuses-cabalgata-5-enero-2027-coria-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos del Consorcio de Transporte",
+   "encuadre": "contain",
+   "claves": [
+    "El 5 de enero de 2027, entre las 19.00 y las 22.30, la M-140 y la M-143 darán la vuelta en la avenida Blas Infante de Sevilla.",
+    "En ese horario se suprimen cuatro paradas de Sevilla, entre ellas la del Paseo de las Delicias.",
+    "La M-142 y la M-142B pueden sufrir retenciones y desvíos entre las 18.45 y las 19.15 por la Cabalgata de Mairena del Aljarafe."
+   ],
+   "body": [
+    "Los autobuses de las líneas M-140 y M-143, que unen Coria del Río con Sevilla, no llegarán al Paseo de las Delicias durante parte de la tarde del martes 5 de enero de 2027. El cambio se debe a la Cabalgata de Reyes de Sevilla y está previsto entre las 19.00 y las 22.30.",
+    "Lo ha anunciado el Consorcio de Transporte Metropolitano del Área de Sevilla. En ese horario, que es aproximado, los autobuses pararán en la avenida Blas Infante, junto al Parque de los Príncipes, y allí darán la vuelta. Desde ese punto seguirán su recorrido habitual hacia Coria, La Puebla del Río o Isla Mayor.",
+    "## Cuatro paradas sin servicio",
+    "Mientras dure el corte no habrá servicio en República Argentina 15, Paseo de las Delicias, Glorieta de las Cigarreras y avenida de Luján 48. Quien vuelva de Sevilla a Coria en esas horas en una de estas dos líneas tendrá que subir en la avenida Blas Infante.",
+    "El Consorcio mantendrá el recorrido normal mientras las calles no estén cortadas. El aviso de Sevilla no incluye a la M-141 ni a las dos M-142, que salen de Plaza de Armas.",
+    "## La Cabalgata de Mairena afecta a la M-142",
+    "La M-142 y la M-142B, las dos líneas entre Coria y Sevilla que pasan por Mairena del Aljarafe, también pueden tener problemas esa tarde. <a href='https://ctas.es/noticias/MairenaAljarafe-CabalgataReyesMagos2027'>El aviso de la Cabalgata de Mairena</a> prevé retenciones y desvíos puntuales entre las 18.45 y las 19.15, cuando el cortejo pase por la carretera de San Juan a Palomares.",
+    "El Consorcio advierte de que los cambios en Mairena pueden empezar antes o durar más, según la marcha del cortejo y las instrucciones de la Policía Local.",
+    "La tarde del 5 de enero es también la de <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>la Cabalgata de Coria</a>, que sale del Ayuntamiento a las 18.00. <a href='https://ctas.es/noticias/CabalgataReyesMagos2027'>La lista de municipios con cambios</a>, que el Consorcio irá actualizando, no recoge por ahora ninguno por el cortejo coriano.",
+    "El miércoles 6, festivo, circulan la M-140, la M-143 y la variante de la M-152 que llega a Coria por Palomares, con <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>su horario de domingos y festivos</a>. La M-141 y las dos M-142 no funcionan ese día.",
+    "<span class='howto'><b>Autobuses del martes 5 de enero.</b> M-140 y M-143: de 19.00 a 22.30, aproximadamente, última parada en Sevilla y salida hacia Coria en la avenida Blas Infante (Parque de los Príncipes). Paradas sin servicio: República Argentina 15, Paseo de las Delicias, Glorieta de las Cigarreras y avenida de Luján 48. M-142 y M-142B: posibles retrasos de 18.45 a 19.15. Información: 955 038 665 y ctas.es.</span>"
+   ],
+   "seo": [
+    "autobuses-coria-del-rio-sevilla-cabalgata-5-enero-2027",
+    "Autobuses Coria-Sevilla el 5 de enero: cambios",
+    "La M-140 y la M-143 entre Coria del Río y Sevilla no llegarán al Paseo de las Delicias el 5 de enero de 2027, de 19.00 a 22.30, por la Cabalgata.",
+    [
+     "autobuses metropolitanos",
+     "M-140",
+     "M-143",
+     "M-142",
+     "Cabalgata de Reyes",
+     "Consorcio de Transporte"
+    ]
+   ]
+  },
+  {
+   "id": "tarifas-autobus-metropolitano-2027-coria-sevilla",
+   "sec": "economia",
+   "kicker": "Precio del autobús",
+   "iso": "2027-01-01",
+   "hora": "08:13",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anuncio-sobre-las-tarifas-de-los-servicios-metropolitanos-durante-el-primer-semestre-de-2027/",
+   "title": "Ir en autobús de Coria del Río a Sevilla costará 0,73 euros con tarjeta durante el primer semestre de 2027",
+   "sub": "El Consorcio de Transporte mantiene el descuento del 40 % con su tarjeta; el billete sencillo cuesta 1,80 euros y los niños nacidos desde 2013 viajan gratis",
+   "caption": "Un viajero pasa la tarjeta del Consorcio de Transporte por la validadora de un autobús.",
+   "foto": "tarifas-autobus-metropolitano-2027-of.jpg",
+   "fotocredito": "Consorcio de Transporte Metropolitano del Área de Sevilla",
+   "claves": [
+    "El viaje en autobús entre Coria del Río y Sevilla cuesta 0,73 euros con la tarjeta del Consorcio y 1,80 con billete sencillo.",
+    "Los precios con descuento se aplican desde el 1 de enero de 2027 y están aprobados para el primer semestre.",
+    "Los niños nacidos entre el 1 de enero de 2013 y el 31 de diciembre de 2027 viajan gratis con la tarjeta joven infantil."
+   ],
+   "body": [
+    "El viaje en autobús metropolitano entre Coria del Río y Sevilla cuesta desde este viernes, 1 de enero de 2027, 0,73 euros con la tarjeta del Consorcio de Transporte. El billete sencillo vale 1,80. Las tarifas son para el primer semestre y se publicaron este jueves en el Boletín Oficial de la Provincia (BOP).",
+    "El precio de la tarjeta incluye una rebaja del 40 %. Sin ella, el mismo viaje costaría 1,22 euros. El descuento lo pagan a medias la Junta de Andalucía y el Ministerio de Transportes, con un 20 % cada uno, y se aplica desde julio de 2025.",
+    "## Cuánto cuesta cada viaje desde Coria",
+    "La tarifa depende de las zonas que se cruzan, que el Consorcio llama saltos. Coria está en la zona C y Sevilla en la A, así que son dos saltos. A San Juan de Aznalfarache hay un salto: 1,70 euros el billete y 0,64 con tarjeta.",
+    "La Puebla del Río y Palomares del Río están en la misma zona que Coria. El viaje cuesta 1,55 euros con billete sencillo y 0,61 con tarjeta. Hasta Isla Mayor son tres saltos: 2,35 y 1,01 euros.",
+    "## Gratis para los niños y descuento para jóvenes",
+    "Los niños nacidos entre el 1 de enero de 2013 y el 31 de diciembre de 2027 no pagan. Necesitan la tarjeta joven de población infantil, que se recarga gratis.",
+    "Para el resto de usuarios de la tarjeta joven, los menores de 30 años, el anuncio del BOP fija una bonificación adicional del 25 % en la recarga. <a href='https://ctas.es/noticias/Bonificaciones_2026'>El Consorcio resume</a> el descuento de los jóvenes en un 50 %.",
+    "Las tarifas salen de los acuerdos del Consejo de Administración del Consorcio del 16 de diciembre. El anuncio deja abierta la posibilidad de que cambien en la segunda mitad del año. La rebaja del 40 % no se aplica en los trenes de Cercanías.",
+    "El martes 5 de enero <a href='#autobuses-m-140-m-143-cabalgata-sevilla-5-enero-2027-coria'>la M-140 y la M-143 cambian su recorrido en Sevilla</a> durante unas horas por la Cabalgata de Reyes.",
+    "<span class='howto'><b>Precio por viaje desde Coria del Río (billete sencillo / tarjeta).</b> La Puebla del Río y Palomares del Río: 1,55 / 0,61 euros. San Juan de Aznalfarache: 1,70 / 0,64. Sevilla: 1,80 / 0,73. Isla Mayor: 2,35 / 1,01. Vigencia: desde el 1 de enero de 2027, primer semestre. Información y tarjetas: ctas.es y 955 038 665.</span>"
+   ],
+   "seo": [
+    "precio-autobus-coria-del-rio-sevilla-2027-tarjeta-consorcio",
+    "Precio del autobús Coria del Río-Sevilla en 2027",
+    "El autobús de Coria del Río a Sevilla cuesta 0,73 euros con la tarjeta del Consorcio y 1,80 con billete sencillo en el primer semestre de 2027.",
+    [
+     "tarifas de autobús",
+     "Consorcio de Transporte",
+     "tarjeta joven",
+     "autobuses metropolitanos",
+     "M-140",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "festivos-2027-coria-del-rio-8-y-20-septiembre",
+   "sec": "coria",
+   "kicker": "Calendario laboral",
+   "iso": "2027-01-01",
+   "hora": "08:13",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "BOJA",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/210/25.html",
+   "title": "Los festivos locales de Coria del Río en 2027 serán el miércoles 8 y el lunes 20 de septiembre",
+   "sub": "El calendario suma 14 días no laborables; dos de ellos, el 1 de mayo y el 25 de diciembre, caen en sábado",
+   "caption": "Calendario de días festivos de 2027 en Coria del Río.",
+   "foto": "festivos-2027-coria-del-rio-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos del BOJA",
+   "encuadre": "contain",
+   "claves": [
+    "Los dos festivos locales de Coria del Río en 2027 son el miércoles 8 y el lunes 20 de septiembre.",
+    "El Día de Andalucía se traslada al lunes 1 de marzo y la Asunción al lunes 16 de agosto, porque caen en domingo.",
+    "De los 14 festivos del año, 12 son de lunes a viernes."
+   ],
+   "body": [
+    "Coria del Río tendrá 14 días festivos en 2027, y los dos locales serán el miércoles 8 y el lunes 20 de septiembre. Así figuran en la relación de fiestas locales de Andalucía que la Junta publicó en su boletín oficial (BOJA) el 29 de octubre de 2026. El primer festivo del año es este viernes, 1 de enero.",
+    "Los otros 12 son comunes a toda Andalucía. <a href='https://www.juntadeandalucia.es/boja/2026/84/1.html'>El decreto que los fija</a> es del 29 de abril. Traslada dos fiestas al lunes porque en 2027 caen en domingo: el Día de Andalucía pasa al 1 de marzo y la Asunción de la Virgen, al 16 de agosto.",
+    "## Fines de semana de tres y cuatro días",
+    "El más largo es el de Semana Santa, con el Jueves Santo el 25 de marzo y el Viernes Santo el 26. Cinco festivos caen en lunes y alargan el fin de semana: el 1 de marzo, el 16 de agosto, el 20 de septiembre, el 1 de noviembre y el 6 de diciembre.",
+    "En diciembre, el lunes 6 (Constitución) y el miércoles 8 (Inmaculada) dejan un martes laborable en medio. El 12 de octubre es martes. El 1 de mayo y el 25 de diciembre son sábado, y la norma andaluza no los traslada a otro día.",
+    "## Los pueblos de al lado tienen otras fechas",
+    "Los festivos locales solo valen en cada municipio. En La Puebla del Río son el 20 de enero y el 27 de mayo. En Palomares del Río, el 17 de mayo y el 6 de septiembre. En Gelves, el 16 de abril y el 30 de agosto.",
+    "El Estatuto de los Trabajadores limita los festivos a 14 al año, dos de ellos locales. Son días retribuidos y no recuperables. Cada ayuntamiento propone los suyos a la Junta.",
+    "El siguiente festivo es el miércoles 6 de enero, día de Reyes. Hasta entonces, Coria tiene <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>actos de Navidad todos los días desde el sábado 2</a>.",
+    "<span class='howto'><b>Festivos de 2027 en Coria del Río.</b> 1 de enero, viernes. 6 de enero, miércoles. 1 de marzo, lunes. 25 de marzo, Jueves Santo. 26 de marzo, Viernes Santo. 1 de mayo, sábado. 16 de agosto, lunes. 8 de septiembre, miércoles (local). 20 de septiembre, lunes (local). 12 de octubre, martes. 1 de noviembre, lunes. 6 de diciembre, lunes. 8 de diciembre, miércoles. 25 de diciembre, sábado.</span>"
+   ],
+   "seo": [
+    "festivos-2027-coria-del-rio-calendario-laboral",
+    "Festivos 2027 en Coria del Río: calendario laboral",
+    "Coria del Río tiene 14 festivos en 2027. Los dos locales son el miércoles 8 y el lunes 20 de septiembre. Consulta todas las fechas del calendario.",
+    [
+     "festivos 2027",
+     "calendario laboral",
+     "fiestas locales",
+     "BOJA",
+     "puentes 2027",
+     "La Puebla del Río"
+    ]
+   ]
+  },
+  {
+   "id": "cautivo-roquetes-edad-maxima-6-anos-lunes-santo-2027",
+   "sec": "hermandades",
+   "kicker": "Lunes Santo",
+   "iso": "2027-01-01",
+   "hora": "08:13",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de Jesús Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1650371937125816&set=a.463377092491979",
+   "title": "El Cautivo de Coria del Río fija en 6 años la edad máxima de los roquetes para el Lunes Santo de 2027",
+   "sub": "Cuenta la edad que tenga el niño el propio día de la salida, el 22 de marzo; el cabildo lo aprobó en enero de 2026",
+   "caption": "Niños vestidos de roquetes en una salida de la Hermandad del Cautivo de Coria del Río.",
+   "foto": "cautivo-roquetes-lunes-santo-2027-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de Jesús Cautivo",
+   "claves": [
+    "La edad máxima para salir en el tramo de roquetes del Cautivo de Coria del Río será de 6 años en 2027.",
+    "La edad se cuenta el mismo Lunes Santo, que en 2027 es el 22 de marzo."
+   ],
+   "body": [
+    "La Hermandad de Nuestro Padre Jesús Cautivo de Coria del Río ha fijado en 6 años la edad máxima para salir en el tramo de roquetes el Lunes Santo de 2027, que es el 22 de marzo. Lo recuerda en un comunicado publicado en su perfil de Facebook el 28 de diciembre de 2026.",
+    "La edad que cuenta es la que tenga el niño el propio Lunes Santo. Por tanto, podrán ir en ese tramo quienes no hayan cumplido los 7 años ese día.",
+    "El cambio se aprobó en el Cabildo de Cuentas, Cultos y Salida del 30 de enero de 2026. La hermandad señala que ya informó a los padres y madres que asistieron a la reunión de acompañantes de roquetes, antes del Lunes Santo de ese año.",
+    "La corporación pide a los hermanos y a sus familias que lo tengan en cuenta para la próxima estación de penitencia. El comunicado no dice cuál era el límite anterior.",
+    "La hermandad prepara ya la Semana Santa. <a href='#cautivo-zambomba-cartero-real-26-diciembre-2026'>La igualá de los costaleros</a> de la Virgen del Dulce Nombre será el 25 de enero. Otra cofradía coriana, <a href='#gran-poder-iguala-ensayos-costaleros-2027'>la del Gran Poder</a>, tiene la suya el 15 de enero.",
+    "<span class='howto'><b>Roquetes del Cautivo, Lunes Santo de 2027.</b> Edad máxima: 6 años el 22 de marzo de 2027.</span>"
+   ],
+   "seo": [
+    "cautivo-coria-del-rio-roquetes-edad-maxima-lunes-santo-2027",
+    "Roquetes del Cautivo de Coria: edad máxima en 2027",
+    "La Hermandad del Cautivo de Coria del Río fija en 6 años la edad máxima para salir en el tramo de roquetes el Lunes Santo, 22 de marzo de 2027.",
+    [
+     "Hermandad del Cautivo",
+     "Lunes Santo",
+     "Semana Santa 2027",
+     "roquetes",
+     "estación de penitencia"
+    ]
+   ]
+  },
   {
    "id": "muere-jose-cardo-romero-futbolista-coriano-betis-coria-cf",
    "sec": "deportes",
@@ -420,7 +609,7 @@ window.EP = {
     "La procesión del Niño Jesús de la Soledad sale el sábado 2 de enero de 2027 a las 17.00 desde su capilla.",
     "El Heraldo Real sale del Ayuntamiento de Coria del Río el domingo 3 de enero a las 17.30.",
     "La Cabalgata de los Reyes Magos empieza el martes 5 a las 17.00 en el cruce de la barca y sale a las 18.00 desde el Ayuntamiento.",
-    "El belén de las Hermanas de la Cruz se visita de 19.00 a 20.00, salvo el 31 de diciembre y el 5 de enero."
+    "El belén de las Hermanas de la Cruz se visita de 19.00 a 20.00, salvo el 5 de enero."
    ],
    "body": [
     "Coria del Río cierra la Navidad con tres cortejos: la procesión del Niño Jesús de la Soledad, el sábado 2 de enero de 2027; el Heraldo Real, el domingo 3, y la Cabalgata de los Reyes Magos, el martes 5. Hay también un torneo de cubo de Rubik, un musical y cultos.",
@@ -428,14 +617,14 @@ window.EP = {
     "<a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>La procesión del Niño Jesús</a> sale a las 17.00 de la capilla de la Soledad y tiene prevista la llegada a las 20.30. La acompañan tamborileros y la sección juvenil de la Banda Municipal. A las 19.30 hay sabatina en la parroquia de Santa María de la Estrella.",
     "El CEIP Maestro Manuel Gómez acoge <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>un torneo oficial de cubo de Rubik</a>, con entrada gratuita para el público. El sábado abre a las 9.00 y la primera prueba es a las 9.30. El domingo sigue desde las 9.00.",
     "## Domingo 3: misa por televisión y Heraldo Real",
-    "Canal Sur Televisión emite en directo <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa de las 10.00 en la parroquia de la Estrella</a>. Por la tarde, a las 17.30, el Heraldo Real sale del Ayuntamiento. La Hermandad de la Vera-Cruz ya ha presentado a <a href='#vera-cruz-misa-navidad-heraldo-real-cabalgatas-2027'>las dos personas que encarnarán al personaje</a> el 3 y el 5 de enero.",
+    "Canal Sur Televisión emite en directo <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa de las 10.00 en la parroquia de la Estrella</a>. Ese domingo no hay misa en la capilla de la Soledad, <a href='https://www.facebook.com/Soledaddecoria'>según ha publicado su hermandad en Facebook</a>. Por la tarde, a las 17.30, el Heraldo Real sale del Ayuntamiento. La Hermandad de la Vera-Cruz ya ha presentado a <a href='#vera-cruz-misa-navidad-heraldo-real-cabalgatas-2027'>las dos personas que encarnarán al personaje</a> el 3 y el 5 de enero.",
     "El lunes 4, a las 17.00, el Centro Cultural de la Villa Pastora Soler acoge <a href='#k-pop-la-nueva-generacion-tributo-pastora-soler-4-enero-2027'>un musical familiar de tributo al K-Pop</a>, con entradas desde 17,85 euros.",
     "## Martes 5: la Cabalgata",
-    "<a href='https://www.facebook.com/photo/?fbid=1471340291795303&set=a.413911467538196'>El programa municipal</a> da dos horas para la Cabalgata: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento. Esa tarde los Reyes visitan también la parroquia de la Estrella. Tras su paso empieza el besamanos de la patrona.",
+    "<a href='https://www.facebook.com/photo/?fbid=1471340291795303&set=a.413911467538196'>El programa municipal</a> da dos horas para la Cabalgata: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento. Esa tarde los Reyes visitan también la parroquia de la Estrella. Tras su paso empieza el besamanos de la patrona. Quien vaya o vuelva de Sevilla debe contar con <a href='#autobuses-m-140-m-143-cabalgata-sevilla-5-enero-2027-coria'>cambios en los autobuses M-140 y M-143</a>.",
     "El miércoles 6, <a href='#estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina'>el besamanos</a> es de 11.00 a 13.00 y de 19.00 a 21.00, salvo durante las misas. El rosario y la función de la Epifanía empiezan a las 19.30.",
     "## Un belén abierto por las tardes",
-    "<a href='#san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026'>El belén de las Hermanas de la Cruz</a>, en la capilla de su convento, se visita de 19.00 a 20.00. Cierra este jueves 31 de diciembre y el 5 de enero, según la Hermandad de Jesús Cautivo.",
-    "La Agencia Estatal de Meteorología (Aemet) da para el sábado 2 un 65 % de probabilidad de lluvia en Coria, que desde el mediodía es del 50 %. El domingo 3 es del 35 % para todo el día y baja al 10 % en ese mismo tramo. Para el martes 5, el día de la Cabalgata, no espera lluvia y prevé entre 9 y 21 grados. La predicción es de las 21.03 de este jueves y puede cambiar.",
+    "<a href='#san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026'>El belén de las Hermanas de la Cruz</a>, en la capilla de su convento, se visita de 19.00 a 20.00. Cierra el 5 de enero, según la Hermandad de Jesús Cautivo.",
+    "La Agencia Estatal de Meteorología (Aemet) da para el sábado 2 un 65 % de probabilidad de lluvia en Coria, que desde el mediodía es del 50 %. El domingo 3 es del 35 % para todo el día y baja al 10 % en ese mismo tramo. Para el martes 5, el día de la Cabalgata, no espera lluvia y prevé entre 9 y 21 grados. La predicción es de las 6.25 de este viernes, 1 de enero, y puede cambiar.",
     "<span class='howto'><b>Horas de salida.</b> Niño Jesús de la Soledad: sábado 2 de enero, 17.00, capilla de la Soledad. Heraldo Real: domingo 3, 17.30, Ayuntamiento. Cabalgata de los Reyes Magos: martes 5, 17.00 en el cruce de la barca y 18.00 desde el Ayuntamiento.</span>"
    ],
    "seo": [
@@ -451,7 +640,7 @@ window.EP = {
      "belenes"
     ]
    ],
-   "actualizada": "2026-12-31T23:12"
+   "actualizada": "2027-01-01T08:13"
   },
   {
    "id": "ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros",
@@ -697,7 +886,7 @@ window.EP = {
    "title": "Farmacias, autobuses y pista de hielo: qué funciona en Coria del Río en Nochevieja y Año Nuevo",
    "sub": "La farmacia de la avenida de Andalucía, 85 abre la noche del 31 y la de Cantalobos, 8, la del 1; el último autobús de Sevilla sale a las 21.50",
    "caption": "Servicios abiertos en Coria del Río el 31 de diciembre de 2026 y el 1 de enero de 2027.",
-   "foto": "nochevieja-ano-nuevo-2027-servicios-coria-gfx.jpg",
+   "foto": "nochevieja-ano-nuevo-2027-servicios-coria-2-gfx.jpg",
    "fotocredito": "Gráfico de El Coriano",
    "encuadre": "contain",
    "claves": [
@@ -706,13 +895,13 @@ window.EP = {
     "La pista de hielo del Prado de la Soledad cierra la temporada el día 31 a las 16.00."
    ],
    "body": [
-    "Coria del Río tendrá farmacia de guardia las noches de Nochevieja y Año Nuevo, y los autobuses a Sevilla circularán con servicio reducido. El jueves 31 de diciembre de 2026, el último sale de la capital a las 21.50. El viernes 1 de enero de 2027 solo funcionan las líneas M-140 y M-143.",
+    "Coria del Río tendrá farmacia de guardia las noches de Nochevieja y Año Nuevo, y los autobuses a Sevilla circularán con servicio reducido. El jueves 31 de diciembre de 2026, el último sale de la capital a las 21.50. El viernes 1 de enero de 2027 funcionan las líneas M-140, M-143 y M-152.",
     "## Farmacias de guardia",
     "El día 31 están de guardia, en horario diurno, las farmacias de la avenida de Andalucía, 85 y de Carretero, 178. Por la noche queda la de la avenida de Andalucía.",
     "El 1 de enero abren tres durante el día: avenida de Andalucía, 85; Carretero, 178, y Cantalobos, 8. La de la noche es la de Cantalobos. La guardia diurna va de 9.30 a 22.00, y la nocturna, de 22.00 a 9.30.",
     "## Autobuses con Sevilla",
     "Las líneas metropolitanas tienen el 31 horario de laborable, pero <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>terminan antes, según el Consorcio de Transporte</a>. La M-140 hace sus dos últimos viajes desde Sevilla a las 21.20 y a las 21.50. Hacia la capital, los últimos salen de La Puebla del Río a las 20.35 y a las 21.05, y tardan unos 12 minutos en llegar a Coria.",
-    "El 1 de enero, la M-140 y la M-143 mantienen su horario de festivo. La M-140 pasa por Coria hacia Sevilla 14 veces, entre las 7.27 y las 22.27. Desde Sevilla sale entre las 8.00 y las 23.00. La M-141 y las dos M-142 no circulan.",
+    "El 1 de enero, la M-140 y la M-143 mantienen su horario de festivo. La M-140 pasa por Coria hacia Sevilla 14 veces, entre las 7.27 y las 22.27. Desde Sevilla sale entre las 8.00 y las 23.00. La M-152, en su variante por Palomares, pasa por Coria hacia Sevilla cada dos horas, de las 10.43 a las 20.43, y sale de Sevilla de las 9.30 a las 19.30. La M-141 y las dos M-142 no circulan.",
     "## Último día de la pista de hielo",
     "<a href='#pista-hielo-inaugurada-horario-semana-navidad-2026'>La pista de patinaje del Prado de la Soledad</a>, gratuita, abre por último día el jueves 31, de 10.00 a 16.00.",
     "<a href='#proteccion-civil-consejos-nochevieja-2026-coria'>Protección Civil de Coria</a> recomienda para la noche del 31 no conducir si se bebe, no dejar estufas encendidas sin vigilancia y tener precaución con los petardos.",
@@ -734,7 +923,7 @@ window.EP = {
      "pista de hielo"
     ]
    ],
-   "actualizada": "2026-12-30T23:11"
+   "actualizada": "2027-01-01T08:13"
   },
   {
    "id": "bomberos-diputacion-equipos-rescate-acuatico-altura-2026-coria",
@@ -2435,7 +2624,7 @@ window.EP = {
     "La pista de hielo del Prado de la Soledad abre el 24 de 10.00 a 16.00 y cierra el 25."
    ],
    "body": [
-    "Coria del Río tendrá una farmacia de guardia cada noche y autobuses a Sevilla con horario reducido en la Nochebuena y la Navidad de 2026. El jueves 24 de diciembre, el último autobús sale de Sevilla a las 21.50. El viernes 25 solo circulan las líneas M-140 y M-143, y la pista de hielo cierra.",
+    "Coria del Río tendrá una farmacia de guardia cada noche y autobuses a Sevilla con horario reducido en la Nochebuena y la Navidad de 2026. El jueves 24 de diciembre, el último autobús sale de Sevilla a las 21.50. El viernes 25 circulan las líneas M-140, M-143 y M-152, y la pista de hielo cierra.",
     "## Farmacias de guardia",
     "El 24 de diciembre están de guardia durante el día las farmacias de la calle Zurbarán, 12 y de Carretero, 178. Por la noche queda la de Zurbarán.",
     "El día 25 hay tres farmacias de guardia en horario diurno: avenida de Andalucía, 85; Carretero, 1, y Carretero, 178. La nocturna es la de Carretero, 1.",
@@ -2463,7 +2652,8 @@ window.EP = {
      "pista de hielo"
     ]
    ],
-   "encuadre": "contain"
+   "encuadre": "contain",
+   "actualizada": "2027-01-01T08:13"
   },
   {
    "id": "inserta2-octava-convocatoria-cursos-28-diciembre-19-enero-2027",
@@ -3527,7 +3717,7 @@ window.EP = {
     "Zamora presenta como objetivo que Coria sea «un río de ilusión» que llegue «hasta la Alcaldía». El mensaje no adelanta medidas de programa ni nombres para la lista.",
     "## De dónde parte el PP",
     "AxSí gobierna Coria con mayoría absoluta: 12 de los 21 concejales, incluido el alcalde, Modesto González Márquez. El PSOE tiene cinco ediles; el PP, tres, y VOX, uno, según la composición que publica el Ayuntamiento.",
-    "En las elecciones generales del 29 de noviembre, el PP fue la segunda candidatura más votada en el municipio, con 4.674 votos y el 24,91 %, por detrás del PSOE, que obtuvo el 33,46 %, según el escrutinio provisional. Las municipales son otro tipo de elección y en ellas compite además AxSí. Dos días después, la agrupación local del PP <a href='#psoe-pp-coria-agradecen-voto-29n'>fijó como «próximo objetivo» mayo de 2027</a>.",
+    "En las elecciones generales del 29 de noviembre, el PP fue la segunda candidatura más votada en el municipio, con 4.674 votos y el 24,91 %, por detrás del PSOE, que obtuvo el 33,46 %, según el escrutinio provisional. Las municipales son otro tipo de elección y en ellas compite además AxSí. Dos días después, la agrupación local del PP fijó como «próximo objetivo» mayo de 2027.",
     "## Los otros nombres",
     "El PSOE de Coria ya tiene candidato a la Alcaldía: su portavoz municipal y secretario general, David Díaz García. El partido ha presentado sus propuestas sobre carpintería de ribera y eficiencia energética, <a href='#psoe-coria-parlamento-europeo-bruselas-eficiencia-energetica'>llevadas este mes al Parlamento Europeo</a>, como base de su programa.",
     "<span class='howto'><b>Elecciones municipales de 2027.</b> Se celebran en mayo en toda España. En Coria del Río se eligen 21 concejales. Reparto actual: AxSí, 12; PSOE, 5; PP, 3; VOX, 1.</span>"
@@ -3557,14 +3747,14 @@ window.EP = {
    "src": "Consorcio de Transporte Metropolitano del Área de Sevilla",
    "fuente_url": "https://ctas.es/noticias/serviciosNavidad-2026-2027",
    "title": "El último autobús de Sevilla a Coria del Río saldrá a las 21.50 en Nochebuena y Nochevieja",
-   "sub": "La M-140 y la M-143 circulan el 25 de diciembre y el 1 y el 6 de enero con horario de festivo; la M-141 y las dos M-142, no",
+   "sub": "La M-140, la M-143 y la M-152 circulan el 25 de diciembre y el 1 y el 6 de enero con horario de festivo; la M-141 y las dos M-142, no",
    "caption": "Últimas salidas de las líneas metropolitanas que dan servicio a Coria del Río los días 24 y 31 de diciembre de 2026.",
    "foto": "autobuses-navidad-2026-coria-ultimas-salidas-gfx.jpg",
    "fotocredito": "Gráfico de El Coriano con datos del Consorcio de Transporte",
    "claves": [
     "Los días 24 y 31 de diciembre de 2026, los autobuses metropolitanos funcionan con horario de laborable, pero terminan antes.",
     "El último autobús de Sevilla hacia Coria del Río es el de la línea M-140, a las 21.50.",
-    "El 25 de diciembre y el 1 y el 6 de enero solo circulan la M-140 y la M-143, con horario de festivo."
+    "El 25 de diciembre y el 1 y el 6 de enero circulan la M-140, la M-143 y la M-152, con horario de festivo."
    ],
    "body": [
     "El último autobús metropolitano de Sevilla a Coria del Río saldrá a las 21.50 los días 24 y 31 de diciembre de 2026, en la línea M-140. Lo ha informado el Consorcio de Transporte Metropolitano del Área de Sevilla, que adelanta el final del servicio en Nochebuena y Nochevieja. Un día laborable normal, el último sale a las 23.50.",
@@ -3574,10 +3764,10 @@ window.EP = {
     "La M-141, también entre Sevilla y La Puebla, tiene la última salida de Sevilla a las 21.00 y la de La Puebla a las 20.00. La M-142A sale por última vez de Sevilla a las 20.40 y de Coria a las 19.35. La M-142B lo hace a las 20.10 y a las 19.05.",
     "La M-143, que llega a Isla Mayor, tiene su último servicio a las 20.55 desde Sevilla y a las 19.40 desde Isla Mayor.",
     "## Navidad, Año Nuevo y Reyes",
-    "El 25 de diciembre, el 1 de enero y el 6 de enero no circulan la M-141, la M-142A ni la M-142B, como cualquier festivo. Sí lo hacen la M-140 y la M-143, sin cambios en su horario de domingos y festivos.",
-    "Con ese horario, la M-140 pasa por Coria hacia Sevilla 14 veces al día, entre las 7.27 y las 22.27. Desde el Paseo de las Delicias, en Sevilla, la primera salida de la mañana es a las 8.00 y la última, a las 23.00.",
+    "El 25 de diciembre, el 1 de enero y el 6 de enero no circulan la M-141, la M-142A ni la M-142B, como cualquier festivo. Sí lo hacen la M-140, la M-143 y la variante de la M-152 que llega a Coria por Palomares, sin cambios en su horario de domingos y festivos.",
+    "Con ese horario, la M-140 pasa por Coria hacia Sevilla 14 veces al día, entre las 7.27 y las 22.27. Desde el Paseo de las Delicias, en Sevilla, la primera salida de la mañana es a las 8.00 y la última, a las 23.00. La M-152 pasa por Coria hacia Sevilla cada dos horas, de las 10.43 a las 20.43, y sale del Paseo de las Delicias de las 9.30 a las 19.30.",
     "El 5 de enero, día de la Cabalgata de Reyes, no aparece en el aviso del Consorcio con ningún cambio general.",
-    "<span class='howto'><b>Últimos autobuses, 24 y 31 de diciembre.</b> Desde Sevilla: M-140, 21.20 y 21.50; M-141, 20.00 y 21.00; M-142A, 20.40; M-142B, 20.10; M-143, 20.55. Hacia Sevilla: M-140, 20.35 y 21.05 desde La Puebla; M-141, 19.00 y 20.00 desde La Puebla; M-142A, 19.35 y M-142B, 19.05 desde Coria; M-143, 19.40 desde Isla Mayor. <b>25 de diciembre, 1 y 6 de enero:</b> solo M-140 y M-143, horario de festivo. Información: 955 038 665 y ctas.es.</span>"
+    "<span class='howto'><b>Últimos autobuses, 24 y 31 de diciembre.</b> Desde Sevilla: M-140, 21.20 y 21.50; M-141, 20.00 y 21.00; M-142A, 20.40; M-142B, 20.10; M-143, 20.55. Hacia Sevilla: M-140, 20.35 y 21.05 desde La Puebla; M-141, 19.00 y 20.00 desde La Puebla; M-142A, 19.35 y M-142B, 19.05 desde Coria; M-143, 19.40 desde Isla Mayor. <b>25 de diciembre, 1 y 6 de enero:</b> M-140, M-143 y M-152 (por Palomares), horario de festivo. Información: 955 038 665 y ctas.es.</span>"
    ],
    "seo": [
     "autobuses-coria-del-rio-sevilla-navidad-2026",
@@ -3592,7 +3782,8 @@ window.EP = {
      "Nochebuena",
      "Nochevieja"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-01T08:13"
   },
   {
    "id": "reyes-magos-presentacion-santa-maria-estrella-20-diciembre-2026",
@@ -4070,7 +4261,7 @@ window.EP = {
     "El Club Baloncesto El Palo, de Málaga, será uno de los seis equipos del Primer Torneo de Navidad de minibasket del Club Baloncesto Coria, que se juega en Coria del Río los días 26, 27 y 28 de diciembre de 2026. Es el primer participante que confirma el club coriano, que lo anunció el jueves 17 en su perfil de Facebook.",
     "El conjunto malagueño viajará con su equipo U12, de jugadores menores de 12 años. El CB Coria ha publicado la foto del grupo y su lista, con 14 jugadores y tres entrenadores: Antonio García Aguilar, Alberto Gómez Montañez y Aurora Sola Millán.",
     "## Cinco equipos por anunciar",
-    "El club <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>presentó el torneo a finales de noviembre</a> y el lunes 14 mostró el cartel oficial, que ya fijaba <a href='#cb-coria-infantil-invicto-gines-torneo-navidad-seis-equipos'>la participación de seis equipos</a> de categoría mini masculino. Los nombres de los demás irán saliendo en sus redes sociales. Los horarios y la pista de los partidos siguen pendientes.",
+    "El club presentó el torneo a finales de noviembre y el lunes 14 mostró el cartel oficial, que ya fijaba <a href='#cb-coria-infantil-invicto-gines-torneo-navidad-seis-equipos'>la participación de seis equipos</a> de categoría mini masculino. Los nombres de los demás irán saliendo en sus redes sociales. Los horarios y la pista de los partidos siguen pendientes.",
     "El Ayuntamiento de Coria del Río colabora en la organización y figura como patrocinador. El torneo coincide el domingo 27 con la San Silvestre Coriana, la carrera de cinco kilómetros del Club Atletismo Coria.",
     "## Antes, el primer equipo",
     "El CB Coria tiene otra cita en casa este sábado 19 de diciembre a las 20.00, cuando su equipo de Tercera FEB <a href='#cb-coria-ulb-la-linea-previa-19-diciembre-2026'>recibe a la ULB de La Línea</a> en el último partido del año. El club ha pedido a los aficionados que vayan con gorro de Papá Noel o jersey navideño y anima a llevar panderetas.",
@@ -4348,7 +4539,7 @@ window.EP = {
     "## Un rival con cinco victorias",
     "La ULB es octava, con cinco triunfos y cinco derrotas. El sábado pasado perdió 64-98 en su pista ante el San Fernando. El CB Coria viene de <a href='#cb-coria-gana-ceuta-fenix-57-80-jornada-11'>ganar 57-80 al Fénix en Ceuta</a>. Después de esta jornada la liga para hasta el 10 de enero.",
     "## El Palo, primer equipo del torneo de Navidad",
-    "El club ha confirmado también el primer participante de <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>su Torneo de Navidad de minibasket</a>, que se juega los días 26, 27 y 28 de diciembre. Es el Club Baloncesto El Palo, de Málaga, con su equipo U12. La competición tendrá seis conjuntos y se organiza en colaboración con el Ayuntamiento de Coria del Río.",
+    "El club ha confirmado también el primer participante de su Torneo de Navidad de minibasket, que se juega los días 26, 27 y 28 de diciembre. Es el Club Baloncesto El Palo, de Málaga, con su equipo U12. La competición tendrá seis conjuntos y se organiza en colaboración con el Ayuntamiento de Coria del Río.",
     "<span class='howto'><b>CB Coria - ULB La Línea.</b> Sábado 19 de diciembre de 2026, 20.00. Pabellón Municipal CB Coria, calle Josefa Navarro (Coria del Río). Tercera FEB, grupo D-B, jornada 12.</span>"
    ],
    "seo": [
@@ -5086,7 +5277,7 @@ window.EP = {
     "El partido se decidió bajo los aros. El equipo coriano capturó 63 rebotes por 33 del Fénix, 21 de ellos en el aro contrario, y anotó 50 puntos en la zona. Compensó así una mala tarde desde fuera: metió 2 de sus 24 triples.",
     "## Los 24 rebotes de Laghridat",
     "Said Laghridat fue el jugador más valorado, con 31 puntos de valoración. Terminó con 10 puntos y 24 rebotes. Los máximos anotadores del CB Coria fueron J. Robles y M. Ramos, con 13 puntos cada uno, y J. Morales añadió 11. En el Fénix destacó D. Essoh, con 24 puntos y 10 rebotes.",
-    "La plantilla despide el año en casa. El sábado 19 de diciembre recibe en la jornada 12 al ULB de La Línea, y no volverá a jugar hasta el domingo 10 de enero, cuando visite a San Fernando. Entre medias, el pabellón acogerá del 26 al 28 de diciembre el <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>Torneo de Navidad de minibasket</a>.",
+    "La plantilla despide el año en casa. El sábado 19 de diciembre recibe en la jornada 12 al ULB de La Línea, y no volverá a jugar hasta el domingo 10 de enero, cuando visite a San Fernando. Entre medias, el pabellón acogerá del 26 al 28 de diciembre el Torneo de Navidad de minibasket.",
     "<span class='howto'><b>Próximo partido.</b> CB Coria - ULB (La Línea). Sábado 19 de diciembre de 2026, 20.00. Pabellón Municipal CB Coria, calle Josefa Navarro. Tercera FEB, grupo D-B, jornada 12.</span>"
    ],
    "seo": [
@@ -5583,7 +5774,7 @@ window.EP = {
     "Dos equipos jugaron dos veces en la semana. El preinfantil masculino perdió el sábado ante el Náutico y ganó el domingo a Gines. El mini femenino XL cayó «por la mínima» ante Dos Hermanas el jueves y venció el viernes al Betis Academy Beaterio.",
     "Los más pequeños también tuvieron partido: el premini masculino se midió a Gelves y el premini femenino, al Náutico. De esos encuentros, el club no ha comunicado el resultado.",
     "## Seis equipos en el Torneo de Navidad",
-    "El club ha presentado además el cartel oficial de su Primer Torneo de Navidad, <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>que anunció a finales de noviembre</a>. Participarán seis equipos de categoría U12 mini masculino los días 26, 27 y 28 de diciembre. El Ayuntamiento de Coria del Río patrocina la competición. El cartel no recoge los nombres de los equipos ni los horarios.",
+    "El club ha presentado además el cartel oficial de su Primer Torneo de Navidad, que anunció a finales de noviembre. Participarán seis equipos de categoría U12 mini masculino los días 26, 27 y 28 de diciembre. El Ayuntamiento de Coria del Río patrocina la competición. El cartel no recoge los nombres de los equipos ni los horarios.",
     "El torneo arranca un día antes que la San Silvestre Coriana, la carrera del domingo 27 de diciembre.",
     "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre de 2026. Categoría: U12 mini masculino. Equipos: seis. Organiza: Club Baloncesto Coria, con el patrocinio del Ayuntamiento de Coria del Río. Horarios y rivales: por anunciar.</span>"
    ],
@@ -7363,7 +7554,7 @@ window.EP = {
     "El club resumió el partido como un «triunfo de trabajo y sacrificio» del equipo ribereño y celebró que «los puntos se quedan en casa». La crónica publicada por el Coria CF no detalla los minutos de los goles ni la alineación.",
     "## Tres puntos tras la derrota en Santaella",
     "La victoria llega una semana después de que el equipo perdiera 2-1 ante el CD Montalbeño en Santaella (Córdoba), un resultado que lo dejó con 19 puntos. Con el triunfo ante el Almodóvar del Río, el Coria CF suma 22 puntos.",
-    "El encuentro se jugó el sábado a las 17.30 porque el calendario tiene jornadas de liga muy seguidas en el puente de la Constitución, como el club <a href='#coria-cf-almodovar-sabado-5-diciembre'>explicó al anunciar el cambio de fecha</a>. Fue también el primer partido en casa desde la llegada del delantero Sarmiento, fichado a finales de noviembre.",
+    "El encuentro se jugó el sábado a las 17.30 porque el calendario tiene jornadas de liga muy seguidas en el puente de la Constitución, como el club explicó al anunciar el cambio de fecha. Fue también el primer partido en casa desde la llegada del delantero Sarmiento, fichado a finales de noviembre.",
     "## Dos partidos en una semana",
     "El Coria CF tiene poco descanso. Según el club, el equipo juega el martes 8 de diciembre en Aroche (Huelva) y el domingo 13 vuelve al Estadio Guadalquivir para recibir al Rayo Sanluqueño.",
     "Tras el partido del primer equipo, el sábado se jugó en el mismo estadio el Coria CF - Camas CF de Cuarta Andaluza Juvenil, y el domingo 6 de diciembre la cantera tiene cuatro partidos en casa, a partir de las 12.00.",
@@ -7640,7 +7831,7 @@ window.EP = {
     "## Vigilia, función y besamanos",
     "La predicación del triduo correrá a cargo del párroco de Santa María de la Estrella y director espiritual de la hermandad, Antonio Santos Moreno, que también oficiará la función principal. La noche del lunes 7, a las 23.00, la hermandad celebrará la vigilia de la Inmaculada.",
     "Según el cartel, durante la misa del día 8 las hermanas harán pública protestación de fe, el acto en el que los miembros de la corporación proclaman los dogmas de la Iglesia y, de forma especial, el de la Inmaculada Concepción. Al terminar la eucaristía, la Virgen quedará expuesta en besamanos y la hermandad hará una ofrenda floral al Simpecado de la Hermandad del Rocío de Coria, que estos días abre su capilla por las tardes.",
-    "El nombre completo de la corporación es Humilde y Antigua Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Vera-Cruz, Purísima Concepción de María Santísima y San Juan Bautista. La hermandad acaba de repartir entre sus hermanos el <a href='#vera-cruz-revista-el-cerro-59'>número 59 de su revista, «El Cerro»</a> que anunciaba estos cultos.",
+    "El nombre completo de la corporación es Humilde y Antigua Hermandad y Cofradía de Nazarenos del Santísimo Cristo de la Vera-Cruz, Purísima Concepción de María Santísima y San Juan Bautista. La hermandad acaba de repartir entre sus hermanos el número 59 de su revista, «El Cerro» que anunciaba estos cultos.",
     "## Belén Viviente el 12 de diciembre",
     "La Vera-Cruz prepara también su IX Belén Viviente, que se celebrará el sábado 12 de diciembre en el Cerro. Según ha publicado la cofradía en sus redes, las entradas cuestan 5 euros para adultos, con consumición incluida, y 1 euro para niños de hasta 12 años, sin consumición. Se venden en la Floristería Nuestra Señora de la Estrella, la Tintorería Merche y La Victoria Joyas. La hermandad no ha detallado todavía el horario del belén.",
     "<span class='howto'><b>Cultos a la Purísima Concepción (Vera-Cruz).</b> Triduo: 5, 6 y 7 de diciembre, 20.30, Ermita de San Juan Bautista. Vigilia: 7 de diciembre, 23.00. Función principal: 8 de diciembre, 13.00, seguida de besamanos y ofrenda floral. <b>IX Belén Viviente:</b> 12 de diciembre, en el Cerro. Entradas: 5 euros adultos (con consumición) y 1 euro niños hasta 12 años, en Floristería Ntra. Sra. de la Estrella, Tintorería Merche y La Victoria Joyas.</span>"
@@ -7781,7 +7972,7 @@ window.EP = {
     "El Coria CF atribuye las convocatorias al trabajo de los técnicos del Coria CF y del Fútbol Base Coria y al esfuerzo diario de las jugadoras. La publicación no detalla la categoría de la selección ni la fecha de la convocatoria.",
     "## Sextas en Segunda Andaluza",
     "El equipo alevín femenino del Coria CF compite en Segunda Andaluza. Según el club, ocupa la sexta posición de la clasificación con 10 puntos y descansa este fin de semana. La entidad lo describe como un equipo «en pleno crecimiento» que mejora cada semana.",
-    "La cantera del club cerró el último fin de semana de noviembre con <a href='#coria-cf-cantera-resultados-28-29-noviembre'>8 victorias en 12 partidos</a>. El primer equipo juega el sábado 5 de diciembre a las 17.30 <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a> en el Estadio Guadalquivir.",
+    "La cantera del club cerró el último fin de semana de noviembre con <a href='#coria-cf-cantera-resultados-28-29-noviembre'>8 victorias en 12 partidos</a>. El primer equipo juega el sábado 5 de diciembre a las 17.30 ante el Almodóvar del Río en el Estadio Guadalquivir.",
     "<span class='howto'>Convocadas con la selección sevillana: Marta Cardo, Valeria Suárez, Manuela Barrera y Ana Tejera (alevines del Coria CF y del Fútbol Base Coria) y Marta Méndez (prebenjamín). Próximo partido del primer equipo: sábado 5 de diciembre, 17.30, Estadio Guadalquivir.</span>"
    ],
    "seo": [
@@ -7970,7 +8161,7 @@ window.EP = {
     "La campaña solidaria del CB Coria, con la Fundación Banco de Alimentos de Sevilla y el Ayuntamiento, se mantiene hasta el 14 de diciembre en el pabellón municipal. El club pide a los aficionados alimentos no perecederos para familias con necesidades.",
     "## El cadete XL, primero de grupo",
     "En la cantera, el equipo cadete masculino XL ganó a Utrera y, según el club, termina como primero de su grupo. El club no ha publicado el marcador de ese partido.",
-    "El CB Coria prepara además su primer Torneo de Navidad de minibasket para equipos U12 masculinos, del 26 al 28 de diciembre, como ya <a href='#cb-coria-torneo-navidad-u12-26-28-diciembre'>anunció el club</a>.",
+    "El CB Coria prepara además su primer Torneo de Navidad de minibasket para equipos U12 masculinos, del 26 al 28 de diciembre, como ya anunció el club.",
     "<span class='howto'>Campaña de recogida de alimentos del CB Coria: hasta el 14 de diciembre en el Pabellón Municipal, en los partidos del club. Se recogen alimentos no perecederos para la Fundación Banco de Alimentos de Sevilla.</span>"
    ],
    "seo": [
@@ -8196,7 +8387,7 @@ window.EP = {
     "Los equipos que jugaron en Coria ganaron 5 de sus 6 encuentros. En el Estadio Guadalquivir, el infantil de 2.ª Andaluza venció 4-0 al CD Santiponce, el infantil de 4.ª Andaluza ganó 2-0 al Puebla CF y el cadete de 4.ª Andaluza, 5-0 al CD Rico Sport. En el polideportivo Alcalde Fernando Suárez, el benjamín de 2.ª Andaluza superó 4-1 a la UD Mairena y el alevín femenino goleó 10-0 al Camas CF, el resultado más amplio del fin de semana.",
     "El infantil de 4.ª Andaluza llegaba con seis victorias seguidas y 18 puntos, los mismos que el líder, el CD Gelves, según los datos que dio el club antes del partido. Con el 2-0 al Puebla suma su séptimo triunfo consecutivo.",
     "Fuera de casa el balance fue de tres victorias y tres derrotas. Ganaron el juvenil de 4.ª Andaluza (0-6 en el campo del Puebla CF), el cadete de 2.ª Andaluza (1-2 ante el CDSC Dos Hermanas) y el cadete de 3.ª Andaluza (1-3 ante la UD Pilas). Perdieron el juvenil de 2.ª Andaluza (2-1 ante la UP Viso), el infantil de 3.ª Andaluza (3-2 ante el Benacazón CF) y el alevín de 2.ª Andaluza, que encajó un 10-1 ante la UD Tomares. El equipo alevín de 3.ª Andaluza no tuvo partido, como ya figuraba en el calendario del fin de semana.",
-    "El mismo domingo, el primer equipo perdió 2-1 ante el Montalbeño en Santaella. El conjunto de División de Honor vuelve al Estadio Guadalquivir el sábado 5 de diciembre, a las 17.30, <a href='#coria-cf-almodovar-sabado-5-diciembre'>ante el Almodóvar del Río</a>.",
+    "El mismo domingo, el primer equipo perdió 2-1 ante el Montalbeño en Santaella. El conjunto de División de Honor vuelve al Estadio Guadalquivir el sábado 5 de diciembre, a las 17.30, ante el Almodóvar del Río.",
     "<span class='howto'><b>Resultados de la cantera del Coria CF (28 y 29 de noviembre).</b> Liga Nacional Juvenil: Coria CF 0-1 Algeciras CF. 2.ª Andaluza Juvenil: UP Viso 2-1 Coria CF. 4.ª Andaluza Juvenil: Puebla CF 0-6 Coria CF. 2.ª Andaluza Cadete: CDSC Dos Hermanas 1-2 Coria CF. 3.ª Andaluza Cadete: UD Pilas 1-3 Coria CF. 4.ª Andaluza Cadete: Coria CF 5-0 CD Rico Sport. 2.ª Andaluza Infantil: Coria CF 4-0 CD Santiponce. 3.ª Andaluza Infantil: Benacazón CF 3-2 Coria CF. 4.ª Andaluza Infantil: Coria CF 2-0 Puebla CF. 2.ª Andaluza Alevín: UD Tomares 10-1 Coria CF. 2.ª Andaluza Benjamín: Coria CF 4-1 UD Mairena. 2.ª Andaluza Alevín Femenino: Coria CF 10-0 Camas CF.</span>"
    ],
    "seo": [
@@ -8210,177 +8401,6 @@ window.EP = {
      "Liga Nacional Juvenil",
      "Algeciras CF",
      "Estadio Guadalquivir"
-    ]
-   ]
-  },
-  {
-   "id": "coria-cf-almodovar-sabado-5-diciembre",
-   "sec": "deportes",
-   "kicker": "Coria CF",
-   "iso": "2026-12-01",
-   "hora": "08:10",
-   "src": "Coria CF (Facebook)",
-   "fuente_url": "https://www.facebook.com/CORIACF",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Coria CF adelanta al sábado 5 de diciembre a las 17.30 su partido ante el Almodóvar del Río",
-   "sub": "Los dos clubes acuerdan jugar en sábado porque el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre",
-   "caption": "Un jugador del Coria CF conduce el balón en el Estadio Guadalquivir, en una imagen de archivo.",
-   "foto": "coria-cf-almodovar-sabado-5-diciembre-of.jpg",
-   "fotocredito": "Facebook del Coria CF",
-   "claves": [
-    "El partido entre el Coria CF y el Almodóvar del Río se jugará el sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir.",
-    "Los dos clubes han acordado adelantarlo porque hay jornadas de liga el 6 y el 8 de diciembre, según ha publicado el Coria CF.",
-    "El Coria CF llega tras perder 2-1 en Santaella ante el Montalbeño y suma 19 puntos."
-   ],
-   "body": [
-    "El Coria CF jugará su próximo partido en casa el sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir de Coria del Río, ante el Almodóvar del Río. Los dos clubes han acordado adelantar el encuentro al sábado por la tarde, según ha anunciado el Coria CF en su perfil de Facebook.",
-    "El club explica que el cambio se debe a que el calendario tiene jornadas de liga el domingo 6 y el martes 8 de diciembre, dos fechas seguidas en la misma semana del puente de la Constitución. El Coria CF ha pedido el apoyo de la afición con un mensaje en sus redes: «¡Vamos juntos por los tres puntos!».",
-    "## Tras la derrota en Santaella",
-    "El equipo de Coria llega a esta cita después de perder 2-1 ante el CD Montalbeño el domingo 29 de noviembre en Santaella (Córdoba), en la jornada 13 de la División de Honor Sénior. Rojas adelantó al Coria CF en el minuto 31 con un disparo desde cerca del centro del campo, pero un penalti al final de la primera parte y una contra en el minuto 83 dieron la victoria al conjunto cordobés.",
-    "Con esa derrota, el Coria CF se quedó con 19 puntos, los mismos que tenía tras empatar 0-0 con La Palma en su último partido en el Estadio Guadalquivir. En la semana anterior, el club anunció el fichaje del delantero Sarmiento, que marcó 20 goles la pasada temporada en División de Honor.",
-    "El Almodóvar del Río es un equipo de la provincia de Córdoba. El Coria CF no ha detallado en su anuncio la posición del rival en la clasificación ni si el partido tendrá precio especial de entrada.",
-    "<span class='howto'><b>Coria CF - Almodóvar del Río.</b> División de Honor Sénior. Sábado 5 de diciembre, 17.30, Estadio Guadalquivir (Coria del Río). El partido se adelanta del domingo al sábado por acuerdo entre los dos clubes.</span>"
-   ],
-   "seo": [
-    "coria-cf-almodovar-del-rio-sabado-5-diciembre",
-    "Coria CF - Almodóvar del Río, el sábado 5 a las 17.30",
-    "El Coria CF y el Almodóvar del Río adelantan su partido al sábado 5 de diciembre a las 17.30 en el Estadio Guadalquivir por las jornadas del 6 y el 8.",
-    [
-     "Coria CF",
-     "Almodóvar del Río",
-     "División de Honor",
-     "Estadio Guadalquivir",
-     "Fútbol"
-    ]
-   ]
-  },
-  {
-   "id": "psoe-pp-coria-agradecen-voto-29n",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-12-01",
-   "hora": "08:10",
-   "src": "PSOE y PP de Coria del Río (Facebook)",
-   "fuente_url": "https://www.facebook.com/photo/?fbid=1468390955415553",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "PSOE y PP de Coria del Río agradecen el voto tras el 29N y el PP mira ya a las municipales de 2027",
-   "sub": "Los socialistas, primera fuerza en el municipio con 6.279 votos, dan las gracias a sus interventores y apoderados; los populares celebran el resultado del PP en la provincia",
-   "caption": "Votos de las cuatro candidaturas más votadas al Congreso en Coria del Río en las elecciones generales del 29 de noviembre.",
-   "foto": "reacciones-psoe-pp-coria-29n-gfx.jpg",
-   "fotocredito": "Gráfico El Coriano",
-   "encuadre": "contain",
-   "claves": [
-    "El PSOE de Coria del Río ha agradecido en Facebook los 6.279 votos que le hicieron primera fuerza del municipio en las generales del 29 de noviembre.",
-    "El PP de Coria del Río ha dado las gracias a sus votantes y apoderados y ha señalado como «próximo objetivo» las elecciones municipales de mayo de 2027.",
-    "Según el escrutinio provisional del Ministerio del Interior, el PSOE obtuvo en Coria el 33,46 % de los votos al Congreso y el PP, el 24,91 %."
-   ],
-   "body": [
-    "Las agrupaciones locales del PSOE y del PP de Coria del Río han agradecido en sus perfiles de Facebook el voto recibido en las elecciones generales del domingo 29 de noviembre. Los socialistas fueron la candidatura más votada al Congreso en el municipio y los populares, la segunda, según el escrutinio provisional del Ministerio del Interior.",
-    "El PSOE de Coria del Río ha dado las gracias a «las 6.279 corianas y corianos» que le votaron y que lo convirtieron, según su mensaje, en «la fuerza política más respaldada del municipio». La agrupación agradece también el trabajo de quienes estuvieron el domingo en los colegios electorales como interventores y apoderados del partido, y cierra su publicación con un compromiso: «Seguiremos trabajando con todas nuestras fuerzas».",
-    "El PP de Coria del Río ha publicado un mensaje de agradecimiento a sus votantes y a sus apoderados. El partido califica la jornada de «día histórico para España», habla de una «victoria histórica del PP en la provincia de Sevilla» y da las gracias por la confianza en Alberto Núñez Feijóo como «próximo presidente del gobierno». La agrupación cifra en 6.348 los corianos que cogieron una papeleta del PP al Congreso o al Senado y termina con un aviso: «Próximo objetivo: mayo del 2027», la fecha de las próximas elecciones municipales.",
-    "## Lo que dice el escrutinio",
-    "Según los datos del Ministerio del Interior con las 40 mesas del municipio escrutadas, el PSOE obtuvo en Coria 6.279 votos al Congreso, el 33,46 %. El PP sumó 4.674 votos (24,91 %); VOX, 3.602 (19,19 %), y ADELANTE ANDALUCÍA, 2.645 (14,09 %). La cifra de 6.348 que da el PP mezcla papeletas del Congreso y del Senado, y no coincide con sus votos al Congreso.",
-    "En la provincia de Sevilla, el PP fue la candidatura más votada y empató con el PSOE a cuatro diputados. En el conjunto de España, el PP obtuvo 132 escaños; el PSOE, 116, y VOX, 52, según el escrutinio provisional.",
-    "A las 8.00 de este martes, Andalucía por Sí, el partido del alcalde, Modesto González Márquez, no había publicado ninguna valoración de los resultados en su perfil de Facebook.",
-    "<span class='howto'><b>Resultados en Coria del Río (Congreso, escrutinio provisional al 100 %).</b> PSOE: 6.279 votos (33,46 %). PP: 4.674 (24,91 %). VOX: 3.602 (19,19 %). ADELANTE ANDALUCÍA: 2.645 (14,09 %). Participación: 76,62 %. Fuente: Ministerio del Interior. Las próximas elecciones municipales están previstas para mayo de 2027.</span>"
-   ],
-   "seo": [
-    "psoe-pp-coria-del-rio-agradecen-voto-29n",
-    "PSOE y PP de Coria del Río agradecen el voto del 29N",
-    "El PSOE de Coria del Río agradece sus 6.279 votos en las generales del 29N y el PP celebra su resultado y apunta a las municipales de mayo de 2027.",
-    [
-     "Elecciones generales 29N",
-     "PSOE Coria del Río",
-     "PP Coria del Río",
-     "Resultados electorales",
-     "Municipales 2027"
-    ]
-   ]
-  },
-  {
-   "id": "vera-cruz-revista-el-cerro-59",
-   "sec": "hermandades",
-   "kicker": "Vera-Cruz",
-   "iso": "2026-12-01",
-   "hora": "08:10",
-   "src": "Hermandad de la Vera-Cruz (Facebook)",
-   "fuente_url": "https://www.facebook.com/hermanodelaveracruz",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "La Vera-Cruz de Coria del Río publica el número 59 de su revista «El Cerro» antes de los cultos de su Virgen",
-   "sub": "El boletín de diciembre ya se puede leer en la web de la hermandad y se ha repartido en papel a todos los hermanos",
-   "caption": "Detalle de la portada del número 59 de «El Cerro», la revista de la Hermandad de la Vera-Cruz de Coria del Río, con la imagen de su titular mariana.",
-   "foto": "vera-cruz-revista-el-cerro-59-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Vera-Cruz",
-   "claves": [
-    "La Hermandad de la Vera-Cruz de Coria del Río ha publicado el número 59 de su revista, «El Cerro», fechado en diciembre de 2026.",
-    "La revista recoge los próximos cultos de la Virgen y los actos de la hermandad hasta la Cuaresma, según la cofradía.",
-    "Se puede leer en la web de la hermandad, en Hemeroteca > Revistas Digitales, y se ha repartido en papel a los hermanos."
-   ],
-   "body": [
-    "La Hermandad de la Vera-Cruz de Coria del Río ha publicado el número 59 de «El Cerro», su revista, con fecha de diciembre de 2026. La hermandad ha anunciado en su perfil de Facebook que el boletín ya está disponible en formato digital en su web y que estos días se ha repartido en papel a todos los hermanos.",
-    "Según la cofradía, el número llega ante los cultos de la Virgen, que se celebrarán en las próximas semanas, y recoge los actos que la hermandad tiene previstos en los meses siguientes, hasta la próxima Cuaresma. La portada está dedicada a su titular mariana, con corona, manto bordado en oro y azul y encaje blanco.",
-    "Para leer la versión digital hay que entrar en la web de la hermandad y seguir la ruta Menú, Hemeroteca y Revistas Digitales. La Vera-Cruz también ha colocado el enlace en el apartado «Revistas» de las historias destacadas de sus redes sociales.",
-    "La hermandad agradece en su anuncio la colaboración de quienes han escrito artículos y cedido fotografías, de las empresas patrocinadoras y de la comisión encargada de preparar el boletín, sin la que, según la cofradía, no sería posible su publicación. La publicación no detalla el número de páginas ni la tirada en papel.",
-    "## Un otoño de actividad",
-    "La revista sale después de varias semanas con actividad en la hermandad. El grupo infantil Cruzando Vidas, que reúne a los más pequeños de la cofradía, visitó en noviembre un obrador de la localidad y recibió en la ermita a dos periodistas de televisión que les explicaron su oficio.",
-    "<span class='howto'><b>Revista «El Cerro», número 59 (diciembre de 2026).</b> Edición digital: web de la Hermandad de la Vera-Cruz de Coria del Río, apartado Menú > Hemeroteca > Revistas Digitales, y enlace en las historias destacadas «Revistas» de sus redes. Edición en papel: repartida a los hermanos.</span>"
-   ],
-   "seo": [
-    "vera-cruz-coria-revista-el-cerro-59",
-    "La Vera-Cruz de Coria publica el número 59 de «El Cerro»",
-    "La Hermandad de la Vera-Cruz de Coria del Río publica el número 59 de su revista «El Cerro», en papel y en su web, con cultos y actos hasta la Cuaresma.",
-    [
-     "Hermandad de la Vera-Cruz",
-     "El Cerro",
-     "Revista cofrade",
-     "Cultos",
-     "Hermandades de Coria"
-    ]
-   ]
-  },
-  {
-   "id": "cb-coria-torneo-navidad-u12-26-28-diciembre",
-   "sec": "deportes",
-   "kicker": "Baloncesto",
-   "iso": "2026-12-01",
-   "hora": "08:10",
-   "src": "Club Baloncesto Coria (Facebook)",
-   "fuente_url": "https://www.facebook.com/photo/?fbid=1824304613033199",
-   "firma": "Redacción El Coriano",
-   "elaboracion": "ia",
-   "title": "El Club Baloncesto Coria organiza del 26 al 28 de diciembre su primer Torneo de Navidad de minibasket",
-   "sub": "La competición, para equipos masculinos sub-12, cuenta con el patrocinio del Ayuntamiento de Coria del Río y tiene abierta la inscripción",
-   "caption": "Cartel del Primer Torneo de Navidad de minibasket del Club Baloncesto Coria.",
-   "foto": "cb-coria-torneo-navidad-u12-cartel-of.jpg",
-   "fotocredito": "Facebook del Club Baloncesto Coria",
-   "encuadre": "contain",
-   "claves": [
-    "El Club Baloncesto Coria celebrará el Primer Torneo de Navidad de minibasket los días 26, 27 y 28 de diciembre.",
-    "El torneo es para equipos de la categoría sub-12 (U12) mini masculino y lo patrocina el Ayuntamiento de Coria del Río.",
-    "Los equipos interesados pueden inscribirse en info@clubbaloncestocoria.es o en el teléfono 670 820 317."
-   ],
-   "body": [
-    "El Club Baloncesto Coria, de Coria del Río, celebrará los días 26, 27 y 28 de diciembre el Primer Torneo de Navidad de minibasket, una competición para equipos masculinos de la categoría sub-12. El club ha presentado el torneo este lunes 30 de noviembre en su perfil de Facebook y lo organiza en colaboración con el Ayuntamiento de Coria del Río, que figura como patrocinador en el cartel.",
-    "La inscripción está abierta. Los equipos que quieran participar deben apuntarse a través del correo electrónico del club o de su teléfono, según el cartel. El club anuncia que en los próximos días irá dando a conocer en sus redes sociales los equipos que se han apuntado, y presenta la cita como una jornada para que jugadores y jugadoras jóvenes disfruten del baloncesto y del compañerismo.",
-    "El cartel no detalla en qué pabellón se jugarán los partidos ni el número de plazas para equipos.",
-    "## Un club con cantera en marcha",
-    "El torneo se suma a la actividad de la cantera del club, que este fin de semana ha publicado nuevas victorias de su equipo infantil masculino y de su cadete femenino, que sigue sin perder. A finales de noviembre, el infantil masculino cerró la primera fase con cinco victorias.",
-    "El primer equipo del club compite en Tercera FEB y el domingo 29 de noviembre visitaba Badajoz en la novena jornada. El club mantiene además hasta el 14 de diciembre su recogida solidaria de alimentos.",
-    "<span class='howto'><b>Primer Torneo de Navidad del CB Coria.</b> Días: 26, 27 y 28 de diciembre. Categoría: U12 mini masculino. Inscripción de equipos: info@clubbaloncestocoria.es o teléfono 670 820 317. Patrocina: Ayuntamiento de Coria del Río.</span>"
-   ],
-   "seo": [
-    "cb-coria-torneo-navidad-minibasket-u12",
-    "Torneo de Navidad de minibasket del CB Coria, del 26 al 28",
-    "El Club Baloncesto Coria celebrará del 26 al 28 de diciembre su primer Torneo de Navidad para equipos sub-12 masculinos, con inscripción ya abierta.",
-    [
-     "Club Baloncesto Coria",
-     "Minibasket",
-     "Torneo de Navidad",
-     "Baloncesto base",
-     "Ayuntamiento de Coria del Río"
     ]
    ]
   },
