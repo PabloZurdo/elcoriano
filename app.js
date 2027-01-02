@@ -245,7 +245,7 @@ function front() {
 function latest() {
   const list = ORDER.filter(a => a.sec !== "opinion");
   return `<main class="front">
-    <div class="sec-head"><h1>Últimas noticias</h1><span class="sec-count">${list.length} noticias · últimos 30 días</span></div>
+    <div class="sec-head"><h1>Últimas noticias</h1><span class="sec-count">${list.length} noticias</span></div>
     <div class="latest-list">${list.map(a => `<a class="mini" href="#${a.id}"><span><h3>${a.title}</h3><span class="sec">${secName(a.sec)} · <time datetime="${a.iso}">${a.date}</time></span></span>${photo(a)}</a>`).join("")}</div>
     ${AD.mega()}
   </main>`;
@@ -264,7 +264,7 @@ function section(sec) {
   const cards = more.map(a => card(a.id, { photo: true, sub: true }));
   if (cards.length > 5) cards.splice(5, 0, AD.tv()); else cards.push(AD.tv());
   return `<main class="front">
-    <div class="sec-head"><h1>${name}</h1><span class="sec-count">${list.length} ${list.length === 1 ? "noticia" : "noticias"} · últimos 30 días</span></div>
+    <div class="sec-head"><h1>${name}</h1><span class="sec-count">${list.length} ${list.length === 1 ? "noticia" : "noticias"}</span></div>
     <section class="sec-lead">${card(first.id, { h: "h2", photo: true, sub: true })}</section>
     ${AD.mega()}
     <div class="sec-list">${cards.join("")}</div>
