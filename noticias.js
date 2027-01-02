@@ -1,10 +1,17 @@
 window.EP = {
  "meta": {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Coriano (Coria del Río). Lo actualiza la tarea diaria a partir del Radar informativo (parte de CORIA DEL RÍO y, si afecta a Coria, VARIOS MUNICIPIOS), redactando cada pieza con la skill redaccion-el-coriano. Cada noticia: id único, sec (coria|sucesos|politica|economia|cultura|hermandades|deportes|rio|opinion), kicker, iso AAAA-MM-DD, src, fuente_url, firma, elaboracion (ia|ia_revisada|redaccion; por defecto ia), title, sub, caption, foto (archivo en fotos/), fotocredito, peso (opcional, 2 | 3 | 4: columnas que ocupa la noticia si va de apertura; por defecto 2; solo lo cambia la dirección), rel (opcional: ids de relacionadas para la apertura), hora (opcional: hora de actualización, solo si consta), ultima_hora (opcional, solo con peso 4: {hora, texto} para el cintillo), encuadre (opcional: 'contain' si la foto es un cartel o lleva texto, para que se vea entera sin recortes; o una posición CSS como 'center 22%' para no cortar caras; si falta, 'center'), claves (2-4 frases), body (300 a 750 palabras en total; un párrafo que empieza por '## ' es un ladillo; uno que empieza por <span class='howto'> es el recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, título <=60, descripción 140-155, 4-8 etiquetas]. Opinión: autor, autor_cargo y, si es de prueba, ficticia: true."
  },
  "agenda": [
+  {
+   "cuando": "3 ene, 10.30",
+   "que": "Motorada de la Ilusión, del Moto Club Coria",
+   "donde": "Paseo Carlos de Mesa",
+   "noticia": "motorada-ilusion-moto-club-coria-3-enero-2027",
+   "hasta": "2027-01-03"
+  },
   {
    "cuando": "3 ene, 17.30",
    "que": "Heraldo Real",
@@ -37,7 +44,7 @@ window.EP = {
    "cuando": "2 ene, 17.00",
    "que": "Procesión del Niño Jesús de la Hermandad de la Soledad (inscripción abierta de 2 a 16 años)",
    "donde": "Capilla de la Soledad; llegada prevista a las 20.30",
-   "noticia": "soledad-procesion-nino-jesus-recorrido-2-enero-2027",
+   "noticia": "soledad-nino-jesus-entronizado-paso-procesion-2-enero-2027",
    "hasta": "2027-01-02"
   },
   {
@@ -225,6 +232,147 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "soledad-nino-jesus-entronizado-paso-procesion-2-enero-2027",
+   "sec": "hermandades",
+   "kicker": "Procesión del Niño Jesús",
+   "iso": "2027-01-02",
+   "hora": "06:09",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Soledad (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1620275140136514&set=pcb.1620275750136453",
+   "title": "El Niño Jesús de la Soledad ya está en su paso para la procesión de este sábado en Coria del Río",
+   "sub": "Sale a las 17.00 de la capilla con un traje celeste bordado en oro; la previsión de lluvia para el sábado baja del 65 al 35 %",
+   "caption": "El Niño Jesús de la Soledad, en su paso en la capilla de la hermandad.",
+   "foto": "nino-jesus-soledad-entronizado-paso-1-enero-2027-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Soledad",
+   "claves": [
+    "El Niño Jesús de la Hermandad de la Soledad de Coria del Río está colocado en su paso desde este viernes, 1 de enero de 2027.",
+    "La procesión sale el sábado 2 de enero a las 17.00 de la capilla y tiene prevista la llegada a las 20.30.",
+    "La Aemet da un 35 % de probabilidad de lluvia en Coria para todo el sábado, que es del 20 % desde el mediodía."
+   ],
+   "body": [
+    "El Niño Jesús de la Hermandad de la Soledad de Coria del Río está ya colocado en su paso para la procesión infantil de este sábado, 2 de enero de 2027. La corporación ha publicado las imágenes este viernes en su perfil de Facebook. La salida es a las 17.00 desde su capilla.",
+    "La imagen lleva un traje de tisú celeste bordado en oro, con cuello y puños de encaje valenciano. Tiene también un broche con la S de Soledad en el pecho y una cruz de plata en la mano. Las potencias, las tres piezas que lleva sobre la cabeza, son antiguas y de plata, según la hermandad.",
+    "El paso se ha montado con faldones rojos y candelabros de plata con cera roja.",
+    "## La lluvia pierde fuerza en la previsión",
+    "La Agencia Estatal de Meteorología (Aemet) ha rebajado la probabilidad de lluvia en Coria para el sábado. Por la mañana daba un 65 % para todo el día y en su última actualización, de las 20.59 de este viernes, da un 35 %. Para la tarde y la noche en conjunto es del 20 %. Por tramos, da un 10 % entre las 12.00 y las 18.00, y un 5 % desde esa hora. El cielo estará cubierto, con una máxima de 19 grados. La previsión puede cambiar.",
+    "## Tres horas y media por el centro",
+    "La llegada está prevista a las 20.30. <a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>El recorrido</a> pasa por el Altozano, la plaza de Nuestra Señora del Rocío, la plaza de Santa María de la Estrella y la calle San Juan. La procesión la organiza el Grupo Joven de la hermandad, y en el cortejo salen niños y jóvenes de 2 a 16 años.",
+    "Tocan la Escuela de Tamborileros Antonio Díaz «El Manriqueño» y la sección juvenil de la Banda Municipal. La hermandad ha anunciado también campanilleros.",
+    "La procesión es el primero de los tres cortejos que quedan en Coria <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>hasta el día de Reyes</a>. El domingo 3, a las 17.30, sale el Heraldo Real, y el martes 5, a las 18.00, la Cabalgata.",
+    "<span class='howto'><b>Procesión del Niño Jesús de la Soledad.</b> Sábado 2 de enero de 2027. Salida: 17.00, capilla de Nuestra Señora de la Soledad. Llegada: 20.30. Recorrido: Gravina, Doctor Luis Yáñez, Altozano, plaza del Rocío, 3 de Abril, Porche, plaza de la Estrella, Iglesia, Palomar, Martijera, San Juan, Méndez Núñez, Antonio Pérez Tinao, Santa María, Isla, Nueva y plaza de la Soledad.</span>"
+   ],
+   "seo": [
+    "nino-jesus-soledad-coria-paso-procesion-sabado-2-enero",
+    "Niño Jesús de la Soledad: procesión en Coria el sábado",
+    "El Niño Jesús de la Soledad está ya en su paso en Coria del Río. La procesión sale el sábado 2 de enero de 2027 a las 17.00: recorrido y previsión.",
+    [
+     "Hermandad de la Soledad",
+     "Niño Jesús",
+     "procesión",
+     "Grupo Joven",
+     "tamborileros",
+     "previsión del tiempo"
+    ]
+   ]
+  },
+  {
+   "id": "motorada-ilusion-moto-club-coria-3-enero-2027",
+   "sec": "coria",
+   "kicker": "Motos solidarias",
+   "iso": "2027-01-02",
+   "hora": "06:09",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Motoclub Coria (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1181665644756781&set=a.116531904603499",
+   "title": "El Moto Club Coria convoca el domingo 3 de enero la Motorada de la Ilusión en el Paseo Carlos de Mesa",
+   "sub": "La cita, a las 10.30, sustituye a la Papanoelada solidaria del 20 de diciembre, que se suspendió por la muerte de un miembro del club",
+   "caption": "Cartel de la Motorada de la Ilusión, el 3 de enero de 2027 en Coria del Río.",
+   "foto": "motorada-ilusion-moto-club-coria-3-enero-2027-cartel-of.jpg",
+   "fotocredito": "Facebook de Motoclub Coria",
+   "encuadre": "contain",
+   "claves": [
+    "La Motorada de la Ilusión es el domingo 3 de enero de 2027, a las 10.30, en el Paseo Carlos de Mesa de Coria del Río.",
+    "Sustituye a la IV Papanoelada Motera Solidaria, prevista para el 20 de diciembre y suspendida por la muerte de un compañero del club."
+   ],
+   "body": [
+    "El Moto Club Coria ha convocado para el domingo 3 de enero de 2027 la Motorada de la Ilusión, una salida solidaria en moto. La cita es a las 10.30 en el Paseo Carlos de Mesa de Coria del Río, según el cartel que el club ha publicado en su perfil de Facebook.",
+    "La convocatoria ocupa el lugar de la IV Papanoelada Motera Solidaria. Iba a salir el domingo 20 de diciembre, a las 10.30, desde el Recinto Ferial. El club <a href='https://www.facebook.com/photo/?fbid=1169952149261464&set=a.116531904603499'>la suspendió la víspera</a> por la muerte de uno de sus miembros.",
+    "El Moto Club explica que retoma ahora su iniciativa solidaria para llevar «alegría, solidaridad y esperanza a quienes más lo necesitan». Añade que los participantes rodarán «también en memoria» de su compañero.",
+    "El cartel, con tres Reyes Magos en moto, lleva el escudo del club y el del Ayuntamiento de Coria del Río. No indica el recorrido.",
+    "Quien quiera acompañar al club en moto debe estar en el Paseo Carlos de Mesa a las 10.30. Desde allí los participantes darán un paseo disfrazados por las calles del pueblo, según ha respondido el Moto Club en su perfil a una vecina.",
+    "## Qué más hay el domingo",
+    "A las 10.00 empieza en la parroquia de Santa María de la Estrella <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa que emite Canal Sur</a>. El Coria CF recibe a las 12.00 al Inter de Sevilla. Por la tarde, a las 17.30, el Heraldo Real sale del Ayuntamiento, dentro de <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>los actos de Navidad que quedan</a>.",
+    "La Agencia Estatal de Meteorología (Aemet) no espera lluvia en Coria el domingo por la mañana. La probabilidad sube al 10 % después del mediodía. Las temperaturas irán de 11 a 20 grados, según la predicción de las 20.59 de este viernes.",
+    "<span class='howto'><b>Motorada de la Ilusión.</b> Domingo 3 de enero de 2027, 10.30. Quedada: Paseo Carlos de Mesa. Recorrido: calles de Coria del Río. Organiza: Moto Club Coria.</span>"
+   ],
+   "seo": [
+    "motorada-de-la-ilusion-coria-del-rio-3-enero-2027",
+    "Motorada de la Ilusión en Coria del Río: día y hora",
+    "El Moto Club Coria celebra la Motorada de la Ilusión el domingo 3 de enero de 2027, a las 10.30, en el Paseo Carlos de Mesa de Coria del Río.",
+    [
+     "Moto Club Coria",
+     "Motorada de la Ilusión",
+     "Paseo Carlos de Mesa",
+     "motos",
+     "Papanoelada"
+    ]
+   ]
+  },
+  {
+   "id": "autonomos-2027-irpf-19-iva-anual-marzo-verifactu-octubre-2028",
+   "sec": "economia",
+   "kicker": "Autónomos",
+   "iso": "2027-01-02",
+   "hora": "06:09",
+   "firma": "Redacción El Coriano",
+   "elaboracion": "ia",
+   "src": "Agencia Tributaria",
+   "fuente_url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/novedades-ano.html",
+   "title": "El pago trimestral del IRPF baja al 19 % para muchos autónomos, que podrán pedir en marzo el IVA anual",
+   "sub": "Los programas de facturación no tienen que estar adaptados a Verifactu hasta octubre de 2028; la rebaja del IRPF es para quien declara menos de 250.000 euros",
+   "caption": "Principales cambios para los autónomos desde 2027.",
+   "foto": "autonomos-2027-irpf-iva-verifactu-gfx.jpg",
+   "fotocredito": "Gráfico de El Coriano con datos de la Agencia Tributaria",
+   "encuadre": "contain",
+   "claves": [
+    "El pago fraccionado del IRPF en estimación directa baja del 20 al 19 % en 2027 para quien tenga una cifra de negocios inferior a 250.000 euros.",
+    "Los autónomos con un volumen de operaciones de hasta 85.000 euros pueden pedir en marzo de 2027 una sola declaración de IVA al año.",
+    "Los programas de facturación deben estar adaptados antes del 6 de octubre de 2028."
+   ],
+   "body": [
+    "Los autónomos de Coria del Río tienen desde este viernes, 1 de enero de 2027, cambios en el IRPF y el IVA. El pago trimestral del IRPF baja del 20 al 19 % para quien declara menos de 250.000 euros, y quien no supere los 85.000 podrá presentar una sola declaración de IVA al año.",
+    "Los recoge <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701'>el Real Decreto-ley 43/2026</a>, de 24 de noviembre, que el Congreso convalidó en diciembre.",
+    "## El pago trimestral del IRPF",
+    "La rebaja al 19 % es para quienes tributan en estimación directa y declararon una cifra de negocios inferior a 250.000 euros. Las actividades agrícolas, ganaderas, forestales y pesqueras tienen sus propios porcentajes.",
+    "Quedan libres de hacer estos pagos quienes declararon menos de 85.000 euros y recuperaron en la renta todo lo adelantado por su actividad. Se mantiene también la exención de los profesionales con al menos el 70 % de sus ingresos del año anterior sujetos a retención.",
+    "## Una sola declaración de IVA",
+    "El nuevo régimen de IVA es voluntario. Está abierto a personas físicas y a entidades como las comunidades de bienes, si todos sus miembros son personas físicas, con un volumen de operaciones de hasta 85.000 euros el año anterior. No pueden usarlo, entre otros, quienes están en el régimen simplificado.",
+    "Habrá tres pagos a cuenta, que se cargarán en el banco el 20 de abril, el 20 de julio y el 20 de octubre. Cada uno es la cuarta parte de la cuota del año anterior. Si esa cuota no fue positiva, o si la actividad empieza ese año, el pago es cero.",
+    "La opción se ejerce en diciembre para el año siguiente o al empezar la actividad. Quien renuncie después no podrá volver en tres años. Este primer año hay un plazo especial: para 2027 se puede pedir en marzo, con el modelo 036, y vale desde el 1 de enero.",
+    "## Verifactu se retrasa a 2028",
+    "Los programas de facturación tendrán que cumplir los requisitos de Verifactu <a href='https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html'>antes del 6 de octubre de 2028</a>. Las fechas anteriores eran el 1 de enero de 2027 para las sociedades y el 1 de julio para los autónomos.",
+    "El 6 de octubre de 2028 empieza también la factura electrónica obligatoria entre empresas y profesionales que no superen los 8 millones de euros. Las empresas mayores tienen que usarla un año antes.",
+    "Quien vaya a darse de alta en Coria puede consultar además <a href='#ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros'>las ayudas de la Junta para nuevos autónomos</a>.",
+    "<span class='howto'><b>Fechas para autónomos.</b> Marzo de 2027: solicitud del IVA anual para 2027, con el modelo 036. 20 de abril, 20 de julio y 20 de octubre: pagos a cuenta de ese régimen. Diciembre de 2027: solicitud para 2028. 6 de octubre de 2028: programas de facturación adaptados y factura electrónica. Información: sede.agenciatributaria.gob.es.</span>"
+   ],
+   "seo": [
+    "autonomos-2027-cambios-irpf-iva-anual-verifactu-coria",
+    "Autónomos 2027: IRPF al 19 %, IVA anual y Verifactu",
+    "Desde 2027, muchos autónomos pagan un 19 % en el trimestre del IRPF y pueden pedir en marzo el IVA anual. Verifactu se retrasa a octubre de 2028.",
+    [
+     "autónomos",
+     "IRPF",
+     "IVA",
+     "Verifactu",
+     "Agencia Tributaria",
+     "factura electrónica"
+    ]
+   ]
+  },
+  {
    "id": "autobuses-m-140-m-143-cabalgata-sevilla-5-enero-2027-coria",
    "sec": "coria",
    "kicker": "Autobuses y Reyes",
@@ -243,7 +391,7 @@ window.EP = {
    "claves": [
     "El 5 de enero de 2027, entre las 19.00 y las 22.30, la M-140 y la M-143 darán la vuelta en la avenida Blas Infante de Sevilla.",
     "En ese horario se suprimen cuatro paradas de Sevilla, entre ellas la del Paseo de las Delicias.",
-    "La M-142 y la M-142B pueden sufrir retenciones y desvíos entre las 18.45 y las 19.15 por la Cabalgata de Mairena del Aljarafe."
+    "El domingo 3 de enero, de 19.00 a 22.00, la M-152 no entra en el centro de Mairena del Aljarafe. El martes 5, la M-142 y la M-142B pueden sufrir retenciones y desvíos entre las 18.45 y las 19.15 por la Cabalgata de Mairena del Aljarafe."
    ],
    "body": [
     "Los autobuses de las líneas M-140 y M-143, que unen Coria del Río con Sevilla, no llegarán al Paseo de las Delicias durante parte de la tarde del martes 5 de enero de 2027. El cambio se debe a la Cabalgata de Reyes de Sevilla y está previsto entre las 19.00 y las 22.30.",
@@ -254,9 +402,12 @@ window.EP = {
     "## La Cabalgata de Mairena afecta a la M-142",
     "La M-142 y la M-142B, las dos líneas entre Coria y Sevilla que pasan por Mairena del Aljarafe, también pueden tener problemas esa tarde. <a href='https://ctas.es/noticias/MairenaAljarafe-CabalgataReyesMagos2027'>El aviso de la Cabalgata de Mairena</a> prevé retenciones y desvíos puntuales entre las 18.45 y las 19.15, cuando el cortejo pase por la carretera de San Juan a Palomares.",
     "El Consorcio advierte de que los cambios en Mairena pueden empezar antes o durar más, según la marcha del cortejo y las instrucciones de la Policía Local.",
+    "## El domingo 3, cambios en la M-152",
+    "Dos días antes, el domingo 3, <a href='https://ctas.es/noticias/MairenaAljarafe-CabalgataReyesMagos'>Mairena celebra su Heraldo Real</a> y corta la calle Nueva y la avenida de la Libertad de 19.00 a 22.00. La M-152, que los domingos une Coria con Sevilla por Palomares, no entrará en el centro de Mairena. Irá por la avenida de los Olmos y la Variante Sur, y parará donde lo hace la M-142B.",
+    "El cambio puede afectar a los autobuses que salen de Coria a las 18.40 y a las 20.40 y al que sale del Paseo de las Delicias a las 19.30.",
     "La tarde del 5 de enero es también la de <a href='#navidad-coria-actos-hasta-reyes-2-al-6-enero-2027'>la Cabalgata de Coria</a>, que sale del Ayuntamiento a las 18.00. <a href='https://ctas.es/noticias/CabalgataReyesMagos2027'>La lista de municipios con cambios</a>, que el Consorcio irá actualizando, no recoge por ahora ninguno por el cortejo coriano.",
     "El miércoles 6, festivo, circulan la M-140, la M-143 y la variante de la M-152 que llega a Coria por Palomares, con <a href='#autobuses-metropolitanos-navidad-2026-ultimas-salidas-coria'>su horario de domingos y festivos</a>. La M-141 y las dos M-142 no funcionan ese día.",
-    "<span class='howto'><b>Autobuses del martes 5 de enero.</b> M-140 y M-143: de 19.00 a 22.30, aproximadamente, última parada en Sevilla y salida hacia Coria en la avenida Blas Infante (Parque de los Príncipes). Paradas sin servicio: República Argentina 15, Paseo de las Delicias, Glorieta de las Cigarreras y avenida de Luján 48. M-142 y M-142B: posibles retrasos de 18.45 a 19.15. Información: 955 038 665 y ctas.es.</span>"
+    "<span class='howto'><b>Autobuses del martes 5 de enero.</b> M-140 y M-143: de 19.00 a 22.30, aproximadamente, última parada en Sevilla y salida hacia Coria en la avenida Blas Infante (Parque de los Príncipes). Paradas sin servicio: República Argentina 15, Paseo de las Delicias, Glorieta de las Cigarreras y avenida de Luján 48. M-142 y M-142B: posibles retrasos de 18.45 a 19.15. Domingo 3, M-152: de 19.00 a 22.00, sin paradas en el centro de Mairena del Aljarafe. Información: 955 038 665 y ctas.es.</span>"
    ],
    "seo": [
     "autobuses-coria-del-rio-sevilla-cabalgata-5-enero-2027",
@@ -270,7 +421,8 @@ window.EP = {
      "Cabalgata de Reyes",
      "Consorcio de Transporte"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-02T06:09"
   },
   {
    "id": "tarifas-autobus-metropolitano-2027-coria-sevilla",
@@ -614,17 +766,17 @@ window.EP = {
    "body": [
     "Coria del Río cierra la Navidad con tres cortejos: la procesión del Niño Jesús de la Soledad, el sábado 2 de enero de 2027; el Heraldo Real, el domingo 3, y la Cabalgata de los Reyes Magos, el martes 5. Hay también un torneo de cubo de Rubik, un musical y cultos.",
     "## Sábado 2: el Niño Jesús y el cubo de Rubik",
-    "<a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>La procesión del Niño Jesús</a> sale a las 17.00 de la capilla de la Soledad y tiene prevista la llegada a las 20.30. La acompañan tamborileros y la sección juvenil de la Banda Municipal. A las 19.30 hay sabatina en la parroquia de Santa María de la Estrella.",
+    "<a href='#soledad-procesion-nino-jesus-recorrido-2-enero-2027'>La procesión del Niño Jesús</a> sale a las 17.00 de la capilla de la Soledad y tiene prevista la llegada a las 20.30. <a href='#soledad-nino-jesus-entronizado-paso-procesion-2-enero-2027'>La imagen está ya en su paso</a>. La acompañan tamborileros y la sección juvenil de la Banda Municipal. A las 19.30 hay sabatina en la parroquia de Santa María de la Estrella.",
     "El CEIP Maestro Manuel Gómez acoge <a href='#cubo-rubik-coria-sor-al-albur-2-3-enero-2027'>un torneo oficial de cubo de Rubik</a>, con entrada gratuita para el público. El sábado abre a las 9.00 y la primera prueba es a las 9.30. El domingo sigue desde las 9.00.",
-    "## Domingo 3: misa por televisión y Heraldo Real",
-    "Canal Sur Televisión emite en directo <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa de las 10.00 en la parroquia de la Estrella</a>. Ese domingo no hay misa en la capilla de la Soledad, <a href='https://www.facebook.com/Soledaddecoria'>según ha publicado su hermandad en Facebook</a>. Por la tarde, a las 17.30, el Heraldo Real sale del Ayuntamiento. La Hermandad de la Vera-Cruz ya ha presentado a <a href='#vera-cruz-misa-navidad-heraldo-real-cabalgatas-2027'>las dos personas que encarnarán al personaje</a> el 3 y el 5 de enero.",
+    "## Domingo 3: misa por televisión, motos y Heraldo Real",
+    "Canal Sur Televisión emite en directo <a href='#estrella-misa-canal-sur-directo-3-enero-2027'>la misa de las 10.00 en la parroquia de la Estrella</a>. Ese domingo no hay misa en la capilla de la Soledad, <a href='https://www.facebook.com/Soledaddecoria'>según ha publicado su hermandad en Facebook</a>. A las 10.30, el Moto Club Coria celebra en el Paseo Carlos de Mesa <a href='#motorada-ilusion-moto-club-coria-3-enero-2027'>la Motorada de la Ilusión</a>. Por la tarde, a las 17.30, el Heraldo Real sale del Ayuntamiento. La Hermandad de la Vera-Cruz ya ha presentado a <a href='#vera-cruz-misa-navidad-heraldo-real-cabalgatas-2027'>las dos personas que encarnarán al personaje</a> el 3 y el 5 de enero.",
     "El lunes 4, a las 17.00, el Centro Cultural de la Villa Pastora Soler acoge <a href='#k-pop-la-nueva-generacion-tributo-pastora-soler-4-enero-2027'>un musical familiar de tributo al K-Pop</a>, con entradas desde 17,85 euros.",
     "## Martes 5: la Cabalgata",
     "<a href='https://www.facebook.com/photo/?fbid=1471340291795303&set=a.413911467538196'>El programa municipal</a> da dos horas para la Cabalgata: las 17.00 en el cruce de la barca y las 18.00 en la salida desde el Ayuntamiento. Esa tarde los Reyes visitan también la parroquia de la Estrella. Tras su paso empieza el besamanos de la patrona. Quien vaya o vuelva de Sevilla debe contar con <a href='#autobuses-m-140-m-143-cabalgata-sevilla-5-enero-2027-coria'>cambios en los autobuses M-140 y M-143</a>.",
     "El miércoles 6, <a href='#estrella-besamanos-5-6-enero-2027-funcion-epifania-sabatina'>el besamanos</a> es de 11.00 a 13.00 y de 19.00 a 21.00, salvo durante las misas. El rosario y la función de la Epifanía empiezan a las 19.30.",
     "## Un belén abierto por las tardes",
     "<a href='#san-jose-jornada-navidena-residencia-hermanas-cruz-belen-convento-2026'>El belén de las Hermanas de la Cruz</a>, en la capilla de su convento, se visita de 19.00 a 20.00. Cierra el 5 de enero, según la Hermandad de Jesús Cautivo.",
-    "La Agencia Estatal de Meteorología (Aemet) da para el sábado 2 un 65 % de probabilidad de lluvia en Coria, que desde el mediodía es del 50 %. El domingo 3 es del 35 % para todo el día y baja al 10 % en ese mismo tramo. Para el martes 5, el día de la Cabalgata, no espera lluvia y prevé entre 9 y 21 grados. La predicción es de las 6.25 de este viernes, 1 de enero, y puede cambiar.",
+    "La Agencia Estatal de Meteorología (Aemet) da para el sábado 2 un 35 % de probabilidad de lluvia en Coria, que desde el mediodía es del 20 %. El domingo 3 es del 10 %. Para el martes 5, el día de la Cabalgata, no espera lluvia y prevé entre 10 y 22 grados. La predicción es de las 20.59 de este viernes, 1 de enero, y puede cambiar.",
     "<span class='howto'><b>Horas de salida.</b> Niño Jesús de la Soledad: sábado 2 de enero, 17.00, capilla de la Soledad. Heraldo Real: domingo 3, 17.30, Ayuntamiento. Cabalgata de los Reyes Magos: martes 5, 17.00 en el cruce de la barca y 18.00 desde el Ayuntamiento.</span>"
    ],
    "seo": [
@@ -640,7 +792,7 @@ window.EP = {
      "belenes"
     ]
    ],
-   "actualizada": "2027-01-01T08:13"
+   "actualizada": "2027-01-02T06:09"
   },
   {
    "id": "ayudas-nuevos-autonomos-junta-2027-coria-3800-5000-euros",
